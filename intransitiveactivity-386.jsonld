@@ -1,0 +1,158 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://relay.example/intransitiveactivity/K4gapqJCJ9TJa13cdsCRJ",
+  "type": "IntransitiveActivity",
+  "actor": {
+    "type": "Application",
+    "id": "did:web:photos.example:users:mika",
+    "name": "Quinn Okonkwo",
+    "preferredUsername": "quinn",
+    "inbox": "https://objectstorage.example/user/mika/inbox"
+  },
+  "attachment": {
+    "type": "Document",
+    "id": "https://photos.example/note/lf84rrVvgbZft-MxXZdfp"
+  },
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "https://chat.example/actor/5812",
+      "name": "Ana Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/675",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "tag:objectstorage.example,2025:actor/5342",
+      "name": "Lin Dlamini",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/a255433b-0cd3-4680-b1a1-c93cf426ce68",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Service",
+      "id": "did:web:files.example:users:xu",
+      "name": "Dev Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/l8GwS8RJNudRvGP_bsd3d",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT2H25M35S",
+  "endTime": "2024-08-28T20:02:56Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/xu/intransitiveactivity/9e9c2102-6e60-433d-a516-6499220b384b"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/quinn/intransitiveactivity/386",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/intransitiveactivity/Od86wXH8TLBFtz_ZHVfp3",
+      "mediaType": "image/png"
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://files.example/media/B5S32esuPAvHi9E5nJ47B.jpg"
+  },
+  "image": [
+    "https://relay.example/media/4Q2P7eLkhBN08Y07NgwhT.jpg",
+    "https://microblog.example/media/XyI0BZrsXRVsa6-b0WwNy.jpg",
+    "https://aggregator.example/media/rLHrbTBEg6X-Gspy6YHlf.jpg"
+  ],
+  "location": "https://microblog.example/place/01JX0MCRAQQT0QFDJ2TX8QWBTX",
+  "mediaType": "text/plain",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "origin": "did:plc:0tByP1skQbuPuPvbpjrpb",
+  "preview": {
+    "type": "Document",
+    "id": "urn:uuid:4699ca83-0ddf-4212-8e3c-629a5ef031a6",
+    "name": "vermiculture",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "published": "2024-12-27T23:01:48Z",
+  "result": "tag:aggregator.example,2026:intransitiveactivity/386",
+  "startTime": "2019-07-13T06:04:23Z",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "tag:social.example,2026:hashtag/386"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:hashtag/386",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "target": [
+    "did:web:files.example:users:quinn",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/01FN9YNHWAAJASA30V9YFJW0WS"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/intransitiveactivity/386",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/1026",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/1418",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "updated": "2022-03-09T08:12:50Z",
+  "url": {
+    "type": "Link",
+    "href": "https://gateway.example/intransitiveactivity/01MEW893F47Z3SSMD3430G8F0Y",
+    "mediaType": "text/html",
+    "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "preview": [
+      "https://gateway.example/link/386",
+      {
+        "type": "Article",
+        "id": "urn:uuid:5e2523cd-e9f7-4e0b-893a-32e703c24576",
+        "name": "polytunnel",
+        "content": "Rainwater barrels line the north fence by the tool shed."
+      },
+      {
+        "type": "Link",
+        "href": "https://relay.example/user/kai/link/5f804b8f-6d57-41cf-b211-93b170196def",
+        "mediaType": "application/ld+json",
+        "rel": "alternate"
+      }
+    ],
+    "rel": "https://microblog.example/link/386",
+    "width": 3544
+  },
+  "undoActivity": "https://objectstorage.example/undo/uDMkcAuOGMQewXvQVIvNc"
+}

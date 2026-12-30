@@ -1,0 +1,205 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://photos.example/user/quinn/question/2847",
+  "type": "Question",
+  "actor": [
+    "https://microblog.example/actor/4989",
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/2069",
+      "name": "Dev Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/quinn/actor/1294",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "attachment": "https://calendar.example/user/xu/question/2847",
+  "bto": [
+    "https://photos.example/actor/01HGK8PB0T6JHET31RB92J6Y3P",
+    {
+      "type": "Service",
+      "id": "urn:uuid:e4c98306-1cdf-4f3d-b094-d79d03f3ca59",
+      "name": "Nova Okafor",
+      "preferredUsername": "kai",
+      "inbox": "https://aggregator.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/CEFz8cKcmFZU-Vq2auSew",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Organization",
+      "id": "did:web:relay.example:users:ana",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Person",
+      "id": "did:web:chat.example:users:lin",
+      "name": "Mika Okonkwo",
+      "inbox": "https://microblog.example/user/kai/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/objects/8a9ab485-2cce-480f-bc8f-6848933d1dc2",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": [
+    {
+      "type": "Article",
+      "id": "https://photos.example/user/mika/note/9ec86321-ec4f-4432-b5ae-22d1b94f20e0",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Document",
+      "id": "did:key:zOCQjIUAtCRLjcgcABmQkK",
+      "name": "greenhouse",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/01JE4ZD0RKRHF4719KJ63DABXM",
+      "name": "compost"
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:da59982b-74d1-4753-aa14-6398e648720e",
+      "name": "vermiculture"
+    }
+  ],
+  "duration": "PT9H13M51S",
+  "icon": [
+    "https://objectstorage.example/media/fuFoGFul9I_MlP-fIOrt4.jpg",
+    "https://objectstorage.example/media/ZQihthnkQlEIZidTEjBi3.jpg",
+    "https://aggregator.example/media/RU7UJllFJ88ZICpWeafhd.jpg"
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://microblog.example/media/9xNwnKBKrLlowQatPCGdg.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:53f0bd26-f690-49c9-b528-c77ed7e0111a",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:question/2847",
+      "mediaType": "text/plain"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/user/rio/note/6973"
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/2137",
+      "name": "vermiculture"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "https://chat.example/place/4ZlDHAFnrCxUwit1GamY6",
+    "mediaType": "image/png"
+  },
+  "mediaType": "text/html",
+  "origin": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:88c4c2b7-3148-40cf-995a-6f681a725da2",
+      "name": "compost"
+    },
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/01K5NTHKXTVTXKA38TY39XTHNJ",
+      "name": "apiary"
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/01Q6AH9S5JM137YA6GVRHCCB5C",
+      "name": "apiary",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "startTime": "2024-06-22T11:09:43Z",
+  "summaryMap": {
+    "en": "A rooftop garden feeds the office through the winter. (en)",
+    "de": "A rooftop garden feeds the office through the winter. (de)"
+  },
+  "tag": [
+    "urn:uuid:54c45484-dcd8-42ad-aac7-613febf24259",
+    "https://calendar.example/hashtag/2847"
+  ],
+  "to": [
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/01GA6PW514QYCHZTC4B2MFS6N3",
+      "name": "Ana Dlamini",
+      "preferredUsername": "rio",
+      "inbox": "https://microblog.example/user/lin/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "did:key:zEEr0qH4rBZzDLO03FOauO",
+      "name": "Xu Okonkwo",
+      "inbox": "https://files.example/user/quinn/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://chat.example/user/rio/actor/9a29cc4f-a6ed-4708-858a-1d6aec3c7507",
+      "name": "Rio Mbeki",
+      "preferredUsername": "lin"
+    }
+  ],
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/question/9ppXI0TZ-SZNnGGLtarNf",
+      "height": 5803,
+      "preview": [
+        "https://aggregator.example/link/2847",
+        {
+          "type": "Article",
+          "id": "did:key:zVEVfHMriwWSBkjMBHwBWG",
+          "name": "greenhouse",
+          "content": "Compost turning day falls on the first Saturday of May."
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/objects/afc50e78-3b9e-4aaa-ab7c-1f2df2893181",
+          "mediaType": "text/html",
+          "rel": "preview"
+        }
+      ]
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/lin/question/b9bbadd0-d71b-40e8-b246-51b44802148e",
+      "hreflang": "ga",
+      "mediaType": "video/mp4",
+      "name": "<p>A rooftop garden feeds the office through the winter.</p>"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:question/2847",
+      "height": 4719
+    }
+  ],
+  "undoActivity": "https://chat.example/undo/mFpi4P8PkvmsuXF7ZXGRj"
+}

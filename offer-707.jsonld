@@ -1,0 +1,152 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://gateway.example/user/sam/offer/707",
+  "type": [
+    "Offer",
+    "Activity"
+  ],
+  "actor": "https://gateway.example/user/rio/actor/22ba1d1a-b36a-43e4-be86-924748311787",
+  "altitude": 87.5222,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:mika",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/quinn/offer/707",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:social.example:users:rio",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "attributedTo": [
+    "https://relay.example/actor/1237",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/kai/actor/78599d99-4edf-42f6-896b-ec71031f181b"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "tag:relay.example,2024:actor/8704",
+    "mediaType": "video/mp4",
+    "rel": "enclosure"
+  },
+  "bto": [
+    "https://chat.example/actor/8589",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/01G81TZYA70SFCR4EYRQ1PHPNN",
+      "name": "Quinn Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:kai",
+      "mediaType": "image/png"
+    }
+  ],
+  "contentMap": {
+    "en": "Compost turning day falls on the first Saturday of May. (en)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "endTime": "2019-07-24T17:12:14Z",
+  "generator": [
+    "https://relay.example/offer/PCSvQi_olF-oUAb2-1VZy",
+    {
+      "type": "Note",
+      "id": "did:key:ze4p2KUDb1JqS54kvxMYZe",
+      "name": "seedlings"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Note",
+    "id": "https://relay.example/objects/fbb04563-303e-4874-b65f-2ce1cd53d5e2",
+    "name": "harvest"
+  },
+  "instrument": {
+    "type": "Link",
+    "href": "https://gateway.example/objects/ba0143e4-3787-44e2-aed2-1f9b3b986dbc",
+    "mediaType": "video/mp4"
+  },
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/c0395caa-1b43-49a5-9fc9-9aae146d8f34",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/place/6ZEk3lU9quGIJf7p6XTAj",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:place/707",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "mediaType": "text/plain",
+  "nameMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+  },
+  "preview": [
+    "https://files.example/user/ana/offer/425d0357-36a7-488b-8c48-273e9ecce17b",
+    "did:web:social.example:users:lin",
+    "https://relay.example/objects/7e7290fa-1472-462b-837f-70e0ddf3b52b"
+  ],
+  "published": "2023-11-05T08:04:15Z",
+  "replies": "urn:uuid:5b26d36e-9952-4437-868e-bdf06a51fd84",
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/fdff8f1e-a6eb-42c8-912f-8fe5e892cb66"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/offer/01KMH6V34C2Y4DS5DQ6YHNBHYM",
+      "mediaType": "text/plain"
+    }
+  ],
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "did:plc:tIHUIj0fNbU4tOsimWjNo",
+      "name": "Nova Okonkwo",
+      "height": 6994,
+      "hreflang": "mi",
+      "mediaType": "application/ld+json",
+      "width": 8334
+    },
+    {
+      "type": "Mention",
+      "href": "https://objectstorage.example/user/kai/actor/1021df92-7aea-498a-ba93-10cd515ef82a",
+      "name": "Mika Mbeki",
+      "height": 4756,
+      "hreflang": "ga",
+      "mediaType": "application/ld+json",
+      "preview": {
+        "type": "Link",
+        "href": "https://relay.example/user/mika/mention/1d9c540f-845d-4c28-ba55-5f1ff1fdb203",
+        "mediaType": "text/html"
+      },
+      "rel": "https://gateway.example/mention/707",
+      "width": 8217
+    }
+  ],
+  "target": {
+    "type": "Link",
+    "href": "https://gateway.example/user/nova/offer/707",
+    "mediaType": "image/png"
+  }
+}

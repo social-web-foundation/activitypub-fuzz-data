@@ -1,0 +1,145 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DeleteAction": "https://schema.org/DeleteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:0f7fdcf3-135c-48b8-9269-fae9c8953d68",
+  "type": [
+    "Delete",
+    "DeleteAction"
+  ],
+  "actor": [
+    {
+      "type": "Service",
+      "id": "did:key:znw4K8cBZTjbNUBkMRbLBA",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Application",
+      "id": "urn:uuid:fbe50fc9-6bbf-4048-b6ee-8d9c812df1c3",
+      "name": "Xu Okonkwo",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01K3KR3DVKZY05YBA2K4A14G3W",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/28a86ce9-df27-49b4-ae9b-e51fe67bdd27",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:d9b02b7a-cd2d-416f-8b78-7eb8ec3b28f4",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/8b20a479-8bc6-4936-86a2-1501439c4529",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "audience": [
+    "tag:chat.example,2025:actor/1840",
+    "https://aggregator.example/actor/maIUtx6k_sv9PQp8z7QMt",
+    "tag:microblog.example,2025:actor/1935",
+    "did:web:gateway.example:users:lin"
+  ],
+  "bcc": [
+    "https://gateway.example/actor/6382",
+    {
+      "type": "Group",
+      "id": "https://gateway.example/objects/76529ed8-b7d6-46fe-8d01-ea594d0db290",
+      "name": "Ana Okonkwo"
+    }
+  ],
+  "bto": "https://aggregator.example/actor/ssCoUhIZ00pWbv_yI_wFe",
+  "cc": [
+    "https://photos.example/actor/fgh-sCgcbchgwCe8Kmof5",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/5a3c5dfc-2e61-46f9-ab98-0f5316f7fe3c",
+      "rel": "alternate"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    "https://microblog.example/user/xu/delete/5993",
+    "https://relay.example/delete/3wvs2q2nKl3367IzSnrsJ",
+    "https://objectstorage.example/user/lin/delete/5993"
+  ],
+  "endTime": "2025-10-19T05:44:44Z",
+  "image": {
+    "type": "Image",
+    "url": "https://calendar.example/media/dQmS26oZrN0Y3mH115VkJ.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": {
+    "type": "Link",
+    "href": "did:plc:DuS9A33I0huaJMeuD6RbR"
+  },
+  "name": "Seedlings harden off in the cold frame until June.",
+  "object": [
+    {
+      "type": "Document",
+      "id": "https://social.example/user/kai/note/9737",
+      "name": "gardening"
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/objects/02923eea-6d4e-456c-9b04-5f6d9aead25e",
+      "name": "polytunnel",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "origin": [
+    "https://objectstorage.example/delete/01K834G075EKSH8BP367A3ZBSP",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/delete/sDrG0cJSSJG3IpKxomN_L",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "preview": [
+    "https://gateway.example/delete/5993",
+    "did:key:zPmDtBpWAmSQu4jqtzL7gb",
+    "did:web:photos.example:users:kai"
+  ],
+  "replies": "https://chat.example/collection/5993",
+  "result": [
+    "https://chat.example/objects/5330ff37-dfd3-4911-b07c-70052811ce1e",
+    {
+      "type": "Article",
+      "id": "https://photos.example/objects/85cc6b5d-b947-4642-a192-31abd5e4978b",
+      "name": "greenhouse",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/delete/721dfb5e-a246-451d-a223-7aa8c0e1773a",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "startTime": "2026-10-16T04:49:12Z",
+  "to": [
+    "tag:aggregator.example,2024:actor/7133",
+    "https://aggregator.example/actor/01Q3F17V7YMWP4F5Y3DCY28EF0",
+    "https://gateway.example/objects/fddfa4cd-50ee-42a2-8811-9ba9081ba4ec",
+    "https://calendar.example/objects/10a01daf-5d93-48a4-ae3d-7dad1763ea50"
+  ],
+  "updated": "2026-06-17T22:14:47Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

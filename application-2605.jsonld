@@ -1,0 +1,69 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/34ec"
+  ],
+  "id": "https://photos.example/application/5vja_mT4BMBBCxbne6rMd",
+  "type": "Application",
+  "altitude": 14.6138,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/application/036b9a13-c4a6-4bf7-af66-22113e5a3ee1"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/sam/application/cdc95910-7982-4e06-acdd-c75e6ec18b5e",
+      "mediaType": "image/png"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://relay.example/actor/fHsdHvK3TCTrk96XICVb9",
+    "rel": "webmention"
+  },
+  "cc": [
+    "https://gateway.example/actor/01J1XT8FH1P28RGA3Q0XMXF7VH",
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/01HBDVKDFDRSRSP43DN49P8JTF",
+      "name": "Ana Balogun",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "following": "https://microblog.example/application/01M5DYRPRB53Q60D8XPRY7WY6Z",
+  "icon": [
+    "https://objectstorage.example/media/zgQucuZBTttj_LEsMqkuV.jpg",
+    {
+      "type": "Link",
+      "href": "https://social.example/media/HrCnMA59nWUIOmc6gQo53.jpg"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://chat.example/media/MjdOoMnepEhSjw9OKcWq3.jpg"
+  },
+  "inReplyTo": {
+    "type": "Article",
+    "id": "https://microblog.example/note/01GE8Q2325WM7512JTKAFF7MK1"
+  },
+  "inbox": "https://microblog.example/objects/0cdeae3a-733a-47a8-8860-4e428a472ae3",
+  "likes": "https://photos.example/user/quinn/application/86afeb38-4f36-4c6f-a00d-a2b21df9bf3c",
+  "mediaType": "video/mp4",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "outbox": "https://photos.example/user/mika/application/697425a4-b15e-42f3-8332-5a1d8710284a",
+  "preferredUsername": "dev",
+  "published": "2021-06-24T23:12:29Z",
+  "shares": "tag:relay.example,2024:application/2605",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/bbcode"
+  },
+  "streams": "urn:uuid:819f0996-205f-413e-aff0-415524ec80ac",
+  "to": "did:web:files.example:users:ana",
+  "url": "urn:uuid:fb897bce-eb78-4f42-bbfc-321e3358fa0f",
+  "endpoints": {
+    "notifications": "https://gateway.example/notifications/GeQUGwPNPvv07W99akFnT"
+  }
+}

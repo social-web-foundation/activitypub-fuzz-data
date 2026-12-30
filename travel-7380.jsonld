@@ -1,0 +1,160 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "TravelAction": "https://schema.org/TravelAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/travel/KOnuMsZjvSqFcadCWk8ii",
+  "type": [
+    "Travel",
+    "TravelAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "did:web:relay.example:users:lin"
+  },
+  "altitude": 10.9847,
+  "attachment": [
+    "https://files.example/user/kai/travel/7380",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/641d0b19-41fc-49c5-b39d-9118b5878827",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/fJOCOcZfsrmmvuNGjStmf",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2025:actor/215",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/6207",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/2602"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/mhACDH9yoSX_JbGSPiG19",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": "https://files.example/actor/PwJ5-BhDFmwWeO7bVGoV5",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": {
+    "type": "Note",
+    "id": "https://chat.example/note/01JDE3PBCMN39AY974R368ER6Q",
+    "name": "gardening",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "endTime": "2025-10-03T14:10:29Z",
+  "generator": [
+    "did:plc:plwPYaX0bt8ibvv4er6Wt",
+    {
+      "type": "Article",
+      "id": "tag:relay.example,2024:note/4060",
+      "name": "vermiculture"
+    }
+  ],
+  "icon": "https://photos.example/media/JbUfY3Kja9kehQHJoqfgP.jpg",
+  "image": [
+    "https://calendar.example/media/gGbLhkZ5iCh0WTgoudCzW.jpg",
+    "https://social.example/media/OPOhYIuubqt5MVbTcckDK.jpg",
+    "https://gateway.example/media/oPux_L47ZCeoLmPEFa8pk.jpg"
+  ],
+  "inReplyTo": [
+    "https://aggregator.example/objects/c86174c6-4b33-4d18-ac7d-fce4f20a0850",
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2025:travel/7380",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/place/Yf_AcV-g_kcT3KT_0ulSX"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/e6e123ea-9c90-49f5-9cf6-cd5d01f3e573"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:place/7380",
+      "rel": "canonical"
+    }
+  ],
+  "mediaType": "image/png",
+  "origin": [
+    "https://social.example/travel/01MTVW1B78S18F7X6F1CGZW498",
+    {
+      "type": "Article",
+      "id": "tag:chat.example,2025:note/916",
+      "name": "orchard"
+    }
+  ],
+  "preview": {
+    "type": "Page",
+    "id": "did:web:social.example:users:quinn",
+    "name": "orchard",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "published": "2026-07-27T20:21:28Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/user/dev/collection/76e34bd0-c3dd-423b-a72d-91b40cf670d7"
+  },
+  "result": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/24",
+      "name": "harvest",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "did:web:relay.example:users:quinn",
+      "mediaType": "text/html"
+    }
+  ],
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    "https://social.example/user/quinn/hashtag/e68fbe5a-63f4-4387-b010-1d6384cd8950",
+    {
+      "type": "Note",
+      "id": "tag:photos.example,2026:hashtag/7380",
+      "name": "#compost"
+    }
+  ],
+  "to": "https://microblog.example/user/mika/actor/2aab9886-70a2-483e-9773-2d0015498ad5",
+  "updated": "2020-02-12T11:01:37Z",
+  "url": {
+    "type": "Link",
+    "href": "did:key:zjfYqHIhhn4juDC6YmiXkh",
+    "height": 4620,
+    "hreflang": "de",
+    "mediaType": "image/png",
+    "rel": "tag:chat.example,2024:link/7380"
+  },
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

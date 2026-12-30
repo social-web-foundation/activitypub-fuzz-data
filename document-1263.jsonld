@@ -1,0 +1,95 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/a070"
+  ],
+  "id": "https://photos.example/document/1263",
+  "type": "Document",
+  "altitude": 67.1159,
+  "audience": {
+    "type": "Service",
+    "id": "https://relay.example/objects/dba61380-03fd-4679-bc21-85bdbaadd1bb",
+    "name": "Sam Okonkwo",
+    "preferredUsername": "nova"
+  },
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/hSlHBhdOfGI0DxaKWcBY1",
+      "name": "Mika Dlamini",
+      "preferredUsername": "nova",
+      "inbox": "https://photos.example/user/dev/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/actor/01GMBH38AJ8RW3GN5KP9YD51Y2",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Person",
+      "id": "https://social.example/user/lin/actor/88bab7b5-7111-47d5-afd8-3ada1f84fb0f",
+      "name": "Quinn Okafor"
+    }
+  ],
+  "cc": [
+    "did:web:social.example:users:ana",
+    "https://objectstorage.example/actor/5337"
+  ],
+  "contentMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "en": "The collective votes on new plots every equinox. (en)"
+  },
+  "context": {
+    "type": "Page",
+    "id": "did:web:chat.example:users:quinn",
+    "name": "apiary",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "duration": "PT9H44M59S",
+  "endTime": "2021-02-20T05:34:26Z",
+  "inReplyTo": [
+    "https://objectstorage.example/user/lin/document/1263",
+    {
+      "type": "Page",
+      "id": "did:key:zIzB8SpqZsA66NxwcTS20D",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "location": [
+    "tag:objectstorage.example,2025:place/1263",
+    {
+      "type": "Place",
+      "name": "Nova's allotment",
+      "latitude": -41.1962,
+      "longitude": -149.2391
+    }
+  ],
+  "mediaType": "video/mp4",
+  "nameMap": {
+    "fr": "Seedlings harden off in the cold frame until June. (fr)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "preview": "urn:uuid:e3a2d979-4c6a-474d-8e0a-0c09f2d41f48",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/collection/01M7Z3RQYRTM713GKPQEX1T533"
+  },
+  "startTime": "2023-03-20T10:47:38Z",
+  "updated": "2023-02-08T16:54:08Z",
+  "orderedAttachment": [
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/RSw_RSgjJdn8cGdWiBgds",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/document/01HM6CJR9QYZ49KXAYJ568RXN8",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "orderedTag": [
+    "https://microblog.example/tag/lp7D4sECP0N39QZ7ls-X-"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://files.example/user/quinn/read/1496",
+  "type": [
+    "Read",
+    "Activity"
+  ],
+  "actor": [
+    {
+      "type": "Service",
+      "id": "tag:aggregator.example,2026:actor/7170",
+      "name": "Ana Dlamini",
+      "inbox": "https://social.example/user/sam/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/actor/4347",
+      "name": "Kai Okafor",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Organization",
+      "id": "urn:uuid:70322dd4-a082-4f54-a905-ecb466094feb",
+      "name": "Ana Balogun",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Organization",
+      "id": "urn:uuid:1dd649be-8521-4ef9-9e92-7659cbd70a8e",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "dev"
+    }
+  ],
+  "altitude": -61.4126,
+  "attachment": "https://files.example/read/7JhPhrjUjQiUWODvRlgbo",
+  "attributedTo": [
+    "https://chat.example/actor/01PKPZZ7KJESZVD8BCJZN1CJCV",
+    "https://social.example/actor/01HKZ1G5A5Z4C613J1XWJF9CZD",
+    "https://aggregator.example/user/quinn/actor/7587"
+  ],
+  "audience": [
+    {
+      "type": "Person",
+      "id": "tag:photos.example,2024:actor/5311",
+      "name": "Kai Okonkwo",
+      "inbox": "https://calendar.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/9703",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "bcc": [
+    "https://relay.example/actor/2929",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/275",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": "tag:chat.example,2025:actor/5607",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": {
+    "type": "Link",
+    "href": "https://social.example/read/01KEWXCY276APB2Z97DE2NATJV",
+    "mediaType": "text/html",
+    "rel": "webmention"
+  },
+  "duration": "PT6H32M55S",
+  "endTime": "2021-02-18T00:06:05Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:9125036a-4f01-4f10-b329-371ea2255887",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/lin/read/1496",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:ee73d7a9-2b8b-469c-8042-a2910e8c4ca1",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:kai",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "image": [
+    "https://photos.example/media/uSRefv4osUxGE6ZpixAYZ.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/fo89k_RR1dit8QPSHyg4S.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "did:key:zCZ44utihkYIKGm6t2e7I6",
+    {
+      "type": "Document",
+      "id": "tag:photos.example,2025:note/6327",
+      "name": "apiary"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/read/01JWPJEXG87YXWGM95BC4PVXH2",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:read/1496",
+      "rel": "enclosure"
+    }
+  ],
+  "location": [
+    "did:key:zAOwDTrsXOK3VVbPyRM6wW",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/place/1496",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    {
+      "type": "Link",
+      "href": "did:plc:TrIWa6jWDKuHKvHPoUzJC",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/dev/read/1190e9ce-4d6f-4f31-98af-9c893b84fb0f"
+    }
+  ],
+  "origin": "https://gateway.example/read/01Q3QNE81QGYSS2W1PDD3F2SXP",
+  "preview": [
+    "https://objectstorage.example/user/dev/read/1496",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/01KZCP4FT42A32VBYX1M4MEWWN"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/read/VuY5iN2I4BJmvNZ97TGha"
+    }
+  ],
+  "published": "2019-12-22T04:25:56Z",
+  "result": [
+    "tag:gateway.example,2026:read/1496",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/38031ed9-feaa-4905-989d-8c47daa6a75c"
+    }
+  ],
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2019-08-08T06:12:25Z",
+  "summaryMap": {
+    "de": "Seedlings harden off in the cold frame until June. (de)",
+    "mi": "Seedlings harden off in the cold frame until June. (mi)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://chat.example/actor/OBinXeozk7UNkokkNXfyd",
+      "name": "Nova Okonkwo",
+      "attributedTo": [
+        "https://gateway.example/actor/6658",
+        {
+          "type": "Organization",
+          "id": "https://microblog.example/actor/3263",
+          "name": "Lin Okafor",
+          "preferredUsername": "xu"
+        },
+        {
+          "type": "Link",
+          "href": "https://aggregator.example/actor/067Vk_u27UYsW9mmC7r2x",
+          "mediaType": "text/html"
+        }
+      ],
+      "height": 6404,
+      "hreflang": "ga",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/actor/6AKTiPCtF1ww5B09N7hwR",
+      "name": "Lin Mbeki",
+      "mediaType": "text/plain",
+      "width": 3432
+    },
+    {
+      "type": "Mention",
+      "href": "did:key:zYxRpbslRcKsfZSC9yrFp2",
+      "name": "Sam Dlamini",
+      "attributedTo": "https://microblog.example/actor/01P5V15T6PR7JDXE4ECDDMGFZC"
+    },
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/actor/IUAObyed15JqvBNyLW5or",
+      "name": "Nova Okafor",
+      "hreflang": "mi",
+      "mediaType": "application/ld+json",
+      "width": 5792
+    }
+  ],
+  "target": [
+    {
+      "type": "Article",
+      "id": "https://files.example/note/WqlfeLH3NrVZ2_YCWblCT"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2025:read/1496",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://calendar.example/actor/01J1D4QVXR481E0WW9XWFWQ3FD",
+    "mediaType": "video/mp4"
+  },
+  "undoActivity": "https://files.example/undo/RaPs__t7zr-TEvhJ80C55"
+}

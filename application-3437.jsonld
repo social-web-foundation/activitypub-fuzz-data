@@ -1,0 +1,150 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/e03f"
+  ],
+  "id": "https://social.example/objects/ea08e410-5de8-4c47-91a7-17c771756299",
+  "type": "Application",
+  "attributedTo": [
+    {
+      "type": "Organization",
+      "id": "https://photos.example/objects/08699250-b07c-4db5-a9a1-791957c42bfa",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "lin",
+      "inbox": "https://relay.example/user/mika/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "urn:uuid:f3706e08-14be-4943-a078-2e2a709b2768",
+      "name": "Rio Okonkwo"
+    },
+    {
+      "type": "Person",
+      "id": "https://calendar.example/user/dev/actor/4879",
+      "name": "Quinn Okonkwo"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/nova/actor/3077"
+  },
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/user/lin/actor/2ae6b5ee-84ca-4cc1-a2af-a66c03c42877",
+      "name": "Xu Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/3569",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": "as:Public",
+  "context": {
+    "type": "Link",
+    "href": "urn:uuid:1c5e0063-2d1b-40e6-9ae0-cb4dcf2be980",
+    "mediaType": "audio/mpeg"
+  },
+  "duration": "PT7H13M37S",
+  "endTime": "2024-09-09T02:38:02Z",
+  "following": "https://social.example/user/mika/application/03549ce3-f2d6-4bed-b03d-7780a810c279",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:41bb1910-37d5-4903-ae2b-e414da5ccb4c",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/application/01HQRJNNST5WCVY209DNW13706",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/application/lEFD8TXGqh0nF9PGBtlFO",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/application/GlHtFXbeeE2A5S6reeJd3",
+      "rel": "canonical"
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/9Z5d0Z6i8qI_WD1OBmguf.jpg"
+  },
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/_HfUrg_OyMfobgvYY43ri.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/UMpZ5EC5UA2DZW8JiCqk_.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2025:application/3437",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/dev/application/3437"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/44546018-fd49-4c53-9e76-69a25aed0207",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zuHf0kcvL6BHfnA01icRvb"
+    }
+  ],
+  "inbox": "https://social.example/application/3437",
+  "liked": "https://gateway.example/user/nova/application/4921817c-d57d-4bc7-9168-c011dd498453",
+  "likes": "https://photos.example/objects/47898445-072d-446d-b428-48936ee0a17e",
+  "location": [
+    "https://social.example/place/3437",
+    "https://calendar.example/place/01N3VWV8REQV6AJ0KW7YYAX2Y0",
+    "https://files.example/place/3437"
+  ],
+  "mediaType": "image/png",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "outbox": "https://microblog.example/application/dbfrbsIazBFs_hqD9wCoZ",
+  "preferredUsername": "quinn",
+  "preview": "https://gateway.example/application/q5U-XI1Cg-8PEvlOAV8I3",
+  "shares": "did:key:zeSf5AR2ADflVBre1GCA7r",
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2023-05-04T05:32:33Z",
+  "streams": "https://social.example/application/01K71K54ZSV3BA0C7806W9DV2N",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/kai/hashtag/2585a1d8-1d5c-4318-a08d-0da235efb624",
+      "name": "#seedlings"
+    },
+    {
+      "type": "Note",
+      "id": "tag:calendar.example,2025:hashtag/3437",
+      "name": "#compost"
+    }
+  ],
+  "updated": "2021-03-04T20:21:26Z",
+  "endpoints": {
+    "placeSearch": "https://social.example/nearby/search",
+    "placeCoverage": "https://social.example/nearby/coverage"
+  }
+}

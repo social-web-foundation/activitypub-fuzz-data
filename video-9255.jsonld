@@ -1,0 +1,143 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/6757"
+  ],
+  "id": "https://microblog.example/objects/1e1f43c6-5023-40d8-9c69-af02c8d2ff95",
+  "type": "Video",
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/video/Mkh4OuYvUXOS4WUffP-T1"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/xu/video/e063fdb3-79ca-4660-966a-0760bbeaf9ab",
+      "mediaType": "text/html"
+    }
+  ],
+  "audience": {
+    "type": "Group",
+    "id": "https://aggregator.example/user/nova/actor/dfbec3d0-ddaa-46f8-bbbc-3a7f2f70ecba",
+    "name": "Lin Okafor"
+  },
+  "bcc": [
+    "urn:uuid:8c19a998-bb84-422d-a312-56d7f47f0516",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/sam/actor/b2aea585-0a09-4320-a149-62a00cff779c",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "bto": [
+    "https://photos.example/user/mika/actor/4262",
+    {
+      "type": "Service",
+      "id": "https://relay.example/objects/0cd0167a-563e-4fb5-b5ac-2fc0121c3586",
+      "name": "Ana Mbeki",
+      "inbox": "https://photos.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/c87abb5d-2eb5-4ed1-9005-c31dd2dac958",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "tag:photos.example,2026:actor/3278",
+      "name": "Nova Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/ab6688be-7853-4693-901e-81bde54129ee",
+      "mediaType": "text/html"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/eff264ed-1986-4047-ac01-49a3704aae76",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/video/9255",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/video/01H3YJSV81HZB6PSGC01ZECQNE",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "duration": "PT5H7M53S",
+  "endTime": "2025-03-25T07:51:01Z",
+  "generator": {
+    "type": "Article",
+    "id": "https://chat.example/objects/59cd57e8-b2bc-41ea-acd3-af96c1e98229"
+  },
+  "image": [
+    "https://aggregator.example/media/fY94jLsZbwsxrtyhlr8Vr.jpg",
+    "https://gateway.example/media/1V_ZtqmjPyvyxKTXARUXc.jpg",
+    "https://social.example/media/crGKQU5bJfnuA2KNKjBaN.jpg",
+    "https://photos.example/media/pqynIrOyGsvgQdIvHipUC.jpg"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/video/9255",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/xu/video/9255",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2024:video/9255",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    "did:web:microblog.example:users:quinn",
+    {
+      "type": "Place",
+      "name": "Kai's allotment",
+      "latitude": -57.5111,
+      "longitude": 156.2541
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/quinn/place/523a10aa-b165-436f-bb34-5f8c4fca6055",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "preview": [
+    "https://aggregator.example/user/dev/video/9255",
+    "https://aggregator.example/objects/68bc1de5-3a1d-409d-94f8-238181657f1a",
+    "https://aggregator.example/video/01Q0XGEHX21SAT6N2XPE1HET1W"
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/objects/bf2412ac-d018-4438-9340-6b21f4d36884"
+  },
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2022-08-28T17:16:16Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "to": "as:Public",
+  "updated": "2026-04-27T05:34:28Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}

@@ -1,0 +1,136 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://relay.example/user/xu/create/76732fdd-79fa-440d-9c95-78133d7af0c5",
+  "type": "Create",
+  "attachment": {
+    "type": "Page",
+    "id": "https://social.example/note/MHN44jiL8_nBhFbY-5YCo",
+    "name": "seedlings",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "attributedTo": [
+    "https://objectstorage.example/user/quinn/actor/9016b2c2-d82b-4e28-8f81-24e6b341c698",
+    "did:web:objectstorage.example:users:ana"
+  ],
+  "audience": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/user/mika/actor/8958",
+      "name": "Ana Mbeki",
+      "inbox": "https://files.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:sam",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bcc": [
+    "did:key:zwXWwnVbhXh7RVobJWpmRj",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/7RS2XtcPKsAGvhnM-Sbs5",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bto": {
+    "type": "Application",
+    "id": "https://gateway.example/user/mika/actor/fed4a011-2f67-4074-999b-cc90aec832e3",
+    "name": "Lin Mbeki",
+    "preferredUsername": "quinn"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/sam/create/6616",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zHhAw2EDU8gPaInhBgab2y",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "duration": "PT6H38M28S",
+  "generator": [
+    "https://chat.example/user/xu/create/173d0494-ab47-4946-add4-b30b1805a935",
+    {
+      "type": "Link",
+      "href": "did:plc:pTnHEJHhAdX7XZ8F20abM",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "inReplyTo": "https://calendar.example/create/-5cgzZibCZ7lzazfJTlDL",
+  "instrument": "tag:aggregator.example,2024:create/6616",
+  "location": [
+    "did:web:calendar.example:users:ana",
+    "urn:uuid:1cc9250b-2b22-43bc-9226-2dd385af4e2c",
+    "https://social.example/place/AOwsUctiZU31S_LG61EML"
+  ],
+  "mediaType": "image/jpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    "https://objectstorage.example/create/01PXYW6BST5P45P64Q4D57FERE",
+    {
+      "type": "Document",
+      "id": "https://social.example/user/ana/note/579a3d9c-d53b-4102-a2cd-4da091f10268"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/create/96e13ac2-57ee-4bf0-8011-9c6430318aca"
+    }
+  ],
+  "origin": "https://gateway.example/create/6Ar1oVLzjQ-iptR85qA5A",
+  "preview": [
+    "https://microblog.example/create/OlRiLAICAjTFfo_ROuwaI",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/4231",
+      "name": "polytunnel"
+    }
+  ],
+  "published": "2022-11-02T02:41:58Z",
+  "replies": "https://files.example/collection/z-jqqhg3nPg5cYzQgpx9s",
+  "summaryMap": {
+    "mi": "A rooftop garden feeds the office through the winter. (mi)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://social.example/user/nova/actor/73",
+      "name": "Dev Mbeki",
+      "attributedTo": [
+        "https://social.example/actor/Z4mCyp5HvyOjirxUblwPV",
+        {
+          "type": "Link",
+          "href": "https://chat.example/user/xu/actor/70c34e64-0e66-4b25-b95d-b3bd13c7a5aa",
+          "mediaType": "text/plain"
+        }
+      ],
+      "hreflang": "fr",
+      "rel": "urn:uuid:e55da286-531f-4a0a-9fce-e617337604da",
+      "width": 8295
+    },
+    {
+      "type": "Note",
+      "id": "tag:aggregator.example,2024:hashtag/6616",
+      "name": "#apiary"
+    }
+  ],
+  "target": [
+    "https://objectstorage.example/user/mika/create/7e3d184a-f9cd-44a7-98d1-3534f76d259e",
+    "https://calendar.example/create/01MJG6PYF60CWG363HCTCSMWKK",
+    "https://chat.example/create/01FY6SDRSB40AWPMB3TFQGFXB8",
+    "https://photos.example/create/01P99VSGGVB6Y88M00WBDG204V"
+  ],
+  "updated": "2025-08-15T05:43:30Z",
+  "url": "did:web:photos.example:users:sam",
+  "to": "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+}

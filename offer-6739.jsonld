@@ -1,0 +1,219 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://objectstorage.example/offer/cmR06Gd2JngHluuk7ZaJe",
+  "type": "Offer",
+  "actor": [
+    "https://photos.example/user/sam/actor/3974",
+    {
+      "type": "Person",
+      "id": "https://photos.example/user/quinn/actor/147",
+      "name": "Sam Dlamini",
+      "inbox": "https://relay.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/actor/9572",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/offer/6739",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/offer/OwdGRuMt4wvv6e9qlVpnj",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/5d045956-b7af-41c5-ae29-e25f1f1dcf7e",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zfMJAtKcxeE8rhsTxybfK2",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "attributedTo": [
+    "https://microblog.example/user/mika/actor/25781a43-500e-4f35-af51-5b90240325a3",
+    "https://aggregator.example/actor/01NVD925CNZPTTE01E9RPR7K3R",
+    "did:key:z1a1AgMIA3vcsmGbGnmz1M"
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://gateway.example/user/sam/actor/5138",
+    "mediaType": "application/ld+json"
+  },
+  "bcc": {
+    "type": "Application",
+    "id": "tag:microblog.example,2026:actor/6291",
+    "name": "Quinn Mbeki"
+  },
+  "cc": [
+    "did:web:photos.example:users:kai",
+    {
+      "type": "Organization",
+      "id": "https://photos.example/user/mika/actor/5624",
+      "name": "Kai Mbeki",
+      "preferredUsername": "ana"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": "https://chat.example/offer/6739",
+  "endTime": "2024-04-05T00:52:54Z",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/6775",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/objects/2a0ca833-5dca-4e01-80a7-46c98734f855",
+      "name": "harvest",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "icon": [
+    "https://photos.example/media/P5ve3nmXdaEOOSNaIMU3c.jpg",
+    "https://aggregator.example/media/Su-JZ21mi_o2Vi-zeS3DR.jpg",
+    "https://aggregator.example/media/Y3FzTN3FZGniWiY0qTj0F.jpg"
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://calendar.example/offer/6739",
+    "rel": "enclosure"
+  },
+  "instrument": [
+    "https://social.example/offer/4HXwJ1cpHeLSFiF8NlzyM",
+    {
+      "type": "Link",
+      "href": "https://files.example/offer/CO4KGU6TIgbhnmNZIBqct",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Kai's bench",
+    "latitude": -1.9888,
+    "longitude": -5.7415
+  },
+  "mediaType": "image/png",
+  "object": [
+    "did:key:zxQ7JBAUOJgDtuYMEYijRz",
+    "did:web:relay.example:users:nova",
+    "https://chat.example/user/kai/offer/6739",
+    "https://relay.example/offer/5khR57bQQLMN-L5fM_1Md"
+  ],
+  "origin": [
+    {
+      "type": "Article",
+      "id": "https://calendar.example/objects/5fdeb2fa-137e-4090-becf-cd169e1925a8"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/offer/01G4MWHGXEWFZN3191CBTAXC98",
+      "mediaType": "image/png"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:31bf2792-c384-44a3-9a07-4915718dfdc2",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/quinn/offer/c388a839-1696-462f-83d0-f0a83ef5802a"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/sam/offer/fe1a2cb4-e31c-401e-adbc-5c4ea387a411"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/offer/6739"
+    }
+  ],
+  "published": "2022-02-21T04:23:28Z",
+  "replies": "tag:calendar.example,2026:collection/6739",
+  "result": {
+    "type": "Article",
+    "id": "https://photos.example/objects/bd33204d-256d-4b7f-914f-bba2a589a42b"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-12-21T19:30:17Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": {
+    "type": "Mention",
+    "href": "https://objectstorage.example/user/lin/actor/be66ec4c-fc96-4589-836a-469094b3ddd0",
+    "name": "Ana Dlamini",
+    "height": 6834,
+    "preview": [
+      {
+        "type": "Note",
+        "id": "https://photos.example/note/5123",
+        "content": "A rooftop garden feeds the office through the winter."
+      },
+      {
+        "type": "Link",
+        "href": "https://photos.example/user/kai/mention/6739"
+      }
+    ],
+    "rel": "tag:calendar.example,2026:mention/6739",
+    "width": 8348
+  },
+  "target": [
+    "https://chat.example/objects/d506e5ff-9404-4a80-82ee-9a6a5f10e262",
+    {
+      "type": "Note",
+      "id": "did:web:files.example:users:rio",
+      "name": "orchard"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:actor/9805",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2022-07-23T08:59:19Z",
+  "url": {
+    "type": "Link",
+    "href": "urn:uuid:2cf6b351-6db1-4a79-b419-db423bef30f9",
+    "attributedTo": [
+      {
+        "type": "Person",
+        "id": "https://gateway.example/user/ana/actor/2312",
+        "name": "Kai Okafor",
+        "preferredUsername": "mika"
+      },
+      {
+        "type": "Group",
+        "id": "https://chat.example/actor/7465",
+        "name": "Kai Okafor",
+        "preferredUsername": "xu"
+      }
+    ],
+    "hreflang": "ga",
+    "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "rel": "urn:uuid:11abd117-f6d0-48a3-936f-7a5fe5bc5b80"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AddAction": "https://schema.org/AddAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/add/01JNJF4MP1FHT17WP1S7WY9B48",
+  "type": [
+    "Add",
+    "Activity",
+    "AddAction"
+  ],
+  "attachment": [
+    "https://calendar.example/add/7803",
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/IxIhYeTRt0E6e_a5AemYm",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2024:add/7803"
+    }
+  ],
+  "attributedTo": [
+    "tag:gateway.example,2024:actor/9968",
+    "tag:objectstorage.example,2026:actor/7821",
+    "urn:uuid:17c88333-020f-479a-9557-69ee3bdb0821"
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://objectstorage.example/objects/774e2fa0-de09-419a-9b5a-b3076efb5d33",
+    "mediaType": "application/ld+json"
+  },
+  "bto": "https://photos.example/actor/mVmbYmvCoRQI3M6Vqc363",
+  "cc": [
+    "tag:relay.example,2026:actor/8278",
+    {
+      "type": "Service",
+      "id": "urn:uuid:20f016d2-0ae4-4347-a91f-3313d0ca06d1",
+      "name": "Quinn Okonkwo",
+      "preferredUsername": "kai",
+      "inbox": "https://microblog.example/user/xu/inbox"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    "https://microblog.example/user/mika/add/81712433-317b-4369-8bed-a4df870e75e2",
+    "https://microblog.example/objects/d54ef3fd-abcc-46cb-b356-8461684d6402",
+    "did:plc:euAlSczQPSD1iKcs3hOGD"
+  ],
+  "generator": [
+    "https://gateway.example/user/dev/add/7803",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/mika/note/d7a0cd56-f90f-4750-972a-6390494792e4"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:a4050c4b-5a38-40d6-99c2-0d72ce7bd354",
+      "rel": "webmention"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://gateway.example/media/_OaQVLGPHwAb5MnG40Uyj.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": "https://photos.example/media/mm0hvBoRGdtIABc7y5aQy.jpg",
+  "instrument": [
+    "https://photos.example/user/quinn/add/dc07da26-2143-48a6-9490-c1e6a9ce0ea8",
+    {
+      "type": "Link",
+      "href": "did:plc:tz4tpDCDb01IiYIDPKVlj"
+    }
+  ],
+  "mediaType": "text/html",
+  "object": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/objects/5bb5a380-6fe1-44bd-9792-3e1a6d26b6f0",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/56b67803-c424-4477-8ad3-1f02527694d9",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "https://relay.example/user/lin/add/7803",
+    "mediaType": "application/ld+json"
+  },
+  "preview": [
+    "did:web:photos.example:users:quinn",
+    {
+      "type": "Page",
+      "id": "tag:relay.example,2024:note/2403",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/add/7803"
+    }
+  ],
+  "published": "2026-09-12T18:09:58Z",
+  "result": [
+    "https://calendar.example/objects/46415abd-3b44-47f1-81eb-6e48ddb5bff8",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/rio/add/7803"
+    }
+  ],
+  "startTime": "2020-03-10T14:01:38Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:9a5b0ae4-7175-41a7-b20e-309832b3b913"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/dev/hashtag/7803",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/hashtag/A_f-rX5NPmgOkB-6IDNGL",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/hashtag/7803",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "target": [
+    "https://microblog.example/add/01ESV6DRMCN2NWP6YA57EZA1VT",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/mika/add/7803",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "to": [
+    "https://objectstorage.example/actor/WWuEE53ccxu4FPUcxPP2O",
+    {
+      "type": "Link",
+      "href": "did:key:zpjJ1FDvdzhU7j6t5yYeZA",
+      "rel": "preview"
+    }
+  ],
+  "url": {
+    "type": "Link",
+    "href": "https://microblog.example/user/xu/add/aa3f8263-fd5e-48c7-b32a-4988d82a0ec1",
+    "height": 687,
+    "hreflang": "de",
+    "preview": {
+      "type": "Link",
+      "href": "https://relay.example/link/01FCS1XRPDGZG1X08SEM4SMRAX",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    "rel": "https://objectstorage.example/link/01JEQ3ZVNZCZ1Y4BP8TWP6VN0Q"
+  },
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

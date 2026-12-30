@@ -1,0 +1,116 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://files.example/user/mika/read/4824",
+  "type": "Read",
+  "actor": {
+    "type": "Application",
+    "id": "https://chat.example/objects/5c1b921b-6d03-447b-b265-3cc0a5f687ca",
+    "name": "Lin Balogun"
+  },
+  "attributedTo": [
+    "https://objectstorage.example/actor/01KPXPW98JJWS6TRY9C9N0B010",
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/D8qjLyCebZcddABgfHQH3",
+      "name": "Nova Mbeki",
+      "inbox": "https://objectstorage.example/user/kai/inbox"
+    }
+  ],
+  "audience": {
+    "type": "Application",
+    "id": "https://objectstorage.example/actor/5446",
+    "name": "Kai Mbeki",
+    "inbox": "https://microblog.example/user/nova/inbox"
+  },
+  "bcc": {
+    "type": "Link",
+    "href": "did:web:gateway.example:users:rio",
+    "mediaType": "image/jpeg"
+  },
+  "bto": [
+    "tag:photos.example,2024:actor/2196",
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/user/lin/actor/0c8efa09-88e6-40ff-a317-8e422cf8f37f",
+      "name": "Xu Balogun"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "duration": "PT5H19M4S",
+  "image": {
+    "type": "Link",
+    "href": "https://files.example/media/nX23Skueq7n-g53FxmFj3.jpg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "https://social.example/objects/91f691a8-a649-47a8-b029-0d22ebaee8e5",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:OZHVbemdHiKeUOOaGCmZ0",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/01J0Y6GNB97TDHT5AFBB1ZGFXJ",
+      "name": "gardening"
+    },
+    {
+      "type": "Article",
+      "id": "did:plc:d38Fgh9oZ5MQUzvOszm8q"
+    }
+  ],
+  "location": [
+    "https://calendar.example/objects/2d13ed05-33f2-48ce-a207-6e4396893690",
+    {
+      "type": "Link",
+      "href": "https://relay.example/place/4824"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/01JDWBNT12N8PCH82SRNEX7TTG",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/read/J25IUTLJzUrWQ0lUj9MZl",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "published": "2022-07-17T10:57:26Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/user/ana/collection/6d178bcf-d5ff-4daa-9120-5490752edb18"
+  },
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-04-16T21:53:30Z",
+  "target": [
+    "tag:photos.example,2024:read/4824",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/xu/read/4824",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "to": {
+    "type": "Organization",
+    "id": "https://files.example/actor/01ME8NF7NCG48D2941ZXYHR10J",
+    "name": "Kai Mbeki"
+  },
+  "url": "https://calendar.example/read/GIsqHNEd88M1dZqvHQi9i",
+  "networkTime": 16427904340745750307
+}

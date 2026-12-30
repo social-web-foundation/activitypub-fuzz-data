@@ -1,0 +1,135 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ItemList": "https://schema.org/ItemList",
+      "numberOfItems": "https://schema.org/numberOfItems"
+    }
+  ],
+  "id": "https://chat.example/orderedcollection/3464",
+  "type": [
+    "OrderedCollection",
+    "ItemList"
+  ],
+  "orderedItems": [
+    "https://relay.example/user/mika/note/3464",
+    {
+      "type": "Document",
+      "id": "https://files.example/note/01JBB88HKW3GT1G4KFYT6TPTZH",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "totalItems": 2,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/orderedcollection/01MCG6Z4PECP2Y7306S04Q57HW"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:dev",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "attributedTo": [
+    "https://relay.example/actor/01J5ACEF43GA4E1S6S67CC6CAZ",
+    "tag:photos.example,2026:actor/8849"
+  ],
+  "audience": "https://chat.example/user/quinn/actor/5289",
+  "bcc": [
+    "https://calendar.example/actor/01KSV8W01A6CSEQXW37P40A03M",
+    {
+      "type": "Organization",
+      "id": "https://files.example/user/sam/actor/3744",
+      "name": "Quinn Mbeki"
+    }
+  ],
+  "cc": [
+    "urn:uuid:0cfd7046-be72-48c2-b877-5e434894a07e",
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/01KYMFHQEBES9CYJAFDJ6GRYGS",
+      "name": "Rio Okafor",
+      "preferredUsername": "rio",
+      "inbox": "https://aggregator.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01NK98Y6598J3Y6CHZRVHS494C",
+      "rel": "enclosure"
+    }
+  ],
+  "contentMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "context": [
+    "https://photos.example/orderedcollection/J_OSlzI-oZQMRU2zn3w4x",
+    "https://microblog.example/user/rio/orderedcollection/c62f130f-b313-4b00-8020-1bb307c72813",
+    "did:key:zI6asYL8iVZ3T1bBX1WMfL"
+  ],
+  "duration": "PT4H47M53S",
+  "endTime": "2023-01-16T10:16:24Z",
+  "generator": [
+    "tag:calendar.example,2024:orderedcollection/3464",
+    "https://relay.example/objects/89ff5f6e-ee66-4719-b81a-7660b15b92ab"
+  ],
+  "inReplyTo": [
+    "https://microblog.example/orderedcollection/3464",
+    {
+      "type": "Document",
+      "id": "urn:uuid:158a236c-2b26-42ee-8126-0bc61d7725b4"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Nova's garden",
+    "latitude": -23.0427,
+    "longitude": -119.1217,
+    "radius": 443.72,
+    "units": "cm"
+  },
+  "mediaType": "audio/mpeg",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": {
+    "type": "Article",
+    "id": "https://aggregator.example/user/quinn/note/7c0be70b-cca7-4020-adde-60ee2aca8218"
+  },
+  "published": "2022-04-09T11:30:28Z",
+  "replies": "https://calendar.example/collection/o5ccg-Vqsdo_PGYkh9nya",
+  "startTime": "2023-01-20T02:45:51Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/user/lin/actor/8a957efa-a521-4abf-9df7-b55a09eea90a",
+      "name": "Nova Mbeki",
+      "height": 7950,
+      "preview": {
+        "type": "Page",
+        "id": "did:web:photos.example:users:xu",
+        "name": "harvest",
+        "content": "The collective votes on new plots every equinox."
+      },
+      "rel": "https://microblog.example/objects/cec359b8-3280-4e8b-9aeb-f489f9bd27cf",
+      "width": 2952
+    },
+    {
+      "type": "Note",
+      "id": "tag:social.example,2026:hashtag/3464",
+      "name": "#polytunnel"
+    }
+  ],
+  "to": [
+    "https://photos.example/user/mika/actor/c3ad2524-619d-413e-820a-a59e87efc806",
+    {
+      "type": "Group",
+      "id": "https://files.example/objects/7fb31a66-9787-49d6-833a-80b138c13152",
+      "name": "Lin Okafor",
+      "inbox": "https://gateway.example/user/xu/inbox"
+    }
+  ],
+  "updated": "2022-10-14T22:22:52Z",
+  "url": "https://photos.example/orderedcollection/3464",
+  "numberOfItems": 2
+}

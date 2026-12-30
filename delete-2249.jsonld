@@ -1,0 +1,117 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DeleteAction": "https://schema.org/DeleteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/delete/01F7D1GCPAX78AZQ34ACTHZQ40",
+  "type": [
+    "Delete",
+    "Activity",
+    "DeleteAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://files.example/user/kai/actor/f67fb2bf-da99-4cd3-82fd-294235585cfb",
+    "mediaType": "image/png"
+  },
+  "attributedTo": [
+    "https://files.example/user/xu/actor/2406",
+    {
+      "type": "Service",
+      "id": "tag:relay.example,2024:actor/318",
+      "name": "Sam Okafor",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/4928",
+      "mediaType": "image/png"
+    }
+  ],
+  "bcc": {
+    "type": "Person",
+    "id": "https://photos.example/user/lin/actor/7702",
+    "name": "Lin Balogun"
+  },
+  "cc": "https://calendar.example/objects/cb80a0d5-3893-435d-b2ac-dd1700eabe71",
+  "duration": "PT7H31M18S",
+  "icon": {
+    "type": "Image",
+    "url": "https://files.example/media/o4qiJUfVFM4XqaHf_lQNN.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    "https://chat.example/delete/01MER30C09FNQ1MVBJMFZ4D67J",
+    "https://objectstorage.example/user/rio/delete/212c77e4-9662-413e-9d78-043824339369",
+    "https://gateway.example/delete/01FKM6BVZPC6VTJBCVZBZSHERT",
+    "urn:uuid:419ce7f4-c5e9-4da9-870d-b8953e8c4c80"
+  ],
+  "instrument": [
+    "https://photos.example/delete/2249",
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/01F7YF0YYDX895E2G27E3WXJ0V"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/delete/01PGDA1WXMV6W5D6TD4ZDFP6HB",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "tag:microblog.example,2025:place/2249",
+    "rel": "canonical"
+  },
+  "mediaType": "image/png",
+  "object": [
+    {
+      "type": "Document",
+      "id": "did:key:zcBJNSOzp2Spm10FiKSyU1",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/rio/note/855d809b-c4d6-4f25-bfc0-ddd289bc3840",
+      "name": "harvest",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "did:key:ztS3NfH9AsujvxiEo9kcLv"
+    },
+    {
+      "type": "Article",
+      "id": "tag:gateway.example,2024:note/2845",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "origin": "https://calendar.example/user/rio/delete/2249",
+  "published": "2024-05-24T01:17:58Z",
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2019-09-13T08:32:36Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "target": [
+    "https://calendar.example/delete/2249",
+    "urn:uuid:615c5aaf-d6ab-4820-a074-8d7a8f1733bb",
+    "https://chat.example/user/dev/delete/2249",
+    "did:plc:rPLK0yElmM6RvDsLd2CbZ"
+  ],
+  "url": [
+    "https://gateway.example/delete/01GMKVVH0HPR9W6PB1H04D0786",
+    "https://calendar.example/user/mika/delete/2249",
+    "urn:uuid:0ecec9bd-a59f-4a8b-a87c-5f8d6d1afe22",
+    "urn:uuid:cad85725-5426-4018-9cde-d3241498c081"
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

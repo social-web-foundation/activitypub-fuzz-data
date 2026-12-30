@@ -1,0 +1,126 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/block/5833",
+  "type": [
+    "Block",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Application",
+      "id": "did:plc:ARPRJHRnm6d3PgYHVKHDl",
+      "name": "Nova Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/actor/d8cec428-1008-4c28-8198-68543ff1b2a6",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "altitude": -68.8944,
+  "attachment": [
+    "https://relay.example/block/01HNJH2HR17B638YQ5JYZ4PVCY",
+    {
+      "type": "Document",
+      "id": "tag:calendar.example,2025:note/2431",
+      "name": "apiary"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/block/wtpRmdcu1dhIVtJ6jlVa2",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bcc": [
+    "https://chat.example/actor/6890",
+    {
+      "type": "Application",
+      "id": "did:key:znc15WHUdY8ErIEdFGXhK5",
+      "name": "Ana Dlamini"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://gateway.example/actor/262",
+    "rel": "preview"
+  },
+  "cc": {
+    "type": "Group",
+    "id": "https://aggregator.example/user/quinn/actor/5447",
+    "name": "Mika Mbeki",
+    "preferredUsername": "dev"
+  },
+  "contentMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "duration": "PT1H16M56S",
+  "endTime": "2019-10-12T00:42:34Z",
+  "generator": [
+    "https://objectstorage.example/block/01GZJDQ0WE6PWH7Y9N2RFMYWJP",
+    "https://calendar.example/block/01PQ1XBZSWD6S5WDS35AWYMVVJ"
+  ],
+  "instrument": [
+    "https://files.example/user/dev/block/5833",
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/1120",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/block/5833",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "location": [
+    "urn:uuid:50974a87-05c7-405b-a2dc-4fa620ff04d9",
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2026:place/5833",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/user/mika/note/9967"
+    },
+    {
+      "type": "Note",
+      "id": "did:key:zciAnmhNAyqm5ARqwK3PQj",
+      "name": "seedlings"
+    },
+    {
+      "type": "Article",
+      "id": "tag:relay.example,2025:note/4554",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/2673"
+    }
+  ],
+  "replies": "urn:uuid:208b9f0d-d332-4683-b9d5-026a9a982ddb",
+  "result": [
+    "https://calendar.example/user/lin/block/5833",
+    "https://relay.example/block/01K6DTCKVDCDSW6MHS8ETT16HB",
+    "https://files.example/block/01PBCY47NQSJCAAKYSDSM7XDV8"
+  ],
+  "startTime": "2020-09-18T16:44:11Z",
+  "updated": "2019-05-20T18:55:40Z",
+  "url": "did:web:microblog.example:users:xu",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

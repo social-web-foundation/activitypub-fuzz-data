@@ -1,0 +1,131 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "type": "Block",
+  "actor": "https://calendar.example/actor/6682",
+  "altitude": -0.21,
+  "attachment": {
+    "type": "Note",
+    "id": "https://social.example/note/hSc8MQSTmOQt-9FWA6kna"
+  },
+  "audience": {
+    "type": "Person",
+    "id": "did:web:relay.example:users:quinn",
+    "name": "Kai Dlamini",
+    "inbox": "https://photos.example/user/kai/inbox"
+  },
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/kai/actor/7c3fed7a-d750-46db-983d-e02134f3f5ef",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/df2bc376-a9e9-4e9e-bf53-60c90a23cfb9",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:3nvYYb3zvrd7b7VDEihTa",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/2037",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://gateway.example/user/rio/actor/6610",
+    "mediaType": "image/jpeg",
+    "rel": "enclosure"
+  },
+  "cc": [
+    "https://photos.example/user/dev/actor/129",
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/actor/01FCH5MXZW9ZG4QACT05MFJB0B",
+      "name": "Ana Mbeki",
+      "preferredUsername": "sam"
+    }
+  ],
+  "duration": "PT8H11M45S",
+  "endTime": "2024-11-20T02:02:43Z",
+  "generator": {
+    "type": "Article",
+    "id": "https://social.example/objects/8cc66f8f-edba-4797-82cc-8bfd560628a4",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "icon": "https://gateway.example/media/s8Cobrj7QCKp2x7u4XK3T.jpg",
+  "inReplyTo": "https://gateway.example/block/5677",
+  "instrument": {
+    "type": "Document",
+    "id": "https://calendar.example/user/quinn/note/e3961324-53c5-46a1-8316-b64fab287e77"
+  },
+  "location": [
+    "https://chat.example/user/kai/place/54e017c4-1b87-4a71-99a3-848c65d220f0",
+    {
+      "type": "Place",
+      "name": "Quinn's greenhouse",
+      "latitude": -35.571,
+      "longitude": 49.0717,
+      "radius": 278.21,
+      "units": "miles"
+    }
+  ],
+  "mediaType": "image/png",
+  "nameMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "object": {
+    "type": "Note",
+    "id": "https://gateway.example/note/3438",
+    "name": "vermiculture"
+  },
+  "origin": "https://calendar.example/block/2rYBx4ljHtJm0YaBYt1vY",
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "tag": [
+    "https://gateway.example/objects/ddfb61b4-0c8f-49d1-897b-c8f148beeb4e",
+    {
+      "type": "Link",
+      "href": "did:plc:w8FrcU842SaWpTvbrnx4L"
+    }
+  ],
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://photos.example/actor/iUMgL7wAwoRad1ObRzI4X",
+      "name": "Sam Okonkwo"
+    },
+    {
+      "type": "Service",
+      "id": "tag:objectstorage.example,2025:actor/8537",
+      "name": "Kai Balogun",
+      "inbox": "https://objectstorage.example/user/dev/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://microblog.example/user/ana/actor/0a55a795-cc1c-4547-a019-4a05835e2a58",
+      "name": "Dev Mbeki"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/user/ana/actor/6169",
+      "name": "Lin Okonkwo",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2021-08-21T12:24:13Z"
+}

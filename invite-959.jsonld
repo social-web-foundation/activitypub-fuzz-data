@@ -1,0 +1,243 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "InviteAction": "https://schema.org/InviteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Invite",
+    "InviteAction"
+  ],
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "did:web:relay.example:users:kai",
+      "name": "Dev Dlamini",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:actor/3186",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "altitude": 10.6862,
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:99a5c4e8-fe49-4cf5-93ab-733b7e3144a4",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "lin",
+      "inbox": "https://chat.example/user/dev/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "did:key:zI8Wy44O4txPzRU1T4bf1X",
+      "name": "Lin Mbeki",
+      "inbox": "https://gateway.example/user/kai/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/objects/c1f82735-fb53-489a-a90a-ea026392ed9d",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/ZRa44cGjH9Vl3EYxMttgP",
+      "name": "Xu Mbeki",
+      "preferredUsername": "lin",
+      "inbox": "https://objectstorage.example/user/dev/inbox"
+    }
+  ],
+  "audience": {
+    "type": "Group",
+    "id": "tag:objectstorage.example,2025:actor/1498",
+    "name": "Nova Okonkwo"
+  },
+  "bto": "https://files.example/actor/e5rpH2Snhr3Yx2g--CWlA",
+  "contentMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "duration": "PT3H53M12S",
+  "endTime": "2020-08-09T02:31:29Z",
+  "generator": [
+    "https://aggregator.example/objects/161d8507-9ac2-41ce-96df-20de6f69937a",
+    "https://relay.example/user/dev/invite/959",
+    "https://photos.example/invite/TjC1_2QpxefENhOBwycI1"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/invite/959",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/invite/gZ5No0N5WVhHkVMW9gLZ2",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:a30c5cef-7227-45a5-845f-faba0cccbdc7",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/kai/invite/7a328983-a9d5-45c0-a208-3c2337cd5951",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "instrument": [
+    "https://objectstorage.example/user/lin/invite/526653fc-9440-4a87-a18a-dcc61ea0c7cf",
+    {
+      "type": "Article",
+      "id": "https://photos.example/user/quinn/note/ddaea558-798b-40d7-942a-54d4bc97a86b",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zhBL9opIW2NVs9T5F4tCu5",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Nova's bench",
+      "latitude": 63.2925,
+      "longitude": -89.575
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:X3TvoWItshVVxiqJrrKOf",
+      "mediaType": "image/png"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/aa609d5c-0000-4947-bbb3-a1e6d5ba9e14"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/invite/ZgfDhZ0r7BzdzBrYUJlZx",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/invite/Yn8-rVASo08UZtRySskge",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:invite/959",
+      "rel": "canonical"
+    }
+  ],
+  "origin": "https://chat.example/objects/11f6e688-299a-412c-89ef-dd2fcb632a29",
+  "preview": "https://gateway.example/user/nova/invite/d5a4e84c-2e84-4fc3-8c33-b86091d20d87",
+  "published": "2024-03-02T04:19:00Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/objects/80f74875-9d3b-4c1d-898a-820685f8b606"
+  },
+  "result": [
+    "https://microblog.example/invite/01NFBKAQMKYVDD4KJ77TNEGVCR",
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/01GG1ABWTED4CH0B70B0QVH2C7",
+      "name": "harvest",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2023-06-25T13:58:19Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "did:web:social.example:users:nova",
+      "name": "Dev Balogun",
+      "attributedTo": [
+        {
+          "type": "Application",
+          "id": "https://objectstorage.example/objects/5ae2d761-9e23-4fcc-ad71-26b4b2b5c026",
+          "name": "Kai Dlamini"
+        },
+        {
+          "type": "Organization",
+          "id": "https://aggregator.example/user/ana/actor/290554fb-3128-4452-88dc-de8c70060a0b",
+          "name": "Ana Mbeki",
+          "preferredUsername": "nova"
+        }
+      ],
+      "height": 9667,
+      "preview": [
+        {
+          "type": "Link",
+          "href": "urn:uuid:fd005d81-8199-43c4-b746-aa26ad26a165",
+          "mediaType": "text/html",
+          "rel": "webmention"
+        },
+        {
+          "type": "Link",
+          "href": "https://relay.example/mention/959",
+          "mediaType": "image/jpeg"
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/user/quinn/mention/9b5fa962-91f6-4d24-9085-a0e496bb637e",
+          "mediaType": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "type": "Mention",
+      "href": "urn:uuid:bfd8bd83-37a0-4997-8e4e-150f6408b98c",
+      "name": "Sam Dlamini",
+      "hreflang": "mi",
+      "mediaType": "image/png",
+      "preview": [
+        "tag:social.example,2026:mention/959",
+        {
+          "type": "Document",
+          "id": "https://gateway.example/note/1548",
+          "name": "polytunnel"
+        }
+      ],
+      "rel": "https://objectstorage.example/mention/N4Y_kRIPEStgu5v0kP5gu",
+      "width": 2746
+    }
+  ],
+  "target": [
+    "https://gateway.example/user/kai/invite/959",
+    "https://microblog.example/user/mika/invite/959",
+    "urn:uuid:84c4c7c3-6dc3-49fe-8782-23407dbe5f5e",
+    "https://objectstorage.example/user/xu/invite/959"
+  ],
+  "to": [
+    "https://aggregator.example/actor/01G2HPZSE6ZA0Y1NFD0SQA0F49",
+    {
+      "type": "Group",
+      "id": "https://calendar.example/objects/57b781f1-54d0-43ef-8be6-ba154e0a10c0",
+      "name": "Mika Dlamini",
+      "inbox": "https://chat.example/user/xu/inbox"
+    }
+  ],
+  "updated": "2019-04-16T21:39:53Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

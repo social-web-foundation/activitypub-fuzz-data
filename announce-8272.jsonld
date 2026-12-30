@@ -1,0 +1,168 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/db70"
+  ],
+  "id": "tag:social.example,2024:announce/8272",
+  "type": "Announce",
+  "attachment": [
+    "https://social.example/announce/8272",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/5a865af9-280a-45a8-943a-b11d46190888"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:8d361ea3-6d5f-4573-8e97-65b5d9b4d6dd",
+      "name": "Lin Okonkwo",
+      "inbox": "https://microblog.example/user/sam/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://chat.example/user/sam/actor/67e7dc60-0925-4ff2-8417-29a99c145b4e",
+      "name": "Mika Okafor",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/user/dev/actor/35c34431-c143-4d8a-8fae-d9a51e807d00",
+      "name": "Dev Okonkwo"
+    },
+    {
+      "type": "Organization",
+      "id": "https://photos.example/user/mika/actor/478a71da-3f58-4717-8a5c-b0aafc945b13",
+      "name": "Kai Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://microblog.example/user/mika/inbox"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/gHdO0DNWdKRNIJmprY642",
+      "name": "Dev Okafor",
+      "inbox": "https://relay.example/user/dev/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/actor/7459",
+      "name": "Dev Dlamini",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/user/sam/actor/a66aece1-e37a-4ab5-b5b7-787c34e9d51a",
+      "name": "Dev Okafor",
+      "preferredUsername": "rio",
+      "inbox": "https://microblog.example/user/ana/inbox"
+    }
+  ],
+  "bto": [
+    "https://objectstorage.example/actor/01P6DJ61MDTAZWTCV78PKDTBE8",
+    {
+      "type": "Organization",
+      "id": "https://photos.example/actor/2Ll2LTwANeuiBkmzkGVNo",
+      "name": "Mika Mbeki",
+      "inbox": "https://objectstorage.example/user/dev/inbox"
+    }
+  ],
+  "cc": {
+    "type": "Organization",
+    "id": "https://social.example/actor/5745",
+    "name": "Lin Okafor",
+    "preferredUsername": "dev"
+  },
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "endTime": "2021-03-25T00:58:18Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/dev/announce/36ad870a-d1d9-4793-9e11-53b835176234",
+    "mediaType": "audio/mpeg"
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/sxhbyB7xiHipHXjdhmkeF.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/KFcUyGk-zr81jcsn7gLil.jpg"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://microblog.example/media/x7F4BAgP3t8JaRzEye597.jpg"
+  },
+  "inReplyTo": "https://objectstorage.example/announce/8272",
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "https://files.example/user/sam/note/605",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/announce/01P25AAJDHTG9ZSC9P4N1SM0AA",
+      "rel": "canonical"
+    }
+  ],
+  "location": "tag:calendar.example,2024:place/8272",
+  "mediaType": "application/ld+json",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": {
+    "type": "RemoveAll",
+    "actor": "https://objectstorage.example/actors/S1GpGbqbKBPiFggHpvQfJ",
+    "target": "https://calendar.example/collections/7ird5cNVCh46BxmBp2Ttl"
+  },
+  "replies": "did:key:zBhEZnCOQOxw26lfFgjZ5n",
+  "result": [
+    "urn:uuid:a4bc2a01-d242-45f1-8183-ad70b6420b18",
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/1154",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/nova/announce/5f816a67-9e12-4de5-8a74-8636498bb928",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "startTime": "2023-03-01T20:11:44Z",
+  "tag": {
+    "type": "Mention",
+    "href": "did:web:relay.example:users:mika",
+    "name": "Nova Balogun",
+    "height": 2107,
+    "rel": "https://aggregator.example/user/sam/mention/192c706e-8c51-4b7b-bf53-f771c0b5f44e"
+  },
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/announce/t0W2iL9N7DHGGOguptYHW"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/announce/Kor1Dbu8M-eXW0IpfVYvl"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/announce/01GH4RHYPW4VPETRNSA2AZR4SX",
+      "rel": "alternate"
+    }
+  ],
+  "to": [
+    "https://objectstorage.example/actor/2014",
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/01M2SCRVG4YD6PDHB1382ZD2F0",
+      "name": "Mika Mbeki",
+      "preferredUsername": "ana"
+    }
+  ],
+  "updated": "2021-07-27T08:22:06Z"
+}

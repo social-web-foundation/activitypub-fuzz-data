@@ -1,0 +1,193 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "RejectAction": "https://schema.org/RejectAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Reject",
+    "Activity",
+    "RejectAction"
+  ],
+  "actor": {
+    "type": "Application",
+    "id": "https://microblog.example/user/sam/actor/1943",
+    "name": "Quinn Okafor",
+    "preferredUsername": "nova",
+    "inbox": "https://calendar.example/user/dev/inbox"
+  },
+  "altitude": 40.313,
+  "attachment": "https://social.example/objects/316e563d-f865-458e-bfff-1562c6f7e492",
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:6dea9ce6-fa3e-44c5-b4ce-03627b4bde9a",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zYcGeDdlTKYeeSA1VIGdVv",
+      "mediaType": "text/html"
+    }
+  ],
+  "audience": {
+    "type": "Organization",
+    "id": "https://calendar.example/actor/01JB1J45Z4KN3B6V3QWA8R3BM3",
+    "name": "Kai Mbeki"
+  },
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "https://relay.example/user/lin/actor/3b749479-71fd-4932-9454-78068a2dc2b1",
+      "name": "Mika Mbeki",
+      "inbox": "https://chat.example/user/ana/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://microblog.example/actor/4339",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "dev",
+      "inbox": "https://photos.example/user/quinn/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "did:plc:beCxKaMncEz9OTsBPckQ2",
+      "name": "Kai Balogun"
+    }
+  ],
+  "bto": [
+    "https://relay.example/user/quinn/actor/5996",
+    {
+      "type": "Person",
+      "id": "did:web:chat.example:users:mika",
+      "name": "Quinn Okonkwo"
+    }
+  ],
+  "context": [
+    "https://relay.example/reject/-0CzScv8jud_xt9idXiIR",
+    {
+      "type": "Document",
+      "id": "tag:relay.example,2024:note/737",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/132da850-a8b8-4621-9674-aeeb433c1ed8",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "duration": "PT2H16M5S",
+  "generator": [
+    "https://gateway.example/user/xu/reject/5865",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/reject/QM6HVmbKz04He00GYId5f",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "tag:social.example,2026:reject/5865",
+    "did:key:zeC6X7imaeHHEAz6loPRB1"
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "tag:microblog.example,2024:reject/5865",
+    "mediaType": "text/html"
+  },
+  "location": "https://microblog.example/user/dev/place/91673cff-a020-4393-a175-3916f0fc3e60",
+  "mediaType": "text/plain",
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/reject/Hmbwn6kmu58MzmDI39EpS",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/reject/03ea8f8e-bce7-4baf-ad79-82bcc10b04e0",
+      "rel": "webmention"
+    }
+  ],
+  "origin": [
+    "https://photos.example/user/kai/reject/5865",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/9831"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/ana/reject/5865",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "preview": "https://gateway.example/reject/IjmFeieS1D7Mmkc8Ozzo2",
+  "published": "2021-03-11T03:57:22Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/user/rio/collection/95148627-f7a6-45b8-90e0-85e9f4a7da94"
+  },
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/reject/01J1G4D33WMSQ26MTBQP3D5SDS",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/ana/reject/5865",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    "tag:aggregator.example,2026:hashtag/5865",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/ca4e12a3-521f-499a-b697-13973aa5023d",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/reject/7HrsNQpvHolXM8WnFfT_o",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zM5MoBzGl2EymH52fmOsaD"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/reject/5865",
+      "rel": "alternate"
+    }
+  ],
+  "to": [
+    "did:plc:wwSHc727bSF5gzXPheLaI",
+    {
+      "type": "Person",
+      "id": "https://social.example/actor/1068",
+      "name": "Quinn Dlamini",
+      "inbox": "https://objectstorage.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/a8660d4f-aa30-445f-9d25-1d132822afc6",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "updated": "2025-09-07T20:17:43Z",
+  "url": "https://calendar.example/user/rio/reject/5865",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

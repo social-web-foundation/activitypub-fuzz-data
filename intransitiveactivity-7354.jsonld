@@ -1,0 +1,166 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://files.example/user/mika/intransitiveactivity/ecb644f5-5e57-4dbf-bd02-aab4285ce0c4",
+  "type": [
+    "IntransitiveActivity",
+    "Action"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "tag:social.example,2025:actor/2919",
+    "mediaType": "image/png"
+  },
+  "altitude": -41.7488,
+  "attachment": [
+    "https://photos.example/intransitiveactivity/O-cv9XWxtWDZzwom6GaHf",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/7177",
+      "name": "gardening"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01HXR4GCYQ2BH918MSVDSJBD14",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/quinn/actor/1575",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/01P7SBBBZHZ0KXFBWVDJW4ATDP",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "sam",
+      "inbox": "https://files.example/user/dev/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/user/dev/actor/2955",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Application",
+      "id": "urn:uuid:672c58d6-6b18-457f-9316-8db200505e69",
+      "name": "Dev Okonkwo"
+    }
+  ],
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/01N5TG8XJ3RJ70GWX0KMD4J0JB",
+      "name": "orchard",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/f6adbfa1-eedf-4bc9-b2e4-b90813447fc8",
+      "mediaType": "image/png"
+    }
+  ],
+  "duration": "PT8H52M35S",
+  "endTime": "2020-01-03T10:54:37Z",
+  "icon": {
+    "type": "Link",
+    "href": "https://chat.example/media/4xbVzp8dGQ_gK09_EbHGa.jpg"
+  },
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/eGe8DG2PohRSDwpFOTwPT.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/zHsPggATrdNLVzQRVIRWR.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/d4QxjSPOlqQhWtekVpGyN.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://files.example/media/o0-BcOkRH18bgltG1lf6C.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "location": [
+    "did:web:gateway.example:users:xu",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/place/7354"
+    }
+  ],
+  "origin": [
+    "https://objectstorage.example/objects/004a6894-e58c-414f-a1f1-fa3374a46035",
+    "https://social.example/user/sam/intransitiveactivity/7354",
+    "https://objectstorage.example/objects/b1ebd27f-0c60-4fb2-941d-f70edaffa713"
+  ],
+  "preview": [
+    "urn:uuid:ad203818-aba4-4d1d-954a-43d73ffb6336",
+    {
+      "type": "Note",
+      "id": "tag:social.example,2024:note/1279",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/dev/intransitiveactivity/7354",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "published": "2021-11-07T11:37:53Z",
+  "result": [
+    {
+      "type": "Note",
+      "id": "tag:microblog.example,2024:note/5138"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/mika/intransitiveactivity/d3debc0f-9356-4bbe-9bad-bc73bc5ef841",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "startTime": "2020-02-02T19:58:51Z",
+  "tag": {
+    "type": "Note",
+    "id": "https://relay.example/hashtag/01P2Q3SF2TP0EJJVAG47X6TG7Q",
+    "name": "#perennials"
+  },
+  "target": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:627efef5-e976-4b20-b3c2-7f8caa11bdbf",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/intransitiveactivity/7354",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "to": "https://relay.example/actor/01NYAE5WW7823QBD9CG4WF8VYM",
+  "updated": "2020-12-11T01:40:30Z",
+  "url": "https://files.example/intransitiveactivity/Xa56k5qQF62aJP5B4IqHm",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

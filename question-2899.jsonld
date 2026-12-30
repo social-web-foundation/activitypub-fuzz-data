@@ -1,0 +1,206 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AskAction": "https://schema.org/AskAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Question",
+    "AskAction"
+  ],
+  "oneOf": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/xu/note/342",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/29968fc4-decb-4f34-ae5a-b73db4e65cdd",
+      "mediaType": "text/plain"
+    }
+  ],
+  "actor": "https://aggregator.example/actor/Ia0hNL2h_5r9Itobc93Nb",
+  "altitude": -41.3417,
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/01MC94QE8CJCNY321NKDD0V0HW",
+      "name": "Kai Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://aggregator.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/xu/actor/816"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/user/xu/actor/61730a27-8637-4b5e-b039-57886442e493",
+      "name": "Kai Balogun"
+    },
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/actor/3969",
+      "name": "Nova Dlamini",
+      "preferredUsername": "dev",
+      "inbox": "https://microblog.example/user/lin/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/01PJ08BYTMYN11AX38WWRZYP89",
+      "name": "Nova Okafor"
+    }
+  ],
+  "bcc": "urn:uuid:2ed60678-ac89-4c4d-9a3c-b8a9dcaf3087",
+  "bto": [
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2025:actor/9631",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/9650f4e2-6082-4753-88e2-e01a73ed594a",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:actor/7185"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/dev/actor/4d1e6522-2335-4cfa-83f7-604b465309d1"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/5084",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/b2b02db4-d52d-437a-92cf-dd8e7dffbf71",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/1707",
+      "rel": "enclosure"
+    }
+  ],
+  "duration": "PT3H38M51S",
+  "generator": [
+    "https://aggregator.example/user/sam/question/2899",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/objects/6a5e2e46-88ce-4795-b910-893ced6b29b3"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/PR1AqtxRYGKExAjA66qwp.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/V3GAZA7rm_xqf6NUAlLsf.jpg"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://relay.example/media/D0Y9ER1Rm2IOXeEzJqpiH.jpg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "https://gateway.example/user/dev/note/8927",
+      "name": "gardening"
+    },
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/3470",
+      "name": "seedlings"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/rio/note/8781",
+      "name": "seedlings"
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:e80e4e12-2db6-4d60-b3a4-14830b640bb4",
+      "name": "greenhouse"
+    }
+  ],
+  "location": "https://social.example/objects/9879fc88-2922-474b-afeb-a2a9bf2ba690",
+  "nameMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "origin": [
+    "https://social.example/question/rmPzopuOl-7sE7uFPR7oj",
+    "https://files.example/question/01G7SC94RAF6DTQS2SY50E246G"
+  ],
+  "preview": {
+    "type": "Note",
+    "id": "https://gateway.example/objects/88c2b6a1-e84b-4689-834c-a5ae3b0e563d",
+    "name": "apiary"
+  },
+  "result": [
+    "urn:uuid:d75544ee-bc54-4577-9d2b-777e2730b851",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/quinn/question/34a41197-67f4-4a34-8018-87f133cffdcf",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "startTime": "2023-05-14T20:10:51Z",
+  "target": [
+    {
+      "type": "Page",
+      "id": "https://photos.example/objects/83295648-5e07-4a1b-8da9-5d6f9d18909e",
+      "name": "polytunnel",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/6973f75c-9dce-4cc4-9cbc-746e794684f5",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "to": [
+    "https://objectstorage.example/actor/01NT2CX85JNP4AGK24EEVRZF2S",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/8335",
+      "rel": "preview"
+    }
+  ],
+  "updated": "2025-09-17T11:29:35Z",
+  "url": [
+    "https://chat.example/objects/2dfbde1d-f2f1-4170-98a1-19f9b00a23b2",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/question/2899",
+      "mediaType": "image/jpeg",
+      "name": "Compost turning day falls on the first Saturday of May.",
+      "rel": "https://calendar.example/user/dev/link/fadb6e8f-6598-4e9f-bcb5-da75ed487b5f"
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

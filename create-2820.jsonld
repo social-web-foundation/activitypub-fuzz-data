@@ -1,0 +1,162 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "tag:microblog.example,2024:create/2820",
+  "type": "Create",
+  "actor": {
+    "type": "Organization",
+    "id": "https://social.example/user/quinn/actor/9275",
+    "name": "Nova Balogun",
+    "preferredUsername": "sam"
+  },
+  "altitude": 22.2264,
+  "attachment": [
+    "did:key:zftdkhh2EiceiFDAXNSTlh",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/ana/note/df7d4c85-40a0-4bfc-b398-c181d058265c",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/create/01PRT5CDXWBPJ9SN38GV6QXK3Z",
+      "mediaType": "image/png"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://photos.example/user/lin/actor/a27b4f15-be66-433e-893e-abfc45f515ad",
+      "name": "Mika Mbeki",
+      "preferredUsername": "dev",
+      "inbox": "https://social.example/user/xu/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://chat.example/actor/01J88A4H1GEYPTWFTC1E2KZEG6",
+      "name": "Dev Mbeki",
+      "inbox": "https://gateway.example/user/dev/inbox"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": [
+    "https://files.example/actor/4852",
+    {
+      "type": "Group",
+      "id": "urn:uuid:cc1643db-6dc9-4320-856b-093da8f85065",
+      "name": "Kai Dlamini",
+      "preferredUsername": "nova"
+    }
+  ],
+  "contentMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "context": {
+    "type": "Note",
+    "id": "https://objectstorage.example/note/jwHe4t9TJIl-aN0qMsU6m",
+    "name": "vermiculture"
+  },
+  "duration": "PT8H33M18S",
+  "inReplyTo": [
+    "urn:uuid:3bca3a09-3bdc-47f1-bc75-c510c157eb08",
+    {
+      "type": "Link",
+      "href": "urn:uuid:6a1e1aae-bbe4-4539-980b-822c773c1d3c",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://social.example/create/01P8KYY3G1FYN1YB4XYY6V1WSV"
+  },
+  "mediaType": "text/plain",
+  "nameMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+  },
+  "object": [
+    "https://objectstorage.example/create/rhnWoxXhFiD35kqKxBTfL",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/o3LTJ1l72pzd7RIslp9pu"
+    }
+  ],
+  "preview": [
+    "https://photos.example/user/mika/create/2820",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/create/CXPh9ZYVkKU8d1UJefgbL",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "published": "2025-03-14T21:50:59Z",
+  "replies": "https://chat.example/collection/2820",
+  "result": [
+    "did:plc:8ieQraWb8EStnIZdwaFp5",
+    {
+      "type": "Note",
+      "id": "urn:uuid:8f5dc6ed-f55a-44ce-8b97-58b0884c5f18",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/objects/e4c23299-3096-4543-b83f-17666b4b2d52",
+      "name": "Kai Okafor",
+      "height": 8229,
+      "rel": "did:plc:6ZhWAdt7TAwX3zlWEWeyq"
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/ana/hashtag/2820",
+      "name": "#compost"
+    }
+  ],
+  "target": [
+    "https://files.example/user/dev/create/6daa0e4d-6a36-4034-9bc3-606eb01da2a4",
+    {
+      "type": "Link",
+      "href": "https://photos.example/create/i84k0CEq-nespeFWdR_g2",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://files.example/user/quinn/actor/4678a11d-3743-455f-8fe9-31c9f64c6e42",
+      "name": "Xu Okonkwo"
+    },
+    {
+      "type": "Group",
+      "id": "https://microblog.example/user/kai/actor/6a6dca81-a482-4ebd-a14f-d1c080577172",
+      "name": "Ana Balogun"
+    },
+    {
+      "type": "Person",
+      "id": "https://microblog.example/actor/926",
+      "name": "Quinn Okafor",
+      "inbox": "https://relay.example/user/kai/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/actor/2870",
+      "name": "Ana Okonkwo"
+    }
+  ],
+  "updated": "2025-02-15T06:11:48Z",
+  "url": [
+    "urn:uuid:d82d9aee-63da-40ba-b724-aabdb067ac9a",
+    "urn:uuid:1eadb3f6-7ff1-4958-bac1-db26d920f28d",
+    "https://photos.example/user/xu/create/8c71fef6-d3e3-4015-9097-2cfb766e5630"
+  ],
+  "networkTime": 10765349989953176879
+}

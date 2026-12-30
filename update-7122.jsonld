@@ -1,0 +1,238 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://microblog.example/update/01EP9XPYQ9JH7WK7H43Z8AYQQH",
+  "type": [
+    "Update",
+    "Activity"
+  ],
+  "actor": [
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/actor/01EKAE9YCVF536FY0QWA20EJQ5",
+      "name": "Quinn Okonkwo",
+      "inbox": "https://aggregator.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:650eef0d-c1f6-47e1-a776-d30c80d0b72b",
+      "rel": "enclosure"
+    }
+  ],
+  "altitude": -88.6176,
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/01G7Q19Q40K66PDA23R3PNHRD7",
+      "name": "compost",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/update/01HYQEZJV56GEHV9NVDSSX990V",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "attributedTo": [
+    "did:web:photos.example:users:mika",
+    {
+      "type": "Person",
+      "id": "tag:chat.example,2026:actor/653",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "sam",
+      "inbox": "https://microblog.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/2731",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://calendar.example/actor/01MS5EA5PSD3B7X5263DHQWRFX",
+      "name": "Ana Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:20acbdf1-4176-4551-a854-b42c300bd49f",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://files.example/objects/bdee6ec2-d955-4012-82b2-36ff5555bd06",
+      "name": "Ana Balogun",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01KXPVY1XCPX5RNGC4R5VHR2RM"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Application",
+      "id": "did:web:microblog.example:users:kai",
+      "name": "Lin Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:760o3PNdN3HB7bk4IwhWS"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "https://gateway.example/user/ana/actor/734",
+      "name": "Lin Okonkwo",
+      "inbox": "https://social.example/user/kai/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "did:plc:4jqGCmAVvOEZrqfWhLESO",
+      "name": "Dev Balogun",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/KTY3w6l6b9F9GO9dhSqSR",
+      "name": "Quinn Okafor"
+    },
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/01JEVD0VGTGZTM8Y2S940M0TN6",
+      "name": "Rio Mbeki",
+      "inbox": "https://photos.example/user/kai/inbox"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "duration": "PT8H3M7S",
+  "endTime": "2024-05-06T16:06:55Z",
+  "generator": [
+    "https://social.example/user/sam/update/5ba2d4ea-3c6e-4359-adfc-52c0fd3eb77d",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/nova/update/3402d1ac-73d4-4726-8302-490ca17f78ca",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://calendar.example/media/WuVHVRLB_-ec9xX_Yp4JF.jpg",
+    "mediaType": "image/png"
+  },
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/lPefp2o1r_Jwgv9JAEp7X.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/GotQBjt7VMIlDGvh_Yzs3.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/f2PoHBbC4bO02gLf1_KM4.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/Fb9DfXjbxPjnhRt9qPqyi.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "did:key:zABiqehPyGFbZZZpl25E2n",
+    "https://chat.example/user/mika/update/606c73c4-ca37-417b-b88f-1544d1f15422"
+  ],
+  "instrument": [
+    "https://photos.example/update/7122",
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/01FP4QK042X4H37X6Z5EH1TKEX",
+      "name": "orchard"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Nova's garden",
+    "latitude": -48.0764,
+    "longitude": 39.4451
+  },
+  "name": "Seedlings harden off in the cold frame until June.",
+  "origin": [
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/GbipgO5VtlqSFpLIsxy6X"
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/kai/note/06485716-e6d4-43dc-bdcf-d955c73f2f9e",
+      "name": "seedlings"
+    },
+    {
+      "type": "Document",
+      "id": "did:web:gateway.example:users:kai",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "https://gateway.example/user/xu/note/8477",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "preview": [
+    "https://files.example/user/kai/update/7122",
+    {
+      "type": "Link",
+      "href": "did:plc:P4ZiPTLow0gOkXnhiHYql"
+    }
+  ],
+  "published": "2025-11-23T08:41:37Z",
+  "replies": "tag:objectstorage.example,2025:collection/7122",
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://chat.example/objects/2abe8aaa-95f1-4718-adc7-eb13bcdd3f40"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:ff757f11-174f-49f4-b727-5d03896d10d1",
+      "mediaType": "image/png"
+    }
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "target": [
+    "https://photos.example/update/f9qb4rPMxfZi-fhpsinWd",
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/01JKADV6SRQP5JYGCTFGS60HBV",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/8c821c0e-bb82-436d-a350-a75745d5748e",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "to": [
+    "did:plc:8Qbop3PbpCpKDN38ibb8F",
+    {
+      "type": "Application",
+      "id": "https://relay.example/objects/39582ae1-04e7-4e07-84af-447b97b1ff36",
+      "name": "Dev Okafor"
+    }
+  ],
+  "updated": "2023-10-01T17:11:57Z",
+  "url": "https://aggregator.example/objects/9de7cee6-86c3-47d5-99c8-a9aaf5b44bf9",
+  "undoActivity": "https://social.example/undo/VU-baBSDwzjFk_FXca16s"
+}

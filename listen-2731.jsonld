@@ -1,0 +1,179 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://relay.example/user/nova/listen/2731",
+  "type": "Listen",
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/actor/01FG1QV2G2MR7D3C5GM3PCDEZW",
+      "name": "Ana Balogun",
+      "preferredUsername": "lin",
+      "inbox": "https://relay.example/user/lin/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/user/kai/actor/eb4709c8-89b5-4fc0-8313-945015ad39b7",
+      "name": "Dev Balogun"
+    }
+  ],
+  "altitude": 7.9251,
+  "attachment": [
+    "tag:aggregator.example,2026:listen/2731",
+    {
+      "type": "Note",
+      "id": "urn:uuid:9b957dd0-3b9f-44d4-aa66-ea74890307f9",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/e0b21558-49a6-476c-9e83-9cadb0cadb67",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": [
+    "did:web:photos.example:users:ana",
+    "https://gateway.example/actor/rZEvj0735r8OW6Ms46Cd8"
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "urn:uuid:14a1f347-21a4-4b25-80cd-b23d7c967b51",
+    "mediaType": "image/jpeg"
+  },
+  "bto": [
+    "https://chat.example/actor/-eXqdBUFcJSARR6ktX46K",
+    "https://chat.example/actor/6333",
+    "urn:uuid:b8cada87-a80c-4b18-b545-7ea1b333da81",
+    "https://aggregator.example/objects/7fe48763-0fbb-4248-b3dd-d07bea2bf528"
+  ],
+  "cc": "https://chat.example/user/quinn/actor/5268",
+  "context": [
+    {
+      "type": "Link",
+      "href": "did:key:zPZcBguWXBVTDOrFfRA7iN",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/xu/listen/62518aa5-98f0-475e-8e7b-db1b348722a8",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/rio/listen/2731",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "duration": "PT10H55M24S",
+  "endTime": "2024-04-17T18:16:39Z",
+  "icon": {
+    "type": "Image",
+    "url": "https://social.example/media/s9ipkRBT3YMKA_ltj8U77.jpg",
+    "mediaType": "image/png"
+  },
+  "image": [
+    "https://objectstorage.example/media/89Q02G8VrHuyJCy3Hcxfn.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/QosQFfqWWq5khaRHK1rGd.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "https://chat.example/objects/66a997f6-1e66-4482-8757-a00b3898571c",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:5a3dbb59-d9bf-436b-baa3-eb57ce808793",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2025:listen/2731",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "location": "tag:files.example,2026:place/2731",
+  "mediaType": "text/plain",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "object": [
+    "tag:photos.example,2025:listen/2731",
+    "did:web:aggregator.example:users:dev"
+  ],
+  "origin": {
+    "type": "Document",
+    "id": "did:web:objectstorage.example:users:xu"
+  },
+  "published": "2022-01-03T09:24:47Z",
+  "replies": "did:plc:rKDK23I8gIGWF4GwLbDVa",
+  "result": {
+    "type": "Page",
+    "id": "https://microblog.example/user/lin/note/6273",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "startTime": "2023-11-18T06:17:32Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": {
+    "type": "Note",
+    "id": "https://chat.example/hashtag/cG1oZUQ-iXJTMA3_4o5mK",
+    "name": "#harvest"
+  },
+  "to": [
+    {
+      "type": "Person",
+      "id": "tag:gateway.example,2024:actor/2881",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/actor/01G61F7PMC0E2E4Y03B0Y2MJE6",
+      "name": "Lin Okafor"
+    },
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/actor/GjQ3-4yosynPUF3wYVnYe",
+      "name": "Rio Mbeki",
+      "preferredUsername": "sam",
+      "inbox": "https://microblog.example/user/quinn/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "did:plc:BZfAdRrZtwJsN1HBa8hWc",
+      "name": "Kai Balogun"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2022-11-17T19:20:45Z",
+  "url": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/mika/listen/2731",
+    "mediaType": "text/html",
+    "preview": [
+      {
+        "type": "Link",
+        "href": "https://social.example/link/C3ua6nXkn7A-LAGf9WRiM"
+      },
+      {
+        "type": "Link",
+        "href": "https://calendar.example/user/quinn/link/2731",
+        "mediaType": "video/mp4",
+        "rel": "preview"
+      },
+      {
+        "type": "Link",
+        "href": "https://chat.example/user/rio/link/3c374413-a7ba-42c6-b232-1656b7be80c0",
+        "rel": "webmention"
+      }
+    ],
+    "width": 480
+  }
+}

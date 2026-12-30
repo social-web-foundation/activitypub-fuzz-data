@@ -1,0 +1,151 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/336f"
+  ],
+  "id": "https://objectstorage.example/user/dev/image/9900ec31-1219-466d-a0b7-ef7ce5f7ac7e",
+  "type": [
+    "Image",
+    "Document"
+  ],
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/image/3557",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/image/01M5R79V3JSEB384ZMRGN7Y3TG"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/image/01J0Q7CF6KWFDE0S0NNXNATRV0",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:znA9Za6gKUHknjIRNi3yxQ"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Application",
+      "id": "urn:uuid:e58b1a2d-5b12-4eff-9aca-8147ed780929",
+      "name": "Mika Balogun"
+    },
+    {
+      "type": "Person",
+      "id": "https://calendar.example/user/dev/actor/f48953f6-1b81-46ef-9e3e-4b28edf8614e",
+      "name": "Mika Okafor"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/objects/c9847ee4-a905-4960-a8e3-8a03d7cbf54c",
+      "name": "Sam Okafor"
+    },
+    {
+      "type": "Organization",
+      "id": "tag:objectstorage.example,2025:actor/782",
+      "name": "Nova Balogun",
+      "inbox": "https://photos.example/user/kai/inbox"
+    }
+  ],
+  "bcc": [
+    "https://chat.example/actor/01KSMW264C3KT43WAVXV50BAND",
+    {
+      "type": "Group",
+      "id": "https://photos.example/user/dev/actor/4251",
+      "name": "Sam Balogun",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01Q4SC9EV5XPSR8X6RCQV643EH"
+    }
+  ],
+  "cc": "as:Public",
+  "contentMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "context": [
+    "tag:files.example,2026:image/3557",
+    "https://objectstorage.example/image/s2QXti5uuRsYV6hWhY4od",
+    "tag:calendar.example,2024:image/3557",
+    "https://relay.example/objects/29e2b8df-dbf7-4179-a2b0-43eebc532644"
+  ],
+  "duration": "PT7H34M34S",
+  "endTime": "2021-05-13T07:55:23Z",
+  "generator": "tag:chat.example,2024:image/3557",
+  "icon": {
+    "type": "Link",
+    "href": "https://chat.example/media/AQIFQ1isz6o_PBt5Jg-l7.jpg"
+  },
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/mqEUQsIjIj-nryz9hE4c7.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/qYa-2tqy8hSf0PhmwAOLq.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/osWo-Ze_cCQdaWn2mTwNl.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01FE4BYX0VY73NBG8PK6CB6GKW",
+      "name": "compost"
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/4IPQJ0B50dBJxWGTjnjhb",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/objects/3d8fc007-5734-4a38-be7d-d661b3bba8e6",
+      "name": "seedlings"
+    },
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/01J41FNZ1B208MSKG8XM4ZKYYV",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "location": [
+    "https://social.example/place/01N3Z8YF5KWS1ZXXWP28RH5WQ7",
+    {
+      "type": "Place",
+      "name": "Mika's greenhouse",
+      "latitude": -45.1475,
+      "longitude": 132.2147
+    }
+  ],
+  "published": "2019-08-21T19:31:54Z",
+  "replies": "https://files.example/collection/01M7DH3E5Y7QFDKN5FHQ0V9FEK",
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "summaryMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "updated": "2024-10-18T15:09:21Z",
+  "coauthors": [
+    {
+      "id": "https://calendar.example/authorizations/0m0WIQ6vPBRb1J29ULzv3"
+    }
+  ]
+}

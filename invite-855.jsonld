@@ -1,0 +1,226 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "tag:objectstorage.example,2024:invite/855",
+  "type": "Invite",
+  "attachment": [
+    "https://gateway.example/invite/855",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/d98f3106-482e-4b76-8673-3c84f2e1a2a0",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/rio/invite/855"
+    }
+  ],
+  "attributedTo": [
+    "https://photos.example/actor/DJMEg0zaFxBRopZyAHdvW",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/7849",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "audience": [
+    "https://aggregator.example/objects/c4750a9f-b7f8-44d1-8d12-4656441ce8ff",
+    "urn:uuid:eaa9c0c0-edd5-4e4c-9ae3-041b1c0c9e5f",
+    "did:key:zzV87kdlPfX808dUEr0rtR"
+  ],
+  "bcc": {
+    "type": "Organization",
+    "id": "did:plc:3ZIWvCDcae1qrp6sN24jb",
+    "name": "Sam Balogun",
+    "inbox": "https://aggregator.example/user/dev/inbox"
+  },
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01PERHYW41A4SZ3W9X57PNF12K",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:microblog.example:users:kai"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/Rmg21PinZ4Ihz7iTZm-0U",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/1587",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "context": [
+    "https://calendar.example/invite/855",
+    "https://photos.example/user/xu/invite/830ece26-cb73-493b-b2b1-0ead37de1e0c",
+    "urn:uuid:978e7f89-2713-4c1b-a2cf-53c28d517691"
+  ],
+  "duration": "PT2H56M46S",
+  "endTime": "2022-02-02T00:35:56Z",
+  "generator": [
+    "https://gateway.example/invite/Ar5FARtghYpofz70qOF08",
+    "https://gateway.example/user/mika/invite/855",
+    "https://calendar.example/invite/h2NkcZXkLmIQA_30zicOk"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://relay.example/user/mika/note/6f4b7676-2563-4d7b-ae3d-a005197341d5",
+      "name": "compost",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://social.example/user/xu/note/9061c8b4-8a13-4b67-a6e5-b5dea9329ef3",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Article",
+      "id": "did:web:relay.example:users:ana",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/invite/01M2CES9W6VQBMQEXFRRKP4SVR",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Ana's greenhouse"
+  },
+  "mediaType": "video/mp4",
+  "origin": [
+    "tag:files.example,2026:invite/855",
+    {
+      "type": "Article",
+      "id": "https://gateway.example/user/dev/note/1345",
+      "name": "polytunnel"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Document",
+      "id": "tag:microblog.example,2025:note/9844",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/ouKyyKy7MbMdwTqkQyzFn",
+      "name": "gardening"
+    },
+    {
+      "type": "Document",
+      "id": "https://photos.example/user/dev/note/3aeca912-3589-463b-ae11-32abd9c30d2b"
+    }
+  ],
+  "published": "2026-04-05T20:47:25Z",
+  "replies": "urn:uuid:49a6748b-d94f-4dae-bdc3-40971378f2d2",
+  "result": [
+    "https://social.example/invite/covjcWce6kRthNi_c9Ugu",
+    "https://gateway.example/objects/c1c0aa43-b9c2-47c4-8fd3-fe3e7525072b"
+  ],
+  "startTime": "2019-12-24T05:38:35Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:files.example,2026:actor/7729",
+      "name": "Rio Okonkwo",
+      "attributedTo": [
+        "https://relay.example/actor/01GT1JANEM505XJKCZDBX8XSJN",
+        {
+          "type": "Service",
+          "id": "did:key:zyWnnLEaArCkHstHzttBSJ",
+          "name": "Nova Balogun",
+          "preferredUsername": "lin",
+          "inbox": "https://files.example/user/mika/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "https://files.example/user/ana/actor/9a2c6c1b-52e2-4390-a416-6d6b40de7298",
+          "mediaType": "image/png"
+        }
+      ],
+      "height": 9649,
+      "mediaType": "video/mp4",
+      "preview": [
+        "urn:uuid:d97b56a3-a3a1-4d6b-bcf4-46e64c2e3f53",
+        "https://social.example/user/kai/mention/855",
+        "https://calendar.example/mention/855",
+        "https://files.example/mention/01PYSGQT9N9WFV314GTQ1D4WNS"
+      ],
+      "rel": "https://microblog.example/mention/NALMoA1Py5cjUi5rp8gOu",
+      "width": 6565
+    },
+    {
+      "type": "Note",
+      "id": "tag:gateway.example,2024:hashtag/855",
+      "name": "#harvest"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/invite/855",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:6acf0156-a7ce-43d4-af9c-90cde149ac31",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/invite/01M09M18E2K1MDDCTBT07KBRG6",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/sam/invite/71815aaf-0c28-4bb3-ba1a-aba401561807"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2026-06-13T12:34:31Z",
+  "url": [
+    "https://social.example/user/xu/invite/855",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/ef4ce7e4-c6a3-4406-87e4-805b9ab07ab0",
+      "attributedTo": [
+        "https://photos.example/actor/aQoTCJti4p_Uldz26wdcA",
+        {
+          "type": "Group",
+          "id": "https://gateway.example/user/dev/actor/8281",
+          "name": "Ana Mbeki",
+          "preferredUsername": "quinn",
+          "inbox": "https://gateway.example/user/quinn/inbox"
+        }
+      ],
+      "height": 2085,
+      "mediaType": "image/jpeg",
+      "preview": [
+        "https://social.example/user/nova/link/52954671-4986-441a-94f4-e1dc380562e6",
+        "https://calendar.example/link/855",
+        "urn:uuid:e27c2e7e-f747-4945-96de-c754dea1d8b9",
+        "https://calendar.example/link/yC_LSr05FJnwJ0nj7WpQp"
+      ],
+      "rel": "did:plc:5pHUONrhynmFUFStGtI3l"
+    }
+  ],
+  "undoActivity": "https://chat.example/undo/hmlTf4Y2DR9UXwqAYM6VW"
+}

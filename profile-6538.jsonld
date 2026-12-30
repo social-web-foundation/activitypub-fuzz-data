@@ -1,0 +1,202 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ProfilePage": "https://schema.org/ProfilePage",
+      "inLanguage": "https://schema.org/inLanguage"
+    }
+  ],
+  "type": [
+    "Profile",
+    "ProfilePage"
+  ],
+  "describes": {
+    "type": "Application",
+    "id": "urn:uuid:bafe891e-14b7-46e4-88a6-0e7db44115bd",
+    "name": "Mika Dlamini"
+  },
+  "altitude": 49.7033,
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "https://photos.example/user/mika/actor/834173fd-565a-4ccc-9376-dbfa3905c144",
+      "name": "Lin Mbeki",
+      "preferredUsername": "sam",
+      "inbox": "https://gateway.example/user/dev/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://chat.example/actor/1YTSM8So3cj9Z6Aiy7VBS",
+      "name": "Xu Okafor",
+      "preferredUsername": "dev",
+      "inbox": "https://aggregator.example/user/mika/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/4146",
+      "name": "Nova Okonkwo",
+      "inbox": "https://photos.example/user/ana/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "did:key:zLOSL82NcNlMyKKhMGpafF",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "dev"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://aggregator.example/actor/1251",
+    "mediaType": "video/mp4"
+  },
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/5014",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:actor/5684",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:actor/5258",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/Y9pLzSsyu3uXAUSJhSsix",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT5H16M56S",
+  "endTime": "2025-03-12T16:52:57Z",
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/mika/note/8447"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/01NPKGTB3Q8D243T6EPYW3VGHB",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Rio's allotment",
+      "latitude": 17.6782,
+      "longitude": 166.0421
+    },
+    {
+      "type": "Place",
+      "name": "Xu's allotment",
+      "latitude": 62.7159,
+      "longitude": 106.2393
+    },
+    {
+      "type": "Place",
+      "name": "Rio's bench",
+      "latitude": -10.4278,
+      "longitude": -61.7608,
+      "radius": 188.14,
+      "units": "m"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "nameMap": {
+    "en": "Compost turning day falls on the first Saturday of May. (en)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "preview": [
+    "https://relay.example/user/mika/profile/b01f2b02-048a-486e-9765-fcaa9668f26e",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/01MRF9JTTDSWJA6TRMC5PPXMC6",
+      "name": "orchard",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/profile/6538",
+      "mediaType": "text/html"
+    }
+  ],
+  "published": "2025-10-16T22:47:46Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://photos.example/collection/6538"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-11-01T08:54:55Z",
+  "summaryMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://photos.example/objects/0983b6e6-52e2-4314-bc70-3f8cb36a7665",
+      "name": "Quinn Okafor",
+      "height": 6924,
+      "preview": [
+        {
+          "type": "Note",
+          "id": "https://objectstorage.example/note/01Q1WGKQXR1YS6ZT94RRD781SE",
+          "name": "gardening",
+          "content": "Rainwater barrels line the north fence by the tool shed."
+        },
+        {
+          "type": "Link",
+          "href": "tag:objectstorage.example,2026:mention/6538",
+          "mediaType": "application/ld+json"
+        }
+      ],
+      "width": 7319
+    },
+    {
+      "type": "Mention",
+      "href": "did:web:aggregator.example:users:rio",
+      "name": "Kai Dlamini",
+      "attributedTo": [
+        "did:web:files.example:users:lin",
+        {
+          "type": "Link",
+          "href": "did:key:zLLz7oW4klBuYsiatKY4oK",
+          "rel": "canonical"
+        }
+      ],
+      "rel": "https://social.example/user/dev/mention/6538"
+    }
+  ],
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/8079",
+      "name": "Rio Balogun",
+      "preferredUsername": "dev",
+      "inbox": "https://gateway.example/user/mika/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "did:plc:0tbvyaQ5M2Tb0Nz5MW9Cb",
+      "name": "Rio Balogun"
+    },
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/4775",
+      "name": "Sam Dlamini",
+      "preferredUsername": "sam"
+    }
+  ],
+  "inLanguage": "mi"
+}

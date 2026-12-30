@@ -1,0 +1,228 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "IgnoreAction": "https://schema.org/IgnoreAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/user/sam/ignore/757a4a57-7823-4dab-80d2-91764783c46f",
+  "type": [
+    "Ignore",
+    "IgnoreAction"
+  ],
+  "actor": [
+    {
+      "type": "Person",
+      "id": "https://files.example/user/xu/actor/9852",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/4251",
+      "rel": "webmention"
+    }
+  ],
+  "attachment": [
+    "did:key:zVdoQoyucmORMDtCTk5inb",
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:ignore/8028",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Application",
+      "id": "tag:relay.example,2024:actor/6603",
+      "name": "Nova Dlamini",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2024:actor/1785",
+      "mediaType": "text/html"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/PW5wluhYgqiGMuJaGToA0",
+      "name": "Xu Mbeki"
+    },
+    {
+      "type": "Organization",
+      "id": "did:key:zCFaFTkPEGpgQN14hokBxG",
+      "name": "Kai Balogun"
+    },
+    {
+      "type": "Organization",
+      "id": "https://chat.example/actor/MTirGaC7TYsM0EUGmpyX5",
+      "name": "Kai Dlamini",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Group",
+      "id": "urn:uuid:8518c21d-6550-49da-b59e-40b18961f112",
+      "name": "Mika Balogun",
+      "preferredUsername": "lin",
+      "inbox": "https://objectstorage.example/user/quinn/inbox"
+    }
+  ],
+  "cc": [
+    "https://photos.example/actor/01FC2DF5VCVFS9XR0388CPHEBW",
+    "tag:files.example,2025:actor/7165",
+    "did:plc:beckUPjXBY6a01D87fkbZ",
+    "did:key:zb1jXpDf41so63tclE3uGF"
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/3418"
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/bf57zVOpNjvFuT8SSX2yt",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:83968096-95e8-4748-ae7c-0ca5aa40c9af",
+      "name": "compost"
+    }
+  ],
+  "endTime": "2023-08-26T22:40:24Z",
+  "generator": [
+    "https://aggregator.example/user/mika/ignore/8028",
+    {
+      "type": "Document",
+      "id": "did:key:zItlSmB8IBhEArEDL6XAoY",
+      "name": "harvest",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://gateway.example/media/-vBAvvZYY-sw8ycqDyaH9.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/h7Quvp1irAhEkT5zGsDfO.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/ZOSY7H6HoXEcA4s2tO0Ub.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/uxgFs8kxq6hhAXFWfg1LU.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/SjQvsAaDAfwiwNweQo4AN.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "tag:photos.example,2024:ignore/8028",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/mika/ignore/4aa3387c-885a-433d-b67a-c9e5d46baacd",
+      "mediaType": "image/png"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://microblog.example/ignore/ewgBnJSoApY1c0-1irq5P",
+    "rel": "alternate"
+  },
+  "location": [
+    "https://objectstorage.example/place/01P8FM1BSC90RBE9BB7AX8E09D",
+    "https://microblog.example/objects/7883b6de-4db0-46c4-8688-3e7c655d1f59",
+    "https://chat.example/user/xu/place/8028"
+  ],
+  "mediaType": "text/html",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "origin": [
+    "tag:relay.example,2024:ignore/8028",
+    {
+      "type": "Document",
+      "id": "https://social.example/note/9685",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "preview": [
+    "tag:photos.example,2025:ignore/8028",
+    {
+      "type": "Link",
+      "href": "https://relay.example/ignore/01GW70VJFYSZ18VMDSN0JZSF5T"
+    }
+  ],
+  "replies": "https://microblog.example/collection/izDAVgeZyf7THPpfL54ih",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2025-03-06T20:43:03Z",
+  "tag": {
+    "type": "Note",
+    "id": "https://files.example/user/quinn/hashtag/8028",
+    "name": "#orchard"
+  },
+  "to": [
+    "did:web:social.example:users:kai",
+    {
+      "type": "Group",
+      "id": "did:key:zA6G68Qf6tAHqHb4JWIWXE",
+      "name": "Dev Mbeki",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/8747",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "updated": "2019-06-16T02:33:07Z",
+  "url": [
+    "https://gateway.example/user/kai/ignore/8028",
+    {
+      "type": "Link",
+      "href": "urn:uuid:c6aeb857-87e5-4974-8fb5-ad391cdc0033",
+      "hreflang": "fr",
+      "mediaType": "video/mp4",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://relay.example/user/kai/link/8028",
+          "mediaType": "text/html",
+          "rel": "alternate"
+        },
+        {
+          "type": "Link",
+          "href": "https://chat.example/objects/94131975-bacb-466d-872f-e2573671f12f",
+          "rel": "alternate"
+        },
+        {
+          "type": "Link",
+          "href": "tag:gateway.example,2026:link/8028",
+          "mediaType": "text/html"
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/user/quinn/link/85075f8c-7e2d-4895-8eba-5970af79c329",
+          "mediaType": "image/png"
+        }
+      ]
+    }
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

@@ -1,0 +1,189 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LeaveAction": "https://schema.org/LeaveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/leave/01FQDK2NS04JBKZ2EEFPHT43CP",
+  "type": [
+    "Leave",
+    "Activity",
+    "LeaveAction"
+  ],
+  "actor": [
+    "https://microblog.example/user/rio/actor/1096",
+    "https://chat.example/objects/05ed2417-1730-476b-95c6-3b5aa388c118"
+  ],
+  "altitude": -89.3074,
+  "attachment": [
+    "did:key:zsgAKARd48qsxpzSDeQXop",
+    {
+      "type": "Link",
+      "href": "https://social.example/leave/onuQkFJhK5KUp01uX3gG9",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/user/sam/actor/5410",
+      "name": "Sam Mbeki"
+    },
+    {
+      "type": "Service",
+      "id": "https://photos.example/actor/S_4hmUpPNgSEtNu_24AXJ",
+      "name": "Mika Okafor"
+    },
+    {
+      "type": "Person",
+      "id": "did:web:microblog.example:users:quinn",
+      "name": "Xu Balogun"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/user/ana/actor/92ce0d8b-553d-47cd-ba5c-2e0d09972857",
+      "name": "Dev Balogun",
+      "inbox": "https://social.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/9904",
+      "rel": "alternate"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/XLiy_5_pT4rUXKVCqOrto",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/2377",
+      "rel": "alternate"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Application",
+      "id": "https://microblog.example/user/sam/actor/1d529e64-7b0f-43a6-9e28-4968de7aa44d",
+      "name": "Xu Okafor",
+      "inbox": "https://files.example/user/rio/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://calendar.example/actor/8749",
+      "name": "Mika Mbeki"
+    },
+    {
+      "type": "Service",
+      "id": "https://photos.example/user/kai/actor/06b6b05d-63ee-45da-a654-29c20f2a858d",
+      "name": "Nova Dlamini",
+      "preferredUsername": "xu"
+    }
+  ],
+  "cc": [
+    "https://files.example/user/quinn/actor/da69132e-e80c-40f5-9cea-4869513df924",
+    {
+      "type": "Application",
+      "id": "https://microblog.example/user/ana/actor/2633",
+      "name": "Mika Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:1MdNtPFJTFKXZG6IOIUAn",
+      "rel": "preview"
+    }
+  ],
+  "contentMap": {
+    "en": "Compost turning day falls on the first Saturday of May. (en)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "duration": "PT4H42M2S",
+  "endTime": "2023-10-13T11:13:51Z",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/N9gbWSStQVosccQXb66Pf.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/LWYdhtOaxUfbYJWxmMlMa.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "https://social.example/user/nova/note/f3744780-3ce2-4664-8f70-27970c4dd17d",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/cec837f5-1e7d-4fbe-86f6-7fa9408611be",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": "https://aggregator.example/objects/1545bafa-6a9e-4bb3-999c-4d87f5b14d0c",
+  "preview": [
+    "https://chat.example/user/ana/leave/4445",
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2025:leave/4445",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/collection/v61C7a-QxXtchF9FRsS5p"
+  },
+  "result": [
+    {
+      "type": "Note",
+      "id": "tag:files.example,2024:note/6160",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Document",
+      "id": "https://files.example/user/sam/note/9713",
+      "name": "gardening"
+    }
+  ],
+  "startTime": "2022-03-18T00:32:33Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": {
+    "type": "Note",
+    "id": "tag:objectstorage.example,2024:hashtag/4445",
+    "name": "#apiary"
+  },
+  "target": [
+    "https://microblog.example/objects/b2f9f538-c5d8-44ec-9f37-acda6a41cbec",
+    {
+      "type": "Document",
+      "id": "https://files.example/note/IgcCEwW8ub-AGtXocwvpc"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/ana/leave/4445",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "updated": "2025-07-04T02:57:45Z",
+  "url": [
+    "https://social.example/leave/4445",
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2026:leave/4445",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

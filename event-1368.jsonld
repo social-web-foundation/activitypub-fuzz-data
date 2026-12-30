@@ -1,0 +1,92 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/c0e0"
+  ],
+  "id": "https://photos.example/event/1368",
+  "type": "Event",
+  "attachment": [
+    "https://photos.example/objects/81afdb0f-96c3-4c63-a70f-8432f2de6e92",
+    "https://relay.example/objects/5020788e-e11b-4e31-91c8-cd114cff1bb4",
+    "https://chat.example/objects/90454ebe-a958-4fd7-b70f-9d0230ca349a"
+  ],
+  "bcc": [
+    "https://objectstorage.example/actor/4494",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/kai/actor/6f7f8dc0-7847-4699-986e-9ddd9f2145e5"
+    }
+  ],
+  "cc": "https://relay.example/actor/7630",
+  "contentMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "context": "https://objectstorage.example/objects/414f5898-982e-4135-8c79-33295af687d2",
+  "generator": [
+    "https://chat.example/objects/fe5030a8-e5d4-4f88-a24c-bc1a0bfceebe",
+    "https://social.example/event/H8w8-UQ6eYRiXUiz50jMz",
+    "https://aggregator.example/user/dev/event/52480510-79c1-40a0-ae07-598e0202c3da",
+    "https://social.example/user/quinn/event/4a451ff2-602a-45e7-94fb-1ed10fb52b72"
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/rel7A3ICwX3Vnm9DPygYY.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/AVea5RH4I2gDmCLi4z9RF.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/HQHcK1ovmTf3oGqAVdFUq.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    "https://relay.example/event/LOggWk6_-PNzxVSEsHIdT",
+    {
+      "type": "Document",
+      "id": "did:web:gateway.example:users:mika",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zbP2S7BBT1m6axpf3i1lT3",
+      "mediaType": "text/plain"
+    }
+  ],
+  "location": [
+    "https://aggregator.example/user/rio/place/1368",
+    {
+      "type": "Place",
+      "name": "Quinn's garden",
+      "latitude": -51.0536,
+      "longitude": -73.5681
+    }
+  ],
+  "mediaType": "text/html",
+  "nameMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "published": "2022-10-02T12:08:59Z",
+  "replies": "urn:uuid:a234d98c-274d-4c6c-afc5-895bd1e9597c",
+  "startTime": "2022-10-12T08:41:55Z",
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "to": [
+    "urn:uuid:39f6fae1-e6b6-40c5-a47b-d7569fcc7493",
+    {
+      "type": "Group",
+      "id": "urn:uuid:8ba79a56-056d-4c41-b3c2-a085de94a1e0",
+      "name": "Rio Balogun",
+      "preferredUsername": "nova",
+      "inbox": "https://social.example/user/kai/inbox"
+    }
+  ],
+  "url": "urn:uuid:cf84b992-25e1-4b79-8235-d1009daa326f",
+  "emojiReactions": "https://relay.example/reactions/snnJnrzQcwXzwbD9yyj_S"
+}

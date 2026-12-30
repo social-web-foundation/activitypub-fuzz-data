@@ -1,0 +1,165 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ListenAction": "https://schema.org/ListenAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:chat.example,2024:listen/2887",
+  "type": [
+    "Listen",
+    "ListenAction"
+  ],
+  "actor": [
+    "did:web:social.example:users:mika",
+    {
+      "type": "Person",
+      "id": "https://photos.example/user/mika/actor/7838",
+      "name": "Lin Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01HZFN833PWDQNXAA0SN7MRSKK",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "altitude": -6.8965,
+  "attachment": [
+    "did:web:microblog.example:users:mika",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/nova/note/4650b21a-dc9f-49d3-a178-c62eefe96110",
+      "name": "compost"
+    }
+  ],
+  "attributedTo": "urn:uuid:3c828be1-0efc-400f-9f17-81fc7a38e75c",
+  "bcc": [
+    "tag:calendar.example,2025:actor/9795",
+    "https://aggregator.example/user/nova/actor/118342f9-5b34-4d3f-a726-70b3a55d9181"
+  ],
+  "bto": [
+    "https://calendar.example/user/kai/actor/9914",
+    {
+      "type": "Link",
+      "href": "urn:uuid:a4e9a9d4-b1c6-4891-ae1e-da18bdc46eaf",
+      "rel": "enclosure"
+    }
+  ],
+  "context": {
+    "type": "Page",
+    "id": "https://calendar.example/user/lin/note/6550",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "duration": "PT11H12M6S",
+  "endTime": "2023-06-20T03:16:39Z",
+  "icon": "https://social.example/media/UVbInqTQWElDX7J9OgMws.jpg",
+  "image": [
+    "https://social.example/media/E9Rv2GEYmJsvZlrhJ6e9l.jpg",
+    "https://photos.example/media/rcRaPZu4BU4gJBm2xgmuo.jpg"
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "urn:uuid:e0a82557-0f79-4802-9fdc-a0757f9c5ac5",
+    "mediaType": "video/mp4"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Rio's garden"
+  },
+  "object": [
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2025:listen/2887",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/xu/listen/2887",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/listen/97b38d13-24ec-45a5-9b77-4078d31b61b5",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/quinn/listen/e71bc122-cb2d-4740-8707-bc42e42bec35",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "origin": {
+    "type": "Article",
+    "id": "tag:social.example,2025:note/7993",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "preview": {
+    "type": "Document",
+    "id": "tag:photos.example,2026:note/3087"
+  },
+  "published": "2026-09-06T21:37:52Z",
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://social.example/user/quinn/listen/2887",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:listen/2887",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": {
+    "type": "Mention",
+    "href": "https://files.example/user/xu/actor/d66fafc6-0a55-4a9a-bc14-f7b4b0e7f8be",
+    "name": "Xu Okafor",
+    "attributedTo": [
+      {
+        "type": "Link",
+        "href": "https://chat.example/objects/c8e7bde0-3d6c-4506-b238-902758160765",
+        "rel": "preview"
+      },
+      {
+        "type": "Link",
+        "href": "https://chat.example/actor/01GV0R4DE8V2SZRNP3RW4T3C0Z",
+        "mediaType": "image/png"
+      },
+      {
+        "type": "Link",
+        "href": "https://files.example/user/dev/actor/cc9014d7-61c6-45c8-a168-7a4e1f8e48d4"
+      }
+    ],
+    "height": 8185,
+    "hreflang": "mi",
+    "preview": [
+      "https://chat.example/user/lin/mention/244d0c4f-81c8-4572-b177-5f5794ca285e",
+      "https://aggregator.example/user/lin/mention/2887",
+      "https://calendar.example/mention/-ktBFQjqTXKb8n65fxo-2",
+      "tag:calendar.example,2024:mention/2887"
+    ]
+  },
+  "target": [
+    "https://aggregator.example/listen/2887",
+    {
+      "type": "Document",
+      "id": "tag:photos.example,2024:note/6356",
+      "name": "perennials"
+    }
+  ],
+  "to": "as:Public",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

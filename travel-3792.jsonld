@@ -1,0 +1,142 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://relay.example/travel/3792",
+  "type": "Travel",
+  "actor": [
+    "https://aggregator.example/user/lin/actor/7881",
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/actor/jXym7LOZkxpzlODpsFRF2",
+      "name": "Quinn Mbeki"
+    }
+  ],
+  "altitude": -13.4493,
+  "attachment": {
+    "type": "Link",
+    "href": "https://chat.example/travel/lXYwSTn9C5iJWUuLtHWKc",
+    "mediaType": "video/mp4"
+  },
+  "attributedTo": [
+    "https://microblog.example/actor/01HF9RN0YP85K5Z3NN0ZMDNQ13",
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/01JCTSC7299JPDMV8VPC4F52WA",
+      "name": "Nova Dlamini",
+      "preferredUsername": "dev",
+      "inbox": "https://files.example/user/mika/inbox"
+    }
+  ],
+  "bcc": {
+    "type": "Person",
+    "id": "urn:uuid:e7bbe375-ce55-4cc3-a7b2-41608697a8aa",
+    "name": "Xu Mbeki",
+    "preferredUsername": "nova",
+    "inbox": "https://photos.example/user/ana/inbox"
+  },
+  "cc": [
+    "tag:objectstorage.example,2026:actor/390",
+    {
+      "type": "Group",
+      "id": "tag:photos.example,2026:actor/7683",
+      "name": "Ana Mbeki",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/2550",
+      "rel": "preview"
+    }
+  ],
+  "contentMap": {
+    "en": "A rooftop garden feeds the office through the winter. (en)",
+    "de": "A rooftop garden feeds the office through the winter. (de)"
+  },
+  "context": "https://calendar.example/travel/3792",
+  "duration": "PT9H47M38S",
+  "endTime": "2021-01-18T12:18:03Z",
+  "generator": [
+    "https://files.example/travel/tNCslt8DkOBBZJQLtiIJt",
+    {
+      "type": "Link",
+      "href": "https://relay.example/travel/XN41EZrz8AOS9E7Z1dVXW",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Xu's greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c412a3a7-ece0-4054-ae45-2a55b004774a",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "mediaType": "text/html",
+  "origin": "https://social.example/objects/9b1bab24-2a4a-4cc4-8884-bfa1729ba0b2",
+  "preview": [
+    "urn:uuid:c8134dc1-6bf4-4bed-a2fa-6ad5b0504e56",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/travel/8147ef13-5e92-4bba-8b20-ad21241e909d",
+      "rel": "alternate"
+    }
+  ],
+  "replies": "https://microblog.example/user/ana/collection/775854d3-aa3a-44a8-a142-91321ec344cc",
+  "result": [
+    "https://chat.example/travel/3792",
+    "https://calendar.example/objects/9c781d5e-4677-4106-a607-216754dae1c6",
+    "did:web:photos.example:users:xu"
+  ],
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://relay.example/user/mika/actor/4345",
+      "name": "Ana Dlamini",
+      "attributedTo": [
+        {
+          "type": "Service",
+          "id": "https://files.example/actor/4724",
+          "name": "Ana Dlamini",
+          "preferredUsername": "mika",
+          "inbox": "https://aggregator.example/user/xu/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "https://chat.example/actor/9g26JewZ0zJOmv6pGEe4i",
+          "mediaType": "video/mp4"
+        }
+      ],
+      "height": 4667,
+      "hreflang": "en",
+      "mediaType": "audio/mpeg",
+      "width": 184
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/hashtag/01JNBM3P95AJ2BYBE7CCKVKM13",
+      "name": "#greenhouse"
+    }
+  ],
+  "target": [
+    "https://microblog.example/travel/01JQEBA09C4E6JHVEXY32JK0VY",
+    "https://calendar.example/user/nova/travel/b168a986-92c9-4c13-becf-368ace66a38f",
+    "did:web:chat.example:users:quinn",
+    "https://calendar.example/travel/3792"
+  ],
+  "to": "as:Public",
+  "url": [
+    "https://files.example/travel/01Q6CY24AJGNF8G7V4YN9V5SZY",
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:travel/3792",
+      "attributedTo": "https://photos.example/objects/a663e759-01c4-4cc2-8996-e9b5539a5876",
+      "mediaType": "application/ld+json",
+      "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+      "preview": "did:web:objectstorage.example:users:nova",
+      "rel": "tag:objectstorage.example,2025:link/3792"
+    }
+  ]
+}

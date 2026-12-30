@@ -1,0 +1,233 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ReadAction": "https://schema.org/ReadAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/objects/1db409fd-e6fb-4ab0-b37c-a532eb6e2faf",
+  "type": [
+    "Read",
+    "ReadAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/5546",
+    "mediaType": "application/ld+json"
+  },
+  "altitude": -37.3714,
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:fb8ed552-9a65-4641-ac3a-3f3e55a69917",
+      "name": "Dev Okonkwo",
+      "inbox": "https://aggregator.example/user/kai/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://calendar.example/user/nova/actor/6058",
+      "name": "Sam Dlamini",
+      "inbox": "https://social.example/user/xu/inbox"
+    }
+  ],
+  "audience": {
+    "type": "Application",
+    "id": "https://chat.example/actor/01PHR769MDGJA9BRDYPY0CV6PK",
+    "name": "Mika Mbeki",
+    "preferredUsername": "rio"
+  },
+  "bto": [
+    {
+      "type": "Person",
+      "id": "https://social.example/actor/Cy4S0JN45LZ24POMBmL7H",
+      "name": "Sam Okafor",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Organization",
+      "id": "https://chat.example/user/lin/actor/59cd0e32-9955-460c-bba5-a23243aa219c",
+      "name": "Kai Balogun",
+      "preferredUsername": "quinn",
+      "inbox": "https://chat.example/user/ana/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://gateway.example/user/lin/actor/4439",
+      "name": "Lin Dlamini",
+      "inbox": "https://chat.example/user/ana/inbox"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "https://aggregator.example/actor/fBJwEcTCFxnafuqxFpf6I",
+    "mediaType": "text/html"
+  },
+  "context": [
+    "tag:aggregator.example,2024:read/5032",
+    {
+      "type": "Page",
+      "id": "did:key:zAXit1h4rG1v83MXpwhTNl",
+      "name": "polytunnel",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/1554de59-fdcb-498a-9a82-bbae59cc38d8",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "duration": "PT11H21M4S",
+  "endTime": "2025-05-19T23:06:46Z",
+  "generator": "https://relay.example/read/01PQZ2FDFJQRXQ9C6T2XV8F40J",
+  "icon": [
+    "https://gateway.example/media/MT7T8bDCgRRpI0bpQGsaR.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/Jp5V8vf_6bPEQwPGKYa64.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/_IM9koZNryrvEIeaeZCh3.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/kWz8-mdCLv9R3-tdsihKw.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "https://files.example/user/nova/note/8028",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/b6db3fed-4554-4afd-b7ef-2a6a0fd11aac",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "tag:objectstorage.example,2024:read/5032",
+    "mediaType": "application/ld+json"
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Dev's garden",
+      "latitude": 23.6767,
+      "longitude": -82.4614
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/kai/place/2325b379-b2d1-4f1f-ab8d-c19294b64472",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "object": [
+    {
+      "type": "Page",
+      "id": "tag:calendar.example,2024:note/7331",
+      "name": "apiary",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/L_bv8LpAXCmrGxVI4JpoL",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:49c09f8e-519e-45a6-a91b-5c0117291389",
+      "name": "orchard",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "https://files.example/objects/6b041b50-27fc-4adf-a4e2-3e8f86aa2010",
+      "name": "apiary"
+    }
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "https://photos.example/objects/90c6719f-0b3b-4f32-9aea-5528118efad2",
+    "mediaType": "audio/mpeg",
+    "rel": "enclosure"
+  },
+  "preview": {
+    "type": "Link",
+    "href": "https://photos.example/read/01HHB6FGVT07KGTRXY5WKQ1QMX",
+    "mediaType": "application/ld+json"
+  },
+  "published": "2021-06-25T09:07:43Z",
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:e0177dc2-8d67-4596-b1e1-767b982ae15e"
+  },
+  "startTime": "2023-04-12T17:16:48Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "target": {
+    "type": "Link",
+    "href": "https://gateway.example/user/nova/read/5032",
+    "rel": "canonical"
+  },
+  "updated": "2025-07-07T08:57:48Z",
+  "url": [
+    "did:plc:8gNUfbolG3iewU7DHbbbi",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/ec2e97b8-3a58-4fbc-b570-f920ac46d03e",
+      "attributedTo": [
+        {
+          "type": "Application",
+          "id": "https://gateway.example/objects/a6235588-1c1e-4878-9b34-ddd50bf49599",
+          "name": "Nova Okafor",
+          "inbox": "https://calendar.example/user/sam/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "https://files.example/actor/7623",
+          "mediaType": "video/mp4"
+        }
+      ],
+      "hreflang": "fr",
+      "nameMap": {
+        "fr": "The collective votes on new plots every equinox. (fr)",
+        "de": "The collective votes on new plots every equinox. (de)"
+      },
+      "preview": [
+        {
+          "type": "Link",
+          "href": "did:web:chat.example:users:sam",
+          "mediaType": "text/plain"
+        },
+        {
+          "type": "Link",
+          "href": "https://social.example/link/01HP6A5AV1J9DMMWD23SX2VFJ8",
+          "mediaType": "application/ld+json"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:622af524-7f99-4f08-9aa6-7a3acf108ce5",
+          "mediaType": "image/jpeg",
+          "rel": "alternate"
+        }
+      ],
+      "rel": "https://microblog.example/user/sam/link/5032",
+      "width": 3011
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

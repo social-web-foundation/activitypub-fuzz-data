@@ -1,0 +1,276 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://objectstorage.example/create/8852",
+  "type": [
+    "Create",
+    "Activity"
+  ],
+  "attributedTo": [
+    "https://microblog.example/actor/hWEkJn2b_iQEPJSdSZPTn",
+    {
+      "type": "Application",
+      "id": "https://chat.example/actor/01MDCAN4G8G398KD4VX947A6KE",
+      "name": "Ana Mbeki"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/actor/01J98PFJEVPZBX3DJDX63EYPBN",
+      "name": "Sam Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://photos.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/8d24f1a9-ad9a-4fde-9dc9-72a834e32d32",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/9279"
+  },
+  "bto": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/user/kai/actor/81171092-6ed9-4982-9c5b-700d8a1ff931",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/actor/01FK8TDY1KHWKPHWCHAK5PVH86",
+      "name": "Mika Balogun"
+    }
+  ],
+  "contentMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/7b61da64-2050-4977-8ad5-94a8c7e1ce3c",
+      "name": "apiary"
+    },
+    {
+      "type": "Document",
+      "id": "https://calendar.example/objects/ce2c7517-3631-4ef0-b326-788078125f22",
+      "name": "perennials"
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/rio/note/9320"
+    },
+    {
+      "type": "Article",
+      "id": "https://chat.example/objects/308df42f-8db4-4b21-91ae-7b41b8be2a65",
+      "name": "harvest"
+    }
+  ],
+  "duration": "PT9H59M44S",
+  "endTime": "2025-06-09T21:46:06Z",
+  "generator": {
+    "type": "Document",
+    "id": "https://chat.example/note/01J3EY9YD9MQ0WS9EZEWS74W3Y",
+    "name": "perennials",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "icon": [
+    "https://files.example/media/1wcfeuuHOaJtrSJKIKjz8.jpg",
+    "https://chat.example/media/TYiTuwV_5EGp_ObYraobf.jpg",
+    "https://gateway.example/media/n5HhIw3xXDrOvhYiaz2IT.jpg"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "https://social.example/objects/8a136733-2729-4834-8032-daa8e1e65372",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:create/8852"
+    }
+  ],
+  "location": [
+    "https://microblog.example/place/8852",
+    "https://chat.example/place/01M8F27PEH747M4RKKED3DWNN8",
+    "urn:uuid:d158c861-3e86-4f39-a4ba-d2ff67707b75"
+  ],
+  "mediaType": "image/jpeg",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": [
+    "https://chat.example/user/mika/create/94f5ea19-41c4-49c5-bb7e-adfde6a72ce7",
+    "https://social.example/user/lin/create/8852",
+    "https://calendar.example/create/01F2XAW5XRKJ673BH34JQW950F",
+    "tag:microblog.example,2024:create/8852"
+  ],
+  "origin": "https://photos.example/user/rio/create/7d391280-afb7-4795-bb3e-6ca1dcda11cb",
+  "preview": [
+    "https://files.example/user/dev/create/8852",
+    {
+      "type": "Document",
+      "id": "https://social.example/objects/ad3cc871-8780-45a4-90fe-f6622318caf2",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "published": "2019-12-25T03:49:16Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:plc:Go1mcunpLW2DG60PsRAWu"
+  },
+  "result": [
+    {
+      "type": "Document",
+      "id": "did:plc:p7CT8WXIN2xgIDVwbDAV5",
+      "name": "vermiculture",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "tag:calendar.example,2024:note/8434",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2022-02-23T08:55:20Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:calendar.example,2026:actor/6584",
+      "name": "Mika Dlamini",
+      "attributedTo": {
+        "type": "Organization",
+        "id": "https://files.example/user/quinn/actor/e0412211-c254-4983-9014-a43e710381a0",
+        "name": "Kai Okonkwo",
+        "inbox": "https://objectstorage.example/user/dev/inbox"
+      },
+      "hreflang": "mi",
+      "mediaType": "application/ld+json",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://gateway.example/mention/HzHLbZI_TgdqAV86Jqg5y",
+          "mediaType": "video/mp4"
+        },
+        {
+          "type": "Link",
+          "href": "did:plc:Qb2dZyprIhHd5fCiEj3bi",
+          "mediaType": "audio/mpeg"
+        }
+      ]
+    },
+    {
+      "type": "Mention",
+      "href": "https://objectstorage.example/actor/wvaTkZcaPs1GGZHstkIC5",
+      "name": "Dev Okonkwo",
+      "attributedTo": {
+        "type": "Link",
+        "href": "https://social.example/user/quinn/actor/04668a16-e341-421c-b2e2-ec07b47d4a8f"
+      },
+      "preview": [
+        "https://microblog.example/mention/9rQQDonPNS5yAoV7NiDws",
+        {
+          "type": "Note",
+          "id": "did:web:social.example:users:nova",
+          "name": "compost",
+          "content": "The collective votes on new plots every equinox."
+        }
+      ]
+    },
+    {
+      "type": "Mention",
+      "href": "did:plc:45HORtZ1PqY3seBqaRhJf",
+      "name": "Kai Balogun",
+      "attributedTo": [
+        "https://aggregator.example/objects/3211b68c-c76c-4550-9a62-7854d32af867",
+        "https://relay.example/actor/01JPZWVVK3WGRJ0Q2MDYA31PWM"
+      ],
+      "height": 3191,
+      "hreflang": "fr",
+      "mediaType": "image/jpeg",
+      "preview": [
+        "https://objectstorage.example/user/xu/mention/8852",
+        {
+          "type": "Link",
+          "href": "did:key:zP7xmclsKEwsOirxsW65rP"
+        }
+      ],
+      "rel": "https://chat.example/user/xu/mention/0d20b50a-bb19-4ed3-9f77-0181e9784ab5"
+    },
+    {
+      "type": "Mention",
+      "href": "https://relay.example/user/xu/actor/978e5f7b-1a2e-462e-a7ee-44f0472df098",
+      "name": "Rio Okonkwo",
+      "height": 1167,
+      "hreflang": "ga",
+      "preview": [
+        {
+          "type": "Page",
+          "id": "https://gateway.example/note/8833"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:4b4a3c32-d61e-49a3-85d2-bb519f97c636"
+        }
+      ],
+      "rel": "https://photos.example/mention/pRNQqy5qpt-xVa9cbFqcm",
+      "width": 6609
+    }
+  ],
+  "target": [
+    "urn:uuid:5529f56f-c569-43d9-9994-c9ffb8048ee5",
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/3147",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "to": [
+    {
+      "type": "Group",
+      "id": "https://gateway.example/user/dev/actor/2203",
+      "name": "Rio Okafor",
+      "inbox": "https://microblog.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/I5V6SnQHm5anU1ltIrR-s",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "updated": "2024-04-01T15:23:40Z",
+  "url": [
+    "https://files.example/create/01GX4FT692TM86Y8T3SAVHBJ38",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/kai/create/8852",
+      "attributedTo": [
+        "https://photos.example/user/rio/actor/5bae073d-f514-45ef-8054-36025f2e1720",
+        {
+          "type": "Group",
+          "id": "urn:uuid:c97de8b6-6678-4eff-a4fc-c9564da17f95",
+          "name": "Quinn Okonkwo"
+        }
+      ],
+      "mediaType": "video/mp4",
+      "preview": {
+        "type": "Link",
+        "href": "https://relay.example/link/-nR_cTxhTlTp15OpXcoEs"
+      },
+      "rel": "https://relay.example/user/sam/link/8852",
+      "width": 6263
+    }
+  ],
+  "undoActivity": "https://aggregator.example/undo/ZkU_QfRqc_D3fawJZC2aI"
+}

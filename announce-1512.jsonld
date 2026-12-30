@@ -1,0 +1,159 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/db70"
+  ],
+  "id": "https://files.example/announce/01NJ52Y8PB8B42F0J9Q0NMVPZ9",
+  "type": "Announce",
+  "altitude": 76.4427,
+  "attributedTo": [
+    "urn:uuid:34292770-6f08-495b-9ec2-fb43392975f8",
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/01NR2FY6V5Q8CZEE159C26HXK3",
+      "name": "Lin Okafor",
+      "preferredUsername": "rio",
+      "inbox": "https://photos.example/user/quinn/inbox"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "https://photos.example/objects/cfe39071-2db9-4d0c-a77d-40f3a4a1d5bc",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "quinn",
+      "inbox": "https://relay.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/mika/actor/5183",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "cc": {
+    "type": "Organization",
+    "id": "https://microblog.example/actor/01P2279YQDZJPP6A91B87JEP01",
+    "name": "Kai Mbeki",
+    "preferredUsername": "mika"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:fd1d7bd4-706d-427c-9e0e-e281ee7407dd",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/announce/tIXyJCUv1ZliAMiEZKDaM",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "endTime": "2019-06-15T06:43:05Z",
+  "generator": [
+    "https://aggregator.example/user/sam/announce/423082f8-c449-4727-8710-4e22bbce1cce",
+    "did:web:microblog.example:users:rio"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:5b0642e0-5ad7-434b-8f50-2232be537f80",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/announce/Hr0yZyvZ3TcvhvpJZr70t",
+      "mediaType": "text/html"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/quinn/announce/1512",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/announce/01K0E8TP2PWDADVVBTAZHEDG3Q",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/announce/1512",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/dev/announce/1512",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": [
+    "https://relay.example/place/1jGZyIgBRI7oimOBN07NI",
+    {
+      "type": "Place",
+      "name": "Nova's bench"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/lin/place/1512",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "ga": "The collective votes on new plots every equinox. (ga)"
+  },
+  "object": {
+    "type": "RemoveAll",
+    "actor": "https://microblog.example/actors/gDAPFgL-WCl2h0MPJXlQ9",
+    "target": "https://gateway.example/collections/R4fZBqdbBwPhwtCGES1d1"
+  },
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/01PW6QZB1K14N82RMJ7JZ57R4A",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/announce/1512",
+      "rel": "enclosure"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "did:web:chat.example:users:lin"
+  },
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://chat.example/actor/sS23iiJ6qnNuv7wAPePx0",
+      "name": "Dev Dlamini",
+      "attributedTo": [
+        "tag:chat.example,2024:actor/8707",
+        "https://microblog.example/actor/01H1Q7ES283FP05J0V6MSQ4T1F"
+      ],
+      "height": 8819,
+      "hreflang": "ga",
+      "rel": "https://chat.example/mention/01HZ3ZS1MJM0KP0CW8ZEPBHXZW",
+      "width": 8289
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/kai/hashtag/d708a56a-6407-41a7-be2a-01f4e9917de5",
+      "name": "#greenhouse"
+    }
+  ],
+  "target": [
+    "https://social.example/announce/1512",
+    {
+      "type": "Document",
+      "id": "https://files.example/user/nova/note/612683b6-cb01-4ed7-aa02-258fcfb66242"
+    }
+  ],
+  "url": "https://social.example/objects/0bfbc80b-1729-4554-862e-b9cc4e118cf2"
+}

@@ -1,0 +1,240 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7628"
+  ],
+  "id": "https://aggregator.example/user/xu/person/847c58ca-661d-4ec0-882d-3a8c711cd04c",
+  "type": "Person",
+  "attributedTo": {
+    "type": "Service",
+    "id": "did:key:zD209YGhfs6Vb9kEtNkm5d",
+    "name": "Ana Okonkwo",
+    "preferredUsername": "lin"
+  },
+  "audience": [
+    "https://calendar.example/actor/01P8B97T914WRDM39EP4EHA0R7",
+    "did:key:zTAeSyRcHenzGx5sVpLwrl",
+    "https://microblog.example/user/dev/actor/c9fc025e-bc91-4742-9812-30b9e01785df",
+    "did:web:relay.example:users:xu"
+  ],
+  "cc": [
+    {
+      "type": "Service",
+      "id": "did:web:files.example:users:rio",
+      "name": "Quinn Mbeki",
+      "inbox": "https://objectstorage.example/user/dev/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "tag:objectstorage.example,2025:actor/434",
+      "name": "Kai Okafor",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Service",
+      "id": "did:key:zP6wWkQkyd2YhNuBiMLwTO",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "quinn",
+      "inbox": "https://gateway.example/user/mika/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "did:key:zLS8wrFxOwfZzjDejquYej",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "quinn",
+      "inbox": "https://relay.example/user/kai/inbox"
+    }
+  ],
+  "contentMap": {
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "context": [
+    "https://objectstorage.example/person/eS94McFEhgr58iadxF8uX",
+    {
+      "type": "Page",
+      "id": "did:key:zPYDf9AMYcsAdd8d6P9ejX",
+      "name": "vermiculture",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/a9c03273-61cc-4d13-8599-f6c8d6e6f3d4"
+    }
+  ],
+  "duration": "PT5H4M46S",
+  "endTime": "2025-06-13T14:11:20Z",
+  "followers": "https://relay.example/person/xuBKdaIuzX-KJPp5F2UB3",
+  "following": "https://files.example/user/kai/person/847ed35f-ff28-4d2a-b169-49e282e50685",
+  "image": [
+    "https://aggregator.example/media/h2zzjoTS9N68-_nf3_LSZ.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/QXBay-DUV0uCvzK9Fx_Ki.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/5nXB9vD1Lu8YkUF2vHa1M.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "tag:gateway.example,2024:person/4976",
+    {
+      "type": "Note",
+      "id": "tag:gateway.example,2025:note/3194",
+      "name": "harvest",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/person/4976"
+    }
+  ],
+  "inbox": "https://photos.example/objects/f67f4377-6a47-4699-9fce-99818ea6b3fc",
+  "liked": "https://photos.example/user/sam/person/4c563821-871f-4185-9dca-1dbd67cd90b7",
+  "likes": "did:key:z1rGgcBElGaqm1JKBROiBd",
+  "location": [
+    "https://microblog.example/place/4976",
+    {
+      "type": "Place",
+      "name": "Mika's garden",
+      "latitude": 54.7345,
+      "longitude": -102.0777
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/place/4976",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "outbox": "https://relay.example/person/4976",
+  "preferredUsername": "sam",
+  "preview": [
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2026:person/4976"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/dev/person/cd3c9dbe-d501-406d-be29-bebd062e9cba",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:ece25220-08cc-4243-9697-7365c09fa0cc",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/396f6100-3d6f-4e64-9687-2350ab202235",
+      "mediaType": "image/png"
+    }
+  ],
+  "published": "2021-08-06T10:41:48Z",
+  "shares": "tag:social.example,2026:person/4976",
+  "startTime": "2025-09-28T04:35:04Z",
+  "summaryMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/objects/2f1ac49f-f1f3-4a20-8dde-68e4713c46ef",
+      "name": "#compost"
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/hashtag/4976",
+      "name": "#vermiculture"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/hashtag/01G645TN670SQW3W7ZVMNZV6XT",
+      "name": "#vermiculture"
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://photos.example/user/lin/actor/4539",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/objects/a7061641-6e16-44dd-a2bc-9de6d8d9061a",
+      "name": "Mika Mbeki",
+      "inbox": "https://calendar.example/user/xu/inbox"
+    }
+  ],
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://files.example/person/bxo_J-pGIesJHeu5ldTal",
+      "height": 7148,
+      "hreflang": "de",
+      "width": 4545
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zne1sJRNnVcWVRdWpeVkvk",
+      "height": 5711,
+      "hreflang": "ga",
+      "nameMap": {
+        "en": "Compost turning day falls on the first Saturday of May. (en)",
+        "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+      },
+      "rel": "tag:files.example,2024:link/4976",
+      "width": 1180
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/kai/person/4976",
+      "height": 522,
+      "mediaType": "application/ld+json",
+      "name": "Compost turning day falls on the first Saturday of May.",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://files.example/user/lin/link/4976",
+          "mediaType": "text/html",
+          "rel": "preview"
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/link/lU7CT7pWFDFTvklWEgoi3",
+          "mediaType": "application/ld+json"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:c93f4181-3e75-449f-9623-a35da319053f",
+          "mediaType": "text/html",
+          "rel": "canonical"
+        }
+      ],
+      "rel": "did:web:chat.example:users:nova"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:ztLPLB2HyqjBUjV8apfxVS",
+      "attributedTo": {
+        "type": "Link",
+        "href": "https://calendar.example/objects/81199672-2c65-47c7-bd29-3c03839fd88c",
+        "mediaType": "video/mp4",
+        "rel": "preview"
+      },
+      "height": 7597,
+      "hreflang": "mi",
+      "mediaType": "image/jpeg",
+      "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+      "rel": "https://photos.example/user/mika/link/4976"
+    }
+  ],
+  "vcard:hasEmail": "mailto:rio@social.example",
+  "copiedTo": "https://relay.example/actors/_KcBaq7GcfME7EZkX3B-k"
+}

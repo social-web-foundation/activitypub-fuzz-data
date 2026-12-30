@@ -1,0 +1,165 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/security/v1"
+  ],
+  "id": "https://objectstorage.example/person/AvdVPf2Eyog0zG-XnUJ1I",
+  "type": "Person",
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/1668",
+      "name": "gardening",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/01NM6DFT3N8Q6Q30PPR35JA0RC",
+      "name": "seedlings"
+    },
+    {
+      "type": "Document",
+      "id": "did:web:calendar.example:users:lin",
+      "name": "harvest",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "tag:photos.example,2026:note/4310",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "bcc": [
+    "https://relay.example/actor/Pg0glFVTYepAPc-VBnqwQ",
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/user/lin/actor/2358",
+      "name": "Mika Balogun",
+      "preferredUsername": "quinn",
+      "inbox": "https://photos.example/user/mika/inbox"
+    }
+  ],
+  "bto": [
+    "did:plc:LWQRT8bwVjXfGh9MsVC9z",
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/59e95cd0-d5e1-4249-9602-4bffef3d7bfe",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": {
+    "type": "Link",
+    "href": "https://gateway.example/user/ana/person/4092"
+  },
+  "duration": "PT6H52M10S",
+  "following": "did:web:relay.example:users:dev",
+  "image": "https://social.example/media/hze9n2HQQyc_50ilWQbOR.jpg",
+  "inReplyTo": {
+    "type": "Note",
+    "id": "https://files.example/user/mika/note/2949",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "likes": "https://aggregator.example/user/sam/person/fe1aedac-59cf-479d-b502-4895e1f38dd1",
+  "mediaType": "application/ld+json",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "outbox": "https://objectstorage.example/objects/4f54bde0-6a39-45fe-bf8a-2d35309eb5d6",
+  "published": "2025-01-06T13:33:56Z",
+  "shares": "https://gateway.example/user/rio/person/e45f390f-e43f-4b58-9a27-f0e2a548ce86",
+  "startTime": "2019-09-23T00:50:15Z",
+  "streams": "https://microblog.example/user/dev/person/a6b85ab3-ceb6-4fa7-bfed-3355d30bc748",
+  "to": [
+    "https://files.example/user/ana/actor/a4d0575e-d316-4fbf-b917-0fabfae600fc",
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/6607",
+      "name": "Xu Okonkwo",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/7-NoJjSxtk4Edb8KI7DsX",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/dev/person/17613d9a-0530-4cb6-870c-60d7a9df009a",
+      "mediaType": "video/mp4",
+      "preview": [
+        "urn:uuid:eaf51e48-a3c2-4b4e-bc11-a40687796f0d",
+        {
+          "type": "Link",
+          "href": "https://files.example/link/4092",
+          "mediaType": "text/plain",
+          "rel": "enclosure"
+        }
+      ],
+      "rel": "https://aggregator.example/user/xu/link/e5b9b4dc-87d3-4bc5-bbdb-59071f075d98"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/7d243fac-08b1-4674-98aa-87ca47bb9d55",
+      "attributedTo": {
+        "type": "Application",
+        "id": "https://gateway.example/actor/01NHPS2E064ESTJPGQ6XARK7P6",
+        "name": "Dev Okonkwo"
+      },
+      "nameMap": {
+        "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+        "mi": "Rainwater barrels line the north fence by the tool shed. (mi)"
+      },
+      "width": 5510
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2026:person/4092",
+      "attributedTo": {
+        "type": "Link",
+        "href": "tag:objectstorage.example,2026:actor/2560",
+        "mediaType": "image/png"
+      },
+      "hreflang": "mi",
+      "name": "The collective votes on new plots every equinox.",
+      "width": 4549
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/sam/person/4092",
+      "height": 3686,
+      "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+      "width": 9669
+    }
+  ],
+  "vcard:hasFN": "Ana Mbeki",
+  "vcard:hasEmail": "mailto:sam@calendar.example",
+  "vcard:hasTelephone": {
+    "type": [
+      "vcard:Work",
+      "vcard:Text"
+    ],
+    "vcard:hasValue": "tel:+1-555-0100"
+  },
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Work",
+      "vcard:Pref"
+    ],
+    "vcard:street-address": "1879 Cedar Ave",
+    "vcard:locality": "Springfield",
+    "vcard:region": "BC",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "86604"
+  },
+  "vcard:hasUID": "5d4bdb75-089a-4a41-8fc4-ada928923e33",
+  "publicKey": {
+    "id": "https://objectstorage.example/person/AvdVPf2Eyog0zG-XnUJ1I#main-key",
+    "type": "CryptographicKey",
+    "owner": "https://objectstorage.example/person/AvdVPf2Eyog0zG-XnUJ1I",
+    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA27m1U/5sUq0pJ+cEfoSS\n/p8bCAQ5ZINdazH2h1zEJaHVkynVHsVTccOU6jGJ/jHfhnLvHm+zlsWV9avvIaly\nH5ZfYtieozf8ePJ06pJGovcvoOdN9hBNtjH8SU+CLNKklKnZFucWP4eFNRjFxTGK\nAx9+Y02g5BmvZU43IvHkqWlJn8hlUsJiBW9paByq6tefH3ZVHeaKWX/+r1jbYwtq\nEAdBuk7/bZA04EVHQXLBnF5cJJxHRR7sBunU2DwQuadrkFw2mq0njH8FUxMHfoex\ngpNXbPZvYi6dC/D6MNrjxZ4xlg/Dkz+04Ldvr6T28EFIACaIjtJMAE9twDRiJVDV\n4QIDAQAB\n-----END PUBLIC KEY-----\n"
+  }
+}

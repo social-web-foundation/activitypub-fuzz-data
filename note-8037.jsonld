@@ -1,0 +1,142 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/user/quinn/note/8d0ae02a-f348-4376-8d42-bdf654b246a6",
+  "type": "Note",
+  "altitude": 70.86,
+  "attachment": [
+    "https://microblog.example/note/8037",
+    "did:web:gateway.example:users:nova"
+  ],
+  "attributedTo": "did:key:zPqH5dTGte48opGQIIATsf",
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://photos.example/actor/5367",
+      "name": "Sam Dlamini",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/01MT8K3SKHKH6Q58SAP32KE8K8",
+      "name": "Rio Dlamini",
+      "preferredUsername": "mika"
+    }
+  ],
+  "bcc": {
+    "type": "Person",
+    "id": "https://microblog.example/actor/01K4Q8P7H7J0RKJ0CM5QM17GQV",
+    "name": "Xu Balogun",
+    "preferredUsername": "sam",
+    "inbox": "https://microblog.example/user/ana/inbox"
+  },
+  "bto": "as:Public",
+  "context": [
+    "https://photos.example/note/8037",
+    {
+      "type": "Note",
+      "id": "did:key:zIkpnkus3EtojCwRaOQRA7",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/xu/note/e02cd618-e6e2-44da-ad89-aea6b1cb73b0",
+      "mediaType": "text/html"
+    }
+  ],
+  "endTime": "2023-03-09T22:33:44Z",
+  "icon": [
+    "https://files.example/media/nsrKhJmCInmVgEMAnellG.jpg",
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/3-sEPMho9G5WqF2KUGJ4h.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/mika/note/8037"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/rio/note/a3ecfad2-2b53-4887-b12d-19d4c302593c",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/dev/note/fb8db63b-4312-498f-849f-7dcf7e2d8796",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/user/sam/note/098d51ef-44d0-402a-aa2c-98167ee3ceea"
+    },
+    {
+      "type": "Article",
+      "id": "https://calendar.example/objects/14a3d6d3-962d-40a3-89f8-a873c21b8747",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/01MEDVHSAP11K6JS455DKD0GYB"
+    },
+    {
+      "type": "Article",
+      "id": "https://social.example/user/ana/note/bc356599-c2e2-4b82-9c9d-e8dfba0b8aa2"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/user/mika/collection/b201c80b-f05e-4edf-9375-0087c1aa2ef9"
+  },
+  "startTime": "2024-03-05T19:14:04Z",
+  "summaryMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://social.example/user/lin/actor/08ea1198-bae9-48da-9677-a93639dc701b",
+    "name": "Lin Mbeki",
+    "height": 1105,
+    "hreflang": "fr",
+    "mediaType": "application/ld+json",
+    "width": 3759
+  },
+  "to": [
+    "tag:aggregator.example,2024:actor/3088",
+    "https://chat.example/actor/QECZZ3FI220jr90O2_GaN"
+  ],
+  "updated": "2023-10-21T01:25:43Z",
+  "url": [
+    "https://objectstorage.example/note/01M8RVD40QKBRQ16XF8QQ5HB9A",
+    {
+      "type": "Link",
+      "href": "urn:uuid:e9d62111-3687-4887-a0f4-7b09ff06c1a2",
+      "attributedTo": {
+        "type": "Group",
+        "id": "https://chat.example/user/mika/actor/9921e3c0-dcd0-4e1f-b036-97b64afa38ab",
+        "name": "Sam Okonkwo",
+        "preferredUsername": "rio",
+        "inbox": "https://social.example/user/sam/inbox"
+      },
+      "height": 4845,
+      "hreflang": "de",
+      "mediaType": "application/ld+json",
+      "name": "A rooftop garden feeds the office through the winter.",
+      "preview": [
+        "https://aggregator.example/link/01P2CDZ7RNHRW6KYCZMZSZ9MDV",
+        {
+          "type": "Link",
+          "href": "https://microblog.example/link/01HK6W4EEE9TFBTMB4DXMEVHPE",
+          "rel": "preview"
+        }
+      ],
+      "width": 672
+    }
+  ]
+}

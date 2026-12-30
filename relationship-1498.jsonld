@@ -1,0 +1,162 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://photos.example/relationship/1498",
+  "type": "Relationship",
+  "subject": {
+    "type": "Service",
+    "id": "https://microblog.example/user/sam/actor/26cd85e3-93db-44c2-84ce-bdd3f91c2681",
+    "name": "Quinn Okafor",
+    "preferredUsername": "kai"
+  },
+  "relationship": "http://purl.org/vocab/relationship/acquaintanceOf",
+  "object": [
+    {
+      "type": "Application",
+      "id": "https://microblog.example/actor/etHacqUci6L8_SIqLQY1Z",
+      "name": "Xu Okonkwo",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/12facc54-f165-4583-8bba-a69b7056e0b4"
+    }
+  ],
+  "attachment": {
+    "type": "Document",
+    "id": "https://microblog.example/objects/ceb06efc-0571-4b45-8acc-533521a94810"
+  },
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/user/kai/actor/4349",
+      "name": "Quinn Dlamini"
+    },
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/objects/6219af76-3250-4f3e-a2fa-7cdabddc0d59",
+      "name": "Sam Balogun",
+      "preferredUsername": "mika",
+      "inbox": "https://photos.example/user/quinn/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://social.example/user/quinn/actor/be5fa258-a84c-48ae-9244-8e2ed8d0fec6",
+      "name": "Dev Balogun",
+      "inbox": "https://objectstorage.example/user/mika/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://social.example/user/mika/actor/7946",
+      "name": "Ana Mbeki",
+      "preferredUsername": "ana"
+    }
+  ],
+  "audience": "https://files.example/actor/01EN9B1NXD5R4E04T2PKT9M7T2",
+  "bcc": [
+    "tag:relay.example,2024:actor/6440",
+    {
+      "type": "Application",
+      "id": "https://gateway.example/actor/5624",
+      "name": "Sam Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/actor/5984",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "tag:files.example,2026:actor/1544",
+    "mediaType": "application/ld+json",
+    "rel": "preview"
+  },
+  "contentMap": {
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+  },
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/01M0AMRC4GKVBS0VQ43P8XBYWM",
+      "name": "vermiculture",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://files.example/objects/bd44e1ae-ba8a-49ef-977a-03855e5bcead"
+    }
+  ],
+  "duration": "PT7H15M30S",
+  "generator": [
+    "https://calendar.example/user/kai/relationship/1498",
+    {
+      "type": "Link",
+      "href": "urn:uuid:03e5217f-df74-4a76-9d9f-2b205bacdd10",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "icon": [
+    "https://files.example/media/ZkhQaycszUglgUXxOJnZl.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/ER5xpj-g5enDhk6eXiGpU.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/wTSPOcBlms_ZYlUmovskv.jpg"
+    }
+  ],
+  "location": [
+    "https://objectstorage.example/objects/5d1de078-2952-4a93-a3db-ca7711f8a938",
+    {
+      "type": "Place",
+      "name": "Xu's allotment"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:714a684b-bd0f-4e0c-ac4e-f4f47fa07c44"
+    }
+  ],
+  "mediaType": "text/plain",
+  "nameMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "published": "2026-07-24T21:00:39Z",
+  "replies": "did:web:gateway.example:users:ana",
+  "startTime": "2020-05-10T20:47:48Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "to": [
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/7008",
+      "name": "Xu Balogun",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Service",
+      "id": "https://social.example/objects/ee0a0146-6470-41b1-aa94-c318b4e2dfcf",
+      "name": "Quinn Mbeki",
+      "inbox": "https://chat.example/user/mika/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "tag:microblog.example,2026:actor/2807",
+      "name": "Sam Okafor"
+    },
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/actor/KDaZatGu_-s27Hm2uxci2",
+      "name": "Rio Okafor"
+    }
+  ],
+  "updated": "2021-06-21T20:38:08Z",
+  "url": "https://social.example/user/nova/relationship/1498",
+  "networkTime": 3737402849946232577
+}

@@ -1,0 +1,247 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "TravelAction": "https://schema.org/TravelAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://files.example/travel/8940",
+  "type": [
+    "Travel",
+    "TravelAction"
+  ],
+  "actor": {
+    "type": "Organization",
+    "id": "did:plc:zpWDoBy5YQlbNtO7B67kH",
+    "name": "Dev Balogun"
+  },
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "tag:chat.example,2026:actor/9637",
+      "name": "Quinn Okonkwo",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Person",
+      "id": "tag:photos.example,2024:actor/1597",
+      "name": "Ana Okafor",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Person",
+      "id": "https://microblog.example/actor/01GT4K8X9CA6TN47VF6RGGGWYF",
+      "name": "Mika Mbeki",
+      "preferredUsername": "dev"
+    }
+  ],
+  "audience": {
+    "type": "Service",
+    "id": "https://photos.example/user/xu/actor/5a5f6843-db60-41ab-a3f5-665856f77a32",
+    "name": "Nova Okafor",
+    "inbox": "https://objectstorage.example/user/ana/inbox"
+  },
+  "cc": [
+    {
+      "type": "Application",
+      "id": "https://relay.example/user/rio/actor/b7ded7d9-023f-4749-93ff-7c5c1c0679b0",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "nova",
+      "inbox": "https://gateway.example/user/kai/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://social.example/user/nova/actor/52766ce1-0c05-439b-81b9-1375eac9d0ad",
+      "name": "Xu Okonkwo",
+      "preferredUsername": "dev"
+    }
+  ],
+  "context": {
+    "type": "Page",
+    "id": "tag:microblog.example,2024:note/7181"
+  },
+  "endTime": "2020-10-03T16:50:44Z",
+  "generator": [
+    "https://objectstorage.example/travel/CRqRd8RT5FpEXu_S5mC7u",
+    {
+      "type": "Link",
+      "href": "https://relay.example/travel/8940",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://microblog.example/media/9i9G1XiPcijS46S-Epnkj.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": [
+    "https://chat.example/media/VKOqCFGdnwURAoaDlHK6i.jpg",
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/5Y08ROCKpIUVV5QhOn27n.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/l7A1V5WiAY2T6kldMYuS5.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://files.example/travel/8940",
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:travel/8940",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "instrument": [
+    "https://files.example/travel/8940",
+    {
+      "type": "Link",
+      "href": "https://social.example/travel/8940",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": [
+    "https://objectstorage.example/place/01ENE7MY599ERF3MK91YCJ0C6F",
+    {
+      "type": "Link",
+      "href": "did:key:z0HrMVkT86NnhmPEBBfZgA",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "nameMap": {
+    "en": "Compost turning day falls on the first Saturday of May. (en)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "preview": "https://gateway.example/travel/01P2D5A2JDCX4QX6S2040B679P",
+  "replies": "https://calendar.example/user/rio/collection/76d9d60d-0ffc-4508-aa42-bc9f07f5de4d",
+  "result": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/mbENCc8O2HC_owoiVdnOt",
+      "name": "apiary"
+    },
+    {
+      "type": "Document",
+      "id": "did:key:zsjmIqCpQ7lAgZV4ZSOBDG"
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/dev/note/7746",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "https://social.example/note/01N76XZJ6X69H8H81663MQ6MQM",
+      "name": "compost"
+    }
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2025-08-07T10:23:06Z",
+  "target": [
+    {
+      "type": "Note",
+      "id": "tag:aggregator.example,2025:note/3730",
+      "name": "harvest",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/dev/travel/d32983c7-16b6-487a-b979-ad7108484b39",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "to": [
+    "https://aggregator.example/actor/01EXCM71SRTB6BH0W09MJXFYG3",
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/1709",
+      "name": "Mika Balogun",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zhwTyAX7DOnJPUFk0g7wVL",
+      "rel": "preview"
+    }
+  ],
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/ana/travel/8940",
+      "height": 5552
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/lin/travel/8940",
+      "attributedTo": [
+        "urn:uuid:8d11af1d-bc3a-4518-8dd1-af331114be0f",
+        {
+          "type": "Application",
+          "id": "https://chat.example/actor/2237",
+          "name": "Kai Dlamini",
+          "preferredUsername": "quinn",
+          "inbox": "https://chat.example/user/xu/inbox"
+        }
+      ],
+      "hreflang": "fr",
+      "mediaType": "text/plain",
+      "rel": "urn:uuid:435f0af3-4e5f-4bf6-971b-5759e8e9004f",
+      "width": 294
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/travel/8940",
+      "attributedTo": [
+        "https://gateway.example/user/mika/actor/6792",
+        {
+          "type": "Link",
+          "href": "https://gateway.example/actor/5322",
+          "mediaType": "text/html",
+          "rel": "enclosure"
+        }
+      ],
+      "hreflang": "mi",
+      "preview": [
+        "https://objectstorage.example/user/sam/link/d509b117-b765-4eeb-9836-6b7e4852f703",
+        {
+          "type": "Link",
+          "href": "https://aggregator.example/user/rio/link/3ba3bdf6-47f8-41ec-b8a3-3175d0ded1a0",
+          "mediaType": "image/png",
+          "rel": "canonical"
+        }
+      ],
+      "width": 906
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:travel/8940",
+      "preview": [
+        {
+          "type": "Page",
+          "id": "https://relay.example/note/01KTVA8BPA04V7MRKPPGN914PQ",
+          "content": "Rainwater barrels line the north fence by the tool shed."
+        },
+        {
+          "type": "Link",
+          "href": "tag:chat.example,2024:link/8940",
+          "mediaType": "text/html"
+        }
+      ],
+      "width": 1194
+    }
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

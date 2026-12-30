@@ -1,0 +1,198 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LikeAction": "https://schema.org/LikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/objects/b9f1bac8-adcb-4be3-aad6-3341f2e932b8",
+  "type": [
+    "Like",
+    "LikeAction"
+  ],
+  "actor": [
+    "https://relay.example/objects/5aeb472c-d65c-4a8b-b9fb-630accd46182",
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/01EX42ZV7BKWY51QGF1QPHMVWE",
+      "name": "Ana Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/kai/actor/3180"
+    }
+  ],
+  "attachment": "https://social.example/like/9126",
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/kai/actor/182a720a-5f0c-4a05-a128-79b2b2d4aad6",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/xvqFpxzHgopifIBX9x4k0",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/4201"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:v7964FE5nRgex1hvg3tt7",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://social.example/user/kai/actor/2303",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/01P6V09ZZPSRSEGEMX2DK1AB53",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:actor/6529",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2026:actor/8951",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/a7b937b7-580c-4eb7-bd6b-267b125aad0d",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/0f73f47d-8379-4526-9a32-d3a32b821171",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bto": [
+    "https://social.example/actor/D3vdM2oQ3U-3lBORT-A5O",
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/cd67389e-5859-4b1c-9378-77c034eb94b1",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "contentMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "endTime": "2022-03-14T16:39:15Z",
+  "generator": [
+    "https://social.example/objects/396db443-7d88-4eb1-a453-8cb4a62ee75c",
+    {
+      "type": "Document",
+      "id": "https://files.example/note/1116"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/like/01P7G61115F1FDXWWZGNCCVVHQ",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://aggregator.example/media/z5EE20EqfQnNVORuxRbmd.jpg",
+    "mediaType": "image/png"
+  },
+  "location": [
+    "https://objectstorage.example/objects/7d2f541a-caff-4376-a3e1-41182109b52c",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/nova/place/b9cd26c3-c784-4dc9-9991-701da8c7f1a1",
+      "mediaType": "text/plain"
+    }
+  ],
+  "nameMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "object": "https://gateway.example/like/JMimlRjIA54BUSmQm_La1",
+  "preview": {
+    "type": "Note",
+    "id": "https://chat.example/note/2204",
+    "name": "perennials",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "published": "2020-06-10T03:09:48Z",
+  "result": [
+    {
+      "type": "Document",
+      "id": "https://social.example/note/Hgvg8Z_8ZrC7C8ApVNJKJ"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:fad79171-53ed-4382-b5bd-0f7a80a6cdae",
+      "name": "compost"
+    },
+    {
+      "type": "Article",
+      "id": "https://relay.example/note/01PWJVY6C53P4GNVS9NM72ACTT"
+    }
+  ],
+  "tag": [
+    "https://aggregator.example/hashtag/9126",
+    {
+      "type": "Link",
+      "href": "urn:uuid:cb8d6517-bdb8-4070-ad01-5a4aba73f2fa",
+      "rel": "canonical"
+    }
+  ],
+  "target": [
+    "tag:chat.example,2025:like/9126",
+    {
+      "type": "Link",
+      "href": "https://files.example/like/01KMKHAGP6BS2DGBDSR0SX3QCD",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://files.example/actor/5611",
+      "name": "Kai Balogun",
+      "inbox": "https://social.example/user/ana/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://calendar.example/actor/7886",
+      "name": "Xu Okonkwo",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/user/ana/actor/4074f800-6f3e-4ede-b168-8f2437d7006d",
+      "name": "Lin Balogun"
+    }
+  ],
+  "updated": "2023-07-16T07:48:57Z",
+  "url": [
+    "https://social.example/objects/86a394a2-c1bd-4e09-aada-b34317af45ee",
+    "https://microblog.example/like/9126",
+    "urn:uuid:1209b455-c920-44d8-bccc-7ff16b9dbd20"
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

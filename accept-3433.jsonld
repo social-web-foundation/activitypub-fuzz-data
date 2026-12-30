@@ -1,0 +1,214 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AcceptAction": "https://schema.org/AcceptAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/accept/01HBT5Z0N0MJQGPPYD8MTM2SQE",
+  "type": [
+    "Accept",
+    "AcceptAction"
+  ],
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/mika/note/9297",
+      "name": "gardening",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/01GWKHJKAF9W0TDK4J5QCYMEJS",
+      "name": "greenhouse",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "https://files.example/note/6375"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/rio/note/23eea76a-bddc-41de-ad42-c2b617dbbe7d",
+      "name": "polytunnel",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "attributedTo": "did:web:objectstorage.example:users:quinn",
+  "audience": "tag:relay.example,2026:actor/1467",
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://photos.example/user/mika/actor/9686",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "xu",
+      "inbox": "https://calendar.example/user/kai/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://gateway.example/user/sam/actor/aa875940-b9b1-489c-b94a-b1e0ecd63146",
+      "name": "Quinn Okafor",
+      "preferredUsername": "sam",
+      "inbox": "https://chat.example/user/sam/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://microblog.example/actor/272",
+      "name": "Mika Balogun"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/user/xu/actor/fd92d42a-cd15-4742-ade4-22ab67ba3aa5",
+      "name": "Rio Mbeki",
+      "preferredUsername": "quinn",
+      "inbox": "https://photos.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/RV3kc2ioKc0wcmPLk3LcA",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "cc": [
+    "tag:photos.example,2026:actor/3185",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/dev/actor/3281a8b1-ea58-4fa6-a98b-8c91672a6822"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": "urn:uuid:ab482369-4ce6-4111-a2ad-defb3822b645",
+  "duration": "PT7H28M56S",
+  "endTime": "2023-01-19T01:24:09Z",
+  "generator": [
+    "did:key:zFt8UZAvYBikyd5ctssG3T",
+    "https://relay.example/accept/3433",
+    "tag:aggregator.example,2025:accept/3433"
+  ],
+  "icon": [
+    "https://aggregator.example/media/jE-OR1KzBoFVXfm5mf0ad.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/BsSmBa3G6jkXPI5eESF5o.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/67TClTiqZVZS_jXHLz2pM.jpg"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://gateway.example/media/kMbeftvEBxlS3NYfnJFi7.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/xu/accept/3433",
+    "mediaType": "text/plain"
+  },
+  "instrument": [
+    "https://relay.example/accept/3433",
+    {
+      "type": "Article",
+      "id": "urn:uuid:fec5976d-57d0-44a1-b88a-0486708dbcca",
+      "name": "harvest"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    "https://objectstorage.example/objects/2c556a81-ffe7-40cb-8f7a-6b063035a8b7",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/15f8b2f5-25ea-432e-9d85-76ed3c309d36",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/accept/01GKRHSBXB57NE0Z9J4KCMJ9M5",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/accept/01MPCXBYHPQVASDH7B67EVY6DR",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/accept/CjRM_zO-YAXpbEvIGQ2Uo",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/accept/gc17xDOmhRxputxXDCqM8",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "preview": [
+    "https://calendar.example/user/nova/accept/3433",
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/lin/note/9635",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "published": "2019-01-08T12:43:01Z",
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://social.example/note/aRLGtguqQJR4uETjjb6Vs",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/accept/vwCcZ6ErUgXXaqiQEBtMB",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "tag": "urn:uuid:67eaddf6-5a76-49da-85a9-13cb0cedc9fa",
+  "target": {
+    "type": "Link",
+    "href": "https://chat.example/user/xu/accept/cdfa6246-28a2-4c23-a48f-699ee02d6039",
+    "rel": "enclosure"
+  },
+  "to": [
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/actor/01MH4DJ2NGQR96A7BN1D58Y4T8",
+      "name": "Ana Dlamini",
+      "inbox": "https://gateway.example/user/quinn/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/actor/MV18OZCy4AGGshWYLQgqQ",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Application",
+      "id": "https://microblog.example/objects/c274879e-59b0-4996-afb9-9cad05f9a158",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "mika"
+    }
+  ],
+  "updated": "2022-06-25T20:03:41Z",
+  "url": [
+    "https://relay.example/accept/otLcPONsFgK-_s22ZkMWu",
+    "did:plc:0YaDtnci24wSHsKnTIqEv"
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

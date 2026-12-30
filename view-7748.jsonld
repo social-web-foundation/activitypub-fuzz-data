@@ -1,0 +1,158 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ViewAction": "https://schema.org/ViewAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/user/quinn/view/087ec0a8-83ad-4cfa-90c2-c3150b88dcc3",
+  "type": [
+    "View",
+    "Activity",
+    "ViewAction"
+  ],
+  "actor": [
+    "https://files.example/actor/6883",
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01GHP6Q9TBP5432RGG4Z9QPNWP"
+    }
+  ],
+  "attachment": [
+    "https://files.example/view/01KYY7HKVDBZE4TMANVH1S75XS",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/view/7748",
+      "rel": "alternate"
+    }
+  ],
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://calendar.example/actor/6938",
+    "name": "Sam Mbeki",
+    "inbox": "https://social.example/user/rio/inbox"
+  },
+  "audience": {
+    "type": "Link",
+    "href": "https://gateway.example/actor/2osEtSScO8qsLTj-jUAEZ",
+    "mediaType": "text/html"
+  },
+  "bto": {
+    "type": "Link",
+    "href": "https://photos.example/user/dev/actor/4c5602c9-cabb-437d-a2da-f0bc4b5c469d",
+    "mediaType": "image/jpeg"
+  },
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01HXZH2FSSHTB6J3N6NS7EHVN3"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01HQFXP7BFPY18SFDXANSA7F1A",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "endTime": "2021-12-25T15:16:55Z",
+  "generator": "https://chat.example/user/quinn/view/0649735a-36aa-44ee-bb10-2c068838bcc7",
+  "icon": [
+    "https://microblog.example/media/cbCywy2xhavgXpDTZ_2Xe.jpg",
+    "https://relay.example/media/n7s1t_W8vkQkomEk6d_zZ.jpg"
+  ],
+  "image": [
+    "https://social.example/media/LG-ZcCIEZYBvs-mkQa3Fz.jpg",
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/hX8V6NSFOdpwnDN0be0cv.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/01MGT7CWH334H5G5KRCR9EY6FP"
+    },
+    {
+      "type": "Article",
+      "id": "https://relay.example/note/01J3DJJ9HYJEYHEQ01EDE4N9JB",
+      "name": "polytunnel",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "https://files.example/note/01JDHN8MAADCXZ1FE1J84DCRRF",
+      "name": "greenhouse",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/view/01HT8RWP34HRRYFVZ0XEYXDJ0R"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/84c65d1e-c379-432c-bea5-c68d51f63e2f",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/view/7c76a11a-b460-4d57-96ef-375a20fdae26",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "location": [
+    "https://objectstorage.example/user/sam/place/74413314-488e-40ee-a989-19c33fc90da6",
+    "https://photos.example/user/xu/place/c7f7825f-13e2-4094-9cb6-7f724f4a2b90"
+  ],
+  "object": [
+    "https://chat.example/objects/9060e040-4b0d-41c4-a48b-bdcd7c99734a",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/view/H3pNskucWoOLmkCBadGpX",
+      "rel": "webmention"
+    }
+  ],
+  "preview": "tag:microblog.example,2024:view/7748",
+  "published": "2020-12-18T17:46:14Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/user/rio/collection/7748"
+  },
+  "result": {
+    "type": "Note",
+    "id": "https://chat.example/note/A0yNWWZ_Jkk3X04bGdPt8",
+    "name": "polytunnel",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "startTime": "2022-02-22T04:11:09Z",
+  "tag": [
+    "https://aggregator.example/objects/5777b9fa-1d25-4519-bb04-ec52376c86b7",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/objects/70d300fa-bedf-47fa-841f-072bc7479b9c",
+      "name": "#perennials"
+    }
+  ],
+  "to": [
+    "tag:relay.example,2024:actor/9550",
+    {
+      "type": "Group",
+      "id": "did:key:zjOiDvL4KAbrFn4ZpRQQR3",
+      "name": "Ana Okafor",
+      "inbox": "https://aggregator.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2024:actor/7087",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "url": "https://microblog.example/view/Oyz5w6kpTQmfMcuwVBKlR",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

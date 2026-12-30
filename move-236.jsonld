@@ -1,0 +1,161 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:2be4c8d3-1636-41ce-b414-b13dfc22eb87",
+  "type": [
+    "Move",
+    "Activity",
+    "Action"
+  ],
+  "actor": [
+    "https://objectstorage.example/user/xu/actor/2de5b548-9f11-41d8-b737-5494409b7962",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/2395"
+    }
+  ],
+  "altitude": -74.5501,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/quinn/move/236",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/xu/move/c202b255-a13f-4292-850f-cb518d2c4336",
+      "mediaType": "text/html"
+    }
+  ],
+  "attributedTo": {
+    "type": "Group",
+    "id": "urn:uuid:9c357d07-a9e0-4bd1-9632-0872182dfb23",
+    "name": "Lin Okonkwo",
+    "inbox": "https://chat.example/user/mika/inbox"
+  },
+  "bcc": [
+    "https://chat.example/actor/275",
+    {
+      "type": "Group",
+      "id": "urn:uuid:1c74fb0f-f757-4d1a-a243-ea0cc4c633e6",
+      "name": "Sam Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/o57DDvnvIAmZoP-PkIOuB"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/iSa6vKfwLoiR5WJqwCUaa",
+      "name": "Rio Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:sam"
+    }
+  ],
+  "cc": "did:plc:gDeQQqkmS2qRtwng12haw",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/e68e3294-6b39-4557-81ed-af7fbdafd332",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/xu/move/236",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/move/6f66e560-021c-4bdd-8017-5ff74a5835cb",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2024:move/236",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "duration": "PT10H54M8S",
+  "icon": [
+    "https://objectstorage.example/media/fagrKYelJZXwqGPh8aj0M.jpg",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/6JhGcNiujujHM-LQdZ0q9.jpg"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://objectstorage.example/move/236"
+  },
+  "mediaType": "text/html",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/move/r4rwOXeoer_UqRcMMkVMh"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/move/zMnBO0prshgVnC2fKEs3c",
+      "mediaType": "text/html"
+    }
+  ],
+  "published": "2022-07-09T04:25:12Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/collection/v366panfVTatBCj1fyGO_"
+  },
+  "result": "https://gateway.example/move/JSSEiOCw88MCu0rRJkJN3",
+  "startTime": "2023-08-01T21:24:41Z",
+  "summaryMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "tag": [
+    "https://files.example/hashtag/236",
+    {
+      "type": "Note",
+      "id": "tag:chat.example,2024:hashtag/236",
+      "name": "#greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/hashtag/01Q3HWMP1X98TC82WDMNANW8R1",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "target": {
+    "type": "Link",
+    "href": "did:web:photos.example:users:ana"
+  },
+  "to": [
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:actor/1445",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/MDl15YlkWfaywczZLjnfk",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "updated": "2024-02-26T11:52:44Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AskAction": "https://schema.org/AskAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/question/715",
+  "type": [
+    "Question",
+    "AskAction"
+  ],
+  "oneOf": [
+    {
+      "type": "Note",
+      "id": "https://files.example/note/01NEV84GQ4DD4WXXYSVH5K7GJA"
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/01G6YBQWSPE6CDQ3SCCNW8AYMC",
+      "name": "harvest"
+    },
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/yAL9ImT8aPHB3Sj_Y5CiS",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "did:web:chat.example:users:nova",
+      "name": "gardening"
+    }
+  ],
+  "closed": [
+    {
+      "id": "https://social.example/question/715"
+    },
+    {
+      "id": "https://calendar.example/objects/106e7212-5a42-4c17-976e-4f0b15a4e3bf"
+    },
+    {
+      "id": "did:key:z8qYZmpX4tJ9WWxtIf8Ena"
+    },
+    {
+      "id": "https://relay.example/user/nova/question/715"
+    }
+  ],
+  "actor": {
+    "type": "Organization",
+    "id": "https://photos.example/objects/d013ee9e-9ca1-4d5f-8829-15061a5eb842",
+    "name": "Ana Dlamini"
+  },
+  "altitude": 15.9476,
+  "attributedTo": [
+    "https://objectstorage.example/user/lin/actor/5751",
+    "urn:uuid:d0660462-b985-48db-b634-235ade190ede",
+    "did:key:z3ezE9OBLoQzWNhrDWgFAW"
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://chat.example/user/rio/actor/2674",
+    "mediaType": "text/html",
+    "rel": "webmention"
+  },
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "tag:microblog.example,2025:actor/258",
+      "name": "Kai Okafor",
+      "inbox": "https://social.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/1222",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bto": [
+    "https://files.example/actor/G7yb2dXx2EbSDvWiqAVFt",
+    "https://calendar.example/actor/7991",
+    "https://calendar.example/user/nova/actor/7007"
+  ],
+  "cc": {
+    "type": "Service",
+    "id": "https://gateway.example/actor/1513",
+    "name": "Rio Okafor",
+    "preferredUsername": "rio",
+    "inbox": "https://files.example/user/mika/inbox"
+  },
+  "contentMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+  },
+  "context": {
+    "type": "Article",
+    "id": "https://gateway.example/objects/28888043-e86b-4c0f-bde8-0a44c7c375bc",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "duration": "PT8H43M5S",
+  "image": [
+    "https://social.example/media/QB2sq5E9ZN2Gi_ldCW8MP.jpg",
+    {
+      "type": "Image",
+      "url": "https://files.example/media/_0s9ULHEkLiM_UBoScfCa.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/66XtU0LqhTCmafwO8izrw.jpg"
+    }
+  ],
+  "instrument": [
+    "https://objectstorage.example/question/715",
+    "https://chat.example/question/01PBGTEQDHQQCDW2482PW2J377"
+  ],
+  "mediaType": "audio/mpeg",
+  "nameMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://social.example/note/01J55M81CA76JYD0Y18G2EXDEV",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/question/01MVB4VKTPDHRDEFYJ8HSB0F33",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "published": "2019-12-11T21:08:52Z",
+  "result": [
+    "tag:aggregator.example,2025:question/715",
+    {
+      "type": "Note",
+      "id": "did:key:zLnxoU9aD5dAtDPkLlc7H6"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "summaryMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "updated": "2025-09-20T16:56:22Z",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

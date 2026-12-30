@@ -1,0 +1,98 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://files.example/offer/3983",
+  "type": "Offer",
+  "actor": [
+    "https://files.example/user/sam/actor/5",
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/01M5GQ21316TF8JD0HXHVYMVPA",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:calendar.example:users:dev",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "altitude": 29.5902,
+  "attachment": {
+    "type": "Document",
+    "id": "https://photos.example/note/2904"
+  },
+  "bcc": "https://files.example/user/kai/actor/121",
+  "bto": [
+    "https://relay.example/actor/01MMYJPEQTG2PH5YFSRX7RGE44",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/nova/actor/7489",
+      "rel": "canonical"
+    }
+  ],
+  "cc": [
+    "https://objectstorage.example/objects/23d68637-cf9c-4486-b544-c3b4b4479621",
+    {
+      "type": "Service",
+      "id": "https://photos.example/user/lin/actor/637412ec-35e1-4218-a0ab-2cea475a5dc8",
+      "name": "Nova Okafor",
+      "preferredUsername": "kai",
+      "inbox": "https://relay.example/user/rio/inbox"
+    }
+  ],
+  "context": {
+    "type": "Link",
+    "href": "did:plc:CR55bVVBgJdvq5A9Ivo7B",
+    "mediaType": "text/html"
+  },
+  "duration": "PT7H58M27S",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "https://chat.example/user/rio/note/9c103f43-f612-4793-8b53-670087ce14ea"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/quinn/offer/aabcd0f4-8475-4e58-a5d6-86172bd5f158",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "did:web:microblog.example:users:quinn",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "mediaType": "image/png",
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/offer/3983"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/offer/Onh12pN8kz_rmW-xL0dsR",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "origin": [
+    "did:plc:SNfKvfADDePejJRGbrfsP",
+    "https://chat.example/offer/3983",
+    "did:plc:37bS11kSbgb734yV9LAEy",
+    "did:plc:KKN9TQ6NCossXOtPzhp0W"
+  ],
+  "published": "2024-11-11T01:15:35Z",
+  "startTime": "2019-06-24T06:10:32Z",
+  "target": [
+    "https://files.example/offer/3983",
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/user/ana/note/977"
+    }
+  ],
+  "undoActivity": "https://relay.example/undo/OFlba_u_5rs1QG5JmJKnP"
+}

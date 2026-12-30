@@ -1,0 +1,136 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "InviteAction": "https://schema.org/InviteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:photos.example,2024:invite/7511",
+  "type": [
+    "Invite",
+    "InviteAction"
+  ],
+  "actor": "https://photos.example/user/ana/actor/2b0a0b5d-e4a8-4bfd-a98c-0b3448433658",
+  "attachment": [
+    "https://aggregator.example/user/rio/invite/7511",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/01MTN0Q3RYKNQHDWMY29NHR6BJ",
+      "name": "polytunnel",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/invite/7511",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "attributedTo": [
+    "https://gateway.example/actor/9xOiC4Z4HAeZJqPGq-nzA",
+    {
+      "type": "Link",
+      "href": "urn:uuid:cae50968-fed0-43e9-ab7e-fd8aea9d497c",
+      "rel": "preview"
+    }
+  ],
+  "bcc": "as:Public",
+  "bto": [
+    "tag:objectstorage.example,2024:actor/4692",
+    {
+      "type": "Organization",
+      "id": "did:key:zqqT2aWeqbqmeTz5thFe9G",
+      "name": "Lin Okonkwo",
+      "inbox": "https://photos.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/HIpfXTv7Qlg434KQtFQDn",
+      "mediaType": "text/html"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "tag:microblog.example,2026:actor/8505",
+    "rel": "canonical"
+  },
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": {
+    "type": "Article",
+    "id": "https://objectstorage.example/user/rio/note/5984",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "endTime": "2021-09-12T05:57:51Z",
+  "generator": [
+    "https://files.example/invite/01JYFGXR11HQQZ3RAE5XWPVQHH",
+    {
+      "type": "Page",
+      "id": "https://gateway.example/user/kai/note/0b1037d5-fd1b-49b4-9689-b4b83c8f1055"
+    }
+  ],
+  "image": "https://photos.example/media/wqIi0ZwXF8z8PwYWiCgN7.jpg",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://social.example/invite/FZ0yHh3TA6HM28zaTRsPw",
+    "mediaType": "text/html",
+    "rel": "preview"
+  },
+  "instrument": [
+    "https://relay.example/invite/K1V6qNZx8jk-t3RotzQF_",
+    {
+      "type": "Link",
+      "href": "https://relay.example/invite/01Q6B7WW1CCE5VRGTWXZGSAET5",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    {
+      "type": "Link",
+      "href": "tag:files.example,2024:invite/7511",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/1a299394-ba46-4f47-bc86-8fc8f245087e",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2024:invite/7511",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "preview": [
+    "tag:objectstorage.example,2026:invite/7511",
+    "https://objectstorage.example/user/sam/invite/4b34ec0b-9d87-47d8-9f0b-2979effb5239",
+    "https://chat.example/invite/01GPNPB7HPFS4F2Y6EHMKFT5M9"
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/user/kai/collection/7a11abe4-c0bf-4d69-b523-49ff58836eec"
+  },
+  "result": "https://microblog.example/user/ana/invite/7511",
+  "startTime": "2019-05-05T02:07:01Z",
+  "target": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:abdde1d3-72d1-4130-8ac3-1d0eeff5359c",
+      "name": "seedlings"
+    },
+    {
+      "type": "Document",
+      "id": "https://gateway.example/objects/30a34d75-87eb-4fbf-8877-12a8c2d1d405",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "updated": "2020-04-13T22:08:10Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

@@ -1,0 +1,138 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "FollowAction": "https://schema.org/FollowAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:d2b468b4-aef7-41de-b4d0-a94f54ea7329",
+  "type": [
+    "Follow",
+    "FollowAction"
+  ],
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/1849",
+      "name": "Quinn Balogun",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/1204",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/actor/G2FFol8kbbBrrY8fkNg8X",
+      "name": "Nova Okafor"
+    }
+  ],
+  "altitude": 38.6823,
+  "attachment": "https://social.example/follow/3034",
+  "bto": [
+    "https://gateway.example/actor/fc20XUcq1kJNwrSGjY5JI",
+    "https://social.example/user/xu/actor/9454"
+  ],
+  "cc": [
+    {
+      "type": "Application",
+      "id": "https://photos.example/actor/gxms1zFf8W-r8e03v2pVY",
+      "name": "Dev Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/01M341BTWJ9BPG60B4RB1Y7ZF5"
+    }
+  ],
+  "duration": "PT1H36M21S",
+  "endTime": "2025-01-28T19:36:21Z",
+  "generator": {
+    "type": "Link",
+    "href": "did:web:relay.example:users:ana",
+    "mediaType": "image/png"
+  },
+  "icon": "https://social.example/media/yM-rk_1xA-TuQq8cy8PPS.jpg",
+  "image": [
+    "https://aggregator.example/media/qvmY2Kv05RjtrrvqOFIwc.jpg",
+    "https://objectstorage.example/media/vZ8DA1DdeVTNkZXH2Kulg.jpg"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/user/quinn/note/9391",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/quinn/note/ce615875-1e20-412e-a741-e7246085d5ce"
+    }
+  ],
+  "name": "Seedlings harden off in the cold frame until June.",
+  "origin": [
+    "https://photos.example/objects/317de0ad-168f-4fb1-a765-7bd29cf223d4",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/01K24KCYHS6H9WFZ7WMXRK4Y1A",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/follow/56f0114c-1081-4619-9fa9-8a7270e68e94"
+    }
+  ],
+  "published": "2020-06-01T13:51:14Z",
+  "replies": "https://aggregator.example/collection/01GJ6RHKC6T0F6VDG13J1913AZ",
+  "result": "https://photos.example/user/xu/follow/3034",
+  "tag": [
+    "https://files.example/user/nova/hashtag/d0ac7abc-29e6-486a-9188-aec7e55c25bb",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/hashtag/q_M6naBTJiiuORfK7GZk1",
+      "name": "#greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/e1f9f8c1-341a-4eaf-9c1a-c77d1aa318e1",
+      "mediaType": "text/html"
+    }
+  ],
+  "target": [
+    "https://aggregator.example/follow/aag-nEdIIdgpBJ2lswTIC",
+    {
+      "type": "Article",
+      "id": "https://chat.example/user/mika/note/3fece9a2-0aea-4d8d-bb0c-4119099fb2f0"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:23173e6d-978a-4127-9afb-f0ebc7782984",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "to": [
+    {
+      "type": "Group",
+      "id": "did:key:zoAacCrD3MiwizHi7G2aGS",
+      "name": "Mika Okafor"
+    },
+    {
+      "type": "Person",
+      "id": "https://photos.example/user/mika/actor/f648af0c-e5c2-4785-9d8d-7e2c62f471ff",
+      "name": "Sam Mbeki",
+      "preferredUsername": "xu",
+      "inbox": "https://chat.example/user/mika/inbox"
+    }
+  ],
+  "updated": "2023-11-16T21:51:06Z",
+  "url": [
+    "urn:uuid:f814977f-9bb1-4321-95f5-9d0ae8956fd5",
+    "https://relay.example/follow/3034"
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

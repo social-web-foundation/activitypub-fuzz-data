@@ -1,0 +1,231 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://relay.example/remove/01MK27A9X6S7RYY4617S7NPRBA",
+  "type": "Remove",
+  "actor": [
+    "urn:uuid:148a595f-5e34-45e5-82aa-dba84af64386",
+    "https://objectstorage.example/actor/01PKX19WMZ1RBHYK71S9QMQ1GW",
+    "https://chat.example/actor/01J517J9C458VG90VTQPV4PCCG"
+  ],
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/1BcgohMX-stxYFQFftt3p",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "https://gateway.example/objects/909ba80e-326e-4c53-8ebf-3a3f46ac0656",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "tag:photos.example,2024:note/2980",
+      "name": "harvest"
+    }
+  ],
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://files.example/actor/01ETCVPFVTVHXPCQKJT579X59E",
+    "name": "Nova Mbeki",
+    "preferredUsername": "rio",
+    "inbox": "https://relay.example/user/mika/inbox"
+  },
+  "audience": {
+    "type": "Group",
+    "id": "https://social.example/user/dev/actor/4ce892b8-4658-4ee1-8429-daf227cb7f3f",
+    "name": "Sam Dlamini"
+  },
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://relay.example/actor/jPn4H6DMpEYNuxjDl1rrz",
+      "name": "Xu Okafor",
+      "preferredUsername": "xu",
+      "inbox": "https://files.example/user/rio/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/RnoXSFe3mj4v6wku5WO32",
+      "name": "Mika Okonkwo"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/01JNR7YGGNWPDFVE7QHVNRFJTS",
+      "name": "Sam Balogun",
+      "preferredUsername": "dev",
+      "inbox": "https://chat.example/user/ana/inbox"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://calendar.example/objects/95ef9921-a759-4eca-8e80-105ad21e8127"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "generator": [
+    "https://chat.example/remove/vLSH2mxlKRTmEg59vSKuP",
+    {
+      "type": "Link",
+      "href": "https://relay.example/remove/3371",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/Qceycm-KQ12L5rZzGBTtO.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/mMYE_pJiwIk8CMkIkdFnW.jpg"
+    }
+  ],
+  "image": [
+    "https://relay.example/media/HolDAMGAqisUTcbanBGQN.jpg",
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/-oz99pibGMyzAvvw_cOxj.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/aoVdGx__nK2Nhwh0U_ugG.jpg"
+    }
+  ],
+  "instrument": [
+    "https://photos.example/remove/3371",
+    {
+      "type": "Link",
+      "href": "https://files.example/remove/Mi9WB9tY-jGveI1llbzj2",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Lin's allotment",
+      "latitude": 64.2572,
+      "longitude": 150.278,
+      "radius": 398.33,
+      "units": "m"
+    },
+    {
+      "type": "Place",
+      "name": "Mika's garden",
+      "latitude": -40.954,
+      "longitude": -120.4986
+    },
+    {
+      "type": "Place",
+      "name": "Nova's garden",
+      "radius": 297.32,
+      "units": "m"
+    }
+  ],
+  "mediaType": "text/html",
+  "object": {
+    "type": "Link",
+    "href": "tag:files.example,2024:remove/3371",
+    "rel": "preview"
+  },
+  "origin": [
+    "https://photos.example/user/quinn/remove/3371",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/remove/3371",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/objects/04aba504-d81d-4d91-853b-84ebe83d41c2"
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/5abad415-a372-4963-b711-54b90ecba665",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/objects/39c64ce5-5de3-4262-9a4a-3c55a0d71873",
+      "name": "vermiculture",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/user/dev/collection/3371"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2023-05-08T01:57:34Z",
+  "tag": [
+    "urn:uuid:41ee0d91-1032-4b68-a4d0-b671b310b8b8",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/749b396c-19e1-4d72-b663-ae27bc719054"
+    }
+  ],
+  "target": [
+    "https://gateway.example/remove/3371",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/objects/207eed8f-412d-41a7-98bc-16cee03c519d"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:66092d1b-5cf2-49c4-9189-79ebfb6e6130",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/xpHfsk4A1cdHVfI_ncpji",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:OWb4j2Tv6ZtonbYBUJ09B",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "updated": "2021-02-26T12:38:31Z",
+  "url": [
+    "https://objectstorage.example/user/xu/remove/3371",
+    {
+      "type": "Link",
+      "href": "https://chat.example/remove/01JFF3V2080N33MMTYPTDVP39E",
+      "attributedTo": [
+        {
+          "type": "Application",
+          "id": "urn:uuid:93b1ec40-840a-4bff-87a3-3df44a6a3c43",
+          "name": "Ana Dlamini",
+          "preferredUsername": "nova",
+          "inbox": "https://social.example/user/dev/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "tag:objectstorage.example,2025:actor/4201"
+        }
+      ],
+      "mediaType": "video/mp4",
+      "width": 5536
+    }
+  ],
+  "networkTime": 18134538892400584166
+}

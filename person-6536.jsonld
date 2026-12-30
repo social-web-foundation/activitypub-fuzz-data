@@ -1,0 +1,138 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "https://photos.example/person/6536",
+  "type": "Person",
+  "altitude": 33.0436,
+  "attachment": [
+    "https://calendar.example/objects/9641b402-984f-43a0-b940-3af791cdd22a",
+    {
+      "type": "Link",
+      "href": "https://relay.example/person/6536",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "attributedTo": [
+    "https://relay.example/objects/c0eab4c2-ea7d-4fa2-829c-c530b82bc00a",
+    "https://social.example/actor/6v3ZeZSTNR3TU6DwPT4jL"
+  ],
+  "audience": "urn:uuid:0a636b81-a06d-4756-b211-90fe049d9bc3",
+  "bcc": "did:plc:YwwEHPQHPAvS18VUei7aN",
+  "cc": {
+    "type": "Link",
+    "href": "https://files.example/user/lin/actor/2517",
+    "rel": "canonical"
+  },
+  "contentMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "context": [
+    "urn:uuid:64014952-1156-413e-a6c4-61c231c09bd4",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/mika/person/55fb9697-f275-4026-925f-ff370ad5aaa1"
+    }
+  ],
+  "duration": "PT1H24M20S",
+  "endTime": "2026-08-01T10:05:37Z",
+  "followers": "urn:uuid:37aa605a-f2ab-442e-afdb-c94d9dbd1443",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/person/b0pVPqGpNTSCaFZBB06CD",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/sam/person/66290eca-a0f7-47e5-96ef-00bb12083e5f",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:person/6536",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/person/01EWX23YT7CAXE2CCSP1WYP299",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/mRH64ukSK-AHgKeMgR2Hu.jpg"
+  },
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/lpUyIP1_UCEd_jPAy4jqx.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/UKNIl9tOQFv0gown4cyn4.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "did:plc:1H8plfNdcTXIIKD4iQ0xe"
+  },
+  "inbox": "https://chat.example/person/R6r5eUBVzNxQXowyn7ou5",
+  "liked": "https://files.example/user/rio/person/6536",
+  "location": {
+    "type": "Link",
+    "href": "tag:files.example,2025:place/6536"
+  },
+  "mediaType": "application/ld+json",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "outbox": "https://gateway.example/person/ZmUEJw5P6p0xH6p4Su7Dl",
+  "preferredUsername": "lin",
+  "published": "2021-10-13T13:03:20Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://social.example/collection/ZW1c7WMVoIC0_KXjlXdMS"
+  },
+  "shares": "tag:relay.example,2025:person/6536",
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "streams": "https://gateway.example/objects/83d6ca57-3ff2-43e6-b259-1a409a0c0c7f",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    "https://relay.example/user/quinn/hashtag/6536",
+    {
+      "type": "Note",
+      "id": "urn:uuid:5a3bd70c-ebd4-4a18-9e5e-bb85b193415f",
+      "name": "#harvest"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/lin/hashtag/6536"
+    }
+  ],
+  "to": [
+    "https://gateway.example/objects/6040e535-e20d-4195-9803-6fea4cd0631b",
+    "did:web:photos.example:users:xu",
+    "urn:uuid:1323a809-6bcb-4e1c-bff0-7373bbffa62d"
+  ],
+  "url": {
+    "type": "Link",
+    "href": "urn:uuid:4d69627b-5514-4b5b-8fb6-4877a0c35151",
+    "hreflang": "fr",
+    "rel": "https://photos.example/user/xu/link/d15503c7-21df-4fb5-b84c-119377d89d5b",
+    "width": 1394
+  },
+  "assertionMethod": [
+    {
+      "id": "https://photos.example/person/6536#assertion-key",
+      "type": "Multikey",
+      "controller": "https://photos.example/person/6536",
+      "publicKeyMultibase": "z6Mkp2uQYTmoBwpxsYooD766gQuT6QBPXJzjNuSvdXkcAXsq"
+    }
+  ]
+}

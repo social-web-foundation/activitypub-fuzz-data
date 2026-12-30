@@ -1,0 +1,174 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DislikeAction": "https://schema.org/DislikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/dislike/4694",
+  "type": [
+    "Dislike",
+    "DislikeAction"
+  ],
+  "altitude": 26.092,
+  "attachment": "https://relay.example/objects/c0f5b108-73ca-4338-bbf6-6ec408869c29",
+  "audience": [
+    "did:web:microblog.example:users:rio",
+    "did:plc:ikd4aOlPjMLgnsa6dtoOh",
+    "https://relay.example/objects/f7df7dad-6f8d-47bb-a756-162e72b8c55e"
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "tag:chat.example,2024:actor/5730",
+    "mediaType": "audio/mpeg",
+    "rel": "enclosure"
+  },
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/da-xVQLVa5V7zb8D8MhnJ",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:actor/263",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/8880",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    "https://calendar.example/user/quinn/dislike/4694",
+    {
+      "type": "Document",
+      "id": "did:plc:yUjINRyRNtABIA9h5o3XH"
+    }
+  ],
+  "endTime": "2023-09-07T21:14:44Z",
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/viY6_6hskAMFRMHXLKk0w.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/0mwvEiPLT3luGJf-63VrL.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/Rdes9CK6owc6OXxizQK42.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "urn:uuid:c6da9353-fb45-42ad-8e92-aa457f70319a",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/note/01P3WMH1C05MB9T8SQNZQX5HRZ",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/place/01P4N702X50YG8B4EJTHMR04MP",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2025:place/4694",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:place/4694",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    "did:key:z2hV4B7Rc1hbgL0hU3ywhq",
+    {
+      "type": "Article",
+      "id": "https://relay.example/user/kai/note/8969"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:dislike/4694",
+      "mediaType": "image/png"
+    }
+  ],
+  "origin": [
+    "tag:calendar.example,2026:dislike/4694",
+    "urn:uuid:92c045b6-5010-46c3-a588-7b908345d5e5",
+    "https://aggregator.example/user/kai/dislike/57e824aa-64e9-4b23-abad-32600fede2de"
+  ],
+  "published": "2020-03-21T23:42:43Z",
+  "replies": "https://calendar.example/objects/3c25ad80-1a97-4741-9dab-9340e7d0aed2",
+  "result": {
+    "type": "Link",
+    "href": "did:key:zvml67xfXPPtGkykAyadCo",
+    "mediaType": "audio/mpeg",
+    "rel": "webmention"
+  },
+  "startTime": "2025-03-02T18:40:16Z",
+  "tag": [
+    "https://calendar.example/hashtag/4694",
+    {
+      "type": "Note",
+      "id": "https://files.example/hashtag/01KD4J4XH4J2YKMPWPZ6V5W83P",
+      "name": "#perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/nova/hashtag/4694",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "target": [
+    {
+      "type": "Document",
+      "id": "https://microblog.example/user/kai/note/561d3eed-021f-4def-9028-26d304aee641",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/68412bdf-d3b3-40de-abb8-7e22af569ecc",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "updated": "2025-07-05T07:49:24Z",
+  "url": [
+    "did:web:microblog.example:users:dev",
+    {
+      "type": "Link",
+      "href": "urn:uuid:7ed3f5a1-df7e-4ca4-b9ee-a6fd57619ebf",
+      "attributedTo": [
+        "tag:files.example,2026:actor/733",
+        {
+          "type": "Application",
+          "id": "https://calendar.example/user/rio/actor/6520",
+          "name": "Dev Okafor",
+          "inbox": "https://calendar.example/user/lin/inbox"
+        }
+      ],
+      "height": 1910,
+      "hreflang": "mi",
+      "nameMap": {
+        "en": "Compost turning day falls on the first Saturday of May. (en)",
+        "de": "Compost turning day falls on the first Saturday of May. (de)"
+      }
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

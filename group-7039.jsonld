@@ -1,0 +1,153 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/34ec"
+  ],
+  "id": "https://chat.example/group/7039",
+  "type": [
+    "Group",
+    "vcard:Group"
+  ],
+  "altitude": 37.7927,
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/objects/cb5e6b62-afb2-463e-8cbe-8938b238f69b",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/yiuSMC-1tFlwOqf7swgvX",
+      "name": "orchard"
+    },
+    {
+      "type": "Document",
+      "id": "tag:calendar.example,2024:note/2604",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "audience": {
+    "type": "Organization",
+    "id": "https://calendar.example/actor/PQVLbNaeNnU_DIE2W6xI1",
+    "name": "Lin Mbeki"
+  },
+  "bcc": [
+    "https://relay.example/actor/njDD0STMYHFQklLMV7P41",
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/2Di1olgai6dXQsYw_oVNR",
+      "name": "Quinn Mbeki",
+      "inbox": "https://aggregator.example/user/sam/inbox"
+    }
+  ],
+  "bto": [
+    "https://relay.example/actor/01PHX91CF71DBF7ZW7CDAWWEN3",
+    "https://calendar.example/actor/01P9G8NJ04P4ZJ4SKAABS9KC6W",
+    "https://aggregator.example/actor/01NJE5BG3YXV4BZAA11470CG68",
+    "https://relay.example/actor/7221"
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "did:web:aggregator.example:users:quinn",
+      "name": "Sam Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:fa35b766-2951-4cf4-8ee1-e8dc92ee2b78",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "context": {
+    "type": "Article",
+    "id": "https://files.example/note/8399",
+    "name": "vermiculture"
+  },
+  "duration": "PT1H17M58S",
+  "endTime": "2026-02-08T11:16:11Z",
+  "followers": "https://chat.example/group/_t_J0WjqjAyw3FZzUj6W3",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/sam/note/6662",
+      "name": "gardening"
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/8042"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:6e67967a-7db8-4647-85eb-02f3bf7a7622",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/ddBjc3DDwhEDVZXVMZ7ZJ.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/QWSIWSOmch8FelUA9FbfX.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/GDbCl_ytj9Cv6PB4ibpzZ.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "liked": "urn:uuid:0f3af548-1c76-4be8-a4ab-ed70d1c62a6b",
+  "likes": "https://objectstorage.example/group/7039",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "outbox": "https://calendar.example/group/7039",
+  "preferredUsername": "nova",
+  "preview": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:bcc36085-b81d-4704-ad3f-ced24740fcf7"
+    },
+    {
+      "type": "Article",
+      "id": "https://social.example/note/147"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/user/sam/collection/7cb4ea7e-68e3-4be6-bada-6e7bbbb43d72"
+  },
+  "shares": "https://relay.example/group/01MVXP2N138BZB9J9W319AB6CB",
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2024-12-10T15:44:22Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/hashtag/01GV7PGB6M5VZ53M531JECG1WF",
+      "name": "#perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/hashtag/7039",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "to": "as:Public",
+  "url": [
+    "https://aggregator.example/user/rio/group/7039",
+    "tag:social.example,2026:group/7039",
+    "tag:objectstorage.example,2026:group/7039",
+    "https://objectstorage.example/objects/e5ca03bf-c8c8-4938-80d1-d980d27ad6bb"
+  ],
+  "endpoints": {
+    "notifications": "https://social.example/notifications/Xq-sB4wZDSMJUKq0IhBjb"
+  }
+}

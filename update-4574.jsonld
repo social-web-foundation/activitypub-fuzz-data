@@ -1,0 +1,177 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "tag:social.example,2026:update/4574",
+  "type": [
+    "Update",
+    "Activity"
+  ],
+  "altitude": 82.2603,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01PBNQ9AGFYF47N6MRWY0JDZA8",
+      "name": "gardening"
+    },
+    {
+      "type": "Page",
+      "id": "https://files.example/user/rio/note/bb42b06b-14d7-4ff6-b3ad-9b5c32b5e5db",
+      "name": "orchard"
+    },
+    {
+      "type": "Document",
+      "id": "https://calendar.example/objects/446fb474-4090-4b10-a72b-edfacd6c5eac",
+      "name": "apiary"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/user/ana/actor/1262d805-83a1-45a7-9b1e-6a5fcf892fc2",
+      "name": "Xu Balogun",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Service",
+      "id": "urn:uuid:48216f14-c690-466f-9d5b-59de3a78e043",
+      "name": "Sam Balogun",
+      "preferredUsername": "quinn",
+      "inbox": "https://relay.example/user/nova/inbox"
+    }
+  ],
+  "bcc": [
+    "did:web:objectstorage.example:users:dev",
+    {
+      "type": "Application",
+      "id": "https://microblog.example/actor/01MGYFSYJV3MN4EZV6AM7CDXWQ",
+      "name": "Nova Dlamini"
+    }
+  ],
+  "cc": [
+    "urn:uuid:165b07d6-830b-413d-8641-d576c893f803",
+    {
+      "type": "Service",
+      "id": "urn:uuid:bb6b4931-27df-42e0-8278-40c318e0c80f",
+      "name": "Xu Dlamini",
+      "preferredUsername": "nova",
+      "inbox": "https://social.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:dev",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    "did:web:social.example:users:mika",
+    {
+      "type": "Note",
+      "id": "did:web:chat.example:users:kai",
+      "name": "vermiculture",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/5da536e1-fbc5-470d-a518-f0fd85854eb5",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "duration": "PT6H29M46S",
+  "endTime": "2021-08-16T06:52:00Z",
+  "generator": {
+    "type": "Article",
+    "id": "https://aggregator.example/objects/7fe6be92-c478-432b-b6ce-0668bfccc7dc",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "image": {
+    "type": "Image",
+    "url": "https://files.example/media/bLNd0VV3Byf5mJkT2Ndff.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": {
+    "type": "Article",
+    "id": "https://chat.example/user/dev/note/c9b07dd3-c56e-4bb0-b6f3-827a2311d4df"
+  },
+  "instrument": [
+    "https://social.example/user/kai/update/4574",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/nova/note/819",
+      "name": "apiary"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Xu's garden",
+      "latitude": 25.9115,
+      "longitude": -126.7599
+    },
+    {
+      "type": "Place",
+      "name": "Quinn's greenhouse",
+      "latitude": -16.1564,
+      "longitude": -167.0033,
+      "radius": 248.27,
+      "units": "km"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "object": [
+    "https://microblog.example/user/sam/update/f4dc2510-67df-4c56-912e-cae5997bbc90",
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/c758f2e2-7bca-4dc3-b5c6-6a8f8c6641c5",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "preview": [
+    "did:web:calendar.example:users:quinn",
+    "tag:calendar.example,2025:update/4574",
+    "https://social.example/update/WvJXH5utvLkl32gLWTx2C"
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/collection/JFoT58z7OeQ7s22AZ6B2p"
+  },
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-05-15T16:19:34Z",
+  "tag": {
+    "type": "Note",
+    "id": "https://social.example/hashtag/qtVOdvL2Axtj2LsdanJqa",
+    "name": "#seedlings"
+  },
+  "target": {
+    "type": "Article",
+    "id": "https://gateway.example/user/mika/note/1803",
+    "name": "harvest",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/AP9fZ9aUeABWuNf035Cb4",
+      "mediaType": "application/ld+json"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2020-12-06T12:22:12Z",
+  "url": [
+    "https://chat.example/user/lin/update/4574",
+    {
+      "type": "Link",
+      "href": "urn:uuid:90ea7d20-1c34-4749-bf06-b8533dfe05c8",
+      "attributedTo": "tag:gateway.example,2024:actor/9768",
+      "mediaType": "video/mp4"
+    }
+  ]
+}

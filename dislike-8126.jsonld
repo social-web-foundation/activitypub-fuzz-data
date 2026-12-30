@@ -1,0 +1,304 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DislikeAction": "https://schema.org/DislikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/dislike/01Q1F7SV3BDR2K5JYQYT64SJCF",
+  "type": [
+    "Dislike",
+    "DislikeAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://files.example/actor/01FQAKD2GN20FBKEWQ03GKRGM8"
+  },
+  "altitude": 66.5748,
+  "audience": [
+    "tag:photos.example,2026:actor/1947",
+    {
+      "type": "Person",
+      "id": "https://relay.example/actor/01G24CJEMH8TQW46HND0XPKH1K",
+      "name": "Sam Mbeki"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/e46287e7-4f7c-4ccd-89b5-4487b124e6a4",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2025:actor/3718"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zrY34px7NHFc5QtjOPAb8W",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/KhqC44As4BRZWk8PwZEm_",
+      "mediaType": "text/html"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Organization",
+      "id": "https://files.example/user/lin/actor/4539",
+      "name": "Dev Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:relay.example:users:xu",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "cc": "https://gateway.example/user/ana/actor/659",
+  "context": [
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/7233",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "did:web:aggregator.example:users:sam",
+      "name": "polytunnel",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Note",
+      "id": "https://social.example/objects/22edc092-a840-4c9f-9298-8f2acb5907ed",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/5877",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "duration": "PT3H34M29S",
+  "endTime": "2020-11-07T09:45:25Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://social.example/dislike/8126",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/dislike/8126",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://social.example/media/1Kb_MYdUAEK-AQr3Kcfvg.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    "https://aggregator.example/user/ana/dislike/d3d28c6d-287a-4255-a9f4-9db05272f256",
+    {
+      "type": "Document",
+      "id": "did:plc:a7zbw7UHdiZYws4aOQt0P"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/dislike/01JNP3X6EY67XEW1X1R5P12ZEJ",
+      "mediaType": "image/png"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://files.example/dislike/01PA15YG95PZM3X5V801N4XESX",
+    "mediaType": "video/mp4",
+    "rel": "webmention"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Dev's allotment",
+    "latitude": -14.8914,
+    "longitude": -119.6332
+  },
+  "mediaType": "audio/mpeg",
+  "nameMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "object": [
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/ana/note/2c85aed0-ac59-4e6e-945d-2cbc17291c90",
+      "name": "apiary"
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/7072",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "https://chat.example/dislike/ZxlzIjb4vEC0mYyTKhRPe",
+    "mediaType": "application/ld+json"
+  },
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/lmlqmig8aqnOL796_sPWQ",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/dislike/7qviJVsuFmLEZsh3g29zw",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "published": "2020-03-04T02:44:13Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:plc:1aqlTEdlL0ALGGJ33YPT9"
+  },
+  "result": [
+    "did:plc:FevvpkvCzXNaFX26Qab6f",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/rio/note/4d537811-c266-432b-9ce4-d8a6020e9f67"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:ana",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/xu/hashtag/96496c88-dc71-46ef-8a38-3fe4cd66907b"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e9f31f56-28dc-423a-865b-33525af1f506"
+    }
+  ],
+  "target": {
+    "type": "Link",
+    "href": "https://photos.example/dislike/kWstW-lyzGaw7rxfIQA7w"
+  },
+  "to": [
+    "did:key:zsGcLSgRaQ2iZ7MM5ZRBV5",
+    {
+      "type": "Application",
+      "id": "https://chat.example/objects/cedf5995-d4bf-445a-a8df-d6032f12d06c",
+      "name": "Sam Balogun",
+      "inbox": "https://gateway.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:nova",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "updated": "2026-04-26T01:34:26Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/dislike/HTC2kR011qELSXLSStjD_",
+      "height": 4489,
+      "mediaType": "application/ld+json",
+      "name": "The collective votes on new plots every equinox.",
+      "preview": [
+        "https://photos.example/user/mika/link/4ab49fb6-e336-426f-a366-d00685fd1a00",
+        {
+          "type": "Link",
+          "href": "https://microblog.example/link/8126",
+          "mediaType": "text/html"
+        }
+      ]
+    },
+    {
+      "type": "Link",
+      "href": "did:key:znwpr5B5Bi6zQWAdbrdyGQ",
+      "attributedTo": [
+        {
+          "type": "Application",
+          "id": "https://aggregator.example/user/quinn/actor/7093",
+          "name": "Ana Mbeki"
+        },
+        {
+          "type": "Link",
+          "href": "https://calendar.example/user/nova/actor/967",
+          "mediaType": "video/mp4",
+          "rel": "webmention"
+        }
+      ],
+      "height": 1867,
+      "hreflang": "de",
+      "name": "<p>A rooftop garden feeds the office through the winter.</p>"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/dislike/01MWZ0CTJ32NNKJHY4E3EB9M9T",
+      "attributedTo": [
+        "https://files.example/user/quinn/actor/2492",
+        {
+          "type": "Person",
+          "id": "https://calendar.example/user/quinn/actor/6600",
+          "name": "Rio Mbeki",
+          "inbox": "https://aggregator.example/user/mika/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "https://microblog.example/actor/B1G9G152kLtnFiijZCICH",
+          "mediaType": "audio/mpeg"
+        }
+      ],
+      "height": 1021,
+      "hreflang": "mi",
+      "nameMap": {
+        "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+        "en": "Rainwater barrels line the north fence by the tool shed. (en)"
+      }
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/fa490374-0512-40aa-b448-cfa1b5c37ce8",
+      "attributedTo": "https://microblog.example/actor/01MNT32MY2G0VTJ1AHV17YQBCN",
+      "height": 6018,
+      "hreflang": "ga",
+      "mediaType": "video/mp4",
+      "preview": [
+        {
+          "type": "Document",
+          "id": "https://files.example/user/xu/note/8381",
+          "content": "Compost turning day falls on the first Saturday of May."
+        },
+        {
+          "type": "Link",
+          "href": "https://social.example/link/OPNhPkZHLbK1Lv2FJiCba",
+          "rel": "webmention"
+        }
+      ],
+      "rel": "did:web:objectstorage.example:users:lin"
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

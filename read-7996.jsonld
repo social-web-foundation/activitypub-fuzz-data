@@ -1,0 +1,173 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "did:plc:fUk5JILwBIQqVlPQG8nEK",
+  "type": "Read",
+  "actor": [
+    {
+      "type": "Application",
+      "id": "urn:uuid:5d61a0cb-e84c-4d79-8016-043019007ebd",
+      "name": "Nova Okafor",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Service",
+      "id": "https://calendar.example/actor/01KQTSJZ7ERG97TCGNAKD6DY4H",
+      "name": "Rio Balogun",
+      "preferredUsername": "ana"
+    }
+  ],
+  "attachment": [
+    "did:key:zk1tRPApYCXYMr0txgoyEY",
+    "https://calendar.example/user/ana/read/150db15e-643d-47ac-b6df-a3c4e401bf65",
+    "tag:objectstorage.example,2025:read/7996",
+    "did:web:social.example:users:quinn"
+  ],
+  "attributedTo": {
+    "type": "Application",
+    "id": "https://gateway.example/objects/b7dd7997-b4cd-434c-be4c-e542bf912752",
+    "name": "Mika Okonkwo"
+  },
+  "audience": [
+    {
+      "type": "Person",
+      "id": "https://social.example/actor/8170",
+      "name": "Xu Dlamini",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/1790",
+      "name": "Xu Dlamini",
+      "preferredUsername": "mika",
+      "inbox": "https://files.example/user/kai/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://social.example/objects/45135f4b-7d36-43eb-b982-5f9dccd96b39",
+      "name": "Nova Mbeki",
+      "preferredUsername": "sam"
+    }
+  ],
+  "bto": [
+    "https://gateway.example/actor/01GFW8WE0K8WY6JS5QR3DRSV20",
+    {
+      "type": "Group",
+      "id": "urn:uuid:5642711b-98eb-4ab2-a5d3-3648d8d7f54a",
+      "name": "Rio Okafor",
+      "inbox": "https://aggregator.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c6b9ea7c-c050-4109-b667-4ab7e31859c0",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "contentMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "duration": "PT1H24M13S",
+  "endTime": "2019-09-19T07:53:10Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://chat.example/objects/7ec28a45-c943-4939-a95c-f98d7f7baa24"
+  },
+  "icon": [
+    "https://objectstorage.example/media/g1beefkqJhxWACMS4Q18C.jpg",
+    {
+      "type": "Link",
+      "href": "https://social.example/media/iXIhAL5y2-_UEHSpee49L.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/rFgs97pr3CfSbPyF5NCc_.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/GgzhOB1Pv4qna7RNdCheJ.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    "https://chat.example/read/7996",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/ana/note/242",
+      "name": "compost"
+    }
+  ],
+  "location": "urn:uuid:14989e50-4e33-4abf-b7b8-182b70f9f92f",
+  "origin": {
+    "type": "Link",
+    "href": "https://chat.example/read/7996"
+  },
+  "published": "2022-08-19T03:53:30Z",
+  "replies": "https://objectstorage.example/objects/5a7f750f-14fb-4ad4-98af-2c87eab92e93",
+  "result": "https://social.example/read/7996",
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-03-17T14:54:31Z",
+  "tag": [
+    "https://microblog.example/hashtag/xPvx6-1StmNxFQjxD2Zgi",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/user/quinn/hashtag/56fddc94-a92a-43b4-8bcd-96f533fb30e2",
+      "name": "#polytunnel"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/04db92eb-897a-4a0b-92e2-a461056ce057",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/read/DD5fvOO_sYxk_rkjQb0vh",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/read/01FAG5JAZJRHM6KRNDC8WRQKCP",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/kai/read/7996",
+      "rel": "enclosure"
+    }
+  ],
+  "to": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:248eb0fe-bc04-42f5-8e8b-ba3afdec9d95",
+      "name": "Rio Balogun",
+      "inbox": "https://calendar.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/6c358d4e-939b-4241-a7b4-50c7dfef76a3",
+      "mediaType": "text/plain"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2022-02-05T21:47:38Z",
+  "url": {
+    "type": "Link",
+    "href": "did:web:gateway.example:users:nova",
+    "height": 5373,
+    "mediaType": "image/png",
+    "width": 3162
+  }
+}

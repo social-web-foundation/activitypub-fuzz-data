@@ -1,0 +1,132 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/socialweb/blocked/1.0.0"
+  ],
+  "id": "https://files.example/organization/01NSF1G9NVHKBMHXC4GAXN9REW",
+  "type": "Organization",
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/9444"
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2025:organization/3622",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "audience": [
+    "https://social.example/actor/01NQB1WSN3DBAMJJ0Y4QWPSBSC",
+    {
+      "type": "Group",
+      "id": "tag:relay.example,2024:actor/3724",
+      "name": "Dev Dlamini",
+      "inbox": "https://chat.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01HHR07ZVXCTS8N8M6PNPETA76",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "tag:objectstorage.example,2024:actor/5686",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/actor/i4ZI8UBq60A8HqSbkl7_N",
+      "name": "Ana Balogun",
+      "preferredUsername": "dev"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": "as:Public",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/dev/organization/3622",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/kai/organization/06137dbb-97b7-4757-9531-7bffb3c80468",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "duration": "PT3H46M25S",
+  "followers": "did:web:microblog.example:users:rio",
+  "generator": "https://chat.example/organization/01HNZ7AJJZ8AG5REDKT2595WJZ",
+  "icon": [
+    "https://relay.example/media/BasidzUMOeC0fa45bvsSW.jpg",
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/U9XQO-cTaJ-EFLKuCBZaO.jpg"
+    }
+  ],
+  "image": "https://files.example/media/N7-e2RFU3Y_HIBSPNfu0p.jpg",
+  "inReplyTo": [
+    "urn:uuid:70a07516-0423-472b-aeb6-a2a0af10fc1c",
+    {
+      "type": "Article",
+      "id": "did:plc:KIpSl3eGbHJZbG8WvvxWn",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:78dfa9f2-1d29-4412-986c-6c91b0155d51",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "inbox": "https://objectstorage.example/organization/3622",
+  "liked": "urn:uuid:b86259a1-5d05-4083-8319-24400b19dd5d",
+  "likes": "https://relay.example/organization/01F0K02P7MJBMYZCDY8ZBEC77E",
+  "location": [
+    "https://microblog.example/user/rio/place/93bdc3d4-1565-472f-abc9-5c355d760b0c",
+    {
+      "type": "Place",
+      "name": "Quinn's bench",
+      "latitude": -48.2584,
+      "longitude": 53.2314,
+      "radius": 45.21,
+      "units": "m"
+    }
+  ],
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "outbox": "tag:objectstorage.example,2026:organization/3622",
+  "preferredUsername": "mika",
+  "published": "2026-04-13T09:46:59Z",
+  "shares": "https://calendar.example/user/mika/organization/e355e1cd-0fe0-4f3b-abd8-7e717bb6a419",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2023-03-06T05:33:00Z",
+  "streams": "did:key:zT0dCKV8s1uxxNqb3WywpA",
+  "summaryMap": {
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)",
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)"
+  },
+  "tag": {
+    "type": "Note",
+    "id": "https://aggregator.example/user/kai/hashtag/58023bf4-2a3a-4ef9-9ce5-dd1b7f8195aa",
+    "name": "#gardening"
+  },
+  "updated": "2020-05-14T15:34:57Z",
+  "vcard:hasFN": "Dev Okafor",
+  "vcard:hasEmail": "mailto:lin@calendar.example",
+  "vcard:hasTelephone": {
+    "type": "vcard:Home",
+    "vcard:hasValue": "tel:+1-555-0102"
+  },
+  "vcard:hasURL": "https://calendar.example/users/lin",
+  "vcard:hasNickname": "lin",
+  "blocked": "https://aggregator.example/blocked/Lei9s3VMoB3lxAK-rgvl2"
+}

@@ -1,0 +1,135 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ArriveAction": "https://schema.org/ArriveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/objects/6a61bd0d-1ee1-4ec4-a757-1ce100666e81",
+  "type": [
+    "Arrive",
+    "ArriveAction"
+  ],
+  "actor": {
+    "type": "Service",
+    "id": "https://relay.example/actor/01PTM9PKWQXNFQ6F92WVAQ74JQ",
+    "name": "Sam Okonkwo"
+  },
+  "altitude": -50.4486,
+  "attachment": {
+    "type": "Link",
+    "href": "https://relay.example/objects/41d7c4ba-4a5b-446b-803a-ee89502963ab",
+    "mediaType": "text/html"
+  },
+  "attributedTo": [
+    "https://aggregator.example/user/quinn/actor/be433595-decb-4800-ba80-104e881f2bca",
+    "did:plc:stmUli25EMD6O0Wh49iOE",
+    "https://microblog.example/user/nova/actor/5d223f23-5e22-426d-ba62-2dd31af96aa4"
+  ],
+  "audience": [
+    "https://relay.example/actor/f89SiCSoMngxNXSCguy3V",
+    {
+      "type": "Application",
+      "id": "https://gateway.example/actor/01HVBG5W75F23H13M1600TK66P",
+      "name": "Kai Dlamini",
+      "preferredUsername": "nova",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:d3f181c5-8dc8-4355-8478-88e4614b19f2",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bcc": "https://social.example/user/mika/actor/5c30b3e1-a044-458f-aa4e-6c733d000acb",
+  "cc": [
+    "https://photos.example/actor/01M70WC7AYX3H7XFD0Y5BY1K7K",
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/976",
+      "name": "Kai Balogun",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/ee35f4f7-5d50-4d22-86fe-a8fac2156030",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT4H33M17S",
+  "endTime": "2024-05-23T19:43:15Z",
+  "icon": [
+    "https://microblog.example/media/Is4QVjIXF64PQMXxdijN-.jpg",
+    "https://objectstorage.example/media/SfHX_kPUuFsyJgIXqit-G.jpg",
+    "https://aggregator.example/media/vwnFEN08km0rQD5LWzgis.jpg",
+    "https://microblog.example/media/iMUqmb_NZ1Grxef_6dkLP.jpg"
+  ],
+  "image": [
+    "https://social.example/media/GzQpZj1JwIi0Fgxk6danu.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/cnNb19A1hy82nA13Y5V8Y.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": "https://microblog.example/arrive/4114",
+  "location": [
+    "urn:uuid:ac51eefa-d234-456c-bdde-b7b2bbfd3ac4",
+    {
+      "type": "Place",
+      "name": "Ana's allotment"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+  },
+  "preview": [
+    "https://objectstorage.example/arrive/4114",
+    {
+      "type": "Page",
+      "id": "https://chat.example/objects/8aa6715e-b66e-4337-b0dc-95badd020965"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/mika/arrive/d721e0eb-5fa4-4a06-9130-cc9addde19ea"
+    }
+  ],
+  "published": "2023-11-28T21:43:45Z",
+  "replies": "https://photos.example/user/xu/collection/4114",
+  "result": {
+    "type": "Note",
+    "id": "tag:relay.example,2026:note/8537",
+    "name": "perennials",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2025-12-17T05:20:45Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": {
+    "type": "Link",
+    "href": "urn:uuid:76f18627-6be5-4177-99ff-484725215504",
+    "mediaType": "image/png",
+    "rel": "webmention"
+  },
+  "target": [
+    "https://files.example/user/ana/arrive/4114",
+    {
+      "type": "Link",
+      "href": "did:plc:tjUZbblfjDy8yyJg3WT9M",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "updated": "2022-01-25T15:01:26Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

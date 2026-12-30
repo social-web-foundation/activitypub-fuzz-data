@@ -1,0 +1,147 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://relay.example/arrive/9jCMJKiwfDlnq-YuW7teu",
+  "type": "Arrive",
+  "attachment": {
+    "type": "Link",
+    "href": "https://gateway.example/arrive/iSBfpsifc7xVGQWcjUNPZ"
+  },
+  "attributedTo": [
+    "https://microblog.example/actor/01J2YNV90EN25X1RTM63K0NQH7",
+    {
+      "type": "Application",
+      "id": "https://calendar.example/actor/6733",
+      "name": "Xu Dlamini",
+      "inbox": "https://aggregator.example/user/quinn/inbox"
+    }
+  ],
+  "audience": [
+    "https://microblog.example/user/sam/actor/7800",
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/01P8X1YNHRX2R1SSTRWE96FMVH",
+      "name": "Nova Balogun",
+      "inbox": "https://microblog.example/user/quinn/inbox"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/7586",
+      "name": "Kai Okafor"
+    },
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/user/mika/actor/affa6f53-c6f1-48e1-9bd4-f60ee5f3a34d",
+      "name": "Mika Okafor",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/objects/9b1ebb17-a597-4996-a616-f5fea5de6a04",
+      "name": "Kai Dlamini",
+      "inbox": "https://calendar.example/user/nova/inbox"
+    }
+  ],
+  "bto": {
+    "type": "Organization",
+    "id": "https://chat.example/objects/9c8fcc85-61ec-4b46-8e48-bd4979c0a9ff",
+    "name": "Dev Okafor",
+    "preferredUsername": "sam",
+    "inbox": "https://microblog.example/user/nova/inbox"
+  },
+  "cc": [
+    "https://aggregator.example/actor/8085",
+    {
+      "type": "Application",
+      "id": "https://files.example/objects/819e81a1-1334-44d9-b7ad-3d439f125bd2",
+      "name": "Kai Mbeki",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/01f64a44-d839-4177-8a7f-ae0646f6221a",
+      "mediaType": "text/plain"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://chat.example/arrive/4270",
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/nova/note/d7f6fdb8-05db-4c02-9739-9f45858cae01",
+      "name": "apiary"
+    }
+  ],
+  "duration": "PT8H46M43S",
+  "endTime": "2024-05-17T16:31:45Z",
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/YSYs5qOkJMiiM8ztpo_Q7.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/Oii6G_PLbqtWLUcNOQDs5.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/-CvyAEzdXnqKJkHqDj7xH.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/ZzJYOQD9NaShta4vmKv_i.jpg"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": [
+    "https://objectstorage.example/user/xu/arrive/4270",
+    "https://objectstorage.example/user/sam/arrive/4270",
+    "did:key:zBwU8btVo1NADKHQNN3RmS",
+    "https://chat.example/user/lin/arrive/4270"
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "tag:aggregator.example,2026:collection/4270"
+  },
+  "result": {
+    "type": "Article",
+    "id": "https://aggregator.example/note/5709",
+    "name": "perennials",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "startTime": "2024-03-21T21:32:34Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://files.example/hashtag/01G9VK0XG0VMXSV0WD638H8XFM",
+      "name": "#perennials"
+    },
+    {
+      "type": "Note",
+      "id": "did:web:objectstorage.example:users:kai",
+      "name": "#polytunnel"
+    }
+  ],
+  "target": {
+    "type": "Note",
+    "id": "https://social.example/note/PBW_-qCsHjymbc9VJUR8q",
+    "name": "vermiculture"
+  },
+  "to": [
+    "did:plc:ilriHbDRuiD9Eo2IcZEic",
+    {
+      "type": "Organization",
+      "id": "https://photos.example/actor/37cFoFQlhSWhLvlGPC_j1",
+      "name": "Dev Okafor",
+      "preferredUsername": "kai"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2019-02-03T12:40:45Z"
+}

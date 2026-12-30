@@ -1,0 +1,147 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LikeAction": "https://schema.org/LikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/user/lin/like/78",
+  "type": [
+    "Like",
+    "Activity",
+    "LikeAction"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "did:key:zYgUBmnNgAzobTYrVUKBHu",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:actor/8973"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/9a5029e9-693a-429a-8a40-2c65ef32415f",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/YmbGs1C0DdXZEgjv2GjZW",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "altitude": -79.8829,
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://social.example/actor/9052",
+    "mediaType": "text/html"
+  },
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/kai/actor/75273a52-0d8d-49ed-b81c-9e36341f01e4",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/quinn/actor/589",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/gUA9FPWeiUfDiLpElwwmM",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "cc": "as:Public",
+  "endTime": "2025-06-28T03:02:36Z",
+  "generator": [
+    "https://social.example/user/sam/like/25962df9-fc88-45c4-bb90-7796de180046",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/xu/like/ef825b88-c379-4c49-b481-2f49a96a52c6",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "icon": "https://photos.example/media/I-fSZisFVvJunKiiPOC6d.jpg",
+  "instrument": "https://chat.example/like/01JYYMAWCF4ZX1G9XVCXGG2W4J",
+  "location": "urn:uuid:3be6238e-5fca-4997-9997-10583bce59e2",
+  "nameMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "object": [
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/901",
+      "name": "seedlings",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/like/NWBEi8fmc0M1B2EuNLrAi",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "origin": [
+    "https://microblog.example/user/kai/like/78",
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/sam/note/8084"
+    }
+  ],
+  "preview": [
+    "https://microblog.example/like/zCoSRRfbRIAES0ExVYIYN",
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/707bf1ca-a8a4-48e8-8928-c86ee797d0cc",
+      "name": "gardening"
+    }
+  ],
+  "published": "2022-08-21T23:19:06Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/collection/01J2VTSYJKBT079C8815GRSXAY"
+  },
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/quinn/like/60271632-5b99-4778-b769-aec54c20cecb",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:8b9219c1-c6c6-4c21-b5dc-d7028ca6d2da",
+      "rel": "enclosure"
+    }
+  ],
+  "startTime": "2024-10-19T05:55:10Z",
+  "summaryMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "tag": {
+    "type": "Note",
+    "id": "urn:uuid:8e68dbda-0858-4ce8-a325-726cda43dfbb",
+    "name": "#seedlings"
+  },
+  "target": [
+    "https://files.example/like/I8YTMynKmAwjpBCqITZM4",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/zGWP6pdoI8XA9p9nuVzSH",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

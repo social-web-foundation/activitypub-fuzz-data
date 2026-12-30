@@ -1,0 +1,146 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ProfilePage": "https://schema.org/ProfilePage",
+      "inLanguage": "https://schema.org/inLanguage"
+    }
+  ],
+  "id": "https://objectstorage.example/profile/01KJTQ42KRNM0RRN92DNE75QYF",
+  "type": [
+    "Profile",
+    "ProfilePage"
+  ],
+  "describes": {
+    "type": "Organization",
+    "id": "https://gateway.example/user/kai/actor/6b2ab966-6286-4e00-acc0-fa07ed140f5a",
+    "name": "Nova Okonkwo",
+    "preferredUsername": "dev"
+  },
+  "altitude": -10.0091,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:ca8366ed-f768-4c20-b575-9b692d47d3e1",
+      "name": "greenhouse",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/90a7d873-3868-494e-947b-617e21a0df08",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/lin/note/afbfca1b-b36f-4e49-b93b-4f6ad7f701a5",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/actor/oBbwhb-erIGUWGxNaFeIm",
+      "name": "Quinn Okafor",
+      "preferredUsername": "nova",
+      "inbox": "https://photos.example/user/xu/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/01GC8KVCRT5BWXY3TM4P450ACT",
+      "name": "Sam Balogun",
+      "inbox": "https://files.example/user/nova/inbox"
+    }
+  ],
+  "bcc": {
+    "type": "Service",
+    "id": "https://calendar.example/actor/3870",
+    "name": "Kai Okafor"
+  },
+  "bto": [
+    "https://objectstorage.example/actor/01N6A5V62NKDWBRS2K6RCHA7NA",
+    {
+      "type": "Service",
+      "id": "https://chat.example/actor/mh4F7_0nbvt7BAMG0zCLz",
+      "name": "Kai Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://relay.example/user/kai/inbox"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": {
+    "type": "Link",
+    "href": "https://calendar.example/profile/1546",
+    "mediaType": "text/plain"
+  },
+  "duration": "PT3H30M38S",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/mika/profile/25873297-1976-4eb7-9283-8e63e1fcd20e",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/profile/01FQSJYGMAYY5TQRY2CBHSQA20",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zV2NcSB98H0iXnzb4etQe3",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://calendar.example/media/TMt9YgJzpUHEMTgq-Bs7-.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://files.example/user/kai/profile/0ec8d649-ad7a-46bf-a147-62a83c3be2e3",
+    "https://aggregator.example/profile/1546",
+    "tag:gateway.example,2025:profile/1546"
+  ],
+  "location": [
+    "https://photos.example/user/rio/place/ae84331c-cb8e-4402-b072-ef43329f231e",
+    {
+      "type": "Place",
+      "name": "Dev's allotment",
+      "latitude": -44.9307,
+      "longitude": 24.9172,
+      "radius": 276.96,
+      "units": "miles"
+    }
+  ],
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "replies": {
+    "type": "Collection",
+    "id": "https://files.example/collection/01G5H26QM84F8FY7HX2018DTXS"
+  },
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2023-04-01T13:59:30Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/actor/vbAPcQsGcbjV2WszbA4bD",
+      "name": "Xu Dlamini",
+      "mediaType": "text/plain",
+      "preview": {
+        "type": "Article",
+        "id": "https://microblog.example/objects/2f1a3d94-01a7-4d93-94a6-5dc5c03a7e73",
+        "content": "Rainwater barrels line the north fence by the tool shed."
+      },
+      "rel": "https://relay.example/mention/01KB0H3MFGH90009PZ8557XD35"
+    },
+    {
+      "type": "Note",
+      "id": "tag:microblog.example,2026:hashtag/1546",
+      "name": "#vermiculture"
+    }
+  ],
+  "updated": "2023-08-27T16:58:06Z",
+  "inLanguage": "en"
+}

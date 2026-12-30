@@ -1,0 +1,151 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "schema": "https://schema.org/",
+      "geo": "https://schema.org/geo",
+      "GeoCoordinates": "https://schema.org/GeoCoordinates"
+    }
+  ],
+  "id": "urn:uuid:f98a59e0-2c04-444b-8a12-8f7202e06aa0",
+  "type": [
+    "Place",
+    "schema:Place"
+  ],
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/kai/place/8929",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/f4d61cd4-aac9-4f38-b2ce-0de20e3ccf08",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/place/SOZWJgKtrZ45HsDMwsews",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:3da94d3d-5e6e-47ae-905f-4e635f36804b",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "attributedTo": [
+    "https://files.example/user/nova/actor/1227",
+    {
+      "type": "Application",
+      "id": "https://social.example/user/kai/actor/ba9a387f-29d5-4a77-8a92-91d3f64797b8",
+      "name": "Dev Okafor",
+      "preferredUsername": "quinn",
+      "inbox": "https://microblog.example/user/sam/inbox"
+    }
+  ],
+  "cc": [
+    "urn:uuid:b13b17e9-8e9b-463c-a183-667bb4e6744c",
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01JW2DFXJBJAWA0TYA0PHN7NVB",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": {
+    "type": "Link",
+    "href": "did:key:zZ9gIQg13FhDYIEKVuglA5",
+    "rel": "preview"
+  },
+  "duration": "PT6H27M51S",
+  "endTime": "2025-05-21T16:26:46Z",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/01P9P09513SKZJAPZNAXJXRAFW"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e656800f-9bbc-4bb3-9986-71b7d70df48a",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "image": "https://aggregator.example/media/BfuBQsW_0-aTxNPcVz_7Z.jpg",
+  "latitude": -54.0389,
+  "location": {
+    "type": "Place",
+    "name": "Quinn's bench",
+    "latitude": 51.0483,
+    "longitude": -20.1502,
+    "radius": 450.42,
+    "units": "m"
+  },
+  "longitude": -60.4835,
+  "mediaType": "image/png",
+  "preview": {
+    "type": "Link",
+    "href": "https://microblog.example/place/8929",
+    "rel": "webmention"
+  },
+  "published": "2024-05-28T22:39:51Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://social.example/collection/Hg4aYcCxo3D15LrzZitJn"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2025-01-10T18:34:19Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "urn:uuid:21a3b25f-cb80-4ebf-bbec-a95ca85691fd",
+      "name": "Nova Dlamini",
+      "attributedTo": [
+        {
+          "type": "Link",
+          "href": "https://photos.example/objects/d6edd24e-44c8-4aca-95b6-a476622c24d9",
+          "mediaType": "text/html"
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/objects/df62acd1-e2fb-4594-9988-a9fd626b72e4",
+          "mediaType": "text/plain",
+          "rel": "enclosure"
+        }
+      ],
+      "height": 5716,
+      "hreflang": "en",
+      "preview": {
+        "type": "Article",
+        "id": "https://photos.example/objects/5e2c7d9f-e9a2-493f-9350-3e56d5fe6499",
+        "name": "greenhouse",
+        "content": "Seedlings harden off in the cold frame until June."
+      },
+      "rel": "did:key:ziVq9yrPCTWoN9hf7k6X6S",
+      "width": 6985
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:4ShBU3RdwaHjm4C4zBqaC",
+      "name": "#orchard"
+    }
+  ],
+  "to": {
+    "type": "Organization",
+    "id": "urn:uuid:114cfc57-2ecd-4646-b9f8-7136135f6d18",
+    "name": "Dev Dlamini"
+  },
+  "units": "miles",
+  "updated": "2022-03-17T09:29:28Z",
+  "geo": {
+    "type": "GeoCoordinates",
+    "schema:latitude": -54.0389,
+    "schema:longitude": -60.4835
+  }
+}

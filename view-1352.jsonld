@@ -1,0 +1,129 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "did:key:zAKBxhKgJzclQ0fYVDO6NJ",
+  "type": "View",
+  "actor": [
+    "urn:uuid:dd6a1265-3fbb-40fb-86fe-66df2862b9bf",
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/actor/4298",
+      "name": "Quinn Okafor",
+      "preferredUsername": "dev",
+      "inbox": "https://relay.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01K0J1D6TNX60HS7JVTM4FXS27",
+      "mediaType": "text/plain"
+    }
+  ],
+  "altitude": -48.1435,
+  "attachment": [
+    "https://microblog.example/view/01FXBNECXZMXJ06N0GPZ3N33A6",
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/sam/note/5254",
+      "name": "seedlings",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/quinn/view/b979c98e-2763-441e-a2b9-40fda45b1d36",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/p6MJ7a64NEUgEgDDfMGgk",
+      "name": "Kai Okafor"
+    },
+    {
+      "type": "Group",
+      "id": "https://calendar.example/user/kai/actor/8accedd9-0b2d-4338-b85e-c37bcd99db85",
+      "name": "Sam Mbeki"
+    }
+  ],
+  "bcc": [
+    "https://calendar.example/actor/7735",
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/user/nova/actor/4996",
+      "name": "Sam Balogun",
+      "preferredUsername": "dev"
+    }
+  ],
+  "cc": "https://files.example/user/lin/actor/855eb14e-69b7-4079-9a5b-e88ce65a4ac3",
+  "context": "urn:uuid:e61d8176-cc6d-4a30-b5d5-bde6a2491848",
+  "duration": "PT11H26M59S",
+  "instrument": {
+    "type": "Link",
+    "href": "urn:uuid:838e6b26-fd92-4017-b88a-5ce4ff0033a2",
+    "mediaType": "audio/mpeg"
+  },
+  "mediaType": "image/png",
+  "nameMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "object": [
+    "did:key:zL3sPs5LBRvUaHKHgli8V3",
+    {
+      "type": "Link",
+      "href": "https://relay.example/view/1352",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Note",
+      "id": "did:key:zivbEUhixpcl2odt3WZbK1"
+    },
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/1873",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "preview": {
+    "type": "Article",
+    "id": "https://calendar.example/objects/27d79523-37e0-4073-8f39-71838464aa67",
+    "name": "orchard",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "published": "2026-11-07T09:41:21Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:calendar.example,2024:collection/1352"
+  },
+  "result": "https://photos.example/user/nova/view/1352",
+  "startTime": "2021-12-13T19:30:43Z",
+  "target": [
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:nova",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:2efc2f93-90ed-477e-be08-0919d010f182",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/view/1352",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/view/1352"
+    }
+  ],
+  "updated": "2024-12-13T17:08:40Z",
+  "to": "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+}

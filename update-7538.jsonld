@@ -1,0 +1,161 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "UpdateAction": "https://schema.org/UpdateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/update/7538",
+  "type": [
+    "Update",
+    "UpdateAction"
+  ],
+  "altitude": 13.9321,
+  "attachment": [
+    "https://photos.example/update/7538",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/update/7538",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "attributedTo": [
+    "https://gateway.example/actor/6307",
+    "https://microblog.example/user/xu/actor/2b1f47cc-f86d-492c-825a-a6afaa67c34c",
+    "https://files.example/actor/01Q17B2P3SNM90A3VWRE76MFW4"
+  ],
+  "bcc": [
+    "https://files.example/actor/1426",
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/01KRTH09A5SM5MJKSSTF197GRV",
+      "name": "Mika Okafor",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zcqLGJYkgC6dShvA7n3bY1",
+      "rel": "canonical"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/rio/actor/7468"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/kai/actor/7944"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/actor/8638",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "cc": {
+    "type": "Group",
+    "id": "https://social.example/actor/fS-KNRWXPMAPDzMZ8D7y6",
+    "name": "Lin Dlamini",
+    "inbox": "https://objectstorage.example/user/nova/inbox"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": {
+    "type": "Document",
+    "id": "did:key:zFNOq3XVY7ibCkB4KHCZVA",
+    "name": "apiary",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "duration": "PT4H38M24S",
+  "endTime": "2022-01-22T14:18:52Z",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/N4QqAldVjvyYf0Kz0VCIj.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://files.example/media/xGtpcjs88fuEYlEO892DS.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/8Y79ZBHJisw8M6Z22EVfE.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://relay.example/media/iVK3hHP0So1jj6IW2bN19.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": {
+    "type": "Note",
+    "id": "https://relay.example/note/6372",
+    "name": "apiary"
+  },
+  "instrument": [
+    "urn:uuid:2789bf01-9186-4508-80d2-8baa905705f7",
+    {
+      "type": "Page",
+      "id": "https://files.example/objects/f9205499-1f73-471a-a764-8c14bb141c17",
+      "name": "orchard",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/178f8f54-ae72-4cb7-b24b-343f0fc4fce7",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Xu's garden",
+    "latitude": 64.3473,
+    "longitude": 0.742
+  },
+  "mediaType": "text/html",
+  "object": [
+    "did:plc:SvXWGZLaTJbaGbH5O2btN",
+    {
+      "type": "Link",
+      "href": "urn:uuid:c057f3de-ede7-48d0-9c62-6ace2ca113ec",
+      "mediaType": "image/png"
+    }
+  ],
+  "origin": "tag:social.example,2024:update/7538",
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/objects/6897406e-04f8-4607-8d5b-021da736f590"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/78d9da4a-d85b-47ae-b1df-1f89935cbef1",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "published": "2022-01-17T20:57:15Z",
+  "replies": "https://gateway.example/collection/GMTPx8IUR_aRR_wkfmBXB",
+  "summaryMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "to": {
+    "type": "Application",
+    "id": "urn:uuid:80b87e25-1723-4540-bdd9-baa107f9afda",
+    "name": "Dev Dlamini",
+    "preferredUsername": "sam"
+  },
+  "updated": "2019-09-16T03:39:34Z",
+  "url": "https://gateway.example/update/7538",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

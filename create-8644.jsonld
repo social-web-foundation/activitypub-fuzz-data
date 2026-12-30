@@ -1,0 +1,132 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "CreateAction": "https://schema.org/CreateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/create/01H69ZJNKKTPA2T2F7N537S8BN",
+  "type": [
+    "Create",
+    "CreateAction"
+  ],
+  "actor": [
+    "https://chat.example/objects/4ca4ea80-a091-4cfc-87d8-a096d423cd17",
+    {
+      "type": "Service",
+      "id": "urn:uuid:98babd39-d34e-48b1-a3e9-970714b306ee",
+      "name": "Ana Mbeki"
+    }
+  ],
+  "altitude": 16.5823,
+  "attachment": [
+    "did:web:gateway.example:users:mika",
+    "did:plc:a0Q4omt1ywn61Gv0jiYTi",
+    "https://files.example/create/8644"
+  ],
+  "audience": [
+    "https://relay.example/actor/8385",
+    "https://social.example/actor/01KDAF5SHZBRTSBEYN1C4K5NMP",
+    "https://objectstorage.example/objects/7fbe1b7f-8af3-43f5-9cc4-4d66b4ecb6fd",
+    "https://gateway.example/objects/cfcf298a-a00a-4997-93f8-96926626a2c1"
+  ],
+  "bcc": {
+    "type": "Group",
+    "id": "https://calendar.example/user/ana/actor/3552",
+    "name": "Dev Okonkwo",
+    "preferredUsername": "ana",
+    "inbox": "https://relay.example/user/nova/inbox"
+  },
+  "bto": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/sam/actor/746",
+    "rel": "enclosure"
+  },
+  "cc": [
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/actor/LqS4oyaLR27CXXbBGYi-Q",
+      "name": "Mika Okonkwo",
+      "inbox": "https://calendar.example/user/sam/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/user/kai/actor/2112",
+      "name": "Kai Okonkwo"
+    }
+  ],
+  "contentMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "context": {
+    "type": "Article",
+    "id": "https://chat.example/objects/b3fe24ae-0dec-4847-93d9-faba11ce951d"
+  },
+  "duration": "PT2H43M18S",
+  "endTime": "2024-10-19T17:23:26Z",
+  "generator": {
+    "type": "Note",
+    "id": "https://social.example/note/TL2IMXozv9-o4UfIIXC1B",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "inReplyTo": "https://social.example/user/kai/create/89813899-b528-496c-bbd2-bc0fc561e68b",
+  "instrument": [
+    "https://photos.example/create/8644",
+    {
+      "type": "Document",
+      "id": "https://microblog.example/user/quinn/note/da7d5f44-ccba-4d9e-8a6d-c730b29715e6",
+      "name": "compost",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "https://photos.example/place/8644",
+    "mediaType": "text/html",
+    "rel": "webmention"
+  },
+  "object": {
+    "type": "Link",
+    "href": "https://photos.example/objects/dc6d22d3-f615-4694-bcee-26002a9cfea6",
+    "mediaType": "video/mp4",
+    "rel": "enclosure"
+  },
+  "origin": [
+    {
+      "type": "Page",
+      "id": "did:plc:OU00vwaaaJTxvDRGrTYgP",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/4364",
+      "name": "polytunnel"
+    }
+  ],
+  "preview": [
+    "https://aggregator.example/create/01GCDS4JQMF4GPVAG1BP22SGX4",
+    "https://chat.example/create/_NKFA6GKzAxtAIPautf-P",
+    "https://chat.example/create/01FPYG4FGYM0W122T2B8S2FBKK",
+    "tag:photos.example,2026:create/8644"
+  ],
+  "published": "2020-12-02T10:09:07Z",
+  "replies": "https://calendar.example/user/lin/collection/1e6289b6-4ec4-48b1-ab2e-418d5524e45f",
+  "result": "https://objectstorage.example/objects/cd2b7596-87af-4d49-9b23-614346e2b928",
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "to": {
+    "type": "Link",
+    "href": "did:plc:hewbbtpuHNajp32yAkyl4",
+    "mediaType": "image/png"
+  },
+  "updated": "2020-03-23T01:57:06Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/34c1"
+  ],
+  "type": [
+    "OrderedCollection",
+    "Collection"
+  ],
+  "orderedItems": [
+    "https://social.example/user/lin/note/7312"
+  ],
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/user/xu/note/3152",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/orderedcollection/01FSSQJP0BCQSSQ9JASBP7MES5",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "attributedTo": [
+    "https://objectstorage.example/user/lin/actor/8051",
+    {
+      "type": "Person",
+      "id": "https://gateway.example/objects/62e6f4cb-1a96-493b-8135-a4a94b453740",
+      "name": "Lin Okafor",
+      "inbox": "https://files.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:microblog.example:users:rio",
+      "rel": "webmention"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://social.example/user/quinn/actor/9846",
+    "mediaType": "text/html"
+  },
+  "bcc": [
+    "https://gateway.example/actor/K5tJcP1ud0YWvLkiyx46y",
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/actor/3974",
+      "name": "Nova Mbeki",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/actor/10d80b9e-e410-425c-be19-01766d81e592",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "bto": [
+    "https://aggregator.example/actor/7233",
+    "https://microblog.example/actor/01K47257VANQ3EKGRS35G4BQPB",
+    "https://social.example/objects/e3bc570e-f1b8-409c-98da-b61f82e2f4ec",
+    "urn:uuid:793e1db1-4fd7-4b52-ad52-c8ca3227fc1f"
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/7897"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/xu/actor/2338",
+      "rel": "webmention"
+    }
+  ],
+  "context": [
+    "https://aggregator.example/objects/9b5eb302-b3ae-4ba8-8196-42923f48df1e",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/rio/orderedcollection/f647c5f5-d805-4b50-b5ae-a1de68defee4",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "current": "did:key:zGB38vkTXBd98TPdwZfhgO",
+  "duration": "PT10H16M7S",
+  "endTime": "2021-04-04T10:05:01Z",
+  "first": "did:plc:0bkF0zh0OEbcuJGYuUZQC",
+  "icon": [
+    "https://files.example/media/4Y1NS4hHAvlzDptcSp68X.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/y3d8fDgDJG5OnIqtblSCu.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/vGyBYVJ7CswYDeQu0QYpJ.jpg"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/5ujkZGbCRkPSh4Wr526aU.jpg"
+  },
+  "inReplyTo": [
+    "https://social.example/orderedcollection/g8xwsXHONPo-S1xYv8tzt",
+    "https://gateway.example/orderedcollection/7312",
+    "https://aggregator.example/orderedcollection/NrpWNGR1sTzoUESsNFk02",
+    "urn:uuid:a52faef5-aaf5-4042-9dd7-5dc8a3d8adbd"
+  ],
+  "location": {
+    "type": "Link",
+    "href": "https://social.example/place/01M327GXV30RT7FKC09PTHEX2K"
+  },
+  "mediaType": "audio/mpeg",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "published": "2024-07-22T03:29:55Z",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-11-05T09:24:35Z",
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://social.example/actor/01M3MNQBC2MEYVZT9V8A07XW2P",
+      "name": "Lin Dlamini",
+      "inbox": "https://gateway.example/user/sam/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/actor/01N3AE470GH41E0Q1GG9W4KZHZ",
+      "name": "Xu Dlamini",
+      "inbox": "https://calendar.example/user/kai/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://relay.example/objects/ee100c6f-973a-4f0b-a35f-22a56b91ee8e",
+      "name": "Xu Okafor",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Application",
+      "id": "did:key:zRmLsJtDAEVumRmBOsL9WA",
+      "name": "Mika Okafor",
+      "preferredUsername": "kai",
+      "inbox": "https://relay.example/user/quinn/inbox"
+    }
+  ],
+  "updated": "2022-07-24T14:56:18Z",
+  "search": {
+    "type": "FilterEndpoint",
+    "template": "https://photos.example/filter/rCHFeMGAmD84WoA3X5HGj"
+  }
+}

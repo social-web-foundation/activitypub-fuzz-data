@@ -1,0 +1,162 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://chat.example/listen/MhPhur_8EYwxJiiLUWdf0",
+  "type": "Listen",
+  "actor": "https://calendar.example/actor/01JKJQ95NMK3866VH4XEV7Z850",
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://photos.example/actor/1706",
+    "name": "Xu Okonkwo",
+    "inbox": "https://microblog.example/user/rio/inbox"
+  },
+  "audience": [
+    "https://aggregator.example/user/lin/actor/6555",
+    {
+      "type": "Service",
+      "id": "did:web:files.example:users:kai",
+      "name": "Kai Okafor",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/actor/11a41256-8930-416e-b0df-cb0b0af25c9b",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": {
+    "type": "Organization",
+    "id": "https://files.example/actor/9819",
+    "name": "Nova Okafor",
+    "preferredUsername": "quinn"
+  },
+  "bto": [
+    "did:plc:5O7GbH4AbnSgPccaPMbae",
+    {
+      "type": "Application",
+      "id": "did:plc:nikGaEVo6pF01pGxwyDqq",
+      "name": "Xu Okafor",
+      "preferredUsername": "quinn",
+      "inbox": "https://social.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:1363d5b8-6bc7-4cb7-8550-5797828d2572",
+      "mediaType": "text/plain"
+    }
+  ],
+  "cc": [
+    "https://files.example/user/rio/actor/8209",
+    {
+      "type": "Group",
+      "id": "https://gateway.example/objects/9d33502e-74fa-42e2-8e82-73b0d683b865",
+      "name": "Sam Dlamini"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "https://calendar.example/listen/01GM206AVWGNB3TG3PCQNAAV9Y",
+    {
+      "type": "Page",
+      "id": "https://files.example/note/xjZfU8YvJznyQf3gkhKfT",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:73cd11a1-68d5-4c4b-9f97-fd51e99de637",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "endTime": "2024-08-17T15:05:40Z",
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://files.example/user/kai/note/5766",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:rio",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "instrument": [
+    "https://aggregator.example/listen/8295",
+    {
+      "type": "Note",
+      "id": "tag:chat.example,2026:note/3444",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/listen/8295",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Dev's allotment",
+      "radius": 87.04,
+      "units": "m"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/e91c1404-4873-43b8-93de-c865b80ecc40"
+    }
+  ],
+  "mediaType": "text/html",
+  "nameMap": {
+    "fr": "Seedlings harden off in the cold frame until June. (fr)",
+    "en": "Seedlings harden off in the cold frame until June. (en)"
+  },
+  "origin": {
+    "type": "Link",
+    "href": "did:web:relay.example:users:dev",
+    "mediaType": "application/ld+json"
+  },
+  "published": "2019-11-11T18:41:23Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:gateway.example,2025:collection/8295"
+  },
+  "result": [
+    "https://files.example/listen/01P10Z996ERD0Z8BETNX1GB1CM",
+    {
+      "type": "Note",
+      "id": "did:web:social.example:users:xu",
+      "name": "orchard",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/listen/01G44Z96W65V03PAQC70D7JX80",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "startTime": "2023-11-22T04:38:17Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "tag:microblog.example,2024:hashtag/8295",
+      "name": "#harvest"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/hashtag/01P56377PJ62S4RZ3KF8X5M7YM",
+      "name": "#compost"
+    },
+    {
+      "type": "Note",
+      "id": "did:key:zUXdAfBDT6ABw5Baum40nS",
+      "name": "#greenhouse"
+    }
+  ],
+  "updated": "2021-03-05T05:44:34Z",
+  "networkTime": 201376067304904988
+}

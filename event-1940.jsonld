@@ -1,0 +1,158 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany"
+  ],
+  "id": "https://chat.example/event/1940",
+  "type": "Event",
+  "attachment": "https://gateway.example/event/1940",
+  "audience": [
+    "did:web:relay.example:users:xu",
+    {
+      "type": "Person",
+      "id": "did:plc:oYNkeHaBxRnl61TqQBtkR",
+      "name": "Sam Balogun",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/aff33369-178d-4302-b244-41221ba85263",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/actor/01JJN9MA5JDCQJSS5DX2HA005J",
+      "name": "Quinn Mbeki",
+      "inbox": "https://photos.example/user/lin/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://relay.example/user/nova/actor/a8283aaf-2223-4e01-81ee-271f2e2970eb",
+      "name": "Mika Balogun",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Organization",
+      "id": "https://photos.example/actor/fS3hCzKZKS3KgYnOFHTEr",
+      "name": "Dev Okafor"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "https://photos.example/user/dev/actor/9473",
+      "name": "Quinn Okafor",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Person",
+      "id": "urn:uuid:40fd4954-da7e-47ae-956e-39688ad36076",
+      "name": "Nova Balogun",
+      "preferredUsername": "quinn",
+      "inbox": "https://files.example/user/mika/inbox"
+    }
+  ],
+  "contentMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "context": [
+    "did:web:relay.example:users:sam",
+    "https://gateway.example/event/dHxqR4vUVgwgxEGiemz7O"
+  ],
+  "duration": "PT8H15M10S",
+  "endTime": "2024-08-08T02:50:29Z",
+  "inReplyTo": [
+    "https://objectstorage.example/user/sam/event/1940",
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/a7672b1e-1ede-465f-8cfb-e95b7f2cfe30",
+      "mediaType": "text/html"
+    }
+  ],
+  "location": [
+    "https://relay.example/user/nova/place/1940",
+    {
+      "type": "Place",
+      "name": "Xu's greenhouse",
+      "latitude": -19.2583,
+      "longitude": -28.8992
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/cef9d39d-e981-4489-a4ed-c6ceda4b39aa",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "published": "2024-06-14T22:45:11Z",
+  "replies": "did:plc:FehqybHzUP5hTh1zyV0kj",
+  "startTime": "2022-08-12T06:36:48Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://social.example/objects/5d57b926-48c1-4a2d-9de1-b46d0bc43021",
+      "name": "#perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/hashtag/JJ2ob2eeXRWofaUczcC09",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Hashtag",
+      "name": "#polytunnel",
+      "href": "https://social.example/tags/polytunnel"
+    }
+  ],
+  "to": [
+    "did:web:aggregator.example:users:rio",
+    "https://gateway.example/objects/eff09b8f-9102-4a2c-a003-94aca7991525"
+  ],
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://files.example/event/1w6QnlafQ8fA9Me4GB1pf",
+      "height": 421,
+      "mediaType": "audio/mpeg",
+      "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+      "rel": "did:key:z8LvUAyB3r1xKRewHXrknZ"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/quinn/event/1940",
+      "height": 6277,
+      "hreflang": "mi",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://files.example/objects/69ef41da-98f1-49f9-89ac-993092125c25",
+          "mediaType": "text/plain",
+          "rel": "alternate"
+        },
+        {
+          "type": "Link",
+          "href": "https://objectstorage.example/link/1940",
+          "mediaType": "image/jpeg",
+          "rel": "canonical"
+        },
+        {
+          "type": "Link",
+          "href": "https://gateway.example/objects/197384df-49b3-4cd2-bafa-a2049778138e",
+          "mediaType": "text/plain"
+        },
+        {
+          "type": "Link",
+          "href": "https://gateway.example/link/1940",
+          "rel": "canonical"
+        }
+      ],
+      "rel": "urn:uuid:494d194f-ddac-435c-9b54-2cc3bee451ab",
+      "width": 3254
+    }
+  ]
+}

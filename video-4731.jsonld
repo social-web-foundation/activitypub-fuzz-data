@@ -1,0 +1,201 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "VideoObject": "https://schema.org/VideoObject",
+      "caption": "https://schema.org/caption",
+      "contentUrl": {
+        "@id": "https://schema.org/contentUrl",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:4414abf7-fe6f-4150-a0d9-a8f1524ef3f7",
+  "type": [
+    "Video",
+    "Document",
+    "VideoObject"
+  ],
+  "attributedTo": [
+    "https://calendar.example/objects/492fea09-0155-4d2e-af67-313a692cf1db",
+    {
+      "type": "Service",
+      "id": "https://relay.example/user/rio/actor/3068",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "sam"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/rio/actor/3277",
+    "mediaType": "audio/mpeg",
+    "rel": "canonical"
+  },
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "did:web:calendar.example:users:dev",
+      "name": "Mika Okonkwo"
+    },
+    {
+      "type": "Group",
+      "id": "https://photos.example/user/mika/actor/7740",
+      "name": "Kai Mbeki",
+      "inbox": "https://calendar.example/user/ana/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/objects/8d0a871d-65d3-40df-9a93-8c81f7dc9284",
+      "name": "Rio Dlamini",
+      "preferredUsername": "dev",
+      "inbox": "https://microblog.example/user/rio/inbox"
+    }
+  ],
+  "bto": "tag:social.example,2025:actor/5765",
+  "cc": [
+    "https://social.example/user/sam/actor/7977",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/mika/actor/c9cdca11-2ce5-4a01-8771-7b97222414ca",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": [
+    "did:web:aggregator.example:users:lin",
+    "https://files.example/user/sam/video/4731"
+  ],
+  "duration": "PT5H44M10S",
+  "endTime": "2022-08-17T13:29:57Z",
+  "icon": [
+    "https://relay.example/media/vSZtS0Q6x7z9royKloAwk.jpg",
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/xt3bMrbbHYlNSR4mRB_On.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    "https://relay.example/media/8s0VUCbmWIQu48dsvD087.jpg",
+    "https://objectstorage.example/media/FJ9np21jr2wnLDtJTOAug.jpg",
+    "https://aggregator.example/media/If1J-8PxG54CD9FsG1wR_.jpg"
+  ],
+  "inReplyTo": [
+    "https://objectstorage.example/video/0-c66sYrTco3acrwHiLmg",
+    "https://photos.example/video/4731"
+  ],
+  "location": [
+    "https://objectstorage.example/user/lin/place/fb9fd6d6-c19d-4b02-9f5f-368f1dd6235b",
+    {
+      "type": "Place",
+      "name": "Rio's allotment",
+      "latitude": -20.4924,
+      "longitude": 61.1944
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/98388248-df1b-44c7-9d02-fa0b524d4934"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "nameMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "en": "Seedlings harden off in the cold frame until June. (en)"
+  },
+  "published": "2023-05-12T09:38:08Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/collection/3nbWH1EKbl-P6gCY0HRB6"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2022-12-14T16:29:31Z",
+  "summaryMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/actor/Nzva00kQFfsj0RTbWsDac",
+      "name": "Lin Dlamini",
+      "height": 640,
+      "preview": "urn:uuid:2c304399-bfec-43f2-9a0f-a98158e4752d",
+      "width": 3651
+    },
+    {
+      "type": "Mention",
+      "href": "did:key:zL5NMzo44zDyvaG57PiIul",
+      "name": "Kai Okonkwo",
+      "hreflang": "fr",
+      "preview": {
+        "type": "Page",
+        "id": "https://files.example/note/VPpzfOMTuIwpEaBqGIRW-",
+        "name": "gardening"
+      },
+      "rel": "urn:uuid:afe332fd-92c3-414b-acdb-c2452cd826a8"
+    },
+    {
+      "type": "Mention",
+      "href": "https://relay.example/actor/3340",
+      "name": "Nova Dlamini",
+      "attributedTo": {
+        "type": "Link",
+        "href": "tag:chat.example,2026:actor/6482",
+        "mediaType": "image/jpeg",
+        "rel": "preview"
+      },
+      "height": 9573,
+      "preview": {
+        "type": "Link",
+        "href": "did:web:files.example:users:xu"
+      },
+      "width": 8193
+    },
+    {
+      "type": "Mention",
+      "href": "https://files.example/objects/afda2559-0652-4a86-a763-b83e8158910e",
+      "name": "Kai Balogun",
+      "height": 43,
+      "preview": [
+        "https://relay.example/objects/e0a5a678-1321-46a7-8947-b07215a0268e",
+        "https://files.example/user/nova/mention/f2e2c585-c5de-4c34-8dd9-00ed64483961",
+        "tag:photos.example,2024:mention/4731",
+        "https://calendar.example/mention/01ENNK5KS9VZ02F4RBPSJ5G21D"
+      ],
+      "width": 2904
+    }
+  ],
+  "to": [
+    "urn:uuid:d4eac8e3-0389-4643-b837-e0e4c7bc3ff1",
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/user/nova/actor/2351",
+      "name": "Mika Okafor",
+      "inbox": "https://gateway.example/user/mika/inbox"
+    }
+  ],
+  "updated": "2020-12-19T10:18:54Z",
+  "url": [
+    "https://microblog.example/video/01N3XH7MMCJH1QFPZ39H1YG664",
+    {
+      "type": "Link",
+      "href": "https://social.example/video/Vl2rIlgwqPmxiPpEYHSiO",
+      "attributedTo": {
+        "type": "Person",
+        "id": "https://relay.example/user/mika/actor/9986",
+        "name": "Xu Balogun"
+      },
+      "height": 8293,
+      "hreflang": "mi",
+      "name": "Rainwater barrels line the north fence by the tool shed.",
+      "rel": "https://microblog.example/link/4731",
+      "width": 9472
+    }
+  ],
+  "caption": "A rooftop garden feeds the office through the winter.",
+  "contentUrl": "https://files.example/media/pBVmihfXVaxywi35hRysl"
+}

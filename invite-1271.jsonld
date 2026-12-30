@@ -1,0 +1,174 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "InviteAction": "https://schema.org/InviteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/invite/lLUzVIgRWQu1qTDeKvCPA",
+  "type": [
+    "Invite",
+    "InviteAction"
+  ],
+  "altitude": 37.1522,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/xu/invite/1271",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/invite/mea9Hg45X29JjgcXgdwtt",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/invite/1271",
+      "mediaType": "text/html"
+    }
+  ],
+  "attributedTo": {
+    "type": "Application",
+    "id": "tag:relay.example,2025:actor/4002",
+    "name": "Kai Mbeki"
+  },
+  "audience": [
+    "https://gateway.example/actor/jBdTmgImWHKkciDr0Ldne",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/quinn/actor/afd94668-fa47-49f9-b7e6-dfd1748b8b43"
+    }
+  ],
+  "bto": "https://gateway.example/user/mika/actor/9a1611ec-bc7f-42da-bc62-a434d8c7e6b0",
+  "cc": [
+    "https://photos.example/objects/2c737671-257a-4613-bd96-9a2dcb89703f",
+    {
+      "type": "Application",
+      "id": "urn:uuid:d78320f4-0c69-47d6-b3c1-2e7db991d337",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "kai",
+      "inbox": "https://microblog.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/qxMkiZdBd-FKgsNXg0sBa",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "context": [
+    "https://microblog.example/invite/1271",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/rio/invite/1271"
+    }
+  ],
+  "endTime": "2019-05-03T10:51:31Z",
+  "generator": {
+    "type": "Link",
+    "href": "tag:chat.example,2026:invite/1271",
+    "mediaType": "audio/mpeg"
+  },
+  "image": {
+    "type": "Image",
+    "url": "https://gateway.example/media/6vvF3XMw2fzj9P63cFeNz.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://gateway.example/user/quinn/invite/1271",
+    "mediaType": "application/ld+json"
+  },
+  "instrument": [
+    "https://objectstorage.example/user/mika/invite/1271",
+    {
+      "type": "Page",
+      "id": "did:plc:TVYmsIQPNazfUotpRCNAW"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2024:invite/1271",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Nova's allotment",
+    "latitude": 38.2223,
+    "longitude": -74.7126
+  },
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/nova/invite/1271"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/invite/8c6c4113-4f72-4823-98d5-7c223f72a779",
+      "rel": "preview"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://files.example/invite/DA4X0iJlzADPwm-TnJ3hX",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2025:invite/1271"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/invite/1271",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/collection/gwf8mUWMLofBt4eWxFNX3"
+  },
+  "result": {
+    "type": "Link",
+    "href": "https://microblog.example/user/kai/invite/1271",
+    "mediaType": "audio/mpeg",
+    "rel": "preview"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    "tag:aggregator.example,2025:hashtag/1271",
+    {
+      "type": "Link",
+      "href": "did:plc:aqTLxwk7l9ZyW2i0zhcy8",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "to": [
+    "https://social.example/actor/01HH6WJ17VZRJ5VBTARYYYWG12",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01PXAYDR66DWPGET5R56QTZQ30",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "updated": "2023-08-19T21:00:15Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

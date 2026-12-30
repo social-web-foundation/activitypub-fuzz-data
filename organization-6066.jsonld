@@ -1,0 +1,141 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/socialweb/pending/1.1.0"
+  ],
+  "id": "https://gateway.example/organization/01HMC9AP6T2HG9YS4TMTAW8Z38",
+  "type": "Organization",
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://photos.example/user/quinn/actor/5583",
+    "name": "Kai Okafor",
+    "preferredUsername": "dev"
+  },
+  "bcc": [
+    "did:web:chat.example:users:quinn",
+    {
+      "type": "Service",
+      "id": "urn:uuid:af922e98-4d0b-4be5-b14a-aa0f0284da8f",
+      "name": "Quinn Okonkwo",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/44c60c07-bfe2-458f-b3d4-ad4e6e5ea25a"
+    }
+  ],
+  "bto": {
+    "type": "Group",
+    "id": "https://microblog.example/actor/3238",
+    "name": "Rio Mbeki",
+    "preferredUsername": "xu"
+  },
+  "cc": [
+    "did:web:microblog.example:users:mika",
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/user/sam/actor/03a54b84-1d51-4502-b331-d636b6dbecd0",
+      "name": "Quinn Okafor",
+      "preferredUsername": "xu"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    "https://calendar.example/organization/01PSZA3T30TV4MQEW4JBM6RXEF",
+    "https://social.example/organization/6066"
+  ],
+  "duration": "PT6H3M38S",
+  "followers": "https://photos.example/objects/a6d545d9-2dd1-4734-9324-de81a32a772e",
+  "following": "https://relay.example/objects/2f3f4ba4-4109-49b7-a4ab-20ef158477c8",
+  "generator": {
+    "type": "Link",
+    "href": "https://photos.example/organization/01GY5QS3MKRKJH6VRC6QYHZM95"
+  },
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/L0uQsIf_xsSmCYrQqBJBF.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/TRC56GuNtVQsXWwASBR4O.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/390jW-PaoxTtAr-0AjZmy.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/8R9ybwJs21e2YFvIFdfgq.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://aggregator.example/organization/01GB56D9DKR7GZAQ50ZXM4QAW9",
+    {
+      "type": "Article",
+      "id": "tag:relay.example,2024:note/4813",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zeEBo0ZzZCTTkuINKQLuHQ",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "inbox": "https://photos.example/user/quinn/organization/6066",
+  "liked": "https://relay.example/organization/6O4ELOaPrXr060XRPmoQ5",
+  "outbox": "urn:uuid:ffd357c2-f7a8-4cac-b92b-4a614f30777e",
+  "preferredUsername": "nova",
+  "preview": [
+    "https://gateway.example/user/kai/organization/6066",
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/ana/note/9616",
+      "name": "apiary"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/collection/fUynuVhTIO6BS6rMgPBsu"
+  },
+  "startTime": "2020-09-23T23:49:48Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    "tag:objectstorage.example,2026:hashtag/6066",
+    "urn:uuid:8d4a17e3-17bb-4f63-b288-e48f5b1b0cfe",
+    "https://gateway.example/objects/99c703d3-b7fd-4042-a356-fa2bbfd8baf4",
+    "urn:uuid:8cebd6d2-491d-41c8-ad13-3731f22b9bcf"
+  ],
+  "to": [
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/actor/xNAiZ-WtWa5q9FirPLe2H",
+      "name": "Nova Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/actor/5743",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "updated": "2021-12-15T06:49:50Z",
+  "url": [
+    "https://microblog.example/organization/IeKHjdFakbPnDSkz76gXO",
+    {
+      "type": "Link",
+      "href": "did:key:zqPt7NzsUGvwSz3uufLAiJ",
+      "hreflang": "ga",
+      "mediaType": "video/mp4",
+      "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+      "width": 591
+    }
+  ],
+  "vcard:hasFN": "Dev Balogun",
+  "vcard:hasEmail": "mailto:nova@social.example",
+  "vcard:hasUID": "e8e12db5-84dc-4d2c-82a7-3d0b12d9ad2d",
+  "vcard:hasOrganizationName": "Aggregator Example Inc.",
+  "pendingFollowers": "https://aggregator.example/pending-followers/jRUVln9zsjJl1H8F0m0Ka",
+  "pendingFollowing": "https://social.example/pending-following/unD7o7nN6yhVc9hpaBTuk"
+}

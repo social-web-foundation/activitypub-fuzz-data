@@ -1,0 +1,145 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LikeAction": "https://schema.org/LikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/like/ORRcwFtKF8YBgfO_3O1RJ",
+  "type": [
+    "Like",
+    "LikeAction"
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/fc136aff-636e-439d-a320-a338764c3309",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:492682e9-0c0b-4c8a-a7c1-117de6761189",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/ana/actor/6926e5c6-be5d-443f-910d-814ea0284f91",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/4658",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Application",
+      "id": "https://microblog.example/objects/3365899f-47e8-47a0-8f61-8d5b5d7dcd0f",
+      "name": "Quinn Okafor"
+    },
+    {
+      "type": "Group",
+      "id": "https://gateway.example/objects/6d26c7a5-ca05-40a1-9f92-d5d5ef0773b8",
+      "name": "Dev Balogun"
+    },
+    {
+      "type": "Application",
+      "id": "https://calendar.example/user/mika/actor/14e208fc-8971-4826-812d-38e085b82e3c",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "ana",
+      "inbox": "https://calendar.example/user/kai/inbox"
+    }
+  ],
+  "contentMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "de": "A rooftop garden feeds the office through the winter. (de)"
+  },
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://social.example/user/mika/note/d8eadf58-ac6b-4d8f-8c62-a3360280a302",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/like/6318",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT7H6M46S",
+  "endTime": "2023-05-07T18:21:20Z",
+  "generator": [
+    "https://microblog.example/user/sam/like/6318",
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/6537"
+    }
+  ],
+  "icon": "https://chat.example/media/ecEdWQC_cpNAx7gdzKtwD.jpg",
+  "location": [
+    "urn:uuid:640c01bb-a0e0-4e98-bcf6-ea4ff025f847",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/place/01HKKMHSZHZQPBFKAB4CXG654W",
+      "mediaType": "image/png"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    "urn:uuid:1d6d6da1-0d21-4a8d-94bc-1852a42439c9",
+    "https://calendar.example/like/6318"
+  ],
+  "preview": [
+    {
+      "type": "Note",
+      "id": "did:key:znBixj6y5MevI2x9a2BKsP",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/sam/like/a74ff48d-0cb2-497b-b48c-6966b03e5464",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "published": "2026-03-01T15:40:38Z",
+  "result": [
+    "https://chat.example/like/6318",
+    "https://photos.example/user/dev/like/6318",
+    "did:web:relay.example:users:mika",
+    "https://photos.example/like/6318"
+  ],
+  "startTime": "2022-02-07T10:58:52Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/actor/YMuxj6lseEMxWZpYTeH3x",
+      "name": "Xu Okafor",
+      "height": 1824,
+      "hreflang": "ga",
+      "preview": [
+        "tag:relay.example,2025:mention/6318",
+        {
+          "type": "Link",
+          "href": "did:web:gateway.example:users:sam",
+          "mediaType": "text/plain",
+          "rel": "enclosure"
+        }
+      ],
+      "rel": "https://objectstorage.example/objects/98d52a96-e83e-4eec-8960-01625b8ae8de"
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/hashtag/01GC6DYQKKNDRB2DG0CT59YAPF",
+      "name": "#vermiculture"
+    }
+  ],
+  "target": "https://objectstorage.example/user/rio/like/6318",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

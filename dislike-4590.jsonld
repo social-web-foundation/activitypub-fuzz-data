@@ -1,0 +1,186 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "urn:uuid:b6998ec1-9999-4543-8a23-cde47eaa3d35",
+  "type": [
+    "Dislike",
+    "Activity"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "tag:relay.example,2024:actor/5598"
+  },
+  "attachment": [
+    "https://relay.example/dislike/01GE1QHTCKMD2KWSV8QX9FDJX5",
+    {
+      "type": "Page",
+      "id": "https://microblog.example/user/ana/note/c493154d-ac22-4cdb-a76b-322b1b4aca7f",
+      "name": "perennials",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:674e695d-010b-412c-8cdf-0305c730ab07",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:actor/3761",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01FJREDNTYXFPCBNB6342B9Z65",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/objects/59db3c61-8ec3-4a71-89b3-6ea2aa72b7d5",
+      "name": "Quinn Balogun",
+      "inbox": "https://chat.example/user/lin/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "urn:uuid:f2eb60e9-7cad-449c-b064-85f4a8a9a3e9",
+      "name": "Xu Mbeki",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Group",
+      "id": "https://gateway.example/user/nova/actor/1975",
+      "name": "Xu Dlamini",
+      "inbox": "https://microblog.example/user/quinn/inbox"
+    }
+  ],
+  "bto": [
+    "urn:uuid:7a811245-2c88-4036-9e2e-cb259db685c6",
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/user/rio/actor/01016c30-b2f2-4d00-8f14-40b693231afe",
+      "name": "Mika Mbeki",
+      "inbox": "https://files.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/5011",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": "tag:calendar.example,2026:dislike/4590",
+  "endTime": "2024-10-27T00:49:23Z",
+  "generator": {
+    "type": "Link",
+    "href": "did:web:calendar.example:users:ana",
+    "mediaType": "text/html"
+  },
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://social.example/media/dnOABvUPFiEGKm_t1mZO7.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/m5D4zqt1khoqjhEHhnQ_Q.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://relay.example/user/kai/dislike/abca61b2-e3b7-404b-8ab9-b2353324b7ab",
+    "mediaType": "application/ld+json"
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Dev's greenhouse",
+      "latitude": -13.0312,
+      "longitude": 151.417
+    },
+    {
+      "type": "Place",
+      "name": "Rio's greenhouse",
+      "latitude": -45.4359,
+      "longitude": 36.7823
+    },
+    {
+      "type": "Place",
+      "name": "Kai's greenhouse",
+      "latitude": 46.84,
+      "longitude": -34.395
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "object": [
+    "https://files.example/dislike/k2psCAbp6OQTXP8q1xc3T",
+    "https://objectstorage.example/user/dev/dislike/4590",
+    "urn:uuid:fc86e4df-c6df-47b9-9643-c9c40dd869ff"
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/6a00644d-c4a8-404e-9f5a-41ab5618f94c",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/dislike/itGYBMuNfexMdVjU6q8my",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/dislike/_wfAr4fpJTdOZ2rDVLDNY",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "result": {
+    "type": "Document",
+    "id": "tag:files.example,2025:note/6818",
+    "name": "apiary"
+  },
+  "summaryMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "ga": "The collective votes on new plots every equinox. (ga)"
+  },
+  "tag": {
+    "type": "Link",
+    "href": "https://photos.example/objects/e6ed6336-df6f-4493-837a-ffb8b49a9184",
+    "mediaType": "application/ld+json",
+    "rel": "canonical"
+  },
+  "target": [
+    "tag:microblog.example,2026:dislike/4590",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/b10cab0a-f58f-4358-8add-092674caa3cb",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:dislike/4590",
+      "rel": "preview"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "did:key:zYdbQPnnuro2dgosuyh3rF",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2026:actor/9170",
+      "mediaType": "text/plain"
+    }
+  ],
+  "updated": "2024-01-23T02:51:22Z",
+  "undoActivity": "https://social.example/undo/PWnkSFnC2MoH7vhA2pCtf"
+}

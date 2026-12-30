@@ -1,0 +1,208 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/user/rio/block/fd493389-4e32-409f-b4df-58d146cdbe3b",
+  "type": [
+    "Block",
+    "Action"
+  ],
+  "actor": "urn:uuid:b39ddf92-1af7-40a9-9311-36d8c31ccca4",
+  "altitude": 53.3702,
+  "attachment": [
+    "tag:aggregator.example,2025:block/4897",
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:block/4897",
+      "mediaType": "image/png"
+    }
+  ],
+  "audience": [
+    "did:key:zJCPH1H6F7mSZRGiW0FfYk",
+    {
+      "type": "Person",
+      "id": "tag:microblog.example,2024:actor/5265",
+      "name": "Mika Balogun",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/actor/110"
+    }
+  ],
+  "bcc": [
+    "https://chat.example/actor/baODsVXwOYmagEszWbo0P",
+    {
+      "type": "Application",
+      "id": "tag:social.example,2025:actor/1457",
+      "name": "Kai Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/E-ODNLy5RRIVJjFO-IIEa",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "bto": [
+    "https://objectstorage.example/user/lin/actor/2935",
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2025:actor/1781",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "context": [
+    "urn:uuid:5e7a1d4c-05ce-4347-af16-2bb83bcfc9eb",
+    "urn:uuid:2fd356e6-b09e-4ebf-9158-c130c7940d0b"
+  ],
+  "duration": "PT7H57M4S",
+  "generator": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:5e70a8ad-8c7e-4b03-b773-d667677a3421",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/block/01MXV7VZJYAZBRR3JKP6HEVPYD",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/R0ZUwJfSTYJlTYMzhxV5N.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/_AqBB8TvSCf101DU8rK6T.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/hzVJAB1_Q9egIrgS2pYiM.jpg"
+    }
+  ],
+  "image": "https://photos.example/media/XdtOn0jzrD-TIC4urUP3j.jpg",
+  "instrument": {
+    "type": "Article",
+    "id": "https://photos.example/objects/2360c346-1c56-4d08-8bde-dc684ea56e77",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "location": [
+    "https://gateway.example/user/lin/place/4897",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/place/4897",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "The collective votes on new plots every equinox.",
+  "object": [
+    "https://calendar.example/objects/5a64ff54-9c55-47d2-879c-e4972dcac62a",
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:block/4897",
+      "mediaType": "text/html"
+    }
+  ],
+  "preview": [
+    "tag:social.example,2026:block/4897",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/ana/block/bbd8e477-e1f0-4037-9307-acfbc3af3e18",
+      "mediaType": "text/plain"
+    }
+  ],
+  "published": "2022-09-27T08:12:33Z",
+  "result": [
+    "https://files.example/block/01KD6671W4E31CJGP6MS8JYQ7S",
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2025:block/4897",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-04-07T06:28:24Z",
+  "summaryMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/nova/hashtag/4897",
+      "name": "#gardening"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:hashtag/4897",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "target": "https://files.example/block/01GX3FRDVZQ2KFHADC1V0Y3MKJ",
+  "to": [
+    "https://relay.example/actor/4827",
+    {
+      "type": "Link",
+      "href": "did:plc:a7S1g3hJtPXemabY8V4Ds",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "updated": "2022-06-27T21:00:19Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/block/01N5HE0Q06ZTYTCNEN0522CN7Q",
+      "height": 6624,
+      "preview": [
+        "https://relay.example/objects/4afa7dd5-94e9-4bca-bab4-ff5ce733edc8",
+        {
+          "type": "Page",
+          "id": "https://files.example/note/4WazMjdAHbZ6PLpeT_F91",
+          "content": "A rooftop garden feeds the office through the winter."
+        }
+      ],
+      "rel": "https://aggregator.example/objects/5e29725f-3c82-4a1c-a894-4b50bdc3afef"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2026:block/4897",
+      "attributedTo": {
+        "type": "Organization",
+        "id": "https://aggregator.example/actor/pm3eTIzjKpSJRuYzfONLv",
+        "name": "Mika Balogun",
+        "preferredUsername": "dev",
+        "inbox": "https://relay.example/user/ana/inbox"
+      },
+      "hreflang": "ga",
+      "preview": [
+        "https://calendar.example/link/01F5C2X89RWF0XJCD6AH2TSKKD",
+        {
+          "type": "Link",
+          "href": "https://relay.example/link/4897",
+          "mediaType": "video/mp4",
+          "rel": "alternate"
+        }
+      ],
+      "rel": "urn:uuid:26e10abd-0184-4ad1-9231-a6c3e0d13559"
+    }
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

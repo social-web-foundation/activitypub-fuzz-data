@@ -1,0 +1,167 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://relay.example/user/quinn/join/0e1b9393-8b60-4900-8cd1-546582226a46",
+  "type": [
+    "Join",
+    "Activity"
+  ],
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/wH91MDQHUukB-TBHXa_YA",
+      "name": "Nova Okafor",
+      "inbox": "https://files.example/user/ana/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "did:plc:Ii78aeXq8ZzpRKnqdouKr",
+      "name": "Nova Balogun",
+      "preferredUsername": "nova"
+    }
+  ],
+  "altitude": -17.6475,
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/6292",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:join/3508"
+    }
+  ],
+  "attributedTo": [
+    "urn:uuid:948124bf-3036-4b31-aee0-5f9cf821ff63",
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/user/ana/actor/97eb1f8a-41c3-4e00-9ccc-ecb8b2cfb0bc",
+      "name": "Sam Okafor",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/afea4621-c908-4642-9b02-157609936f83",
+      "rel": "webmention"
+    }
+  ],
+  "audience": {
+    "type": "Service",
+    "id": "did:key:z6rz9PqMmlzuu8W8aQc5Ko",
+    "name": "Xu Okafor",
+    "preferredUsername": "sam",
+    "inbox": "https://social.example/user/xu/inbox"
+  },
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "did:key:zOqlYpdnCbSVp0OJVJkQc2",
+      "name": "Mika Mbeki",
+      "preferredUsername": "quinn",
+      "inbox": "https://chat.example/user/sam/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "urn:uuid:3253b22a-c395-4d94-b53e-d5bd200e3b0d",
+      "name": "Dev Balogun",
+      "preferredUsername": "nova",
+      "inbox": "https://chat.example/user/lin/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/01EXN8Z0PRNSBJZ9E79NDXMRD7",
+      "name": "Xu Okafor"
+    }
+  ],
+  "bto": "https://objectstorage.example/actor/TLNYtWZ1vb2ihGynA2Gb6",
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    {
+      "type": "Note",
+      "id": "did:web:social.example:users:dev",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "https://social.example/note/01Q7R5CVX8GA4W8Q40HPTWA437"
+    }
+  ],
+  "duration": "PT9H16M36S",
+  "endTime": "2024-01-11T08:37:32Z",
+  "generator": [
+    "https://calendar.example/user/xu/join/56c3736d-1d42-4c42-952a-ff586905b3fe",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/sam/join/27f467e4-95ee-424c-93fe-d9baa19784f7",
+      "rel": "preview"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://calendar.example/media/3_BTMh3seyfumf9iwvh3U.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": "https://gateway.example/user/ana/join/3508",
+  "mediaType": "video/mp4",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    "https://social.example/join/01G6JQH1WAPATVV7R3QDJ51TST",
+    {
+      "type": "Link",
+      "href": "urn:uuid:3a0ec5ee-6643-460d-9b59-964430905094",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "origin": [
+    "https://files.example/user/nova/join/3508",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/NRQHXgWMshOyCzL7vMxzk",
+      "name": "compost",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:IFAZJ9TPizUMMguypNocS",
+      "rel": "alternate"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://social.example/join/3VbRJCxM8r5UrFQaHC4zj",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:join/3508",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/join/01K1MNSKVFJT8MPEY1VAKEBW06",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:ac3ab3a1-4237-4e33-8d93-6f58c134583a"
+    }
+  ],
+  "result": "https://chat.example/join/3508",
+  "startTime": "2022-09-28T01:08:58Z",
+  "tag": [
+    "did:key:zByybA46aKGQsDKicjxReE",
+    "https://relay.example/objects/202c86dc-27a8-4df6-a372-5f5f82db58a4"
+  ],
+  "target": {
+    "type": "Link",
+    "href": "https://chat.example/join/3508",
+    "rel": "enclosure"
+  },
+  "updated": "2025-02-22T19:00:19Z",
+  "networkTime": 4025552378464522271
+}

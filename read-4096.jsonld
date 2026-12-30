@@ -1,0 +1,193 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ReadAction": "https://schema.org/ReadAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/read/01FV96AXTSPPE9W66W3RKQ2GDR",
+  "type": [
+    "Read",
+    "ReadAction"
+  ],
+  "altitude": -22.6487,
+  "attachment": [
+    "https://social.example/read/4096",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/lin/read/4096",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "attributedTo": "https://social.example/actor/01EPCWCAB5DH9A63QJAVHH2QSS",
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01FTBWCMB0F7TX3DXW8P657662",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/actor/73c22df8-06d2-449a-b079-ba9c729f356a",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/96aca9c9-427a-4ec9-9f67-335ba4146d24",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/ana/actor/4401",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": "as:Public",
+  "cc": "as:Public",
+  "context": [
+    "https://calendar.example/user/rio/read/4096",
+    {
+      "type": "Page",
+      "id": "did:web:calendar.example:users:mika",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "endTime": "2022-11-25T17:54:31Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/dev/read/94b933b7-3a9e-425f-a094-c4981ac1456f",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/read/01K3NN66NHV0SR2BGK1GDT2M6F",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/bqCYBNcK_rt2Dc9rXJG_J.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/MmAGYJ7ebZ7WQhfzynqWu.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/c3fe62f5-fce7-444e-afda-26ac5eb23457",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/read/4096",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/read/01JH0JRV0FM4E1V9HMWS5BPQ3E",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Ana's allotment",
+    "radius": 244.29,
+    "units": "cm"
+  },
+  "mediaType": "image/png",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": [
+    "urn:uuid:1541d89e-44aa-4337-a94a-07c98e454877",
+    {
+      "type": "Article",
+      "id": "urn:uuid:9aae9f27-2aba-475b-a900-3850e2173744",
+      "name": "apiary"
+    }
+  ],
+  "origin": [
+    "https://chat.example/objects/f80453dd-1a1b-48cd-b091-e6fd9ab6e161",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/read/4096",
+      "mediaType": "text/html"
+    }
+  ],
+  "preview": [
+    "https://chat.example/objects/12b9d7d6-ee0e-4ddd-a628-977d25f18f36",
+    {
+      "type": "Link",
+      "href": "urn:uuid:cbd8f0d6-2582-4090-a3b2-d6ed5656931b",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:89336506-c647-4c7a-878f-19f2522094c7"
+  },
+  "result": {
+    "type": "Note",
+    "id": "did:web:microblog.example:users:rio",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "startTime": "2020-12-04T11:23:11Z",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/5279fc65-8a49-4528-b363-aa940fb7c886"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:calendar.example:users:dev",
+      "rel": "webmention"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/read/G4birxPomMGRa6dtNdauN",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/read/54cfcdfb-e44c-4f33-a729-95611b486249"
+    }
+  ],
+  "to": {
+    "type": "Application",
+    "id": "https://relay.example/user/sam/actor/8123",
+    "name": "Lin Okonkwo",
+    "preferredUsername": "dev"
+  },
+  "url": [
+    "https://microblog.example/objects/faf1792c-b526-4c94-be31-4ebe301d20e6",
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2026:read/4096",
+      "attributedTo": [
+        "https://objectstorage.example/actor/7920",
+        "https://chat.example/actor/rSh8cM_76HBLJ5p0CcXNk"
+      ],
+      "nameMap": {
+        "fr": "Rainwater barrels line the north fence by the tool shed. (fr)",
+        "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+      }
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

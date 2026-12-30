@@ -1,0 +1,158 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://chat.example/user/xu/announce/2448",
+  "type": "Announce",
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01FWB42WC5FEZZ6PHEX27H1ZFT",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01Q78SS8G8WMFJTQ9XR7615D30",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/kai/actor/70629400-2c5b-409e-aa58-59e109679974",
+      "mediaType": "text/html",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2026:actor/1005",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "altitude": 38.1875,
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "tag:files.example,2025:note/910",
+      "name": "greenhouse",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/1051",
+      "name": "greenhouse"
+    }
+  ],
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://photos.example/actor/01FNQXACQB589QC5VRMXD0WYEB",
+    "name": "Ana Mbeki",
+    "preferredUsername": "rio"
+  },
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/objects/f34106dd-752b-48e6-9fe9-e941e809d548",
+      "name": "Dev Balogun",
+      "preferredUsername": "kai",
+      "inbox": "https://gateway.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/255",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bcc": "https://aggregator.example/user/mika/actor/2654",
+  "cc": [
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/01M09SD2XGCDR6H9Y3Z9VDX1QS",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/3832",
+      "rel": "enclosure"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": [
+    "https://gateway.example/user/quinn/announce/dc1daaf2-8331-4af5-b65f-a364c8884614",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/rio/announce/2448",
+      "mediaType": "text/html"
+    }
+  ],
+  "endTime": "2020-03-25T05:29:32Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://calendar.example/announce/ER6qb1btrCFNbvIGgWgZB",
+    "mediaType": "video/mp4",
+    "rel": "alternate"
+  },
+  "icon": "https://objectstorage.example/media/kWU1gU9uUVJpEF06OkF5n.jpg",
+  "image": [
+    "https://social.example/media/VBTUXUArSEiCoEhER6_sz.jpg",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/i7Y0o-IRDUJ0-X1Og_eL-.jpg"
+    }
+  ],
+  "location": [
+    "https://calendar.example/objects/04835b80-13d2-4e06-b9e7-169fb0fc1acc",
+    "did:plc:AlYLDU3lFsXab1Vv7bpE7",
+    "tag:relay.example,2025:place/2448"
+  ],
+  "mediaType": "image/png",
+  "nameMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "de": "A rooftop garden feeds the office through the winter. (de)"
+  },
+  "preview": [
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:announce/2448",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/mika/announce/2448",
+      "rel": "preview"
+    }
+  ],
+  "published": "2020-04-24T02:37:34Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/collection/01K3AK8D0TTVRYB1FFCVPXHP2V"
+  },
+  "result": "urn:uuid:b66b4f6a-782c-40e5-b046-5433bc279bb3",
+  "tag": {
+    "type": "Mention",
+    "href": "https://microblog.example/actor/E9XdDT1Rg7lQFxrumIRYI",
+    "name": "Nova Dlamini",
+    "mediaType": "audio/mpeg",
+    "rel": "https://gateway.example/mention/1R-m39Kxingc0MmkTxo4t",
+    "width": 7813
+  },
+  "target": "https://aggregator.example/user/rio/announce/c43949ab-97dd-4525-a17f-ad6f0d91fb20",
+  "to": [
+    {
+      "type": "Application",
+      "id": "urn:uuid:599c4ed6-6993-4bc5-a8fb-4d0864628d3e",
+      "name": "Quinn Balogun",
+      "inbox": "https://chat.example/user/kai/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://files.example/actor/OGVjBjXC8CoRtLb1FrHAf",
+      "name": "Lin Mbeki"
+    }
+  ],
+  "url": [
+    "did:web:calendar.example:users:lin",
+    "tag:gateway.example,2025:announce/2448"
+  ],
+  "undoActivity": "https://microblog.example/undo/56xVwPFXGkY9OK7hZdW3a"
+}

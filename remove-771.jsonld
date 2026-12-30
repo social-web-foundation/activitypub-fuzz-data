@@ -1,0 +1,157 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/user/rio/remove/d4bab91e-3969-4566-af9d-9bffba1f6032",
+  "type": [
+    "Remove",
+    "Activity",
+    "Action"
+  ],
+  "actor": [
+    "https://files.example/user/kai/actor/68b94e10-a942-4787-9829-ea27a7e73616",
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/user/dev/actor/436969f5-dc6c-43ff-83f5-fb5609dbc5f8",
+      "name": "Sam Okafor",
+      "inbox": "https://photos.example/user/rio/inbox"
+    }
+  ],
+  "altitude": 23.2815,
+  "attachment": [
+    "https://aggregator.example/objects/52bdb516-a92e-47bb-bc27-a3cb30e2a5d2",
+    {
+      "type": "Page",
+      "id": "tag:calendar.example,2025:note/5903",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/dev/remove/e811ab3c-cefc-4b1f-a91c-522fb3b6261d"
+    }
+  ],
+  "audience": {
+    "type": "Group",
+    "id": "https://gateway.example/actor/8184",
+    "name": "Ana Mbeki",
+    "preferredUsername": "dev"
+  },
+  "bto": {
+    "type": "Link",
+    "href": "urn:uuid:7f0e08ed-cd64-421b-bc2a-b8d4b8f715a2",
+    "mediaType": "audio/mpeg",
+    "rel": "alternate"
+  },
+  "cc": [
+    {
+      "type": "Person",
+      "id": "https://social.example/user/lin/actor/65d04475-13ca-4ea0-aae4-df716e6002e4",
+      "name": "Nova Okafor",
+      "inbox": "https://objectstorage.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01FY3ERW0ASP3S6PJJG2XM9C5C",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "contentMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+  },
+  "duration": "PT10H47M58S",
+  "generator": {
+    "type": "Document",
+    "id": "https://relay.example/user/xu/note/3394",
+    "name": "vermiculture"
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/5o46JDyWKhPL3Xo4Dh6Fc.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/_sba17y1Z0xLS5JfUNCwN.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://microblog.example/objects/49f588c4-a290-4336-b685-e1e03d74b46c",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/remove/EY2Kwed0NduHdSX9OH3uF",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "instrument": {
+    "type": "Page",
+    "id": "https://relay.example/objects/3af7fdb5-81cb-4a19-a2e4-1148a91fc848",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "mediaType": "audio/mpeg",
+  "preview": [
+    "https://photos.example/user/mika/remove/bb64fe24-4b17-4f1a-865b-b06d4604aed1",
+    {
+      "type": "Article",
+      "id": "tag:calendar.example,2025:note/3859",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:3c015a61-bd21-4992-8c5a-e63a9598b24b",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "published": "2021-08-26T12:29:40Z",
+  "replies": "did:web:social.example:users:quinn",
+  "result": {
+    "type": "Document",
+    "id": "https://calendar.example/user/kai/note/1442",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2023-07-15T02:13:57Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    "https://photos.example/hashtag/01G1RY3NVMSA0CWB7B8Z189TVY",
+    {
+      "type": "Note",
+      "id": "tag:social.example,2024:hashtag/771",
+      "name": "#seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/hashtag/01GXM7BWR2Z1WGHNVQZXT6XJG5",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "target": [
+    "https://chat.example/user/sam/remove/33bbbbbf-8af7-4ead-8986-8e5f57cbe106",
+    {
+      "type": "Link",
+      "href": "urn:uuid:27c316de-adf1-4ea7-8b65-71e21a790791",
+      "mediaType": "text/html"
+    }
+  ],
+  "updated": "2025-11-16T09:11:23Z",
+  "url": {
+    "type": "Link",
+    "href": "did:plc:IwNT3vQLeRXuFdbgsdngo",
+    "mediaType": "image/png"
+  },
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

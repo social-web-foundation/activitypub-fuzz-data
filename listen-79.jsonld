@@ -1,0 +1,143 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ListenAction": "https://schema.org/ListenAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/objects/400f1204-a970-4b45-89a2-a779f579501f",
+  "type": [
+    "Listen",
+    "ListenAction"
+  ],
+  "actor": [
+    "did:web:calendar.example:users:sam",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/uJILQp20lh8rLmsKrUXz-",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "kai",
+      "inbox": "https://gateway.example/user/ana/inbox"
+    }
+  ],
+  "altitude": -15.2754,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/listen/79",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/8f88a9ff-e10d-47c2-bb59-7e20dc1d260a",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attributedTo": [
+    "https://calendar.example/user/mika/actor/1699",
+    "tag:files.example,2025:actor/6739"
+  ],
+  "audience": [
+    "https://relay.example/user/kai/actor/f76a82c2-5e98-4714-a33c-bdd5d2b3987f",
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/user/lin/actor/747",
+      "name": "Dev Dlamini",
+      "preferredUsername": "kai"
+    }
+  ],
+  "cc": "https://chat.example/actor/01ES51TN6KVQHQ3XBRWXHV6H5S",
+  "context": [
+    "tag:objectstorage.example,2026:listen/79",
+    "https://photos.example/listen/01KZPTJTRKKJ22M9HYR8SQPAPB",
+    "https://objectstorage.example/listen/01FXJEC1R96QW45V86MCMHDJ6Q"
+  ],
+  "generator": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/user/rio/note/6a350173-8071-4126-9150-8ca00f6668ea",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:76bc2ba4-b69e-42fb-8b0d-799490ba9ded",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://social.example/media/rAIQt3lyvdk6esFTJz7ZW.jpg"
+  },
+  "instrument": {
+    "type": "Note",
+    "id": "https://social.example/user/rio/note/e880b07a-c907-4179-9218-1dca02833102",
+    "name": "polytunnel",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": [
+    "https://gateway.example/user/nova/listen/b68627e9-0cac-4624-93c6-4d03065665b2",
+    {
+      "type": "Page",
+      "id": "urn:uuid:cc7ab017-0507-4792-9bfd-4f33b3ef8d1d"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/xu/listen/79"
+    }
+  ],
+  "origin": [
+    "https://files.example/listen/01MV3QMYQBAN9A0F547QDNDRQX",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/listen/01H5YT45SFARGSME6TBF8JPSJB",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "preview": [
+    "https://photos.example/listen/01FTD1DVGGHWWKZGR6YAXHT67T",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/listen/01HWY6QGVNPAQ0MG9C67JSDH6E"
+    }
+  ],
+  "replies": "https://microblog.example/collection/X_GUVHI_Tqx1jVbw9SWaI",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-08-20T04:06:36Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "target": [
+    "https://microblog.example/objects/96ea74a4-d89f-463d-b520-628136e7e408",
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:listen/79",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "to": [
+    "did:key:zqXZRmxiXMYX3h375OkkRS",
+    "https://relay.example/actor/01EMANJBPXRSXSKKQD20QCXPYR"
+  ],
+  "url": [
+    "https://chat.example/objects/bec00804-9278-4615-a5c4-fd9fd91565b1",
+    {
+      "type": "Link",
+      "href": "https://relay.example/listen/79",
+      "hreflang": "en",
+      "preview": {
+        "type": "Article",
+        "id": "https://aggregator.example/objects/d92ccf52-bc83-4f22-a871-0f7899d5d412",
+        "name": "seedlings"
+      }
+    }
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

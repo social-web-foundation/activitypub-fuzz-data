@@ -1,0 +1,183 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AskAction": "https://schema.org/AskAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/question/01KQ04XSGS605KGW3N05S19M04",
+  "type": [
+    "Question",
+    "IntransitiveActivity",
+    "AskAction"
+  ],
+  "actor": [
+    "tag:relay.example,2025:actor/4414",
+    "https://gateway.example/user/sam/actor/c9f8f204-383d-4918-b886-98b1e7cb079d"
+  ],
+  "altitude": 79.6028,
+  "audience": [
+    {
+      "type": "Application",
+      "id": "https://chat.example/actor/6054",
+      "name": "Nova Mbeki",
+      "inbox": "https://objectstorage.example/user/sam/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "urn:uuid:9332961e-8422-4f41-8808-82e2ffdb9415",
+      "name": "Xu Okonkwo"
+    },
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/94w_srQknoz9qM8A6xIUv",
+      "name": "Lin Dlamini",
+      "preferredUsername": "nova",
+      "inbox": "https://relay.example/user/sam/inbox"
+    }
+  ],
+  "bto": {
+    "type": "Person",
+    "id": "https://microblog.example/user/ana/actor/cb678c69-c30c-403e-885f-8cebdbcb9937",
+    "name": "Nova Balogun",
+    "inbox": "https://objectstorage.example/user/rio/inbox"
+  },
+  "duration": "PT1H32M49S",
+  "endTime": "2022-08-07T16:43:17Z",
+  "generator": "https://social.example/question/1443",
+  "icon": "https://social.example/media/zkIFkfwoR6L7U3hhlQ2LW.jpg",
+  "inReplyTo": [
+    "https://objectstorage.example/question/01KP248WN916MNDQJNQBQ0QC85",
+    {
+      "type": "Link",
+      "href": "urn:uuid:02bbb04d-e075-42d1-85c6-b9b3f1da37ff",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": [
+    "https://chat.example/question/01MJWSJ5H6PHHF9FSS9FGNNQFT",
+    "https://chat.example/user/rio/question/1443"
+  ],
+  "location": [
+    "https://relay.example/objects/477f874a-e3f9-4896-8bfa-eeb5ded45832",
+    {
+      "type": "Link",
+      "href": "urn:uuid:bcc223fc-53c6-4a70-8c04-09f990fa2c21",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": [
+    "https://social.example/user/lin/question/1443",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/kai/note/6724",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:question/1443",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "published": "2020-11-15T07:46:24Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:gateway.example,2025:collection/1443"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:files.example,2024:actor/2304",
+      "name": "Xu Okafor",
+      "attributedTo": [
+        {
+          "type": "Organization",
+          "id": "https://microblog.example/actor/y54Pev7QyR-0RiExIAfTf",
+          "name": "Mika Balogun",
+          "preferredUsername": "lin",
+          "inbox": "https://aggregator.example/user/dev/inbox"
+        },
+        {
+          "type": "Group",
+          "id": "https://calendar.example/user/mika/actor/0a59e9a7-0378-415d-9779-ab71e6592149",
+          "name": "Sam Okonkwo",
+          "inbox": "https://microblog.example/user/nova/inbox"
+        }
+      ],
+      "mediaType": "application/ld+json",
+      "rel": "urn:uuid:54df1bc3-0a56-4214-b7c5-cda668da2f8e"
+    },
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/user/xu/actor/5467",
+      "name": "Nova Balogun",
+      "height": 6542,
+      "mediaType": "video/mp4",
+      "preview": [
+        "urn:uuid:ab592937-4c98-497a-8ef5-ff71d1679fcd",
+        {
+          "type": "Document",
+          "id": "https://objectstorage.example/note/XjiA4FZI1scCoVJoldKdN",
+          "name": "seedlings"
+        }
+      ],
+      "rel": "urn:uuid:036043a3-4169-4eae-b709-5ed89166cb41"
+    },
+    {
+      "type": "Mention",
+      "href": "did:key:z7QpddwalBuwxAjzSUGKGr",
+      "name": "Nova Okafor",
+      "hreflang": "mi",
+      "mediaType": "text/plain",
+      "rel": "https://objectstorage.example/user/lin/mention/1443",
+      "width": 8401
+    },
+    {
+      "type": "Mention",
+      "href": "tag:gateway.example,2025:actor/9235",
+      "name": "Nova Okonkwo",
+      "height": 7604,
+      "hreflang": "mi",
+      "mediaType": "video/mp4",
+      "preview": [
+        "tag:aggregator.example,2026:mention/1443",
+        {
+          "type": "Link",
+          "href": "did:web:files.example:users:xu",
+          "mediaType": "text/plain"
+        }
+      ],
+      "rel": "https://chat.example/user/kai/mention/1443"
+    }
+  ],
+  "target": "did:key:zOz4JxYr3NVKyzrlNM81b8",
+  "to": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:09ccd32c-cc67-4460-983b-09626b83cc3b",
+      "name": "Rio Mbeki",
+      "inbox": "https://calendar.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/8345",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "updated": "2022-01-23T06:44:36Z",
+  "url": "urn:uuid:cb2cb0fa-b961-41b9-b53e-9e6f8df23ea4",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

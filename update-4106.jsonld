@@ -1,0 +1,176 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "UpdateAction": "https://schema.org/UpdateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:a0979b57-0f8a-4de9-9c77-4a1b6727fb46",
+  "type": [
+    "Update",
+    "UpdateAction"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01HYN600XNTCA1V9QTGXV2AC6E",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/4122",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01P25CKEM4SESJ4B9D7477EKZV",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:hqNgXN8l2awackigHQDNl",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "altitude": -54.2617,
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "https://photos.example/user/sam/note/4996"
+    },
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/419"
+    }
+  ],
+  "attributedTo": "tag:social.example,2025:actor/8931",
+  "bcc": [
+    "https://calendar.example/user/kai/actor/8417",
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/01G1QSGK1CHTGVRS8N33X99XKT",
+      "name": "Quinn Okafor"
+    }
+  ],
+  "bto": [
+    "https://aggregator.example/actor/01HVAZW801N6J6B707T54SCME6",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/15snX6St5C4nh0nkrJtOl",
+      "rel": "alternate"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/actor/01J8HM1XR8DD5JWMMN1V2Z911N",
+      "name": "Xu Okafor"
+    },
+    {
+      "type": "Person",
+      "id": "did:key:zTVuX8B4rKnB07NXRXNFAN",
+      "name": "Lin Mbeki",
+      "preferredUsername": "sam",
+      "inbox": "https://social.example/user/kai/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "did:key:zZqGH3C3BNePRH9N5kOOib",
+      "name": "Kai Mbeki",
+      "preferredUsername": "mika"
+    }
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/update/508d5dd2-0cf0-4380-96ea-747cb35dd4aa",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/update/c-WNYMg0t0qw1iK1HquVS",
+      "mediaType": "image/png",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:1b4c90d0-f62d-408a-b832-1c2f0f88b85f"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/8a96ab36-988a-403b-8442-d7e1fca00b5a"
+    }
+  ],
+  "endTime": "2024-11-09T14:48:57Z",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "did:web:relay.example:users:ana",
+      "name": "compost"
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/user/kai/note/4bc93cd8-307a-4e44-82aa-b2a1a4325617",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/3169"
+    }
+  ],
+  "icon": [
+    "https://photos.example/media/_px6nrxnLCnNvSneEOVPA.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/BfULAVmyPrNnjHLgKkpxD.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "urn:uuid:602731cd-d903-48db-a925-56a7d2c7a66e",
+    "https://calendar.example/update/nFrUyrWGDMxqnOry7sHD8"
+  ],
+  "instrument": [
+    "https://objectstorage.example/objects/709ed2a6-48d9-4973-ac21-8cdfbde4171b",
+    {
+      "type": "Link",
+      "href": "https://photos.example/update/4106",
+      "rel": "webmention"
+    }
+  ],
+  "location": "https://microblog.example/user/ana/place/4106",
+  "mediaType": "image/png",
+  "object": "https://social.example/objects/9638114d-808a-439e-88f5-02adc07f9e0c",
+  "preview": [
+    "https://aggregator.example/user/quinn/update/e5af2a48-0d3b-4065-8d89-1c985047604f",
+    "did:web:gateway.example:users:mika",
+    "urn:uuid:93ed43d6-3461-4464-b054-0df77a555795",
+    "https://calendar.example/objects/796330a0-cfc4-424e-a7af-619fe464817f"
+  ],
+  "published": "2022-03-27T22:34:52Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/objects/5840d2f6-34e5-4188-82f9-4279cf3f1948"
+  },
+  "result": [
+    "https://files.example/objects/de666188-e9e3-416e-8548-f3dbd4a3c69f",
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01HAPQ792GD9BX9H4NY1CBC18E",
+      "name": "compost"
+    }
+  ],
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2021-06-10T23:53:04Z",
+  "updated": "2022-06-21T07:59:57Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

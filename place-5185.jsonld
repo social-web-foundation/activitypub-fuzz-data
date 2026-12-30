@@ -1,0 +1,218 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "schema": "https://schema.org/",
+      "geo": "https://schema.org/geo",
+      "GeoCoordinates": "https://schema.org/GeoCoordinates"
+    }
+  ],
+  "id": "https://objectstorage.example/objects/0eae37cd-2745-45e0-85b6-dafdf1176a1d",
+  "type": [
+    "Place",
+    "schema:Place"
+  ],
+  "attributedTo": [
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/actor/01J8G8DVRRRKG1HT6SSH33AQ7P",
+      "name": "Rio Okafor",
+      "inbox": "https://files.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/4419"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "did:key:zeM5AEVKb2AsMC51Ehdj6S",
+      "name": "Sam Okafor"
+    },
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/01NK4CGHV4YQ4XFACS4GPYBW1S",
+      "name": "Dev Dlamini",
+      "inbox": "https://chat.example/user/xu/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "urn:uuid:e4cae73a-b7e5-4de3-ab41-f47b54124b1e",
+      "name": "Ana Okonkwo",
+      "inbox": "https://aggregator.example/user/nova/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "tag:microblog.example,2024:actor/7671",
+      "name": "Nova Dlamini",
+      "preferredUsername": "lin",
+      "inbox": "https://microblog.example/user/xu/inbox"
+    }
+  ],
+  "cc": "as:Public",
+  "contentMap": {
+    "en": "Compost turning day falls on the first Saturday of May. (en)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "context": {
+    "type": "Note",
+    "id": "https://calendar.example/note/1419",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "duration": "PT11H1M30S",
+  "endTime": "2019-06-26T21:35:06Z",
+  "generator": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/01K2MHG7NM90J7YDBCJM3XHP3Z"
+    },
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/3921",
+      "name": "seedlings"
+    },
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/1877",
+      "name": "perennials",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "image": [
+    "https://aggregator.example/media/3FcghLTAHCAVZOlr7TCyr.jpg",
+    "https://relay.example/media/XyL9BqtK7RvphoUUWpaCp.jpg",
+    "https://objectstorage.example/media/3YrNRzvLKWT6h6CMmyFO_.jpg"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/sam/place/daec8904-3ce5-4dd4-804d-f48a23fb98c5",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:nova",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/rio/place/6f043da7-355e-4ef0-8b84-1f431c131396"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/place/Q0DA4XPBQXPXZShzr_H_V",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "location": "https://chat.example/user/mika/place/5185",
+  "longitude": 10.9268,
+  "mediaType": "text/plain",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/01GHJABG6V57HMVMYYRPNEDF58",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Note",
+      "id": "did:web:objectstorage.example:users:kai",
+      "name": "harvest",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:2e02aadd-8104-4c9e-b6e7-398eb3a06170",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "published": "2020-12-10T09:07:32Z",
+  "radius": 99.91,
+  "replies": "https://chat.example/user/lin/collection/5185",
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2022-10-23T03:29:25Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "to": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:bef8b4e3-43d2-4404-af34-2e5be2417f13",
+      "name": "Kai Balogun",
+      "preferredUsername": "quinn",
+      "inbox": "https://objectstorage.example/user/rio/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "urn:uuid:559d5445-d294-49b3-b2c6-3973182ecdbb",
+      "name": "Sam Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://gateway.example/user/nova/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://relay.example/actor/vr7u91vyXz0x_G9Q_DZOi",
+      "name": "Sam Okafor"
+    },
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/user/kai/actor/1531",
+      "name": "Rio Balogun",
+      "preferredUsername": "sam"
+    }
+  ],
+  "units": "feet",
+  "updated": "2022-11-15T04:19:25Z",
+  "url": [
+    "https://chat.example/place/hfwsihWm5zfcH_zOKzou_",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/nova/place/5185",
+      "hreflang": "en",
+      "mediaType": "audio/mpeg",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://microblog.example/objects/f4a8cb37-2eb7-4bf4-82ab-5b5f41df3a9b",
+          "mediaType": "video/mp4",
+          "rel": "enclosure"
+        },
+        {
+          "type": "Link",
+          "href": "https://files.example/link/5185"
+        },
+        {
+          "type": "Link",
+          "href": "https://social.example/user/mika/link/5185",
+          "mediaType": "image/jpeg"
+        },
+        {
+          "type": "Link",
+          "href": "did:plc:PuX0AXW8t0FYQSotIEca4",
+          "mediaType": "text/html"
+        }
+      ],
+      "width": 4614
+    }
+  ],
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Home",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "2490 Cedar Ave",
+    "vcard:locality": "Riverton",
+    "vcard:region": "NY",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "27610"
+  },
+  "geo": {
+    "type": "GeoCoordinates",
+    "schema:latitude": -64.2384,
+    "schema:longitude": 10.9268
+  }
+}

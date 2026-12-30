@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/user/rio/tentativeaccept/1763295c-bf8d-43f1-8fd9-a2e3f0337528",
+  "type": [
+    "TentativeAccept",
+    "Accept",
+    "Action"
+  ],
+  "actor": {
+    "type": "Application",
+    "id": "tag:microblog.example,2025:actor/8436",
+    "name": "Mika Okonkwo",
+    "inbox": "https://chat.example/user/ana/inbox"
+  },
+  "altitude": -42.6633,
+  "audience": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:c33309e0-1dd6-4279-a166-dc27eb2d6500",
+      "name": "Quinn Okafor"
+    },
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/01J7YCJDSHB4RE0BARGDY3SD52",
+      "name": "Ana Balogun",
+      "preferredUsername": "nova",
+      "inbox": "https://microblog.example/user/mika/inbox"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/01MMFVYN8PPC5MMRYP7764D3W8",
+      "name": "Quinn Okafor",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/a9bfef1e-3b9d-40bc-9c48-6ef060e353bd",
+      "rel": "webmention"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/pRSfSqhENIziLWC4bG_da",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/xu/actor/e358131b-ab87-4447-9a11-acbf151b1040",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:xu",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT11H43M7S",
+  "endTime": "2020-07-08T01:15:52Z",
+  "generator": {
+    "type": "Article",
+    "id": "tag:relay.example,2025:note/8577",
+    "name": "gardening"
+  },
+  "image": [
+    "https://gateway.example/media/8ZruoEIUJqFSCDZKTvrG7.jpg",
+    "https://calendar.example/media/u96fxRy3IiY7GtzrvX8Fi.jpg",
+    "https://photos.example/media/9Iqrgd2NuPTS5_V3EmW7M.jpg"
+  ],
+  "inReplyTo": "https://chat.example/objects/b5d5e71e-1a1e-41cd-b9a1-1cef63f29edf",
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:rio",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/tentativeaccept/01F2JZCSK0M2E61V89EXM9R7XH",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:ZR8nbp7zEXj4JjuC2b5jb",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    "https://microblog.example/place/01HWJKJ2ATH0QF94QXV3WAJTKD",
+    {
+      "type": "Link",
+      "href": "tag:files.example,2024:place/1709",
+      "mediaType": "image/png"
+    }
+  ],
+  "mediaType": "text/plain",
+  "object": [
+    "https://aggregator.example/objects/67c561fd-8de8-4ef4-bbd3-eec1e07f24e0",
+    "did:plc:sGXaEYxj4T6OeYz9TIs2u"
+  ],
+  "published": "2022-07-27T05:44:09Z",
+  "result": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/01HFWKNKF65D4YE6DFZESQ5DDR"
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/objects/42ef26e6-d5b6-4045-a5bb-bd19b5561b93",
+      "name": "seedlings",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    "https://files.example/objects/a4578433-7aaf-46de-b9ef-9f226389cbb7",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/objects/1e31c9f7-c2a7-42d7-9c37-33d059d84c3e",
+      "name": "#orchard"
+    }
+  ],
+  "target": "https://gateway.example/user/quinn/tentativeaccept/1709",
+  "to": [
+    {
+      "type": "Organization",
+      "id": "https://photos.example/user/xu/actor/a62b338b-c2cb-41ae-b7cc-0f3b3d6df143",
+      "name": "Xu Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:2LA9bdyutfmA7qjoLfRb7",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "updated": "2026-02-18T09:24:08Z",
+  "url": [
+    "https://calendar.example/objects/8f7b5e0c-1e1d-4b59-9335-5a6bc3186942",
+    "https://microblog.example/tentativeaccept/1709",
+    "https://relay.example/tentativeaccept/1709"
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

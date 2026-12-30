@@ -1,0 +1,150 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "urn:uuid:9fd1f516-b53f-4bbe-a509-38b6b2c1d4cb",
+  "type": [
+    "Remove",
+    "Activity"
+  ],
+  "actor": "https://microblog.example/objects/e392b87d-81c8-49ec-828c-6c3fbb1f711a",
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/194"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/objects/b66ed673-87a2-4ad9-bc1b-1f2dace3893a"
+    },
+    {
+      "type": "Page",
+      "id": "https://social.example/note/2824",
+      "name": "apiary",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "attributedTo": {
+    "type": "Application",
+    "id": "https://microblog.example/user/dev/actor/c6b68a1c-5cb6-4563-9b84-ae54e071332d",
+    "name": "Nova Okonkwo",
+    "inbox": "https://microblog.example/user/nova/inbox"
+  },
+  "audience": [
+    "tag:microblog.example,2026:actor/741",
+    {
+      "type": "Group",
+      "id": "urn:uuid:108c1a34-9607-4a4e-ae78-25a9cbdf758e",
+      "name": "Kai Balogun",
+      "inbox": "https://gateway.example/user/kai/inbox"
+    }
+  ],
+  "bcc": [
+    "did:web:chat.example:users:quinn",
+    "urn:uuid:0707fa9f-3eb4-470b-994b-2d642ecb7822",
+    "urn:uuid:e249380b-5e39-4aef-88ca-0dfd6efc681b",
+    "did:web:gateway.example:users:kai"
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "duration": "PT3H29M12S",
+  "endTime": "2024-08-25T05:26:03Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://social.example/user/sam/remove/2799",
+    "mediaType": "text/plain"
+  },
+  "icon": [
+    "https://objectstorage.example/media/k-MCnqIIqmudl3evKeVB3.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/pdVLAMkMCCzEsNjsWWheO.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/yKMfLdok3cvlAp3nGN58M.jpg"
+    }
+  ],
+  "image": [
+    "https://objectstorage.example/media/PlmLUb5nseyRIRi2JN1sZ.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/Exue_ZkRwyrrcRtHyvbXw.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://microblog.example/user/kai/remove/ba2277a1-0364-4a63-addb-88d43e846f36",
+    "mediaType": "image/jpeg"
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Mika's allotment",
+      "latitude": 25.1227,
+      "longitude": 106.5705
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/nova/place/1cd493f0-9bc5-4730-b332-c90cd65be6de",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "published": "2019-05-28T05:06:38Z",
+  "replies": "https://calendar.example/collection/01MKVH2WA0Y03N4WM2PT4EBH0X",
+  "result": [
+    "urn:uuid:3f92d5b4-77f9-45e9-abc0-f21af29ae39b",
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/1225",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "summaryMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)"
+  },
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/5cfb46f7-baa5-4f96-8652-4e78fbfbc66e",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/remove/Nnk9S2R17glY8rbKHIv5F",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/xu/remove/d4a4e3fb-882a-49f6-ac6e-ed1d055c0458",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/hyeo3vTLjEKt6QfWUTbvn",
+      "name": "Rio Okafor"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2025-10-28T18:12:38Z",
+  "url": [
+    "https://social.example/user/kai/remove/2799",
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:remove/2799",
+      "attributedTo": "https://microblog.example/actor/Qwh0uXQqhndfxGeTkRf0k",
+      "hreflang": "ga",
+      "mediaType": "application/ld+json",
+      "rel": "https://social.example/user/ana/link/a91656bf-8cdd-4489-b34a-aa9202ae49c8",
+      "width": 3086
+    }
+  ]
+}

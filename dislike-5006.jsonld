@@ -1,0 +1,131 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DislikeAction": "https://schema.org/DislikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/user/quinn/dislike/e208604f-4519-406f-9375-aa8843b2e4c7",
+  "type": [
+    "Dislike",
+    "DislikeAction"
+  ],
+  "actor": "https://objectstorage.example/user/kai/actor/a3c7eda4-9e4c-4c62-95d8-f6fbfe86dce7",
+  "altitude": 56.6826,
+  "attachment": [
+    "https://chat.example/user/lin/dislike/5006",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/lin/note/d4962a03-68d8-4651-926e-3062aa2e95fc",
+      "name": "apiary"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://chat.example/user/sam/actor/6ddd923f-d29a-495e-801b-af03700e5152",
+    "mediaType": "audio/mpeg",
+    "rel": "preview"
+  },
+  "bto": [
+    "https://files.example/user/rio/actor/218d7045-9a80-4d34-a4fa-84e26704d615",
+    {
+      "type": "Link",
+      "href": "urn:uuid:8daa5585-c021-41bb-ac86-5bc6e78a6f02",
+      "mediaType": "text/html"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/qe4fRrWcJ1UpDpol0mm__.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/XKrSY5_aY2A-udK36RGL3.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/ITEm0aHYgnkQwrXfORy3S.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://gateway.example/dislike/Y_1NETOEnek-BVW2nMgc0",
+    {
+      "type": "Document",
+      "id": "did:plc:cgg8d5Njz7xOwaFgT2neV",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:f4c11ce1-c77e-4810-b661-c9f6ecf354c9",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": "tag:files.example,2024:dislike/5006",
+  "location": {
+    "type": "Place",
+    "name": "Kai's bench",
+    "latitude": -20.4073,
+    "longitude": 15.5855
+  },
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+  },
+  "object": [
+    "tag:chat.example,2025:dislike/5006",
+    {
+      "type": "Note",
+      "id": "https://social.example/user/dev/note/3aa326d1-ab48-4ad3-897a-b3c8e73dd1f4",
+      "name": "orchard",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "origin": [
+    "https://photos.example/objects/6b227b39-e844-4645-a001-b8df90a6dc2b",
+    "https://chat.example/dislike/5006"
+  ],
+  "published": "2022-12-16T16:52:57Z",
+  "result": [
+    "did:web:microblog.example:users:quinn",
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2025:dislike/5006",
+      "rel": "webmention"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2021-05-09T10:41:01Z",
+  "summaryMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "tag": [
+    "https://files.example/hashtag/2Mq5HKWaWH61EEWRb-3W7",
+    {
+      "type": "Link",
+      "href": "https://photos.example/hashtag/ND5eiixz_BMHxkRVvSELn",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "target": {
+    "type": "Link",
+    "href": "https://gateway.example/user/lin/dislike/5006",
+    "rel": "preview"
+  },
+  "updated": "2026-07-06T01:04:47Z",
+  "url": [
+    "https://calendar.example/dislike/01PNKYB5J6MYAWRTMRR3A3WM4S",
+    "https://aggregator.example/dislike/01MP0TRXGN2X0TR4WAXF9NH0K4"
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

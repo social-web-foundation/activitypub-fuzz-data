@@ -1,0 +1,161 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "urn:uuid:083ac636-7cb0-4ee0-96ea-7da194e702fc",
+  "type": "Add",
+  "actor": [
+    "https://files.example/actor/01NXXFAEC67MA7SY1JG9T4C4QZ",
+    {
+      "type": "Group",
+      "id": "https://calendar.example/user/xu/actor/0f1bb61d-3de9-4f66-acfc-34cd49bdf0e4",
+      "name": "Ana Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://photos.example/user/quinn/inbox"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/b1c6b0ae-2521-4bd4-9aa0-2d14a0aa0ef9",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/actor/9872",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/2e600863-c18d-45db-9c0f-1e8e28fd891e",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:mWTTiyEad9cG9XIWaTa2b",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": [
+    "did:web:social.example:users:nova",
+    "tag:microblog.example,2026:actor/5202",
+    "https://relay.example/actor/7855",
+    "https://chat.example/actor/2223"
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/9amDBa-OerJLrPo6GmaSj",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/rio/actor/9104",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "cc": "as:Public",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/add/1147",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/2b043023-7d42-47f0-9a17-992dceeaab54"
+    }
+  ],
+  "duration": "PT3H18M38S",
+  "endTime": "2020-09-01T17:31:32Z",
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/6QAjmZXq383t2ifcOuKl_.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/sFiNkzRkR4zkkkNPc_RSM.jpg"
+    }
+  ],
+  "instrument": "https://social.example/add/yiipp9X7PYfoaYhjCvH1L",
+  "location": [
+    "https://microblog.example/user/nova/place/1147",
+    "https://gateway.example/user/kai/place/1147"
+  ],
+  "mediaType": "text/plain",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    "urn:uuid:d3470307-6714-450d-892f-546c2d95b1d4",
+    {
+      "type": "Page",
+      "id": "did:web:chat.example:users:sam",
+      "name": "gardening"
+    }
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "did:web:gateway.example:users:sam"
+  },
+  "preview": {
+    "type": "Link",
+    "href": "did:plc:b4WRiEY5uBimMBoKiIyNm",
+    "mediaType": "image/png"
+  },
+  "published": "2020-10-13T11:02:15Z",
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/lin/add/3694e1a9-ce8e-41f9-a57a-27a45fd3fcc8",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2026:add/1147",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2023-11-06T02:32:02Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "target": [
+    {
+      "type": "Article",
+      "id": "https://calendar.example/user/dev/note/691d408f-4419-4736-8924-329431d02492",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:3798c342-5292-4b7d-af63-26d38e04918c"
+    },
+    {
+      "type": "Article",
+      "id": "urn:uuid:35dac4e8-52e8-4ee1-a30d-3284ce7c3b02",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "to": [
+    "https://social.example/user/nova/actor/f34ea909-882b-4610-963d-07b350c21e15",
+    {
+      "type": "Person",
+      "id": "urn:uuid:464b74ba-eed9-4a2e-be33-199acc0fedf4",
+      "name": "Lin Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/nova/actor/1944",
+      "rel": "canonical"
+    }
+  ],
+  "updated": "2019-04-23T13:45:43Z",
+  "undoActivity": "https://relay.example/undo/arYTquL1NhmYgVa7dPfSo"
+}

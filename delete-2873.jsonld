@@ -1,0 +1,165 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DeleteAction": "https://schema.org/DeleteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/delete/2873",
+  "type": [
+    "Delete",
+    "Activity",
+    "DeleteAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://aggregator.example/objects/560f7570-640c-4f77-a295-5e8c7c0d813d",
+    "mediaType": "text/plain"
+  },
+  "altitude": -18.8531,
+  "attributedTo": {
+    "type": "Person",
+    "id": "https://gateway.example/actor/3856",
+    "name": "Sam Dlamini",
+    "preferredUsername": "mika"
+  },
+  "audience": [
+    "https://chat.example/actor/01NG3P37DC3R7CDKGM1ZGWYZXR",
+    "https://files.example/objects/f1a8a444-c431-45f0-b4f0-664d1cf6a2a7",
+    "https://photos.example/user/rio/actor/2ccb24a4-77dc-4352-9b99-123f8dafb3e9",
+    "urn:uuid:3571cf15-c117-48ef-8847-295ffb9f2c66"
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/QPsDZXpivGoe_Us1ozQ9c"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/nova/actor/2786",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/QeejKQMND89uzNMKB3QGa",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/4001d422-ac72-43a1-bb6d-fe9c65c9eecc",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "contentMap": {
+    "en": "A rooftop garden feeds the office through the winter. (en)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "duration": "PT6H35M11S",
+  "endTime": "2024-02-05T14:51:08Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/delete/2873",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/quinn/delete/2873",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:0dea9d98-f742-4867-9d29-1cf4d85dcd83",
+      "mediaType": "image/png"
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://relay.example/media/GDAEX8q0J3jUnhGCF4HpT.jpg"
+  },
+  "image": "https://gateway.example/media/D0nXLInSIJAWfwCnHAshL.jpg",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    {
+      "type": "Article",
+      "id": "https://relay.example/objects/0dc1aac0-fbe9-4168-bd6f-3d269ecf2c2d",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:fa3887ad-9b3b-4756-b981-15f9dfb2c87b",
+      "mediaType": "text/plain"
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "urn:uuid:d4bda7a6-5d5c-4e2e-9d17-57cec48c09a2",
+    "mediaType": "text/html"
+  },
+  "replies": "did:web:relay.example:users:xu",
+  "result": [
+    "https://relay.example/delete/01N3RNNPTBYMYH2Q021W2DSV1R",
+    {
+      "type": "Article",
+      "id": "https://relay.example/objects/c46b8b5a-634b-4530-98b6-07698dfe9a7e"
+    }
+  ],
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://social.example/actor/01FX6655HYKDDKC7T09TJ7Y7KR",
+      "name": "Kai Okafor",
+      "attributedTo": {
+        "type": "Link",
+        "href": "https://chat.example/user/dev/actor/7814",
+        "mediaType": "image/png",
+        "rel": "webmention"
+      },
+      "height": 8587,
+      "mediaType": "application/ld+json",
+      "width": 9246
+    },
+    {
+      "type": "Mention",
+      "href": "tag:relay.example,2025:actor/290",
+      "name": "Quinn Okonkwo",
+      "width": 1375
+    },
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/objects/4fddb22e-7435-463d-a7c8-f119acf3a796",
+      "name": "Lin Balogun",
+      "attributedTo": [
+        "https://chat.example/user/mika/actor/8bfcde97-b8cb-41a6-9cf1-b933152f8a63",
+        "tag:photos.example,2025:actor/2455",
+        "https://relay.example/user/sam/actor/bbc4c379-4573-485c-82aa-2191b8cafa87",
+        "https://chat.example/user/nova/actor/7805"
+      ],
+      "hreflang": "fr",
+      "rel": "https://social.example/user/quinn/mention/5298ee80-3f30-46ac-af76-ae6076aae38d",
+      "width": 1901
+    },
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/user/kai/actor/c26b41d8-8651-4f05-bc8e-aeb52438cd87",
+      "name": "Quinn Dlamini",
+      "mediaType": "text/plain",
+      "preview": {
+        "type": "Article",
+        "id": "tag:chat.example,2026:note/7986"
+      }
+    }
+  ],
+  "to": [
+    "https://social.example/actor/hMkjKCzhUlNU9S-1fRMSY",
+    "tag:relay.example,2026:actor/2798",
+    "https://social.example/actor/muSQfvF_6Sro-cg_Fchs9",
+    "did:plc:vIk9J3rnXoaQ91vh9b1bN"
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

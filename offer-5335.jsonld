@@ -1,0 +1,169 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:photos.example,2026:offer/5335",
+  "type": [
+    "Offer",
+    "Action"
+  ],
+  "actor": {
+    "type": "Person",
+    "id": "https://photos.example/objects/61c5e50b-191a-4787-ae27-13ee59c3bde4",
+    "name": "Nova Dlamini",
+    "inbox": "https://gateway.example/user/sam/inbox"
+  },
+  "attachment": "tag:aggregator.example,2026:offer/5335",
+  "audience": [
+    "tag:relay.example,2026:actor/2897",
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/actor/01PW6E334436S70X6NS9XME4KA",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "nova"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:f3ac0911-42c1-4b43-9ea8-faab4e811a0a",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01GE2XD6HFZA0S8JWQN175YBKG",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/actor/6bec63c6-7ffe-4efe-8c70-72c63560cd37",
+      "mediaType": "text/html"
+    }
+  ],
+  "cc": [
+    "urn:uuid:36e577c1-a357-44ff-aee8-d26294e575b9",
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/e911036d-b2f7-49be-9b14-b282e6ae2d6c",
+      "mediaType": "image/png"
+    }
+  ],
+  "context": "tag:microblog.example,2025:offer/5335",
+  "duration": "PT2H56M56S",
+  "endTime": "2021-05-14T19:16:00Z",
+  "generator": [
+    "https://calendar.example/user/xu/offer/2df9836c-408b-46a5-bca3-16d8853bb11e",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/xu/note/9113",
+      "name": "greenhouse",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "image": [
+    "https://relay.example/media/nN685Bg1QU9fpQO_8Ih-_.jpg",
+    "https://files.example/media/CUmgGDA80SI703Hhjfgd3.jpg",
+    "https://gateway.example/media/XA4cSVJW-7y5TUixz7_LS.jpg",
+    "https://calendar.example/media/AI76VX0lxyoK3FoDKzlmq.jpg"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:817b2ab9-71e1-42f0-85c8-298ddc6e2e6c",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/offer/01PTD150Z3K1VP62T6M88G4NVB",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/offer/ua_ZrD3fUUH1H8rfBu6M7",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:offer/5335",
+      "mediaType": "text/html"
+    }
+  ],
+  "instrument": [
+    "https://social.example/offer/5335",
+    "https://social.example/objects/9b2f00b1-c2b4-4d4e-8d67-ea3168e4505c"
+  ],
+  "location": [
+    "https://relay.example/user/lin/place/5335",
+    {
+      "type": "Place",
+      "name": "Nova's allotment",
+      "latitude": -29.4255,
+      "longitude": -50.9446,
+      "radius": 47.17,
+      "units": "km"
+    }
+  ],
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": {
+    "type": "Page",
+    "id": "https://microblog.example/note/PmJC7-4xmFS4Q6995BEip",
+    "name": "apiary",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "preview": [
+    "https://photos.example/offer/5335",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/cQOb4WfLRb2-FET7PYDFV",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:ee6d8694-94bb-4a41-b04d-8ae326e350e4"
+    }
+  ],
+  "published": "2022-11-05T22:14:26Z",
+  "replies": "https://files.example/collection/01ERFC3B8C0W57XX92E04P8NYK",
+  "startTime": "2026-09-03T08:58:47Z",
+  "summaryMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "tag": [
+    "https://calendar.example/hashtag/jHatyceaOasonuHJ9LD2l",
+    {
+      "type": "Note",
+      "id": "urn:uuid:f0a3a6e1-4b2d-44f3-9da5-642725447413",
+      "name": "#seedlings"
+    }
+  ],
+  "target": [
+    {
+      "type": "Note",
+      "id": "https://files.example/note/5765"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:ycfb8pHnxYQB49nvqR06q",
+      "rel": "canonical"
+    }
+  ],
+  "to": [
+    "https://social.example/actor/sVaM3EyMK6yVTIk0JvzP8",
+    {
+      "type": "Person",
+      "id": "https://photos.example/user/dev/actor/167bf238-c149-4141-8dcb-51940f4c538c",
+      "name": "Quinn Dlamini"
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

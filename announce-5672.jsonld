@@ -1,0 +1,130 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/db70"
+  ],
+  "id": "https://microblog.example/announce/01JB8RJB2TNE617YTWG8C0FQE8",
+  "type": "Announce",
+  "attachment": [
+    "tag:calendar.example,2026:announce/5672",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/60dcddd9-dcb3-4a40-a6e1-dd5c62beedea"
+    }
+  ],
+  "attributedTo": [
+    "https://chat.example/actor/7275",
+    {
+      "type": "Link",
+      "href": "urn:uuid:cbae7452-da76-47ea-b628-926cf68c38ad",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": [
+    "https://aggregator.example/actor/8755",
+    "https://gateway.example/actor/01NYYDS4S3Z2RHZHR95DRWB9D4",
+    "tag:chat.example,2024:actor/9276",
+    "https://relay.example/actor/5Lno0_DV5omO2-t9IpgrO"
+  ],
+  "bto": [
+    {
+      "type": "Group",
+      "id": "https://photos.example/objects/8035802b-a20b-419f-80ec-60284e56c0de",
+      "name": "Nova Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/9552",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "cc": [
+    "https://files.example/objects/e667aba2-eb98-4a6e-9f38-b603596aa752",
+    "https://social.example/user/kai/actor/3531",
+    "https://social.example/objects/34f488e4-20ed-4ada-9e16-99d5190617f7",
+    "https://calendar.example/actor/5150"
+  ],
+  "context": {
+    "type": "Link",
+    "href": "https://social.example/announce/5672",
+    "mediaType": "audio/mpeg",
+    "rel": "enclosure"
+  },
+  "duration": "PT6H41M29S",
+  "endTime": "2023-08-07T07:42:45Z",
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://social.example/announce/gJcQZqzDfQgjTztfggWwT"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:f04e870e-db34-47ee-b063-e0730a10f277",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:0a238372-a056-41c6-b1ee-5780a1fcf343",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:announce/5672",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Nova's allotment",
+      "latitude": 68.4783,
+      "longitude": 97.8436
+    },
+    {
+      "type": "Place",
+      "name": "Rio's allotment",
+      "latitude": -6.5526,
+      "longitude": -98.5571,
+      "radius": 217.67,
+      "units": "miles"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "origin": [
+    "did:plc:bnvdULBgXJMYSRZN77nDo",
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/FAinO2rJ0Vl0PZ5wUoAX5",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "did:web:social.example:users:lin",
+      "rel": "canonical"
+    }
+  ],
+  "published": "2019-12-04T22:19:50Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/collection/01N92FJNK546Y6XHMY18VMM33V"
+  },
+  "result": "https://gateway.example/objects/7abbb4b1-b096-4dee-a4fa-825159e6ee5c",
+  "startTime": "2021-07-14T00:47:28Z",
+  "target": [
+    "https://calendar.example/user/kai/announce/5672",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/4f49e3cb-b625-45d6-a08a-36f6c56551e2"
+    }
+  ],
+  "to": "urn:uuid:e392bac1-439c-4411-a59a-7cde8322f97f",
+  "object": {
+    "type": "RemoveAll",
+    "actor": "https://files.example/actors/FUxWq0M7WTARSz9EOqNeB",
+    "target": "https://aggregator.example/collections/dlvYl17iPKXxTLWAXkWLX"
+  }
+}

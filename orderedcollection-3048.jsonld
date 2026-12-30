@@ -1,0 +1,154 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/5711"
+  ],
+  "type": [
+    "OrderedCollection",
+    "Collection"
+  ],
+  "orderedItems": [
+    {
+      "type": "Note",
+      "id": "https://social.example/objects/20b7d8ca-1875-4ac7-b4a8-c6288cefcef5",
+      "name": "apiary"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:14ec99dc-de2a-49ab-ba50-b6b8540090c3",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    }
+  ],
+  "totalItems": 2,
+  "altitude": 32.6289,
+  "attachment": {
+    "type": "Article",
+    "id": "https://objectstorage.example/note/01M2PZ9Y1RMP10SRF0C3WWMGYB"
+  },
+  "attributedTo": {
+    "type": "Application",
+    "id": "https://microblog.example/objects/5ed07d08-bab6-4a5c-a85f-067851507e9e",
+    "name": "Mika Dlamini",
+    "preferredUsername": "quinn"
+  },
+  "audience": [
+    "urn:uuid:bedac883-d1da-49fc-bd6d-126edabcdae1",
+    "https://relay.example/actor/JCy8hX7_TxP9FklwhqHa9",
+    "urn:uuid:30f3befb-ccbc-4e9f-bec6-c5025d7e46e9",
+    "https://photos.example/user/kai/actor/111"
+  ],
+  "bcc": [
+    "urn:uuid:66f76053-e2f3-4987-90ea-1176f8956acc",
+    {
+      "type": "Application",
+      "id": "https://microblog.example/user/kai/actor/103980ca-ffaf-411c-93a1-4e62b1793d92",
+      "name": "Ana Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/quinn/actor/3643",
+      "mediaType": "image/png"
+    }
+  ],
+  "bto": {
+    "type": "Organization",
+    "id": "https://microblog.example/objects/aead9b91-82d2-4e59-a453-b3dcb4fcfe89",
+    "name": "Quinn Okafor"
+  },
+  "cc": [
+    "did:web:objectstorage.example:users:nova",
+    {
+      "type": "Organization",
+      "id": "tag:calendar.example,2024:actor/5675",
+      "name": "Rio Okonkwo"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": {
+    "type": "Link",
+    "href": "https://calendar.example/user/nova/orderedcollection/3048",
+    "rel": "alternate"
+  },
+  "current": {
+    "type": "OrderedCollectionPage",
+    "id": "https://gateway.example/user/lin/page/3048",
+    "partOf": "https://calendar.example/user/dev/collection/3048"
+  },
+  "duration": "PT4H47M2S",
+  "endTime": "2024-05-01T06:50:23Z",
+  "image": {
+    "type": "Image",
+    "url": "https://calendar.example/media/KaeWU60p8639ufQkFRpbB.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://calendar.example/user/sam/orderedcollection/be8dffcb-b0c7-429b-b5b1-1cfe2425752e",
+    "urn:uuid:916556f3-57d5-41fd-b0ed-cc1dc9378095",
+    "https://photos.example/user/rio/orderedcollection/3048",
+    "https://objectstorage.example/user/xu/orderedcollection/3048"
+  ],
+  "last": {
+    "type": "Link",
+    "href": "tag:relay.example,2026:page/3048"
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Quinn's greenhouse",
+      "latitude": 31.7205,
+      "longitude": -149.5203
+    },
+    {
+      "type": "Place",
+      "name": "Dev's bench",
+      "latitude": -31.8725,
+      "longitude": -57.4974
+    },
+    {
+      "type": "Place",
+      "name": "Xu's garden",
+      "latitude": -47.0435,
+      "longitude": 82.5713,
+      "radius": 136.41,
+      "units": "inches"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": {
+    "type": "Link",
+    "href": "https://calendar.example/user/rio/orderedcollection/855d333d-18e0-440a-aadb-9def98c2d9b3"
+  },
+  "published": "2021-06-03T02:23:36Z",
+  "startTime": "2023-11-01T15:56:39Z",
+  "summaryMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://photos.example/actor/01MWCHSHN4S7SY89EQ2ACDK8RF",
+      "name": "Dev Dlamini"
+    },
+    {
+      "type": "Person",
+      "id": "https://files.example/actor/01M4GG5H0K6F0Q4YJHFHQE0834",
+      "name": "Sam Dlamini",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Service",
+      "id": "did:key:znX6IMJcEojxeB6T5mtdqZ",
+      "name": "Lin Balogun",
+      "preferredUsername": "dev"
+    }
+  ],
+  "updated": "2024-02-16T11:13:00Z",
+  "url": [
+    "did:web:microblog.example:users:dev",
+    "https://microblog.example/user/quinn/orderedcollection/3048"
+  ],
+  "followingOf": "https://social.example/actors/dPY39oguWP79nv0QOB2Qo"
+}

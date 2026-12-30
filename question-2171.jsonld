@@ -1,0 +1,179 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AskAction": "https://schema.org/AskAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/objects/a927aa1f-cbd6-4b0e-86a7-b1eed8033ff7",
+  "type": [
+    "Question",
+    "AskAction"
+  ],
+  "anyOf": [
+    "https://files.example/question/01JEHY8S8R03ND3A5RN3W7C0Q0",
+    "https://calendar.example/question/01J0SDJ9YS7KS75FE1Y558TGJ4",
+    "https://objectstorage.example/user/rio/question/2171",
+    "https://social.example/objects/5d059a94-eb68-4a28-af61-5a44f738d436"
+  ],
+  "closed": true,
+  "attachment": [
+    "https://microblog.example/user/xu/question/ae4cc118-68bc-4b9f-9b2b-fd03587103ab",
+    "did:plc:WE9OFdbqbaedIjYEBh5k8"
+  ],
+  "audience": [
+    "https://files.example/user/quinn/actor/5344",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/actor/92e7e5e9-a84b-46eb-b2c2-95922bc5c804",
+      "mediaType": "image/png"
+    }
+  ],
+  "bcc": [
+    "did:plc:94ibgrV4cvwSelPga1r1O",
+    {
+      "type": "Application",
+      "id": "tag:gateway.example,2025:actor/6484",
+      "name": "Ana Balogun",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/actor/1127"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/1syqaf_imxJIs9X1SXnbT",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/ana/actor/6535",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01GMBW7ES6KF3B70H4H5YZCZPM",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": {
+    "type": "Link",
+    "href": "https://photos.example/user/ana/question/7d797d45-2d25-4d01-aa79-54e3d6b7baeb",
+    "mediaType": "application/ld+json"
+  },
+  "duration": "PT3H41M6S",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/mDze_gFNOw9FN955hVAji.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/Te-U76fCBRQTM5nuuaTN7.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/_gc5Gf8zxnoHmSOLOQkc9"
+    },
+    {
+      "type": "Page",
+      "id": "https://files.example/note/GGgs9bNFrmw8krM2-DDEl",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "instrument": [
+    "https://microblog.example/question/2171",
+    {
+      "type": "Page",
+      "id": "https://files.example/user/quinn/note/9090",
+      "name": "orchard",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "location": [
+    "tag:social.example,2024:place/2171",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/place/01GT6BRXXNJXN10SFT300FFQ4S",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "text/html",
+  "nameMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+  },
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/question/o59dlYi6GqPnQWjwlY4vt"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/rio/question/86a91a70-5c7c-4f8a-a9d6-56d90ad1ca59",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/mika/question/c4afbf86-9539-4095-8dc7-f892afab468e",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zeBpfxZUpJmJxDGs8w8lx5",
+      "rel": "preview"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/nova/question/af149a18-56ee-426c-8008-f291da747375",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:a1944a88-4e65-4a63-ac37-05e143f1208e",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/dev/question/2171"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:a5f91c55-9bda-43dd-be2f-185e10079f55",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "published": "2026-02-28T08:13:24Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://social.example/collection/2171"
+  },
+  "result": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/4c618a1a-586d-4924-8699-b3eff31e5693",
+    "mediaType": "application/ld+json",
+    "rel": "enclosure"
+  },
+  "startTime": "2023-04-25T14:28:50Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "updated": "2025-07-01T17:23:01Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

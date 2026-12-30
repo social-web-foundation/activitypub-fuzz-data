@@ -1,0 +1,172 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://chat.example/block/01J11AXTBG4DNF4QQ8BQGQ9KD8",
+  "type": [
+    "Block",
+    "Ignore"
+  ],
+  "actor": [
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/user/nova/actor/65ad5cc3-6629-47bb-8950-d9b8a6eae0a0",
+      "name": "Sam Dlamini"
+    },
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/objects/8aba999e-f64c-4eeb-8bf2-2224bef1dfa9",
+      "name": "Lin Balogun"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/01H0RPPHGPK3K9KXEEA1CFRN49",
+      "name": "Xu Okonkwo",
+      "preferredUsername": "sam"
+    }
+  ],
+  "altitude": 35.5737,
+  "attachment": [
+    "urn:uuid:196cf046-89a4-449b-a210-5a99b472ef97",
+    {
+      "type": "Link",
+      "href": "https://files.example/block/01NACHCRSMDSBJN79ZPWZXZKAS",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://relay.example/user/sam/actor/2ef76904-71e3-4f01-aa6f-a1c87b83dafc",
+    "rel": "preview"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": "https://files.example/objects/7b818ba6-0d55-485c-820d-2a91731c48e4",
+  "duration": "PT3H45M8S",
+  "endTime": "2026-12-05T04:18:09Z",
+  "icon": "https://chat.example/media/pJ11HgVTvkqh7I6zKnFJl.jpg",
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/6g3yRWTJUS7T7mEpGJQ-U.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/HYq18DqBdsYpyW9YIXTm5.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://microblog.example/block/4481",
+    "https://microblog.example/block/yISFtIqPoWtjfDtPPPD8i"
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/xu/place/fc347c14-c752-4990-b6bc-34948775b92b",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2025:place/4481"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/place/4481",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/rio/place/4481",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "object": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:57b92c27-2b14-4af8-9c9a-86b4d6529bdc",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/block/4481"
+    }
+  ],
+  "origin": "https://objectstorage.example/block/01PB3BCW52SA6S634TY47PFWZZ",
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://gateway.example/objects/deff5d29-b3b8-4120-a9cd-48c181a31c47",
+      "name": "orchard",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "tag:relay.example,2024:note/4956"
+    }
+  ],
+  "published": "2022-09-26T00:27:56Z",
+  "result": [
+    "https://photos.example/user/quinn/block/4481",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/nova/block/4481",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "summaryMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://social.example/actor/01GAEYKTFXSTN56P8E9RBA3RRP",
+    "name": "Quinn Mbeki",
+    "attributedTo": [
+      "https://photos.example/objects/fe95177d-e527-4e81-8b70-c318712bf72c",
+      {
+        "type": "Organization",
+        "id": "https://calendar.example/user/lin/actor/7955",
+        "name": "Dev Balogun"
+      },
+      {
+        "type": "Link",
+        "href": "did:web:gateway.example:users:rio",
+        "rel": "preview"
+      }
+    ],
+    "mediaType": "application/ld+json",
+    "rel": "https://files.example/user/sam/mention/4481",
+    "width": 713
+  },
+  "target": {
+    "type": "Link",
+    "href": "tag:social.example,2024:block/4481",
+    "mediaType": "application/ld+json"
+  },
+  "to": [
+    "https://relay.example/actor/01MXNDQ90F1W9DVVPC42GFWRRH",
+    {
+      "type": "Service",
+      "id": "urn:uuid:87cc9717-645d-4a2b-81bc-def499b035d0",
+      "name": "Mika Mbeki",
+      "inbox": "https://gateway.example/user/mika/inbox"
+    }
+  ],
+  "updated": "2019-04-23T06:44:24Z",
+  "url": [
+    "https://photos.example/block/01MBDDAYCD30SCCN93NG65ZXPN",
+    {
+      "type": "Link",
+      "href": "did:key:z2L8KOQ78FY8yxktBIerjZ",
+      "height": 4210,
+      "mediaType": "video/mp4",
+      "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+      "width": 6629
+    }
+  ],
+  "undoActivity": "https://social.example/undo/TwdorXu3rNdhJQpt6vA4m"
+}

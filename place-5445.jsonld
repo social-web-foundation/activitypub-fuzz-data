@@ -1,0 +1,184 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://microblog.example/place/5445",
+  "type": [
+    "Place",
+    "vcard:Location"
+  ],
+  "altitude": 20.1527,
+  "attachment": [
+    "https://objectstorage.example/objects/c857c694-a00c-46dc-bf1c-30bd50eac90e",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/place/5445",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/mika/actor/162d4434-72df-48cf-86fa-8a40779d5a82",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:1x0DtSL2mS9Lw8ObI6i6I",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/lNnjLgn9D87pRQfiCwLy0",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Person",
+      "id": "https://files.example/user/xu/actor/7117",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Person",
+      "id": "tag:relay.example,2025:actor/7270",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/user/lin/actor/349e57f0-7b01-4397-9fb6-9e2edc8b7643",
+      "name": "Kai Mbeki"
+    }
+  ],
+  "bcc": {
+    "type": "Application",
+    "id": "tag:calendar.example,2026:actor/4709",
+    "name": "Lin Mbeki",
+    "preferredUsername": "ana"
+  },
+  "cc": [
+    {
+      "type": "Application",
+      "id": "https://files.example/user/sam/actor/97d03979-d757-438c-b0ff-96361beaee6c",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Organization",
+      "id": "https://photos.example/user/quinn/actor/3802",
+      "name": "Rio Dlamini"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": [
+    "urn:uuid:8e4bb5a1-45e3-4c2c-b491-9de923a5e583",
+    {
+      "type": "Article",
+      "id": "tag:files.example,2025:note/5570",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/place/-8i-W4YyLvTxtRBU4hWag",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "duration": "PT3H34M52S",
+  "endTime": "2025-09-12T21:48:42Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/place/01P3T76EYR2Z452J28TZPWV5DP"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/place/5445",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/place/OjfoUvd85P3Ey9JqycsWi"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/rio/place/5445",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://files.example/media/6CGnJC3v4ygkpbbxGSSLe.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/wfyD-2ge8AkwpOC2PNUnE.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Article",
+    "id": "https://chat.example/objects/fd84ac95-07dc-4f0c-b7d3-d01be862487c"
+  },
+  "latitude": 47.2577,
+  "longitude": 54.4072,
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "de": "Seedlings harden off in the cold frame until June. (de)"
+  },
+  "preview": [
+    "https://photos.example/user/kai/place/5445",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/WDzZmUUZwJAo1F8nYsGAI"
+    }
+  ],
+  "published": "2019-12-14T03:31:06Z",
+  "radius": 434.62,
+  "replies": "tag:files.example,2026:collection/5445",
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2022-03-12T09:45:26Z",
+  "summaryMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "tag": "tag:files.example,2026:hashtag/5445",
+  "to": [
+    "urn:uuid:58f09e3f-cee6-49de-9c73-8ff7327c7376",
+    "https://photos.example/objects/287c484b-ed19-4b52-a38c-a28ba819296d",
+    "https://social.example/objects/cd2b1e99-8d83-4baf-a44b-dc5e151f7f25",
+    "https://files.example/actor/9Ar31mtl_rURpgWGFfzCd"
+  ],
+  "units": "miles",
+  "url": {
+    "type": "Link",
+    "href": "tag:gateway.example,2026:place/5445",
+    "attributedTo": {
+      "type": "Service",
+      "id": "did:key:zBYAB7E0h3nDBvY56su5t9",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "quinn"
+    },
+    "height": 8661,
+    "hreflang": "de",
+    "mediaType": "text/plain",
+    "name": "A rooftop garden feeds the office through the winter.",
+    "preview": {
+      "type": "Page",
+      "id": "https://aggregator.example/note/6696",
+      "name": "gardening"
+    },
+    "rel": "did:plc:KkpoFt5KaQMTGSn6Q9Arn"
+  },
+  "networkTime": 17062270136041125688
+}

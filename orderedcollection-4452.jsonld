@@ -1,0 +1,172 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/5711"
+  ],
+  "id": "https://gateway.example/orderedcollection/4452",
+  "type": "OrderedCollection",
+  "orderedItems": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/ana/note/12f2d682-01ce-49d4-9955-6be1d802f2d4",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/note/4452"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/f8310251-e3cf-4545-ac24-cd7b88be409f",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/quinn/note/2abe4080-4bc9-4eca-b1f6-8b4511d6e656",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/nova/note/fe285941-767f-4f78-aba6-ef642a2cd33a",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "https://calendar.example/objects/628e33dc-2e7b-4513-aca5-b8113c7a29b7",
+      "name": "harvest"
+    }
+  ],
+  "attributedTo": {
+    "type": "Person",
+    "id": "https://chat.example/user/rio/actor/dd5e3871-82f9-43a8-af48-d7b147dbb04f",
+    "name": "Mika Mbeki",
+    "preferredUsername": "lin"
+  },
+  "audience": [
+    {
+      "type": "Person",
+      "id": "https://gateway.example/user/xu/actor/1ce09225-fb90-4dee-8a67-6a54135e33ac",
+      "name": "Sam Dlamini",
+      "preferredUsername": "sam",
+      "inbox": "https://microblog.example/user/lin/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/01F86JKKBMGEVWR378Z86H53AZ",
+      "name": "Sam Mbeki",
+      "preferredUsername": "rio",
+      "inbox": "https://chat.example/user/mika/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "tag:files.example,2025:actor/2532",
+      "name": "Rio Mbeki"
+    }
+  ],
+  "bcc": [
+    "https://calendar.example/actor/01MRDFPPC28R2HWF03Y02NGAHV",
+    {
+      "type": "Service",
+      "id": "did:plc:Wwa1jf5SZ4A7hbHmrGYmA",
+      "name": "Nova Balogun",
+      "preferredUsername": "kai",
+      "inbox": "https://calendar.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/7998",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "bto": [
+    "https://files.example/actor/grEkCkpNZA_-wbIaGE26l",
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/149c84a2-eb57-4987-9386-9b2b6c6643f1",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "cc": [
+    "urn:uuid:3a316801-2684-499c-ba99-4036f7feb36d",
+    "https://objectstorage.example/objects/1ed2f6de-8930-4d2d-b3b8-c3541832ef27"
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "https://relay.example/orderedcollection/4452",
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:orderedcollection/4452",
+      "mediaType": "text/plain"
+    }
+  ],
+  "current": {
+    "type": "OrderedCollectionPage",
+    "id": "https://calendar.example/page/4452",
+    "partOf": "https://files.example/user/rio/collection/6d73f645-cccb-43dd-a549-5628335a8332"
+  },
+  "endTime": "2023-04-23T06:08:47Z",
+  "generator": "https://relay.example/orderedcollection/y-JVrbyEYU3d1Y7f0eI7Q",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/WziOYUii5DhFcaPrT2ZJz.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/bI6El6KLd0wCU8EFwTQnv.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/lqpIVeL55P70OgZ_7RHLF.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "last": {
+    "type": "OrderedCollectionPage",
+    "id": "https://photos.example/user/kai/page/4452",
+    "partOf": "https://files.example/collection/h1JhgxUkpDYF381H8GM9n"
+  },
+  "location": [
+    "https://microblog.example/place/01KT6DZRVZ9CYSQWYTYQVKC7R8",
+    "urn:uuid:77de6360-ea76-4619-87e8-ad0d460731d5"
+  ],
+  "published": "2019-07-08T11:48:01Z",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-04-07T09:18:12Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/01FFER1VAZKRWQVWRZJ11P1MAN",
+      "name": "Ana Mbeki",
+      "inbox": "https://aggregator.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:actor/2907",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "updated": "2023-01-09T09:48:52Z",
+  "url": [
+    "https://photos.example/user/ana/orderedcollection/4452",
+    {
+      "type": "Link",
+      "href": "did:key:zxWLZfkXul2oAPl6yqhTic",
+      "hreflang": "en",
+      "mediaType": "text/plain",
+      "width": 547
+    }
+  ],
+  "repliesOf": "https://chat.example/posts/8SYAu_fNs9ck9idoh-XzC"
+}

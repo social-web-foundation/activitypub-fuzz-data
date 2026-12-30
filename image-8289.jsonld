@@ -1,0 +1,113 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/fe34"
+  ],
+  "id": "did:web:relay.example:users:lin",
+  "type": [
+    "Image",
+    "Document"
+  ],
+  "altitude": 50.8947,
+  "attributedTo": [
+    "https://relay.example/actor/3186",
+    {
+      "type": "Person",
+      "id": "https://calendar.example/objects/bf82f579-0e7c-4c7d-88c9-2005f0278258",
+      "name": "Ana Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://relay.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/84d8f470-ca03-4a1a-8d5f-7bfb3fbfc43a",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://calendar.example/objects/bd3dc13b-5bbd-41c7-b5b5-215639324b43",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "rio",
+      "inbox": "https://aggregator.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/lin/actor/3195",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "https://microblog.example/user/ana/actor/7186",
+    "mediaType": "image/jpeg"
+  },
+  "duration": "PT2H39M30S",
+  "endTime": "2022-01-28T09:42:42Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2024:image/8289",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/0067e983-d14f-4214-8631-15ee9b56f44a",
+      "mediaType": "text/html"
+    }
+  ],
+  "image": [
+    "https://social.example/media/1017QAdeRN2iJEwZg1kIv.jpg",
+    {
+      "type": "Image",
+      "url": "https://files.example/media/y9xb9D14qm4yLWzbLB8eg.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "https://relay.example/user/rio/image/a78434ed-c85d-49c6-b368-dfab6c9aba8f",
+    "https://photos.example/image/8289",
+    "urn:uuid:1cbb475c-993f-4a68-a7ca-12bb97bc95d3",
+    "https://social.example/objects/651a9c4f-2847-44ea-903b-af88db49b9a1"
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Lin's garden",
+      "latitude": 8.8277,
+      "longitude": 147.6982
+    },
+    {
+      "type": "Place",
+      "name": "Kai's bench"
+    }
+  ],
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "published": "2026-12-07T22:46:32Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/user/xu/collection/8289"
+  },
+  "summaryMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://chat.example/actor/01ESJ8467GVHDEYHV14ESY7S7C",
+      "name": "Nova Okonkwo",
+      "height": 8059,
+      "mediaType": "text/html",
+      "preview": "https://objectstorage.example/objects/b984f4f3-b751-4712-a89b-113c6fe3042c",
+      "rel": "https://relay.example/user/sam/mention/8289"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/quinn/hashtag/b6eac1f5-8219-4ab9-9d9c-3fdb0ead61bb",
+      "name": "#apiary"
+    }
+  ],
+  "partialObject": false
+}

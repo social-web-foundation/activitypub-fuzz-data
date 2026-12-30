@@ -1,0 +1,82 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/security/v1"
+  ],
+  "id": "https://microblog.example/user/sam/service/3528",
+  "type": "Service",
+  "attachment": [
+    "https://microblog.example/service/BBlbXaXCobgfytOpHQvNO",
+    "https://microblog.example/service/01FSGQ92VFK5MS39EGAZ2519ZR",
+    "https://aggregator.example/user/sam/service/06ce9df8-cff7-4919-9204-50074cee6289"
+  ],
+  "audience": [
+    "https://microblog.example/actor/01NE9QXXEGB6YG4BGR1JAFXPT5",
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01GW8KZZ340FRYWVNND815YACP",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "bto": [
+    "https://objectstorage.example/actor/6565",
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/01MXGR8B72BKGBHYVJA3P1V5YM",
+      "name": "Nova Balogun",
+      "preferredUsername": "kai"
+    }
+  ],
+  "cc": "https://calendar.example/actor/zvklZHgyyLm5mvWagW9rf",
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": "https://gateway.example/user/mika/service/3528",
+  "duration": "PT1H49M2S",
+  "followers": "urn:uuid:a1d8fdec-5985-45bd-bca5-b03fd92261b2",
+  "following": "did:web:microblog.example:users:sam",
+  "generator": {
+    "type": "Article",
+    "id": "https://files.example/user/lin/note/3515",
+    "name": "seedlings"
+  },
+  "image": {
+    "type": "Link",
+    "href": "https://calendar.example/media/7WaOkKtkC4kH_X1RyBg2l.jpg"
+  },
+  "liked": "https://chat.example/objects/16ac2bbc-b116-4d6a-9bf8-665598fb2cbe",
+  "location": "https://photos.example/place/01HVJ57VW357HG5S5JRHGQYG35",
+  "mediaType": "application/ld+json",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "outbox": "https://aggregator.example/service/01KQ00HGV19Y7AW69X2GG4WY0H",
+  "preferredUsername": "rio",
+  "published": "2022-11-04T05:21:37Z",
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:2416a21b-ea07-459f-8bbd-b914496d5231"
+  },
+  "shares": "tag:photos.example,2025:service/3528",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-07-19T11:08:58Z",
+  "streams": "https://chat.example/objects/a5b784a8-2be9-4e45-ab20-7dd61f34269f",
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    "https://gateway.example/objects/01204be9-da0d-4bbd-90e4-edb4eac8c524",
+    "https://files.example/objects/5d5963a7-0c49-4d24-9611-9125470a7460"
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://files.example/user/lin/actor/0c55da62-a0cc-42b2-a47c-20b5665ad6f3",
+    "mediaType": "video/mp4",
+    "rel": "alternate"
+  },
+  "updated": "2021-06-06T22:07:00Z",
+  "publicKey": {
+    "id": "https://microblog.example/user/sam/service/3528#main-key",
+    "type": "CryptographicKey",
+    "owner": "https://microblog.example/user/sam/service/3528",
+    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA27m1U/5sUq0pJ+cEfoSS\n/p8bCAQ5ZINdazH2h1zEJaHVkynVHsVTccOU6jGJ/jHfhnLvHm+zlsWV9avvIaly\nH5ZfYtieozf8ePJ06pJGovcvoOdN9hBNtjH8SU+CLNKklKnZFucWP4eFNRjFxTGK\nAx9+Y02g5BmvZU43IvHkqWlJn8hlUsJiBW9paByq6tefH3ZVHeaKWX/+r1jbYwtq\nEAdBuk7/bZA04EVHQXLBnF5cJJxHRR7sBunU2DwQuadrkFw2mq0njH8FUxMHfoex\ngpNXbPZvYi6dC/D6MNrjxZ4xlg/Dkz+04Ldvr6T28EFIACaIjtJMAE9twDRiJVDV\n4QIDAQAB\n-----END PUBLIC KEY-----\n"
+  }
+}

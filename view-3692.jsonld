@@ -1,0 +1,179 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ViewAction": "https://schema.org/ViewAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:9dae53f1-4984-4ee1-a645-040437b04fe6",
+  "type": [
+    "View",
+    "ViewAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://social.example/user/mika/actor/9656",
+    "mediaType": "application/ld+json"
+  },
+  "altitude": 81.6299,
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/objects/ed886f2e-595b-43e1-8bf7-731935ba0471",
+      "name": "Rio Mbeki",
+      "inbox": "https://microblog.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zSiptR2QenKTreeXEwf0RY",
+      "rel": "preview"
+    }
+  ],
+  "bcc": [
+    "https://gateway.example/actor/vmzoju6ruW2jI2XEreo-w",
+    {
+      "type": "Group",
+      "id": "did:key:zGtEniOdE9h8Rr25eFYRs8",
+      "name": "Rio Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/sam/actor/6348",
+      "rel": "alternate"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": {
+    "type": "Link",
+    "href": "urn:uuid:67bdb094-e993-4b4d-aa8c-e754589f4635"
+  },
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://chat.example/user/rio/note/8071",
+      "name": "greenhouse",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/view/3692",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "endTime": "2021-12-18T00:41:16Z",
+  "generator": {
+    "type": "Document",
+    "id": "tag:gateway.example,2025:note/8662",
+    "name": "seedlings",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "location": [
+    "https://objectstorage.example/place/3692",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/place/3692"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "nameMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/nova/view/487de965-9358-4d54-b180-07b8fc8af951",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/mika/view/69dc5eb9-5556-40f3-98f2-fb1a4a99282a",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:5782baad-3eb9-4b93-a6af-5cd457708f79",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/view/01PWZ3MDVCMW5PN8C6TAY6RF4Z",
+      "mediaType": "text/html"
+    }
+  ],
+  "origin": [
+    "did:web:calendar.example:users:xu",
+    {
+      "type": "Note",
+      "id": "did:web:photos.example:users:nova",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/b1a495e6-3ba5-4a92-bc8c-e28593b00e2a"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://chat.example/user/dev/note/6317",
+      "name": "vermiculture",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Article",
+      "id": "https://social.example/objects/e9a7c9a9-47ac-4476-88ef-d3c0aff3b2e0"
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:B2O5ivIaUPKNiITn471oY",
+      "name": "perennials"
+    },
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/9120"
+    }
+  ],
+  "published": "2019-08-04T11:24:45Z",
+  "replies": "https://files.example/user/ana/collection/3692",
+  "result": {
+    "type": "Page",
+    "id": "https://gateway.example/user/lin/note/2311",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "startTime": "2026-05-03T21:04:29Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://photos.example/user/dev/actor/f3817752-46d5-40b9-88aa-d40aad4a8396",
+      "name": "Kai Okafor",
+      "attributedTo": [
+        "https://relay.example/user/kai/actor/ce88644b-3a44-4bf9-aaa0-5f8e02be418a",
+        "https://social.example/objects/d80cbec1-e3a4-4279-b1e6-f75db5f946bb"
+      ],
+      "hreflang": "de",
+      "mediaType": "application/ld+json",
+      "rel": "https://relay.example/user/lin/mention/3692",
+      "width": 1402
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/hashtag/01PAHGTACZ9WW96PGZAEB2FXPG",
+      "name": "#gardening"
+    }
+  ],
+  "target": [
+    "https://relay.example/user/rio/view/3692",
+    "tag:social.example,2026:view/3692"
+  ],
+  "updated": "2020-11-01T23:07:09Z",
+  "url": "https://relay.example/view/01ME49QPJFMB18367105068Q4C",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

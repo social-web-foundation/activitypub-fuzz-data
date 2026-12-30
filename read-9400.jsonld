@@ -1,0 +1,273 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ReadAction": "https://schema.org/ReadAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "did:plc:HXbHMXhXj3XuNHUuO1opi",
+  "type": [
+    "Read",
+    "ReadAction"
+  ],
+  "actor": [
+    "urn:uuid:2d76dda3-0d12-4224-a256-4f0f20457e98",
+    "https://microblog.example/user/lin/actor/2890"
+  ],
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/QQKuygnSP9gK6anWCvDti",
+      "name": "Mika Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:9f645202-c9b0-407c-bb70-4e46898b8373",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://aggregator.example/objects/e097e0e1-733d-4267-ad5d-8014ae7273af",
+    "mediaType": "application/ld+json",
+    "rel": "enclosure"
+  },
+  "bcc": [
+    "https://social.example/actor/01JEW694FNPW5EJT0RYS5SC6Q0",
+    "did:plc:jjyt42rVkX3XdC09uvGhv",
+    "https://calendar.example/actor/KjYABD5cyYzXA4pcgT3OZ",
+    "https://social.example/user/lin/actor/1856"
+  ],
+  "bto": [
+    {
+      "type": "Application",
+      "id": "https://photos.example/objects/fd311c58-a406-4571-8be2-24f45a6e1fe0",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/5600",
+      "name": "Xu Okafor",
+      "preferredUsername": "rio",
+      "inbox": "https://social.example/user/nova/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/6WBB1ef0d6DeMRxo7vz9r",
+      "name": "Nova Mbeki",
+      "inbox": "https://microblog.example/user/mika/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/objects/957000c5-289c-47da-b2a0-24b63b473aa7",
+      "name": "Xu Okonkwo",
+      "preferredUsername": "xu",
+      "inbox": "https://social.example/user/quinn/inbox"
+    }
+  ],
+  "cc": "did:web:photos.example:users:lin",
+  "contentMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "en": "The collective votes on new plots every equinox. (en)"
+  },
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/nova/note/fb3bdfb3-e5c8-4b53-9410-a37c0b8578c9",
+      "name": "greenhouse",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/sam/note/7465",
+      "name": "apiary",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/user/nova/note/8599",
+      "name": "orchard"
+    },
+    {
+      "type": "Page",
+      "id": "tag:calendar.example,2026:note/5188",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "duration": "PT2H18M59S",
+  "endTime": "2021-03-23T13:37:25Z",
+  "generator": [
+    "https://relay.example/user/kai/read/9400",
+    "https://gateway.example/user/mika/read/5cf0aa28-afe4-49f3-9b3f-a525f60cf3fc",
+    "https://objectstorage.example/read/9400"
+  ],
+  "instrument": [
+    "did:key:zrGMwAu41U7dfneUhp5nri",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/sam/note/7026",
+      "name": "polytunnel"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Mika's bench",
+    "latitude": 21.994,
+    "longitude": 98.5569
+  },
+  "mediaType": "image/png",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "origin": {
+    "type": "Page",
+    "id": "https://calendar.example/user/sam/note/ac1f8817-e77d-4934-acd1-c8db929b76b0",
+    "name": "vermiculture"
+  },
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/3003",
+      "name": "seedlings",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "https://files.example/objects/cf686f9e-bd34-4e96-8fab-20007ae57d9a",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:37dbf95a-9fd5-480e-a3de-ca23e1d8d748",
+      "name": "perennials",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/rio/note/9968",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "published": "2020-09-26T02:32:17Z",
+  "replies": "tag:microblog.example,2025:collection/9400",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "summaryMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:relay.example,2025:actor/7467",
+      "name": "Sam Balogun",
+      "hreflang": "de",
+      "mediaType": "image/png",
+      "rel": "did:key:zFFuIoyfpIQK6Je7uZdnqW"
+    },
+    {
+      "type": "Mention",
+      "href": "https://chat.example/actor/JN2WJ8zloQCqfn1LL3A9v",
+      "name": "Nova Balogun",
+      "attributedTo": [
+        "https://social.example/actor/M1OYTWibJnxqgsMq1JnlT",
+        {
+          "type": "Link",
+          "href": "https://microblog.example/actor/8351"
+        }
+      ],
+      "height": 4565,
+      "hreflang": "en",
+      "preview": [
+        "https://calendar.example/objects/a3f5b06d-b0f3-46f4-928f-2c6e775b0708",
+        {
+          "type": "Link",
+          "href": "https://chat.example/objects/b3e87f6c-c933-4328-8716-3ab487fc9190",
+          "mediaType": "audio/mpeg"
+        }
+      ],
+      "rel": "did:key:z2dWAAUD37VeaJieH72xjQ",
+      "width": 2581
+    },
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/actor/7m-WMSkOYzzLSBki309AC",
+      "name": "Nova Balogun",
+      "height": 6963,
+      "preview": [
+        {
+          "type": "Page",
+          "id": "did:plc:kZpJghmuBaFzzHMNZ6Ubn",
+          "name": "vermiculture"
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/user/mika/mention/e4eace5a-95bd-4704-8cf3-36212d21c0b5",
+          "mediaType": "audio/mpeg",
+          "rel": "canonical"
+        }
+      ],
+      "rel": "https://chat.example/mention/OdOqigqSH0AbkXUDfZyCc",
+      "width": 5784
+    },
+    {
+      "type": "Mention",
+      "href": "https://files.example/actor/5546",
+      "name": "Rio Dlamini",
+      "preview": [
+        "https://microblog.example/mention/AaaMkcIdDEN2mPB8ZC4X7",
+        {
+          "type": "Article",
+          "id": "https://social.example/user/xu/note/5aec10a9-4c14-4e33-a5a0-2155c787e19a",
+          "name": "orchard",
+          "content": "Rainwater barrels line the north fence by the tool shed."
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:9bd5aeaa-597f-4a92-b2b6-b028836e7bb6",
+          "mediaType": "text/plain"
+        }
+      ],
+      "rel": "https://chat.example/mention/9400",
+      "width": 1254
+    }
+  ],
+  "target": [
+    {
+      "type": "Note",
+      "id": "did:plc:n4ETVB0LbbJ0yp23QauFT"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/sam/read/1d887206-e330-4e2a-93db-1ec3abb86690",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "to": "did:plc:iZYDifTCX2SJCT6IgoTqV",
+  "updated": "2023-02-15T13:04:01Z",
+  "url": [
+    "https://chat.example/read/01NVQV8KCHP2ER01D8XRHP14P9",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/sam/read/9400",
+      "attributedTo": [
+        "https://relay.example/user/xu/actor/9188",
+        {
+          "type": "Application",
+          "id": "did:web:relay.example:users:quinn",
+          "name": "Xu Balogun"
+        }
+      ],
+      "height": 5381,
+      "hreflang": "de"
+    }
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

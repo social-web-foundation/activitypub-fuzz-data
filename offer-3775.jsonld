@@ -1,0 +1,197 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/user/dev/offer/3775",
+  "type": [
+    "Offer",
+    "Action"
+  ],
+  "actor": "https://objectstorage.example/actor/MfcCmzWj6s2A-Ph-T5TWZ",
+  "altitude": 12.1199,
+  "attachment": [
+    "https://gateway.example/objects/ead38e8a-5fcb-4145-8ba2-cba52ae27ea7",
+    {
+      "type": "Document",
+      "id": "https://social.example/objects/83d9dfff-ed6d-4620-bc89-257f1a247c7d",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/7c305cea-1395-44fd-9dc9-88df09b5a64e",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "did:key:zQ9jChmlO4RC4NOcQy5wvr",
+    "mediaType": "text/html",
+    "rel": "alternate"
+  },
+  "audience": {
+    "type": "Application",
+    "id": "did:key:zTO7dDL3adCheTPiFbrfNd",
+    "name": "Ana Okonkwo",
+    "preferredUsername": "lin"
+  },
+  "bcc": "https://relay.example/user/dev/actor/3800",
+  "bto": "as:Public",
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "https://files.example/objects/59cf040b-06e8-4610-8e0c-9240682cb961",
+    {
+      "type": "Document",
+      "id": "urn:uuid:f1a0fc55-4168-4825-937a-d24cc81fd47c",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/offer/3775",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT9H6M30S",
+  "endTime": "2019-06-08T03:01:00Z",
+  "generator": {
+    "type": "Page",
+    "id": "https://calendar.example/note/01PJZSVNN4R4F048YT3VQRW93B",
+    "name": "gardening"
+  },
+  "image": {
+    "type": "Image",
+    "url": "https://objectstorage.example/media/KrP3UpZa55lryjVwS16va.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://relay.example/user/nova/offer/3775",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/offer/tEk_WDHSJ9IRY7NFjjkkz",
+      "rel": "alternate"
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "did:plc:UMghQaJpwVipnauCb4PHY",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:d6edcae9-97af-416d-8905-c44257114ab0",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2025:place/3775",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/place/yM5k5VM8JjASnvumhAXDq"
+    }
+  ],
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/01K6Y35FGV9P8YD7ZTG5ZP991V",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/offer/qQcfWwkY14j0ItrxeXPWL",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "origin": [
+    "https://calendar.example/offer/iuraYerCuP0yd6qQIXA-8",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/offer/3775",
+      "mediaType": "text/plain"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://files.example/objects/d931b8cc-23b1-47ac-8a9b-abe0685f20c0",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:06a6ae93-9347-4b7b-8f3d-e3ae17fbe5eb"
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/objects/0d7e64b0-45aa-41f6-a02a-bed16efd901e"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/user/nova/collection/0332ee66-3f19-4be1-a713-f0dd2e98e91b"
+  },
+  "result": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:1d6d1c3d-c416-4051-be3f-e153a6ded28e",
+      "name": "polytunnel",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:5PNmbDbpTEIdCYOcuzl0z",
+      "rel": "enclosure"
+    }
+  ],
+  "startTime": "2026-06-20T12:51:34Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "target": [
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/01N8WGTV2FS22R3A9NHHRV70YG",
+      "name": "vermiculture",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/offer/3775",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "to": [
+    "did:plc:GXLETltBcCXNVFaLovoEI",
+    {
+      "type": "Person",
+      "id": "https://relay.example/objects/20bdff1b-1891-4363-92d8-512229a2f8b9",
+      "name": "Dev Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/dev/actor/e518a934-ceaf-4bb2-b3be-05ee8c1c13a3",
+      "mediaType": "text/html"
+    }
+  ],
+  "updated": "2019-12-02T16:29:17Z",
+  "url": {
+    "type": "Link",
+    "href": "https://chat.example/offer/YhqO5N3w3pQ_TX9CLeQXD",
+    "height": 622,
+    "nameMap": {
+      "de": "Seedlings harden off in the cold frame until June. (de)",
+      "en": "Seedlings harden off in the cold frame until June. (en)"
+    }
+  },
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

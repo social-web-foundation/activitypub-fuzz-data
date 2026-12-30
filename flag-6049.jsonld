@@ -1,0 +1,147 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/user/quinn/flag/f39b51cb-afc7-472b-a9f9-4bf5b0940762",
+  "type": [
+    "Flag",
+    "Action"
+  ],
+  "altitude": -68.2812,
+  "attachment": "https://objectstorage.example/user/nova/flag/6049",
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/lgNsDtGDzcNiZaeOqEZsW"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/35fa7048-b117-419e-9f9b-e6c9004cad03",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/actor/2492",
+      "rel": "alternate"
+    }
+  ],
+  "bto": {
+    "type": "Organization",
+    "id": "did:web:aggregator.example:users:ana",
+    "name": "Kai Okafor",
+    "inbox": "https://social.example/user/dev/inbox"
+  },
+  "cc": {
+    "type": "Person",
+    "id": "https://chat.example/objects/b172c652-4b9c-4a29-ba16-2a59d2c7a2aa",
+    "name": "Xu Balogun",
+    "inbox": "https://relay.example/user/kai/inbox"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://gateway.example/objects/b67c2824-b2a0-466a-82b8-6c7d0a63e59a",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/note/t2VkYQs5UBJvyDIZh9OCy",
+      "name": "vermiculture"
+    }
+  ],
+  "duration": "PT7H50M31S",
+  "endTime": "2021-10-18T23:08:03Z",
+  "generator": [
+    "https://social.example/user/dev/flag/6049",
+    {
+      "type": "Article",
+      "id": "urn:uuid:3f6f5bb0-1ed7-4d87-9e23-69fbf4264ad9",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:Sxgv8t4tZ6DliBO5oC7Z7",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/uPFskD0iXwepXOQWKQ5j8.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/wJtszBgPy2pMeZ7V0jbXY.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/qb22NNIT_WLjWsKCILdZS.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/RigbexmjiQfnDZ2kmgDNa.jpg"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://social.example/media/ifDKxpkD93N3LwjpL3MYE.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/d969029b-a114-4f8e-b43f-893f4d43be5e",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/flag/01MJ7KQS4VQHGY7WX2ASCVEGMY",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/flag/6049"
+    }
+  ],
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://files.example/note/01Q6X25NNAS3NMR49YHW1X5X6S",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Document",
+      "id": "tag:relay.example,2024:note/7739",
+      "name": "vermiculture"
+    }
+  ],
+  "replies": "https://microblog.example/objects/7509a03b-4d06-4392-bd85-cb7fde95a76c",
+  "startTime": "2021-06-11T21:45:23Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01PNF90YD0J2QJE5JH1PF7RWAH",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/mika/actor/9935",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:F42Krd0dtTMd7R9N3vVHg",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "updated": "2025-03-12T02:31:25Z",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

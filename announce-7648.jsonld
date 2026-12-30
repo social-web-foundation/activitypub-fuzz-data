@@ -1,0 +1,150 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "urn:uuid:b8bb3322-9068-4ad3-a07d-97cdb57747ec",
+  "type": "Announce",
+  "attachment": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/quinn/announce/7648",
+    "mediaType": "image/png",
+    "rel": "enclosure"
+  },
+  "audience": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/rio/actor/8cba08dd-0d5e-4a90-a282-bb4d998f795c",
+    "mediaType": "text/plain"
+  },
+  "bcc": [
+    "https://social.example/actor/01PX0ZRHVTT8545R09487SRQCZ",
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:actor/5500"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": [
+    "https://objectstorage.example/actor/01F4CF1JK7HYGZ1X5BWNFWTBWT",
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/sCM8m6T7bI_QrI_uGI5p_",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://files.example/announce/GJv_7WEishzD_uY1gyLkZ",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/9d168ae6-c4ec-450f-8594-08c6da24df82",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/ana/announce/7e3938e3-27ec-4dbd-b2a9-19d1ab99e156"
+    }
+  ],
+  "duration": "PT7H2M32S",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/OAUR3G-Xn5rZ8lL8ZtdPo.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/U9hngnKJKjJIti1haXzwU.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "did:web:gateway.example:users:quinn",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "urn:uuid:982dc998-40c8-43b5-8995-30272bfbcdf7"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/xu/note/36379a49-b3b6-4e5d-869e-bd9bd3f2688d",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/dcd4dffc-41b4-4674-919c-5ca803a64156",
+      "mediaType": "text/plain"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Ana's allotment"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/xu/place/e26fd2a2-e86c-425f-8ed5-dd468bf166e9"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    {
+      "type": "Document",
+      "id": "https://microblog.example/user/sam/note/7517",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/user/sam/note/7631",
+      "name": "apiary"
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/01EV3C9D9ABG6Z5P2ZJV0QJ71C",
+      "name": "orchard"
+    }
+  ],
+  "origin": {
+    "type": "Article",
+    "id": "https://objectstorage.example/note/4105"
+  },
+  "published": "2019-01-17T22:32:34Z",
+  "result": {
+    "type": "Link",
+    "href": "urn:uuid:c84fbace-334a-49e7-899d-87602ce72560",
+    "rel": "webmention"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2025-01-15T02:34:23Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    "https://gateway.example/user/dev/hashtag/7648",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/xu/hashtag/4ab2acd0-18d6-4b9f-afa7-e5fda5356ca2",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "target": "https://aggregator.example/announce/01HQF32V63BXCF8EGKT98RGNX2",
+  "to": {
+    "type": "Group",
+    "id": "https://relay.example/actor/EkD9HNqYDyJrJ4te--jsR",
+    "name": "Mika Dlamini"
+  },
+  "updated": "2025-06-12T02:22:49Z",
+  "url": "tag:social.example,2025:announce/7648",
+  "undoActivity": "https://aggregator.example/undo/s3nRUOYscNpgcnPr-k-Gs"
+}

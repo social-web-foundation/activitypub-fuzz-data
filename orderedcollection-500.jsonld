@@ -1,0 +1,124 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/5711",
+    "https://purl.archive.org/socialweb/seekitem/1.0.0"
+  ],
+  "id": "https://calendar.example/objects/27ab56a5-7f8a-48dc-abc9-ac161c13debf",
+  "type": "OrderedCollection",
+  "orderedItems": [
+    "https://objectstorage.example/note/01EYN79QQP3452E3TXRYJ5X02P",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/976cae25-f3b4-4c7e-bd3b-beb8ef1c19ef",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zWjwK8JgOdXwRcYEjaUz3v"
+    }
+  ],
+  "totalItems": 3,
+  "altitude": -54.0701,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/orderedcollection/NOxMY4NrWmEWA6vYOWnYs",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/orderedcollection/01H5JAXNASKC49H9M4NZCBX1VR"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:22f9c7d7-d128-4727-bf60-4863c7908a44",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/orderedcollection/500"
+    }
+  ],
+  "audience": [
+    "tag:microblog.example,2025:actor/6461",
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/J92OiFbTBoDVoHFyNW65B",
+      "name": "Nova Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://objectstorage.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/xu/actor/702f5280-9ead-4838-a51c-262592d05a68",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "bcc": "https://gateway.example/user/nova/actor/cac5cc9b-b6e4-4096-b3a5-41f868867bc1",
+  "cc": [
+    "https://microblog.example/actor/1vlPs8dGgdyAMWAz6dnC1",
+    {
+      "type": "Organization",
+      "id": "tag:photos.example,2024:actor/9",
+      "name": "Nova Okafor",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:zYwwIEWJdJ0zpUu4WZjdM",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "contentMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "context": [
+    "https://gateway.example/orderedcollection/01MAM5XA3SSTPS3A9J52GSTJ7T",
+    {
+      "type": "Document",
+      "id": "did:web:objectstorage.example:users:ana",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/orderedcollection/eadcb6c8-83c5-4906-92bc-df0f75b1b50f",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "endTime": "2020-12-26T22:35:55Z",
+  "last": {
+    "type": "OrderedCollectionPage",
+    "id": "https://gateway.example/user/xu/page/500",
+    "partOf": "https://aggregator.example/user/kai/collection/500"
+  },
+  "name": "The collective votes on new plots every equinox.",
+  "published": "2024-04-09T16:52:16Z",
+  "replies": {
+    "type": "OrderedCollection",
+    "id": "https://photos.example/user/mika/collection/500"
+  },
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2020-12-23T16:43:46Z",
+  "summaryMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "tag": [
+    "https://calendar.example/hashtag/500",
+    {
+      "type": "Note",
+      "id": "urn:uuid:9abb13a3-ebf3-400c-8d43-f3a1b96a046a",
+      "name": "#perennials"
+    }
+  ],
+  "to": "as:Public",
+  "url": "tag:aggregator.example,2024:orderedcollection/500",
+  "followersOf": "https://objectstorage.example/actors/URc-8qSQ2sKDpqLXlW26X",
+  "seekItem": "https://photos.example/seek/m5ZjWNWXGl5snYjIsU4pK"
+}

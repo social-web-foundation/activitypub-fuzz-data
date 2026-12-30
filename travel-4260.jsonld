@@ -1,0 +1,232 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "TravelAction": "https://schema.org/TravelAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://files.example/user/rio/travel/4260",
+  "type": [
+    "Travel",
+    "TravelAction"
+  ],
+  "actor": [
+    "https://gateway.example/actor/01JPYDCBYQN6Q5VQC7GBPMVXRH",
+    {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:kai"
+    }
+  ],
+  "altitude": 58.1004,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://social.example/travel/rxzCEhHvyM4TPCfwDisWw",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/lin/travel/f33c991c-336e-4fdf-a3c7-53fef346b235",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/nova/travel/4260",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/travel/4260",
+      "mediaType": "text/html"
+    }
+  ],
+  "attributedTo": [
+    "https://chat.example/actor/01J27PFYHEES5NE8HRGMVEBWDE",
+    {
+      "type": "Service",
+      "id": "https://calendar.example/objects/9600628a-cd71-44b6-a06a-0febffd74fe9",
+      "name": "Rio Balogun",
+      "preferredUsername": "xu",
+      "inbox": "https://gateway.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/6687"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://calendar.example/objects/7f0cbdd5-80ea-4ac5-bdc6-95f35f8bcf3d",
+      "name": "Quinn Okonkwo",
+      "preferredUsername": "nova",
+      "inbox": "https://microblog.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/9729"
+    }
+  ],
+  "bcc": [
+    "https://relay.example/actor/4ib7tvX3W0Hvcgy3R67Yi",
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/Z4X10WV24xthIYlQQDE4_",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Service",
+      "id": "did:web:microblog.example:users:sam",
+      "name": "Sam Dlamini",
+      "inbox": "https://microblog.example/user/rio/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/actor/01GR748XTNCS1DSZ0PDS2H3M8P",
+      "name": "Lin Dlamini",
+      "inbox": "https://relay.example/user/mika/inbox"
+    }
+  ],
+  "context": [
+    "did:web:objectstorage.example:users:sam",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/quinn/travel/4260",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "duration": "PT2H20M16S",
+  "generator": [
+    {
+      "type": "Note",
+      "id": "https://gateway.example/objects/0d1af976-a21f-45e6-8169-5b47d0c02b0d",
+      "name": "perennials"
+    },
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/01MXEBCXJQ4ZN1XQK5PMHH9VCJ",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Article",
+      "id": "did:key:zQjjJ3OB2j4apppdB5hXyj",
+      "name": "perennials"
+    }
+  ],
+  "icon": [
+    "https://objectstorage.example/media/9Yx3mlf1wfnJGh9ikHqF4.jpg",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/EB8QpzQ7AslDE9hwPdmnH.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "tag:aggregator.example,2024:travel/4260",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/travel/4260",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "instrument": [
+    "urn:uuid:572e2973-6685-4669-bae0-8065a6ca4b35",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/415ed368-d0e5-4ed3-989e-6dd8f4be94ae",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/nova/travel/b14673b7-2480-4e7f-9f66-6319afd0e590",
+      "mediaType": "image/png"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "origin": [
+    "https://calendar.example/objects/ca6f798e-1af5-497a-a4fa-0e9cd01288f9",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/HlhUW1vKDG8mxdBSzc0DI"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2025:travel/4260",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "preview": [
+    "did:key:zf51hB5srakWV4zwhQ0DNM",
+    {
+      "type": "Document",
+      "id": "https://social.example/note/MKeN4_esQEpz0n7oVZtpf",
+      "name": "harvest",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "published": "2022-12-01T02:24:52Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/user/sam/collection/04a0e936-55ae-4ca2-9ef8-765bca5ebbc6"
+  },
+  "result": [
+    "https://files.example/user/rio/travel/4260",
+    {
+      "type": "Page",
+      "id": "urn:uuid:89e8b239-1363-4757-a978-12924d4b5e65",
+      "name": "polytunnel",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "startTime": "2025-02-18T15:49:10Z",
+  "summaryMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "target": [
+    "tag:chat.example,2024:travel/4260",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/01JGBFXWGXMGK33VT198R4RHH1"
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/objects/1076c11b-0f75-4f41-8b15-540335a17388",
+      "name": "Mika Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/6384",
+      "rel": "preview"
+    }
+  ],
+  "url": {
+    "type": "Link",
+    "href": "https://social.example/travel/1faQpwZrlAhrgMA7lRxZ-",
+    "attributedTo": [
+      "https://chat.example/actor/7555",
+      {
+        "type": "Service",
+        "id": "tag:files.example,2025:actor/5566",
+        "name": "Ana Mbeki",
+        "preferredUsername": "mika"
+      }
+    ],
+    "hreflang": "de",
+    "mediaType": "audio/mpeg",
+    "nameMap": {
+      "fr": "The collective votes on new plots every equinox. (fr)",
+      "de": "The collective votes on new plots every equinox. (de)"
+    },
+    "width": 9086
+  },
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

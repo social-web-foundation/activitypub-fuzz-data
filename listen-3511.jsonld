@@ -1,0 +1,163 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ListenAction": "https://schema.org/ListenAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/listen/01G46BC97JGQ248VNR37WVEQG9",
+  "type": [
+    "Listen",
+    "ListenAction"
+  ],
+  "actor": [
+    "https://aggregator.example/actor/3685",
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01JSRSYF6QYASTTEVFRH8VJPJY",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "altitude": -48.7489,
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://photos.example/objects/fcebbc85-41a7-4b8b-9efd-a70c20c73b55",
+    "mediaType": "audio/mpeg"
+  },
+  "bcc": [
+    "https://files.example/objects/32e570a8-7ae4-493e-bb45-088117df6db8",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/ana/actor/85d8009a-ccd3-4d35-a463-a5e34f4bf5b4",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "contentMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "context": [
+    "https://photos.example/user/sam/listen/c09f2350-f071-4561-af49-937210c2a2e3",
+    {
+      "type": "Link",
+      "href": "https://photos.example/listen/7v7PrrsDJyaNqJIfklyjw",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT4H32M33S",
+  "generator": [
+    "https://calendar.example/objects/d0f1ae68-4065-48d8-8560-546313a10e45",
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/-gUjOs0BeQYlHqt0QpVEH",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/listen/47f74480-156c-4103-bbdc-cfa15bfe0ce0"
+    }
+  ],
+  "icon": "https://files.example/media/cl3v_I-nB0-ShcKrNPTy1.jpg",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "tag:files.example,2025:listen/3511",
+    "mediaType": "text/plain"
+  },
+  "location": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:d49c930d-c3ca-409d-9c98-c522ca8b0765",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/xu/place/3511"
+    }
+  ],
+  "nameMap": {
+    "mi": "A rooftop garden feeds the office through the winter. (mi)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "object": [
+    {
+      "type": "Article",
+      "id": "tag:microblog.example,2025:note/9"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/nova/listen/3511",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "https://photos.example/user/xu/listen/3511"
+  },
+  "preview": [
+    "https://chat.example/user/rio/listen/3511",
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/user/kai/note/be35b742-2399-4388-a5a0-ddcbe91a0be4",
+      "name": "seedlings"
+    }
+  ],
+  "replies": "https://gateway.example/collection/61caLofCLjEj3CgrY542D",
+  "result": [
+    "urn:uuid:cd3a36fd-918f-451f-bca0-e1524f4fdacb",
+    "https://chat.example/objects/1e90ba60-3554-4a7f-8264-b34763a3d73b"
+  ],
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/html"
+  },
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    "tag:objectstorage.example,2026:hashtag/3511",
+    {
+      "type": "Note",
+      "id": "tag:microblog.example,2026:hashtag/3511",
+      "name": "#greenhouse"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/listen/3511",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:O8XGA1bfDtBX4iuAtpyD4",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/actor/xlbhkJkSFCcE_mzlvFPBk",
+      "name": "Dev Okafor",
+      "preferredUsername": "nova",
+      "inbox": "https://files.example/user/quinn/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://chat.example/actor/m_QF6HLmjTYMEpEZXOv02",
+      "name": "Quinn Mbeki"
+    },
+    {
+      "type": "Person",
+      "id": "https://chat.example/user/xu/actor/5296",
+      "name": "Quinn Okonkwo",
+      "preferredUsername": "ana"
+    }
+  ],
+  "updated": "2020-09-06T15:11:21Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

@@ -1,0 +1,85 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "schema": "https://schema.org/",
+      "geo": "https://schema.org/geo",
+      "GeoCoordinates": "https://schema.org/GeoCoordinates"
+    }
+  ],
+  "id": "tag:gateway.example,2024:place/4561",
+  "type": [
+    "Place",
+    "schema:Place"
+  ],
+  "altitude": 68.1259,
+  "attachment": [
+    "https://photos.example/place/01GF252KP6DSCM9T0KF0H5M81B",
+    "https://files.example/place/4561"
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/6015",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2025:actor/1172",
+      "mediaType": "image/png",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/705",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/473ba448-fa81-45b6-b82c-1e8d566eeb9d"
+    }
+  ],
+  "bcc": [
+    "https://gateway.example/user/mika/actor/c3708f6d-473e-46bd-a5e6-780939f9a29b",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01Q2SC5ND8KHZVNQZA5XRAPZ88",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/01FFXEHXBQNPJKT3XKAPNMVG6N"
+  },
+  "cc": "as:Public",
+  "context": "https://objectstorage.example/place/4561",
+  "duration": "PT5H23M54S",
+  "endTime": "2026-05-13T17:24:05Z",
+  "image": "https://objectstorage.example/media/l6BIDQqQdY0s2RiJIsIQi.jpg",
+  "mediaType": "image/jpeg",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": [
+    "https://social.example/place/6H2I1F9-3zvCKkcy3gZRl",
+    "did:plc:9SkmRtiNtMW8Hj3RZipGt",
+    "https://chat.example/objects/82f11b1e-50a1-44c3-8c72-598be78dffb6"
+  ],
+  "published": "2019-11-07T13:19:34Z",
+  "radius": 395.44,
+  "replies": "https://gateway.example/collection/01FY7NKEEKKYNPJBPQRM006EKK",
+  "startTime": "2022-01-08T18:58:53Z",
+  "tag": [
+    "tag:calendar.example,2024:hashtag/4561",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/dev/hashtag/4561",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "to": "https://files.example/actor/cvItd3c18Ich0bCx-uaSn",
+  "units": "feet",
+  "geo": {
+    "type": "GeoCoordinates",
+    "schema:latitude": 57.6534,
+    "schema:longitude": 23.7704
+  }
+}

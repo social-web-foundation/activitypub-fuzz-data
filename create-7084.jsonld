@@ -1,0 +1,144 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "CreateAction": "https://schema.org/CreateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/create/D6BYwvBUFJGgZDFpOlE9m",
+  "type": [
+    "Create",
+    "CreateAction"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01MDWGPE70R64D0F7K8T4VAQ9N",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01GRC3YYDD9460BXWFJ2JT9A4N",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/actor/b16f1c71-b5ed-44bf-8b53-c6e618c628fb",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/1vHXMe5X3ncdaLdlMFs-Y",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "attachment": {
+    "type": "Page",
+    "id": "https://photos.example/objects/37bdbf4e-8416-467c-8496-8d4d959037b4",
+    "name": "polytunnel",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "bto": {
+    "type": "Link",
+    "href": "tag:social.example,2026:actor/4323"
+  },
+  "cc": [
+    "https://calendar.example/user/ana/actor/75e13b51-e30b-4b15-9c82-eed4eab1674b",
+    {
+      "type": "Person",
+      "id": "https://social.example/user/ana/actor/4515",
+      "name": "Quinn Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/8BSXfOoIjrGXxnyTVRWZX",
+      "rel": "webmention"
+    }
+  ],
+  "contentMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "duration": "PT9H34M40S",
+  "endTime": "2019-07-21T08:07:40Z",
+  "image": [
+    "https://social.example/media/ZlkySeCWKoZD3jS2WIQvr.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/eqP70DLsnnFO5twvRi7z4.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": "tag:chat.example,2024:create/7084",
+  "instrument": [
+    "https://gateway.example/user/rio/create/46c1aaf6-681f-4ea1-aead-5cda63652195",
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/01PNDAAHF84G5TZF2XZ01C72SJ"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/create/7084",
+      "mediaType": "text/html"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "object": [
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/5133"
+    },
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/540"
+    }
+  ],
+  "origin": "https://photos.example/create/01GJ9P8PB7XMW8V5FNBTJ8HBPC",
+  "preview": "https://gateway.example/user/ana/create/f17ef325-482d-44f8-8ad0-b537c559dfc9",
+  "published": "2024-11-13T20:09:39Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/collection/7084"
+  },
+  "startTime": "2022-06-26T02:30:20Z",
+  "summaryMap": {
+    "mi": "A rooftop garden feeds the office through the winter. (mi)",
+    "de": "A rooftop garden feeds the office through the winter. (de)"
+  },
+  "target": [
+    "https://photos.example/objects/291d4035-348d-4056-92e3-2e989562481f",
+    "urn:uuid:8d46fadd-8d96-452f-a4d7-b5889fa55a20",
+    "https://aggregator.example/user/dev/create/7084",
+    "tag:chat.example,2025:create/7084"
+  ],
+  "to": {
+    "type": "Group",
+    "id": "https://objectstorage.example/actor/i9nOkyh86NG9uSxBmi9vI",
+    "name": "Quinn Mbeki"
+  },
+  "updated": "2026-05-25T06:05:40Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/create/7084",
+      "height": 591,
+      "hreflang": "fr",
+      "preview": "https://objectstorage.example/link/01P1CPXV0QVWRZM96QGPQ3ZK5E",
+      "rel": "https://objectstorage.example/user/mika/link/7084",
+      "width": 3062
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/30173a1d-9ed5-4043-bf35-cfb27532f293",
+      "hreflang": "fr"
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

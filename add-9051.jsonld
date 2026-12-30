@@ -1,0 +1,212 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AddAction": "https://schema.org/AddAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/add/s-SDMj-NI6U49Qb949rM_",
+  "type": [
+    "Add",
+    "AddAction"
+  ],
+  "actor": [
+    "https://relay.example/actor/01JEG58CG5TXTH4VSZHKJZCY4R",
+    {
+      "type": "Application",
+      "id": "https://calendar.example/actor/iieYJgXgC0czenmICmrQ7",
+      "name": "Sam Balogun",
+      "preferredUsername": "kai",
+      "inbox": "https://chat.example/user/sam/inbox"
+    }
+  ],
+  "altitude": 71.411,
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/dev/note/7093"
+    },
+    {
+      "type": "Article",
+      "id": "https://social.example/note/115",
+      "name": "gardening"
+    },
+    {
+      "type": "Note",
+      "id": "did:key:zC8Mj1o6cegA0APKBd2wue",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:a7d1d860-2791-4495-99f9-e5f726eb5de5",
+      "name": "vermiculture"
+    }
+  ],
+  "audience": [
+    "urn:uuid:2f5277b7-9459-42e0-84ad-859c48d6dc1b",
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/8747",
+      "name": "Xu Balogun",
+      "preferredUsername": "rio",
+      "inbox": "https://microblog.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/actor/d3d61fbb-56a8-4171-8906-e3fa6e4fd470",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "bcc": "https://photos.example/user/quinn/actor/096e7d1b-f1f2-42ce-b417-5ccf7bb00fd4",
+  "bto": [
+    {
+      "type": "Person",
+      "id": "https://relay.example/actor/9859",
+      "name": "Kai Balogun",
+      "preferredUsername": "mika",
+      "inbox": "https://relay.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e3805129-2778-4ff5-8498-8aabfc554166"
+    }
+  ],
+  "cc": "as:Public",
+  "context": [
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/mika/note/0835d54f-646b-41bd-8295-ef07e64a36bf"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/dev/add/9051",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/GzGkV-hVluPh9n2RvGcq9.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/JYqpJbJ_Csd6huP81uQGb.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/pEoDzom1PpageH748ycei.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/OCmW_z6e0bGImsrxrlwml.jpg"
+    }
+  ],
+  "inReplyTo": "did:key:zCHdxiRj7ClCD53H81mwcF",
+  "instrument": {
+    "type": "Link",
+    "href": "https://gateway.example/user/sam/add/d6807bdf-17f3-4e96-b7fc-28e621034e76",
+    "mediaType": "image/jpeg"
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Nova's allotment"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/place/S2SCdyrGPoDtMG0GItRIx",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    }
+  ],
+  "nameMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/add/9051",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2024:add/9051",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "origin": [
+    "https://photos.example/add/9051",
+    {
+      "type": "Page",
+      "id": "urn:uuid:50e312b5-20e7-4a9b-9ff6-10735e1e6bf3",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/add/9051"
+    }
+  ],
+  "preview": [
+    "https://aggregator.example/user/kai/add/9051",
+    {
+      "type": "Link",
+      "href": "urn:uuid:d08aa29a-b732-4f19-8453-dc9c77adfea9",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "published": "2024-12-21T11:25:41Z",
+  "summaryMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "en": "The collective votes on new plots every equinox. (en)"
+  },
+  "tag": [
+    "https://microblog.example/hashtag/FFHvYDHEZmaOOv1AVOSDN",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/hashtag/01Q63KQQZCNBCCY3TGV36VG8V4",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "target": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:30ef2c3c-8401-4360-b09d-c83a9c70f41f"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/add/uklgB76QXcFaDJ4Cdky6x",
+      "mediaType": "text/html"
+    }
+  ],
+  "to": [
+    "urn:uuid:a74aa728-7635-431c-b417-38a7cca8efb9",
+    {
+      "type": "Group",
+      "id": "urn:uuid:7c795abb-6404-40be-9179-0a0e16d515f8",
+      "name": "Ana Dlamini"
+    }
+  ],
+  "updated": "2025-05-09T01:50:53Z",
+  "url": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/18a600d5-2808-4b3a-993a-82b7eb07a46c",
+    "attributedTo": {
+      "type": "Link",
+      "href": "did:key:zllOiKgkA4sonHedKrxgAL"
+    },
+    "hreflang": "mi",
+    "mediaType": "image/jpeg",
+    "name": "Compost turning day falls on the first Saturday of May."
+  },
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

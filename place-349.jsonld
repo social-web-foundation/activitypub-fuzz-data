@@ -1,0 +1,149 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "schema": "https://schema.org/",
+      "geo": "https://schema.org/geo",
+      "GeoCoordinates": "https://schema.org/GeoCoordinates"
+    }
+  ],
+  "id": "https://aggregator.example/user/rio/place/349",
+  "type": [
+    "Place",
+    "schema:Place"
+  ],
+  "accuracy": 54.61,
+  "altitude": 88.4974,
+  "attachment": "https://objectstorage.example/place/01PBV8X8Q43E45XZR1EPSFF6XG",
+  "audience": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:dd95dc4b-0330-4688-bd9e-9fffc24faef2",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01K8N016TZ724AANNTJA0NVAZ3",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/0a2b48b3-156a-491c-899b-4cafb52a42f7",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bcc": [
+    "did:plc:wnLSj1AwnfatjLgbmla4n",
+    {
+      "type": "Group",
+      "id": "https://microblog.example/user/lin/actor/8224",
+      "name": "Rio Mbeki",
+      "preferredUsername": "dev"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "https://relay.example/actor/286",
+    "mediaType": "text/html"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": {
+    "type": "Link",
+    "href": "did:key:zR05CWpPzWgRTeb11y0kRg",
+    "mediaType": "text/plain"
+  },
+  "image": [
+    "https://chat.example/media/OKXR5sDrOOpiAWUNyd5i8.jpg",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/GvFfzB0JpRPyeWh2bFIYb.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/place/01HRSYW54JGHY1XKMMN7FY7N1A",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/place/01H3MZ2Z2FW40RSJF9146HHQ58",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/sam/place/431dffa1-db95-4d7c-83fa-5fdb3a0eed06"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:xu"
+    }
+  ],
+  "location": "https://gateway.example/place/349",
+  "longitude": -69.4366,
+  "mediaType": "text/html",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "published": "2021-12-13T03:12:38Z",
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2023-02-22T16:57:52Z",
+  "tag": [
+    "https://relay.example/hashtag/sxab6TjWB25k9yLf9xEy4",
+    "https://microblog.example/user/mika/hashtag/068cf840-5b91-48f4-b698-0385b217013a",
+    "https://gateway.example/objects/e32a45d0-b8e3-477c-9d05-a9ad14a0d03c"
+  ],
+  "to": [
+    "did:key:zUABgGojFpzud2qqEVGzLj",
+    {
+      "type": "Application",
+      "id": "https://photos.example/actor/01GDC041SVE988WR74RP06EZS4",
+      "name": "Mika Dlamini",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/mI7BMg3b-hjAzgBr8-tmL",
+      "rel": "canonical"
+    }
+  ],
+  "units": "km",
+  "updated": "2021-12-12T11:42:20Z",
+  "url": {
+    "type": "Link",
+    "href": "https://relay.example/user/lin/place/71f634ec-3a41-44db-b4bc-17b9e6bd1d79",
+    "attributedTo": {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:mika",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    "height": 9393,
+    "preview": [
+      {
+        "type": "Document",
+        "id": "did:web:gateway.example:users:nova",
+        "content": "Compost turning day falls on the first Saturday of May."
+      },
+      {
+        "type": "Article",
+        "id": "https://calendar.example/objects/287096e3-495d-4bea-9059-b970e3c82b42",
+        "content": "Rainwater barrels line the north fence by the tool shed."
+      },
+      {
+        "type": "Document",
+        "id": "https://files.example/note/01MDHZ2D1JZR83JYBEJF7B7WP3",
+        "content": "A rooftop garden feeds the office through the winter."
+      }
+    ],
+    "width": 7169
+  },
+  "geo": {
+    "type": "GeoCoordinates",
+    "schema:latitude": -57.6979,
+    "schema:longitude": -69.4366
+  }
+}

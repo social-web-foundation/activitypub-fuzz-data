@@ -1,0 +1,217 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/tentativeaccept/01JTJDN7VN65V359AVKZE4VRVC",
+  "type": [
+    "TentativeAccept",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Application",
+      "id": "tag:calendar.example,2026:actor/7973",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/01GQ02FJ89X5JRMP9N1WKP2672",
+      "name": "Kai Dlamini",
+      "preferredUsername": "sam",
+      "inbox": "https://microblog.example/user/rio/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://relay.example/actor/1500",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "kai"
+    }
+  ],
+  "attributedTo": {
+    "type": "Person",
+    "id": "https://microblog.example/user/xu/actor/590",
+    "name": "Nova Okonkwo"
+  },
+  "audience": {
+    "type": "Group",
+    "id": "https://chat.example/actor/8791",
+    "name": "Kai Okonkwo",
+    "preferredUsername": "dev",
+    "inbox": "https://photos.example/user/kai/inbox"
+  },
+  "bcc": [
+    "https://gateway.example/actor/01G68G1R7ETKWMKN5WJ85VBMPJ",
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:actor/9598",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "bto": [
+    "https://microblog.example/actor/7681",
+    {
+      "type": "Link",
+      "href": "did:plc:9btw6B6ykylgawMchmeub",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "cc": "https://files.example/actor/01KPGDFD83J1GHCW3DHHBGK4DE",
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/mika/note/2293",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/objects/b2b4d6f3-3734-441f-9d7c-a4b476d1462d"
+    },
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/xu/note/6c544775-9cf2-4335-9b9e-6449fdcd7673",
+      "name": "perennials"
+    }
+  ],
+  "duration": "PT11H11M11S",
+  "generator": {
+    "type": "Note",
+    "id": "urn:uuid:20ac8829-2b4b-4c80-9a57-e34cfb632b29",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "image": {
+    "type": "Image",
+    "url": "https://objectstorage.example/media/8fN6iCCcSvXUHMR2Nf9sM.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://social.example/objects/9a76f5a9-1745-4688-b59c-38ba23eb1d99"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/tentativeaccept/5453",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/01M77X7AT6N378K68NXKXTT5BB"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/01GYXT8KA3NKNSYF3DR6KK12MS"
+    },
+    {
+      "type": "Article",
+      "id": "tag:calendar.example,2026:note/1786"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Sam's allotment",
+      "latitude": -56.5847,
+      "longitude": -132.1595
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/b78408bd-b40c-4713-ae00-0412f745fa4c"
+    }
+  ],
+  "mediaType": "text/plain",
+  "nameMap": {
+    "fr": "Seedlings harden off in the cold frame until June. (fr)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "object": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:bc0bfd08-f435-4f32-bd6a-2423595ca6f8",
+      "name": "orchard"
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/lin/note/4642",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/aY44tvZzXMWCCHoP-YE_X",
+      "name": "harvest",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://social.example/tentativeaccept/5453",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/tentativeaccept/AgWnCqLuKNp-4FnuhkxoG",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "published": "2019-09-28T09:36:43Z",
+  "replies": "did:web:objectstorage.example:users:ana",
+  "result": {
+    "type": "Note",
+    "id": "https://microblog.example/note/01KFT2FYMJS8FBFY1PW1NCVZ0W",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "startTime": "2019-02-06T14:18:45Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://social.example/objects/9c9bc30a-94a5-4bf8-a28f-74e058d39fb3",
+      "name": "#harvest"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:ce177ddf-d566-4600-b5d2-914d2773a37d",
+      "name": "#apiary"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:14344362-4638-4c73-bb5c-27223837756b",
+      "name": "#greenhouse"
+    }
+  ],
+  "target": [
+    "https://microblog.example/user/dev/tentativeaccept/5453",
+    {
+      "type": "Page",
+      "id": "urn:uuid:c0f879e4-5f97-4ca5-b60f-e863d9b9c07c",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/tentativeaccept/1Cg08lEwWNRGIldH_wu0e",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "to": "https://objectstorage.example/user/kai/actor/9418",
+  "updated": "2025-09-11T19:56:33Z",
+  "url": [
+    "https://photos.example/objects/d22e3a12-abef-47b4-b74e-74126c024868",
+    "https://objectstorage.example/tentativeaccept/5453"
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

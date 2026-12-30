@@ -1,0 +1,104 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "CreateAction": "https://schema.org/CreateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/objects/b1872c49-83b1-4011-9294-e7d9f8de4733",
+  "type": [
+    "Create",
+    "Activity",
+    "CreateAction"
+  ],
+  "actor": {
+    "type": "Service",
+    "id": "https://relay.example/objects/8589ba52-9b3c-4772-9173-5b1bd5f220ba",
+    "name": "Kai Mbeki",
+    "preferredUsername": "quinn"
+  },
+  "bcc": [
+    "https://chat.example/actor/Q_1N47LcJv1KldV7fxj8C",
+    {
+      "type": "Group",
+      "id": "https://gateway.example/user/kai/actor/7ca6ec09-65e5-4c15-9be3-bea67c1b2e0e",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "sam",
+      "inbox": "https://microblog.example/user/sam/inbox"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Service",
+      "id": "https://chat.example/actor/LalfgbCHLMpm4Xwv8HPE1",
+      "name": "Dev Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/rio/actor/4740e7c7-6758-4bcd-83ed-60b428a104cf"
+    }
+  ],
+  "contentMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)"
+  },
+  "context": [
+    "https://chat.example/create/4588",
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/9072"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:dev"
+    }
+  ],
+  "duration": "PT3H49M33S",
+  "generator": "tag:objectstorage.example,2024:create/4588",
+  "icon": [
+    "https://calendar.example/media/_VqY_-7Bi_xAcRBEN6u3W.jpg",
+    "https://social.example/media/BHOkAJzECfgc5YDlB7g0Y.jpg",
+    "https://calendar.example/media/s6au0jpQoh0euUWlvkGiA.jpg"
+  ],
+  "inReplyTo": "https://microblog.example/create/4588",
+  "instrument": "https://objectstorage.example/objects/60cbec70-224b-45d1-99d8-8f5aadbaa6a0",
+  "origin": {
+    "type": "Page",
+    "id": "https://photos.example/note/01MQQNT5KBA45XABR92FASPRXR",
+    "name": "orchard"
+  },
+  "published": "2022-11-10T13:57:16Z",
+  "result": "https://chat.example/user/rio/create/4588",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2022-04-07T14:11:45Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": "https://social.example/user/ana/hashtag/0a025db2-4fbd-499a-bf7c-a69888f276a5",
+  "to": [
+    "https://photos.example/user/lin/actor/fb3e9398-38b9-41ff-9d47-ff98ef26b2d7",
+    "https://gateway.example/user/lin/actor/2214",
+    "urn:uuid:87e8e816-9e09-45de-a832-07b64ae69a11"
+  ],
+  "updated": "2025-12-23T16:43:43Z",
+  "url": {
+    "type": "Link",
+    "href": "https://photos.example/create/01FNZ3HTD1M2QFQ40T2FW8HPYJ",
+    "height": 3551,
+    "hreflang": "mi",
+    "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "preview": [
+      "urn:uuid:78c590cd-ac7b-4bf1-b573-d0e149490fe5",
+      "https://photos.example/objects/a0caa262-6b8b-4a07-b267-ac89e6345035",
+      "did:web:aggregator.example:users:quinn",
+      "urn:uuid:87c0fa2b-1048-45a3-b6a0-22a9d426bd5f"
+    ],
+    "width": 6365
+  },
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

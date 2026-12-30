@@ -1,0 +1,199 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany",
+    "https://w3id.org/fep/7628",
+    {
+      "as": "https://www.w3.org/ns/activitystreams#",
+      "as:movedTo": {
+        "@id": "https://www.w3.org/ns/activitystreams#movedTo",
+        "@type": "@id"
+      },
+      "fep7628": "https://w3id.org/fep/7628#",
+      "fep7628:movedTo": {
+        "@id": "https://w3id.org/fep/7628#movedTo",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/objects/ba9a8968-04c2-4d7f-8a21-810b48da1021",
+  "type": "Person",
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/dev/actor/cb6151fb-88e9-49c2-8ab9-da89f15adb7e",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/34d20abb-83e7-424f-b152-199041c68b7a",
+      "mediaType": "text/html"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/b15d3567-6cf8-4ee6-9881-c7d2d67a9a1e",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/quinn/actor/259dca68-a353-451d-a5cf-c4dd4d2e3581",
+      "mediaType": "text/html"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/4138",
+      "name": "Kai Mbeki",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:eecd56f7-1f3d-4332-9c28-e2e637ff5c30",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/actor/4d525df1-319b-436e-b3b4-87ad25ee1feb"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:ZLVkyFDyvlGFEm2aibfJp",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/cn38Zgxn5Q-VqWSPLTKIx",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "contentMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+  },
+  "context": [
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/01M7XEKK61FS15S0NYK5EXVEEZ",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/kai/note/5679b16e-8437-4791-b38c-f513fa2d9b66"
+    }
+  ],
+  "endTime": "2019-02-02T12:55:27Z",
+  "followers": "https://chat.example/person/01HMHN56C78F17E2H8TR0APQHZ",
+  "following": "https://relay.example/user/sam/person/f40817e7-fb45-4f65-b3c9-23d8cf8920c7",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:768f49be-1965-4d50-ae7b-22e674109254"
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:29sJ6HephBNaak4ousLia"
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:ed832d28-efc5-401c-8a4f-b717b4f40485",
+      "name": "perennials"
+    },
+    {
+      "type": "Page",
+      "id": "https://gateway.example/user/mika/note/df93e4e0-ecd3-49ff-b6ae-7f08373eb3e7",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://social.example/media/CPvcOapm0YhY-g880A-i7.jpg"
+  },
+  "image": [
+    "https://photos.example/media/5-K4SeqWOCR1_nasxJWBy.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/VlJ9NjgX-aiahRQcO1ZiE.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://social.example/user/ana/note/4284",
+      "name": "perennials"
+    },
+    {
+      "type": "Document",
+      "id": "https://gateway.example/objects/3aa0c5a2-a9fb-4d6b-91ff-a6801a690bf4",
+      "name": "harvest",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Document",
+      "id": "tag:microblog.example,2024:note/6940",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "inbox": "https://photos.example/person/7888",
+  "liked": "did:key:zFaLHh75Aa7LEUTbmHKZBo",
+  "likes": "did:key:zHwirCP4oV3FBZUDUfO1Xw",
+  "mediaType": "image/jpeg",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "outbox": "https://photos.example/person/7888",
+  "preferredUsername": "mika",
+  "preview": {
+    "type": "Link",
+    "href": "https://social.example/objects/bd2a1004-5888-4bba-9d91-84f5ce582c34",
+    "mediaType": "text/plain"
+  },
+  "published": "2024-08-24T09:57:53Z",
+  "shares": "did:plc:u8uKS0ex8iKRt3rgLBeb7",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2021-08-23T07:12:56Z",
+  "streams": "https://gateway.example/person/8hIDHVNahTNn6MjjiK_3o",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    "https://calendar.example/objects/4cff94f7-3bef-4177-9f82-7ca48ef7cd3d",
+    "tag:relay.example,2026:hashtag/7888",
+    "https://objectstorage.example/hashtag/R1Wwu6iTmNp7QHWb4ByFI",
+    "https://aggregator.example/hashtag/01NN1SHF4DNDAHGCH4P5EVVFCW"
+  ],
+  "to": [
+    "urn:uuid:894efdce-f864-4b8b-aa76-806717656733",
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/actor/akwWqGkXltJ0280bjLP81",
+      "name": "Nova Okonkwo",
+      "inbox": "https://chat.example/user/ana/inbox"
+    }
+  ],
+  "updated": "2025-04-09T07:27:47Z",
+  "vcard:hasFN": "Mika Mbeki",
+  "vcard:hasEmail": "mailto:xu@photos.example",
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Home",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "6685 Birch Ave",
+    "vcard:locality": "Fairview",
+    "vcard:region": "NY",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "58626"
+  },
+  "vcard:hasURL": "https://photos.example/users/xu",
+  "vcard:hasOrganizationName": "Objectstorage Cooperative",
+  "manuallyApprovesFollowers": false,
+  "as:movedTo": "https://objectstorage.example/actors/Johu7Dze38lPTJir_54Yv",
+  "fep7628:movedTo": "https://objectstorage.example/actors/Johu7Dze38lPTJir_54Yv"
+}

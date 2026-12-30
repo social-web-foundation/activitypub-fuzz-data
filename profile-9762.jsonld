@@ -1,0 +1,159 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://relay.example/objects/b6c46ec4-f851-47aa-91e5-9fe1d28e5dfd",
+  "type": "Profile",
+  "describes": {
+    "type": "Service",
+    "id": "https://relay.example/user/ana/actor/1586d88b-0c8a-4786-b355-660e6199a28e",
+    "name": "Xu Okonkwo",
+    "preferredUsername": "sam"
+  },
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/ana/profile/9762"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/profile/01MZ0W17FP8598993TE2PAR13W"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Group",
+      "id": "tag:calendar.example,2025:actor/3094",
+      "name": "Xu Okonkwo"
+    },
+    {
+      "type": "Person",
+      "id": "urn:uuid:b2dbb786-87c2-425f-b946-2dc5b5d43292",
+      "name": "Kai Okafor",
+      "preferredUsername": "quinn",
+      "inbox": "https://calendar.example/user/kai/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "urn:uuid:e0810138-02a3-4601-b802-0f30c1a826ea",
+      "name": "Sam Mbeki",
+      "preferredUsername": "mika",
+      "inbox": "https://social.example/user/nova/inbox"
+    }
+  ],
+  "bcc": "as:Public",
+  "bto": [
+    "https://photos.example/actor/01FGSN3Z3REVWC8EFWGEY69KDQ",
+    "https://gateway.example/objects/6855a5d5-a3bb-4222-8ae3-4b729af125d9"
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/nova/profile/9762",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/4d1159a2-ba97-421b-b5c2-34aa52d23506",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/profile/YKFlveaY_F1mj8iSQyEyp",
+      "mediaType": "text/html"
+    }
+  ],
+  "endTime": "2022-12-10T23:20:31Z",
+  "generator": [
+    "https://social.example/user/rio/profile/859a784e-2148-4326-8813-deac7e86c767",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/b2e9f8f8-f0ac-4ada-bb89-e7a39128fba7",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/UQsGHcF5Q30IUy_b-npMU.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/aJghHu6Ydv32bX7xGOmy7.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/sam/profile/9762",
+    "mediaType": "text/plain"
+  },
+  "location": "did:web:relay.example:users:nova",
+  "mediaType": "text/html",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": [
+    "https://files.example/user/mika/profile/6fd36131-3ee8-46dd-aae4-c8a5660f5ee4",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/xu/note/1130",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/quinn/profile/9762",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "published": "2024-09-06T21:28:44Z",
+  "replies": "https://chat.example/objects/e6c24246-6d6e-4713-86b5-d9d2a233f4ec",
+  "startTime": "2023-05-02T12:29:34Z",
+  "summaryMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://chat.example/actor/6670",
+    "name": "Sam Balogun",
+    "height": 1313,
+    "preview": [
+      "https://aggregator.example/mention/SsXjGdD6R3rbNLYU92rrt",
+      {
+        "type": "Link",
+        "href": "https://social.example/mention/9762",
+        "rel": "webmention"
+      }
+    ]
+  },
+  "to": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:23716ca9-332b-4f4a-85e3-5a02b262c91b",
+      "name": "Ana Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://files.example/user/nova/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "urn:uuid:bdcc9eff-6696-483a-b487-2b765553ebad",
+      "name": "Nova Dlamini"
+    },
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/user/nova/actor/abc8cb4a-84a6-4551-8a3d-c280c0c0690c",
+      "name": "Xu Okonkwo",
+      "inbox": "https://files.example/user/dev/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/user/sam/actor/c5fba415-9cee-401d-9c34-4962df4e1d9a",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "nova"
+    }
+  ],
+  "updated": "2024-01-02T19:07:52Z",
+  "networkTime": 3277808327915984377
+}

@@ -1,0 +1,147 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://relay.example/user/sam/create/30e114ac-1ca4-4128-89bf-201799cd7ee8",
+  "type": "Create",
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/ic7yXCxubuQRXpOlh-MKe",
+      "name": "Nova Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/1f38549b-9362-49fa-bc74-2e4d8faa57ec",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "altitude": -48.7098,
+  "attachment": {
+    "type": "Link",
+    "href": "https://chat.example/user/lin/create/376",
+    "mediaType": "application/ld+json",
+    "rel": "enclosure"
+  },
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/actor/7005",
+      "name": "Xu Mbeki",
+      "preferredUsername": "ana",
+      "inbox": "https://chat.example/user/quinn/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/2547",
+      "name": "Lin Mbeki"
+    }
+  ],
+  "bcc": "did:plc:jkfIUoPBpT8DEgoz0f9Fm",
+  "bto": [
+    "https://aggregator.example/objects/601b1198-27e5-4d2c-88f0-56fac29353c2",
+    {
+      "type": "Group",
+      "id": "https://social.example/objects/e6534751-4586-43a5-bab2-00962b83d16c",
+      "name": "Mika Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/tji0O5StFTazNl_kWcOdt"
+    }
+  ],
+  "cc": "https://photos.example/objects/f9dc4616-f58c-4239-bbf9-edca1836b060",
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": {
+    "type": "Article",
+    "id": "https://photos.example/user/rio/note/192796e7-77c7-46d8-a5d5-a5be443fbb09",
+    "name": "orchard",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "duration": "PT9H40M4S",
+  "endTime": "2026-06-17T13:29:13Z",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/Aw9DaBwG4BJ-ryM8eDWAp"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/dev/create/c4d52015-f91a-4cb2-b0bf-d09198ea463e",
+      "rel": "webmention"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/CHXSTSjDngjle8scieOiv.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/rJ0_VKzVQyXUsZLQWC0PN.jpg"
+    }
+  ],
+  "inReplyTo": "https://calendar.example/objects/d5900b35-362e-4b35-bb0a-b3464a963e77",
+  "location": {
+    "type": "Place",
+    "name": "Ana's bench",
+    "latitude": 38.0495,
+    "longitude": -102.0242
+  },
+  "mediaType": "video/mp4",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": {
+    "type": "Link",
+    "href": "https://social.example/user/kai/create/038683af-69ed-49ec-a046-e723193d065f",
+    "mediaType": "application/ld+json"
+  },
+  "origin": [
+    {
+      "type": "Article",
+      "id": "https://photos.example/objects/9eecea1a-f10a-4353-8bb2-bbfe47a0f34e",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "urn:uuid:b43af2e7-9d38-4165-877a-0494897dc2ac",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "result": [
+    "tag:chat.example,2025:create/376",
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/01M0N2PKNKC3NEA1Y2Q3CAF8KG",
+      "name": "perennials",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "target": [
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2024:create/376",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/create/AlKAAgXrrUr7EVBHB9fS5",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/ce99dade-6bd7-47e0-a4f3-419e60edb3fb",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "updated": "2019-08-01T05:58:54Z",
+  "to": "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+}

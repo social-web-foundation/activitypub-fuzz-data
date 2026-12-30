@@ -1,0 +1,131 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LikeAction": "https://schema.org/LikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/objects/a878a9d8-f12e-4b91-a79e-63e48e576290",
+  "type": [
+    "Like",
+    "LikeAction"
+  ],
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "https://social.example/objects/684d3a09-da96-4b31-96cc-8b8fbb607e11",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/xu/like/88b7fb80-6432-4132-aff2-99ac5a7c8158",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "did:web:social.example:users:rio"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/01MC6S8D7SB00W8WSAH6BXHCXG",
+      "mediaType": "text/plain"
+    }
+  ],
+  "audience": [
+    "https://photos.example/objects/55ab9060-f641-4203-93a8-3926b308efa6",
+    {
+      "type": "Application",
+      "id": "https://relay.example/actor/4876",
+      "name": "Lin Mbeki",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01G6D0YQTC909E2FT20V3KTK1H",
+      "rel": "enclosure"
+    }
+  ],
+  "cc": "as:Public",
+  "context": [
+    "https://objectstorage.example/like/01MW2FPN3T617B907PR77BYFE4",
+    "https://objectstorage.example/like/94eIifm2ZKgYxtPXyCJy3"
+  ],
+  "endTime": "2026-10-05T00:56:11Z",
+  "generator": [
+    "https://chat.example/objects/fa0ecb47-438d-4bd1-8945-c9b7841473cf",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/objects/5b5ef6cd-64a4-4057-a679-ea8e9cd78d2e"
+    }
+  ],
+  "icon": [
+    "https://objectstorage.example/media/xk5LhEJhw59vpDhkkUc5F.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/vMaUv4vqR6xPHZ07XHXB0.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    "https://chat.example/media/SfbIN8u3Qbk9FpkaPZvV0.jpg",
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/NRS8QJo0v3Uwo0afZcVEU.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/oYrOzYjm5zFP4M4S7JCwo.jpg"
+    }
+  ],
+  "instrument": {
+    "type": "Note",
+    "id": "did:key:zIQKpnr36TuqYU72AuciHy",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "location": [
+    "https://chat.example/objects/5e7ac7ba-05f7-45e8-995e-e76a39aefb29",
+    {
+      "type": "Link",
+      "href": "https://social.example/place/qQaRAhLfA2MtkzvQtlgVj"
+    }
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "https://relay.example/like/4446"
+  },
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/5555",
+      "name": "compost",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/sam/like/4446"
+    }
+  ],
+  "published": "2022-01-02T01:11:35Z",
+  "replies": "https://photos.example/collection/XI1stxF8-R8qMAm_a3Oa7",
+  "startTime": "2023-12-26T00:06:44Z",
+  "summaryMap": {
+    "fr": "Seedlings harden off in the cold frame until June. (fr)",
+    "en": "Seedlings harden off in the cold frame until June. (en)"
+  },
+  "to": [
+    "did:plc:9VayDCYItWPQDHQzEE6AI",
+    "https://objectstorage.example/actor/01GRV83TEME3WK50GKAEQ2HVS2",
+    "urn:uuid:98e3fc2d-cda1-49fc-baeb-b600b6e6cd66"
+  ],
+  "updated": "2023-05-14T04:22:34Z",
+  "url": "https://files.example/objects/53e32d8a-42aa-4eec-a4f5-c50ee6d571a0",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

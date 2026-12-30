@@ -1,0 +1,155 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "IgnoreAction": "https://schema.org/IgnoreAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/user/dev/ignore/f1a5686f-fce0-4d20-aeba-5bdd72e7a414",
+  "type": [
+    "Ignore",
+    "Activity",
+    "IgnoreAction"
+  ],
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "tag:photos.example,2025:actor/6972",
+      "name": "Kai Okafor",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/6462"
+    }
+  ],
+  "attachment": [
+    "https://calendar.example/objects/dfa6c99f-aea5-4235-be1a-c085018503a6",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/4079"
+    }
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "tag:files.example,2025:actor/3957",
+    "mediaType": "image/jpeg"
+  },
+  "bcc": [
+    "https://chat.example/actor/zaQMwkT7NwV0-nPPUfXDq",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/actor/8d07fd9e-2d40-4568-abdc-014e2fce37c9"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://relay.example/user/dev/actor/44b2e1f3-0e3b-45b6-9420-57910f752da3",
+    "mediaType": "image/jpeg",
+    "rel": "canonical"
+  },
+  "cc": {
+    "type": "Link",
+    "href": "https://social.example/actor/1R6dmgr20qoz3VJA3rWv5",
+    "rel": "alternate"
+  },
+  "context": [
+    "tag:microblog.example,2024:ignore/8340",
+    {
+      "type": "Link",
+      "href": "https://social.example/ignore/01NWJP9C4DHMK9JKE6MAP0TB4X"
+    }
+  ],
+  "endTime": "2023-12-18T04:02:49Z",
+  "generator": {
+    "type": "Article",
+    "id": "https://calendar.example/objects/0db34d3b-01d4-4e29-862b-1b0e4fc7830b",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "icon": [
+    "https://aggregator.example/media/WpMSUra9_S6EyLYyfaCJL.jpg",
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/av2jV_faxOTJu_XfnwX3L.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/v2oOP2zR6laJFMkauezjA.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/PWpXYjeMXu2Gj8I7D2sQo.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/MhCCh7LG1wn26Tg8jhA9h.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/hUcC_jyUcsg0ZzQHccTc3.jpg"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Article",
+      "id": "https://files.example/note/01NCN330D0G6QH8EFGP3ZAD4BW",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:acf82f00-8976-431b-8cdf-d5377d76a20f"
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:f9b8f5c1-968d-41eb-9582-3a7ee875769d",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "The collective votes on new plots every equinox.",
+  "origin": "https://social.example/ignore/01FJTC4DHQKWWT88JAT8QGYR98",
+  "preview": [
+    "https://relay.example/objects/6bc89b0d-fae3-404f-9de5-98370c3e89af",
+    {
+      "type": "Link",
+      "href": "https://photos.example/ignore/01JGGXRQ9TWTS1B11A48Y2W6MG",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "published": "2022-12-03T08:42:40Z",
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/dev/note/4176",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "https://relay.example/objects/32ad744a-1d4b-4e17-8f30-c55e2bd94e04",
+      "name": "seedlings",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "startTime": "2024-07-14T22:58:45Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "target": {
+    "type": "Link",
+    "href": "did:plc:wwReBDzPD3TMSiFNbrx0z",
+    "mediaType": "text/plain"
+  },
+  "to": {
+    "type": "Service",
+    "id": "https://chat.example/actor/01HMRD1WWD2DWC9X34R7WVRKR1",
+    "name": "Mika Mbeki",
+    "preferredUsername": "quinn",
+    "inbox": "https://aggregator.example/user/mika/inbox"
+  },
+  "updated": "2022-10-18T10:11:35Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

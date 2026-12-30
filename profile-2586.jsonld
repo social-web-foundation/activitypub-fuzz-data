@@ -1,0 +1,175 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "urn:uuid:8919dbc1-7322-41af-804f-0a77c26cd8ad",
+  "type": "Profile",
+  "describes": {
+    "type": "Application",
+    "id": "https://objectstorage.example/actor/8015",
+    "name": "Sam Okafor",
+    "inbox": "https://calendar.example/user/lin/inbox"
+  },
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://photos.example/actor/01J6DQHR8BK5DJSY8XZ63N3Q6X",
+    "mediaType": "application/ld+json",
+    "rel": "enclosure"
+  },
+  "audience": {
+    "type": "Link",
+    "href": "https://chat.example/user/dev/actor/b3630609-b3ed-4d26-bd91-64e660b3a1f0",
+    "mediaType": "text/plain",
+    "rel": "webmention"
+  },
+  "bcc": {
+    "type": "Group",
+    "id": "https://files.example/user/mika/actor/1031",
+    "name": "Mika Balogun"
+  },
+  "bto": [
+    "https://microblog.example/objects/86ce467b-eaca-49e3-bd0f-31b3d4b24ae9",
+    "https://objectstorage.example/actor/5136",
+    "https://microblog.example/actor/4647"
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "did:plc:7ya2MCKqqEmTPYPXpFWdy",
+      "name": "Sam Dlamini",
+      "inbox": "https://photos.example/user/kai/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "tag:files.example,2024:actor/4700",
+      "name": "Quinn Mbeki"
+    },
+    {
+      "type": "Group",
+      "id": "https://relay.example/actor/LRr7N_KnO2zSfYM4FBN1J",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "kai"
+    }
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2024:profile/2586",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/nova/profile/2586",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/67420495-0a71-4e87-ac2c-008cdedb9c4e",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/nova/profile/2586",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "duration": "PT5H42M59S",
+  "endTime": "2021-06-21T20:55:40Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/profile/aB3TPSmD03OqKsvgrGMh7",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/profile/01G74PGRY761XXH43RXBNVGAX1"
+    }
+  ],
+  "image": [
+    "https://chat.example/media/j68Bq8FgZuus8oTCsnjRp.jpg",
+    {
+      "type": "Link",
+      "href": "https://files.example/media/KpFr2IFrw1CtNgkn_jQYO.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "did:web:aggregator.example:users:mika",
+    {
+      "type": "Article",
+      "id": "https://relay.example/user/sam/note/6219",
+      "name": "apiary",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Sam's bench",
+    "latitude": 4.9361,
+    "longitude": -15.4979
+  },
+  "mediaType": "text/plain",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "published": "2023-09-05T19:10:40Z",
+  "replies": "did:key:zrAYN4ZItpoit99p0tcJOr",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://photos.example/objects/97a81193-2a3f-4232-952d-f18fdf1e8aca",
+      "name": "Nova Okafor",
+      "height": 9683,
+      "preview": [
+        "https://social.example/user/sam/mention/d8a619ba-93f3-42cb-a94c-7e9e1905f518",
+        {
+          "type": "Article",
+          "id": "did:key:zakeR0RA9qVszwacaCowHP",
+          "content": "The collective votes on new plots every equinox."
+        },
+        {
+          "type": "Link",
+          "href": "https://microblog.example/objects/aa2dab03-18a3-44d4-8ad8-2a59c6de33b9",
+          "rel": "preview"
+        }
+      ],
+      "rel": "tag:relay.example,2024:mention/2586",
+      "width": 1648
+    },
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/actor/971",
+      "name": "Nova Okafor",
+      "attributedTo": "https://objectstorage.example/actor/7443",
+      "height": 8944,
+      "hreflang": "de",
+      "width": 6257
+    },
+    {
+      "type": "Mention",
+      "href": "https://photos.example/user/mika/actor/3682",
+      "name": "Sam Okafor",
+      "width": 1530
+    },
+    {
+      "type": "Mention",
+      "href": "tag:chat.example,2025:actor/7199",
+      "name": "Rio Mbeki",
+      "height": 3224,
+      "hreflang": "ga",
+      "mediaType": "image/png",
+      "preview": "https://objectstorage.example/mention/pAzrdrytkQk2JQoC2gA2b",
+      "rel": "https://aggregator.example/mention/01MPTFYDPHKVS4TX250PFJY5W4"
+    }
+  ],
+  "to": [
+    "https://calendar.example/actor/01JZR8QYH8F54FJ5C65QPE9T2G",
+    {
+      "type": "Link",
+      "href": "did:plc:pICGNFD63Wa35ZlbIb3nN",
+      "rel": "enclosure"
+    }
+  ],
+  "url": "tag:social.example,2026:profile/2586",
+  "networkTime": 11364479595614767777
+}

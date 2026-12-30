@@ -1,0 +1,224 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://aggregator.example/user/sam/tentativeaccept/8677",
+  "type": [
+    "TentativeAccept",
+    "Accept"
+  ],
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://calendar.example/actor/2240",
+      "name": "Nova Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01PQ1W9J0FKXMRSPT1AG1G1B9G",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/3id_OOsWDj3YRsTRj_y8G",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/tentativeaccept/kW9uMXoWatMRqmpS6OA8t",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "attributedTo": [
+    "https://files.example/objects/af7a768f-94c7-49fd-9ae9-ee62c8fc7f26",
+    {
+      "type": "Link",
+      "href": "did:key:zJzCk1TEDrjl5wsdX5gU1g",
+      "mediaType": "image/png"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://relay.example/objects/fdeeb174-6699-470f-9c02-ad20d7e9e29e",
+      "name": "Dev Mbeki",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/08a1a677-62af-4952-9703-923b906cffb3",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01GRKP3XHE8BXWJYMX8PAKBCAW"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/5733",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/lin/actor/7922bd3b-b146-4c40-a267-347bb4b4a792",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "bto": [
+    "https://chat.example/user/nova/actor/93bdcdde-e457-4222-a884-470c71463162",
+    "https://microblog.example/actor/sd6i3e4vviJkV85SZyR_a",
+    "https://microblog.example/actor/ANG4uVoUqW_hv83V0PFwz",
+    "https://relay.example/actor/9569"
+  ],
+  "cc": [
+    "https://chat.example/user/lin/actor/4457",
+    {
+      "type": "Application",
+      "id": "https://gateway.example/user/rio/actor/6185948a-8605-4cac-b466-0bd6419caa9e",
+      "name": "Sam Okafor",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:aFfzzq5lZ3bM2iFLJ32Hg",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": {
+    "type": "Note",
+    "id": "https://objectstorage.example/user/xu/note/662fcbed-0660-45e6-ba21-50f8615ab54c"
+  },
+  "endTime": "2022-01-21T14:37:52Z",
+  "generator": {
+    "type": "Link",
+    "href": "tag:objectstorage.example,2026:tentativeaccept/8677",
+    "mediaType": "text/plain",
+    "rel": "webmention"
+  },
+  "icon": [
+    "https://aggregator.example/media/RBSs0-sePcSpLG8TEfNVU.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/6vPjglSS5iSZgd_JruQCr.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/s3lrQX3lduqwRpN4JJuZN.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "tag:photos.example,2026:note/501",
+      "name": "seedlings",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/mika/note/3495",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/nova/note/4981",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/01HY9K1Z9J73BGFR5VTMDKV3B6",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "instrument": [
+    "tag:chat.example,2024:tentativeaccept/8677",
+    {
+      "type": "Page",
+      "id": "https://files.example/note/01Q3KWTQCHX8TYFF2KY1P9CX7J",
+      "name": "seedlings",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:o5ASUpxAMg9nNh5hh3CP5",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Ana's greenhouse",
+      "latitude": 24.0217,
+      "longitude": -152.0513
+    },
+    {
+      "type": "Place",
+      "name": "Xu's bench"
+    },
+    {
+      "type": "Place",
+      "name": "Sam's allotment",
+      "latitude": 54.3511,
+      "longitude": -68.6915,
+      "radius": 213.61,
+      "units": "inches"
+    }
+  ],
+  "nameMap": {
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "origin": [
+    "urn:uuid:fd9cb2ca-cdb0-4509-b6cc-3a9546da321a",
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:tentativeaccept/8677",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "preview": "https://calendar.example/tentativeaccept/01JP2S4H2BW1MARDGBCDP23AQP",
+  "published": "2019-04-04T17:59:30Z",
+  "result": [
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:kai",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/tentativeaccept/VSOpLcJdA-2oHWDTTSPsA",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/tentativeaccept/8677",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2024-04-05T03:04:06Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    "https://calendar.example/hashtag/8677",
+    "https://gateway.example/user/lin/hashtag/8677",
+    "did:key:zI7M8xAoMSe66NbPqKqoxB",
+    "https://calendar.example/user/xu/hashtag/8677"
+  ],
+  "updated": "2023-03-26T17:40:30Z",
+  "url": "urn:uuid:640baa66-a312-4b83-a2ff-fcec56276b0f",
+  "networkTime": 6672979172843039747
+}

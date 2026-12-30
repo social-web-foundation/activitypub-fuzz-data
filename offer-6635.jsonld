@@ -1,0 +1,124 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/offer/6635",
+  "type": "Offer",
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/01GW0Y2BGESP67EZSB1QC5EH5K",
+      "name": "Kai Okafor",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Service",
+      "id": "https://calendar.example/actor/01GK02PK7AEXEZ66GHPMPRZ31Q",
+      "name": "Dev Mbeki",
+      "inbox": "https://gateway.example/user/xu/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://chat.example/objects/145dae0c-e915-4e5d-80fe-eb2395d62254",
+      "name": "Sam Okonkwo",
+      "inbox": "https://calendar.example/user/xu/inbox"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/a9c206c8-3c25-4f33-be4d-96427c2350a0",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/actor/9497",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01M6QGS48XY8TPEQ96P67CR4RB",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "audience": {
+    "type": "Group",
+    "id": "tag:aggregator.example,2025:actor/1184",
+    "name": "Lin Balogun",
+    "inbox": "https://gateway.example/user/ana/inbox"
+  },
+  "bcc": "https://chat.example/actor/01P4BY8A5HTRQB2F8WYZ054NTN",
+  "bto": [
+    "https://aggregator.example/objects/cee01f19-8f78-4231-8893-65833fe0f3a5",
+    "https://photos.example/actor/6vC22DkNeAhFEjN_aGS--",
+    "tag:files.example,2025:actor/5038"
+  ],
+  "cc": [
+    "urn:uuid:0a1f0765-e5dc-45d3-a474-03b0fc7c1a3f",
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/01MNQHA7A2ZTGKHP7J4G1Z59WJ",
+      "name": "Rio Balogun",
+      "preferredUsername": "rio",
+      "inbox": "https://aggregator.example/user/xu/inbox"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": "https://objectstorage.example/objects/769bbdf7-b783-493f-8bcb-dc3cd73b0e01",
+  "duration": "PT2H37M9S",
+  "endTime": "2021-12-02T05:36:33Z",
+  "inReplyTo": [
+    "https://aggregator.example/offer/AdtxxOF5d0VdUUQYnL3ZB",
+    "https://objectstorage.example/offer/F_UxhmKL4Si28fT61XI0g",
+    "https://calendar.example/offer/FUYy19OpklosrlC64Gq0H",
+    "https://calendar.example/offer/6635"
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Ana's bench",
+      "latitude": -59.1624,
+      "longitude": -15.6129,
+      "radius": 497.45,
+      "units": "inches"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/place/01P26VCQ2DJ6ZS58MX746J3EH2"
+    }
+  ],
+  "mediaType": "text/plain",
+  "nameMap": {
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "object": [
+    "urn:uuid:6b7a3a78-0c0e-411c-b26d-cf3ddb6cc0df",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/rio/offer/8a9b4d32-96b9-4ab3-8b3a-93936c528994",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "origin": {
+    "type": "Page",
+    "id": "https://aggregator.example/user/mika/note/a81b265f-ace2-476d-a8ff-441e4e522311",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "preview": "urn:uuid:34d4bbab-a611-4ff3-b212-2b37be041ad6",
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/user/lin/collection/e58b1906-420e-4e9e-8c07-eca54e82ee66"
+  },
+  "startTime": "2020-09-27T16:19:10Z",
+  "summaryMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "target": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/mika/offer/4f862165-841c-4903-8f3a-f8da7da7d538"
+  },
+  "to": "as:Public",
+  "updated": "2022-06-17T04:14:58Z"
+}

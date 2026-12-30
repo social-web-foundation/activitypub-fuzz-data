@@ -1,0 +1,171 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ArriveAction": "https://schema.org/ArriveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/arrive/7546",
+  "type": [
+    "Arrive",
+    "ArriveAction"
+  ],
+  "actor": [
+    "https://gateway.example/user/dev/actor/21c72489-b69f-4f12-b30b-bbc6dacabb5b",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01JVXQX7HXHK6GVD8CPCEXPMD7"
+    }
+  ],
+  "altitude": 62.1888,
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "did:plc:BO4pbmr94embyJbUHMKMa",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/01KHRFHG8RREZQ6JZ27Q3JWYDH",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/xu/note/4425",
+      "name": "polytunnel",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "https://calendar.example/user/xu/note/620",
+      "name": "gardening"
+    }
+  ],
+  "bcc": [
+    "tag:calendar.example,2024:actor/5181",
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/actor/DfcK5CdzJpvmY6XxL4aXP",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "dev",
+      "inbox": "https://microblog.example/user/xu/inbox"
+    }
+  ],
+  "bto": "https://aggregator.example/user/mika/actor/1e936ffa-0ce2-464e-8614-e740b410dc80",
+  "cc": [
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/2494",
+      "name": "Nova Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/actor/489e41bb-bd14-4250-a3e4-38407262d397",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    {
+      "type": "Document",
+      "id": "tag:social.example,2026:note/7497",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zyk9qRoltBBwBPDijIFnaV",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "duration": "PT4H4M16S",
+  "endTime": "2024-04-16T00:49:14Z",
+  "instrument": [
+    "https://social.example/arrive/01EV2YJPMFG27Z0X8W5YYVC85G",
+    "https://objectstorage.example/arrive/M4T_P-MgkirzalvHpNcCP",
+    "urn:uuid:a7a76f2e-4d66-4166-b8de-b9fc32549650"
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Quinn's garden",
+      "latitude": -35.4821,
+      "longitude": -38.9037,
+      "radius": 65.56,
+      "units": "cm"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/f6d4fa5e-b81d-498e-8dc2-02fc551ed47a",
+      "rel": "preview"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "origin": [
+    "https://objectstorage.example/arrive/01HAG3N5WF2GD6K8Q631TDS0SV",
+    {
+      "type": "Page",
+      "id": "did:web:chat.example:users:ana",
+      "name": "gardening"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/nova/arrive/7546",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/xu/arrive/7546",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/arrive/Z_98e17XDM7HviZyRwoOi",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "published": "2024-08-26T14:39:08Z",
+  "replies": "https://objectstorage.example/user/sam/collection/dfcaaa3a-5b20-4c49-abbc-56020d79ecb8",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "tag": {
+    "type": "Note",
+    "id": "urn:uuid:e1eaca94-2b0a-4b65-9bc2-123aa8db930c",
+    "name": "#orchard"
+  },
+  "target": [
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/4589"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/dd323c3a-8527-43c0-8992-8d98b6df36ca"
+    }
+  ],
+  "to": [
+    {
+      "type": "Group",
+      "id": "https://calendar.example/user/ana/actor/2b1c84d7-499a-4cf9-8fe0-406e4939e390",
+      "name": "Dev Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/3075a261-cf13-40c6-822d-28df74135af5"
+    }
+  ],
+  "updated": "2024-11-11T11:31:56Z",
+  "url": [
+    "https://objectstorage.example/user/xu/arrive/7546",
+    "https://aggregator.example/arrive/01KPEVMM6VHD2RRYH0G0KT6WTE"
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

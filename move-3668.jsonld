@@ -1,0 +1,275 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/move/b5VdGcMEqlly96k1qZfl6",
+  "type": [
+    "Move",
+    "Action"
+  ],
+  "actor": [
+    "https://photos.example/actor/2873",
+    "https://objectstorage.example/user/lin/actor/5993",
+    "tag:gateway.example,2026:actor/5706",
+    "https://calendar.example/actor/459"
+  ],
+  "altitude": 66.1153,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "did:key:zwdQiAkQ7HzivzzumcWWqR"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/move/3668",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:45438133-3c2f-4ce7-8142-95f79bfc7c57",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:27638563-a18b-4bc8-b470-a147dbba095b",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/01GZ1RV2DAKXD1F5H2ZNQ5S3WF",
+      "name": "Ana Dlamini",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Service",
+      "id": "urn:uuid:cde40bb9-4aa8-497a-9392-51a50d58cfad",
+      "name": "Kai Balogun"
+    },
+    {
+      "type": "Service",
+      "id": "https://chat.example/objects/efde41eb-c547-45d6-a84e-e6a293536d91",
+      "name": "Kai Okafor",
+      "inbox": "https://microblog.example/user/mika/inbox"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/01JYVKE9H547ZFS0NV7CK9T6D0",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "dev",
+      "inbox": "https://photos.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/04a568a8-3780-4361-83d9-a2f645a82295",
+      "mediaType": "image/png"
+    }
+  ],
+  "bcc": [
+    "https://aggregator.example/user/rio/actor/1f653e0a-bede-48db-a59c-9548a0fe9366",
+    "tag:relay.example,2025:actor/8781",
+    "https://gateway.example/actor/3592",
+    "https://objectstorage.example/actor/01K9H45DPD3NKWVHGBWMG40TRY"
+  ],
+  "bto": [
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/01PAAWT07GX1HKDMQ66VPHXPG5",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Application",
+      "id": "urn:uuid:467039da-39f9-450a-b085-7375d7a08d9d",
+      "name": "Mika Balogun",
+      "inbox": "https://calendar.example/user/ana/inbox"
+    }
+  ],
+  "cc": [
+    "https://files.example/actor/3804",
+    {
+      "type": "Service",
+      "id": "did:plc:R2MaWtD1wI0sLaKD41zJP",
+      "name": "Kai Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/3828",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "contentMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "ga": "The collective votes on new plots every equinox. (ga)"
+  },
+  "context": {
+    "type": "Note",
+    "id": "https://relay.example/user/sam/note/4291",
+    "name": "harvest"
+  },
+  "duration": "PT9H18M1S",
+  "endTime": "2022-03-22T13:05:59Z",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/C1Ia55UwNdyshPmCX5qIT.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/BnVBy_eM0lqGbhuhzLZaO.jpg"
+    }
+  ],
+  "image": [
+    "https://aggregator.example/media/JvM6CV9UigJ8aHwQ7SCQu.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/DvGwIbACpqZfozg8uM5Nz.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/5TUG5bvJpx3ZfS2DSDnZ5.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://calendar.example/user/dev/move/3668",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/rio/move/3668",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Ana's bench",
+    "latitude": -18.9836,
+    "longitude": 121.5766,
+    "radius": 284.27,
+    "units": "m"
+  },
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "origin": {
+    "type": "Document",
+    "id": "https://social.example/user/kai/note/531c7616-5a7a-4365-93c2-9dfbfeae2893",
+    "name": "greenhouse",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "preview": [
+    "https://microblog.example/move/3668",
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/kai/note/8e7453f2-64bc-494e-a27a-610aa6a4a90a",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/move/Jqyx5I1OyUSHfjyfSK71J",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "published": "2024-03-22T02:05:38Z",
+  "result": {
+    "type": "Link",
+    "href": "https://chat.example/user/quinn/move/3668"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/actor/uK58BCkMlUvDj_dhHvVa0",
+      "name": "Xu Okonkwo",
+      "mediaType": "application/ld+json",
+      "preview": [
+        {
+          "type": "Article",
+          "id": "https://social.example/user/xu/note/7102"
+        },
+        {
+          "type": "Note",
+          "id": "https://files.example/user/kai/note/f928dde1-372e-4344-8646-4564d023d83a"
+        },
+        {
+          "type": "Document",
+          "id": "https://microblog.example/user/ana/note/1064",
+          "name": "greenhouse"
+        }
+      ],
+      "rel": "https://microblog.example/user/sam/mention/3668",
+      "width": 900
+    },
+    {
+      "type": "Mention",
+      "href": "https://social.example/user/rio/actor/2914bf97-a182-4342-91c4-d5b8267fef60",
+      "name": "Quinn Okonkwo",
+      "height": 9817,
+      "hreflang": "en",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/objects/ebddf654-5abd-40a4-bfe6-db6808e48a68",
+      "name": "Dev Okonkwo",
+      "hreflang": "mi",
+      "mediaType": "text/html",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://gateway.example/mention/01N67QR8VBQ8PMZ4SJRZ76PKJ3",
+          "mediaType": "image/jpeg"
+        },
+        {
+          "type": "Link",
+          "href": "https://files.example/mention/3668",
+          "mediaType": "application/ld+json"
+        },
+        {
+          "type": "Link",
+          "href": "https://social.example/user/dev/mention/3668",
+          "rel": "canonical"
+        }
+      ]
+    },
+    {
+      "type": "Mention",
+      "href": "https://relay.example/actor/8415",
+      "name": "Nova Okafor",
+      "hreflang": "ga"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/nova/move/0bafa8fb-baf4-44f9-93af-7a94799e92fd"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/move/01Q8N0NJ3C4FPY4GR1X4N8W7PW",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/move/bqVA5V6ygBkmI7YfDIOfX",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "url": [
+    "https://chat.example/move/3668",
+    "https://aggregator.example/user/ana/move/3668",
+    "https://files.example/move/01Q17APARR3TQ0EK5W6CFRF9KW"
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

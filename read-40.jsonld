@@ -1,0 +1,178 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ReadAction": "https://schema.org/ReadAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/user/sam/read/06e78cd9-2b7b-4980-b56a-d3fefd4c84af",
+  "type": [
+    "Read",
+    "ReadAction"
+  ],
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "tag:gateway.example,2025:note/6270"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/lin/read/40",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "tag:microblog.example,2025:actor/3888",
+      "name": "Quinn Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/ruZOJY_8hHv1a9vYJdvUf",
+      "mediaType": "text/plain"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:efad60e9-8ed8-4d2f-9793-eef9ae03a96f",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:actor/9706",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/actor/595e8b0c-ed60-4b77-b05d-5a79da04bbeb"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01PEX7SBFAMW6J0CKH4W8P1DWP",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://aggregator.example/actor/-u0_ywpvoI5PaF9Ij0p_x",
+    "mediaType": "audio/mpeg"
+  },
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://social.example/user/kai/note/1328",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/quinn/read/97b65293-2bd1-4c7f-b433-6380578fe5ce",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "duration": "PT11H49M2S",
+  "endTime": "2021-10-27T04:27:45Z",
+  "icon": [
+    "https://gateway.example/media/Ng-cHQTngNoseZxerRFmR.jpg",
+    {
+      "type": "Image",
+      "url": "https://files.example/media/N5cwZHqblgdmgY4lYw73S.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/3JSxomydUcvd42C1Y6gzp.jpg"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "urn:uuid:074b7533-2ba5-4e19-b897-e12a8488cef9",
+    "mediaType": "application/ld+json"
+  },
+  "nameMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/read/40"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:read/40",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/read/40",
+      "mediaType": "text/plain"
+    }
+  ],
+  "published": "2023-01-06T08:06:51Z",
+  "replies": "https://photos.example/user/quinn/collection/70f30ad7-60e9-4f6c-88e2-588a6d976845",
+  "result": [
+    "https://gateway.example/objects/6d3f0e6e-df9e-413d-b73f-a6f352b3c97d",
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/a283d2a5-d15e-48ee-951c-edd8c2c4df95"
+    }
+  ],
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2025-02-07T08:13:37Z",
+  "tag": {
+    "type": "Note",
+    "id": "https://chat.example/hashtag/01KEDGJ9ERTAZTJEJRHM8EZQT6",
+    "name": "#apiary"
+  },
+  "target": [
+    "https://relay.example/read/01GTDJV6TKD7CJZ2B90KSAJZZP",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/read/f5c6e20a-7777-4460-9fe5-18314ca6268b",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:31e2280f-2b04-490a-9903-503682d8c9a9"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/8dbe8d3d-7e97-47b1-af27-1e0887bdc13d",
+      "rel": "canonical"
+    }
+  ],
+  "updated": "2020-09-10T14:54:14Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/a547d302-2815-41c1-82b6-2302399ba5df",
+      "hreflang": "ga",
+      "mediaType": "video/mp4",
+      "name": "Compost turning day falls on the first Saturday of May.",
+      "width": 2512
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e60258e1-6663-46e1-a282-052ba7ba3fb8",
+      "hreflang": "de",
+      "rel": "https://photos.example/link/MgKh8rFRjxwcFT-jL5NEj",
+      "width": 1289
+    }
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

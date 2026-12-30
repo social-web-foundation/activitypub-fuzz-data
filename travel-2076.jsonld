@@ -1,0 +1,257 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "TravelAction": "https://schema.org/TravelAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:5c7fbcee-05d2-4cc1-b1e4-56e6fff98318",
+  "type": [
+    "Travel",
+    "TravelAction"
+  ],
+  "actor": [
+    "https://chat.example/actor/01FST040C1VBT3NTXPMCRQWRGM",
+    {
+      "type": "Link",
+      "href": "did:key:zq2jnjzj2bgLmnPmHjrG9I",
+      "rel": "preview"
+    }
+  ],
+  "altitude": 61.0593,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://social.example/travel/2076",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/travel/2076",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/rio/travel/791c2c05-97e1-4c53-bef8-8562133313c7"
+    }
+  ],
+  "attributedTo": [
+    "https://calendar.example/actor/wrr9uZJI-k-_RqFRnBFsS",
+    {
+      "type": "Service",
+      "id": "urn:uuid:789e18f2-9f60-4606-b0bd-81641480576b",
+      "name": "Rio Mbeki",
+      "inbox": "https://gateway.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:actor/3621"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/01GECNSCWKXVPG2M2ZCXRKMBVK",
+      "name": "Rio Mbeki",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:37765886-81b1-4a3f-991d-b62116dae500",
+      "mediaType": "image/png"
+    }
+  ],
+  "bcc": [
+    "https://social.example/user/nova/actor/db5581c3-5a89-4a9f-a39c-a20666b67275",
+    {
+      "type": "Link",
+      "href": "urn:uuid:cc0aa49b-3264-44f6-be14-105a313de6c3",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://chat.example/objects/42ea6997-1237-411e-ae47-648baf5e3969",
+    "mediaType": "image/png",
+    "rel": "alternate"
+  },
+  "cc": [
+    "tag:files.example,2025:actor/7645",
+    {
+      "type": "Link",
+      "href": "urn:uuid:a979936f-fd6b-4e5b-ad8e-9438ee2a8c95"
+    }
+  ],
+  "contentMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "context": [
+    "https://microblog.example/user/kai/travel/a45763de-0b25-434b-89be-4b70c9daea6e",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/travel/01M25VAC8ZDPQZNNJ276Y9RHR5"
+    }
+  ],
+  "duration": "PT6H54M22S",
+  "icon": [
+    "https://relay.example/media/0KkZlE9zUe9fSEaueyiiw.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/PvgfN2rTRCRr9wPwIHpUN.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/FTVm6pEdqIAWpnfRjUkDt.jpg"
+    }
+  ],
+  "image": [
+    "https://aggregator.example/media/enih-aT_LKpOFQpryVB1S.jpg",
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/pxqwmsu6Ech5YYhQrYkmt.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "https://relay.example/user/dev/travel/2076",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/travel/2076",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "instrument": {
+    "type": "Note",
+    "id": "did:web:social.example:users:mika",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Lin's greenhouse",
+      "latitude": 45.8756,
+      "longitude": 100.145
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/quinn/place/2076",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "text/html",
+  "origin": [
+    "tag:relay.example,2026:travel/2076",
+    {
+      "type": "Document",
+      "id": "https://social.example/note/iFp4eFpP9VZEL57kfVTGF",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "preview": [
+    "tag:gateway.example,2026:travel/2076",
+    {
+      "type": "Document",
+      "id": "tag:relay.example,2026:note/3528"
+    }
+  ],
+  "published": "2026-02-17T04:23:11Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:web:files.example:users:lin"
+  },
+  "result": [
+    "did:key:z9sM1jKc6of1Mr0tKiDZOW",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/_Wr7Hz_bRgEYb6t0WLwca"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/kai/travel/2076",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "tag": [
+    "https://gateway.example/hashtag/01MR6MV8A2E4C2Y6THGX3K2DQX",
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/lin/hashtag/cc3d6051-4a5a-45c1-bfb6-f116525a13dc",
+      "name": "#vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:hashtag/2076",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "target": "did:web:objectstorage.example:users:sam",
+  "updated": "2024-06-21T21:55:48Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/24d6e276-ba18-4ed7-adcf-dfb171235395",
+      "attributedTo": [
+        {
+          "type": "Group",
+          "id": "https://microblog.example/actor/INve5uiKGETOHt_c0Z0sR",
+          "name": "Rio Balogun"
+        },
+        {
+          "type": "Link",
+          "href": "did:plc:V6JK2ZhwGeyzBFA3DEj7i",
+          "rel": "preview"
+        }
+      ],
+      "mediaType": "text/plain",
+      "name": "A rooftop garden feeds the office through the winter.",
+      "preview": "tag:calendar.example,2025:link/2076",
+      "rel": "https://aggregator.example/user/kai/link/2076",
+      "width": 6287
+    },
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:lin",
+      "attributedTo": [
+        "https://relay.example/actor/BdnJEwk2qFfRMwgiyo35I",
+        {
+          "type": "Person",
+          "id": "did:plc:GNXZz6fY4F6PXmE0qu9cI",
+          "name": "Nova Okafor",
+          "preferredUsername": "quinn",
+          "inbox": "https://social.example/user/mika/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "tag:photos.example,2026:actor/2271"
+        }
+      ],
+      "mediaType": "text/html",
+      "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+      "rel": "did:web:photos.example:users:kai",
+      "width": 2122
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/sam/travel/91707fde-8bf3-44b6-9710-dc6b1a115c21",
+      "height": 2295,
+      "preview": {
+        "type": "Note",
+        "id": "https://social.example/user/sam/note/9556f8dd-d09b-4a21-9938-2c91e1f4d067"
+      }
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

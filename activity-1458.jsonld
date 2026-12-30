@@ -1,0 +1,185 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/user/sam/activity/302d3a8c-293b-4dfe-af27-9ddcfe6b3065",
+  "type": [
+    "Activity",
+    "Action"
+  ],
+  "attachment": [
+    "https://gateway.example/activity/1458",
+    "https://gateway.example/activity/RP6U1mh7bFyGtzfHslvmx",
+    "did:plc:w0mOTOBxrv3LByrIH4v8g"
+  ],
+  "attributedTo": [
+    "https://objectstorage.example/actor/rJF5XfZwDhcKb_Y_7VDx2",
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01P4H2HG225812KTM943PDBHHJ",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "audience": [
+    "did:web:gateway.example:users:lin",
+    {
+      "type": "Group",
+      "id": "did:web:chat.example:users:sam",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "lin"
+    }
+  ],
+  "bcc": [
+    "https://files.example/user/sam/actor/c870b91a-fbac-4e02-bb23-ee6577ed25ef",
+    "https://social.example/actor/kX-qkJf4H8kolhVBQIV7d"
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/01PKDHKJFQ6NWVWHJ6G1P4K7V3"
+  },
+  "cc": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:b0aad1c2-7f7e-4a59-837e-45a8ae26d8e8",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2024:actor/3552",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/89",
+      "rel": "preview"
+    }
+  ],
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/sam/note/3794",
+      "name": "seedlings"
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/kai/note/4650",
+      "name": "harvest",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "duration": "PT4H39M12S",
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/iIVzCHnBwuh_8a4FN5Njd",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/activity/pPPLifBylK9j3ixiuTpwu",
+      "rel": "preview"
+    }
+  ],
+  "instrument": "https://social.example/activity/JOzgrIom3_Eiw5lWXgsqZ",
+  "location": "https://relay.example/place/1458",
+  "mediaType": "video/mp4",
+  "nameMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)"
+  },
+  "object": [
+    "https://calendar.example/user/lin/activity/216d263d-6498-4026-9067-4d19c62fcc8d",
+    "urn:uuid:f03001eb-73ac-4645-882a-cebae02bcf6c"
+  ],
+  "preview": {
+    "type": "Article",
+    "id": "https://aggregator.example/user/mika/note/4767",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "published": "2025-04-03T22:57:30Z",
+  "result": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/sam/activity/f048a1ec-b642-43df-870d-5bb8213afa8f",
+    "mediaType": "audio/mpeg",
+    "rel": "webmention"
+  },
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2025-09-01T21:04:02Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:aggregator.example,2026:actor/2837",
+      "name": "Sam Balogun",
+      "height": 2984,
+      "hreflang": "fr",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Mention",
+      "href": "did:plc:1pKYn45TGsh88Dcc6biQ7",
+      "name": "Quinn Balogun",
+      "attributedTo": [
+        "https://relay.example/actor/3_chAtguV_BndrVhRK2VW",
+        {
+          "type": "Organization",
+          "id": "https://objectstorage.example/actor/01MQRA8JGJ0M270WR8WKX98QBJ",
+          "name": "Quinn Mbeki",
+          "preferredUsername": "xu",
+          "inbox": "https://relay.example/user/ana/inbox"
+        }
+      ],
+      "height": 5072,
+      "hreflang": "en",
+      "preview": [
+        {
+          "type": "Document",
+          "id": "https://relay.example/objects/9736a96a-1638-4c8d-953c-33ee93479d76",
+          "name": "seedlings",
+          "content": "Seedlings harden off in the cold frame until June."
+        },
+        {
+          "type": "Link",
+          "href": "did:web:aggregator.example:users:quinn",
+          "mediaType": "text/plain"
+        }
+      ],
+      "rel": "tag:social.example,2024:mention/1458",
+      "width": 8177
+    }
+  ],
+  "target": [
+    "https://relay.example/user/ana/activity/98d1ec93-c2a8-4b0a-8440-acf7a1928a4d",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/quinn/note/a1d8df96-e0d5-455e-b0c2-b04872cda070"
+    }
+  ],
+  "to": [
+    "https://photos.example/actor/1411",
+    {
+      "type": "Application",
+      "id": "urn:uuid:152454ec-bec9-4b09-81de-54d37e954c46",
+      "name": "Quinn Okonkwo",
+      "preferredUsername": "lin"
+    }
+  ],
+  "updated": "2024-02-24T01:15:34Z",
+  "url": [
+    "tag:files.example,2025:activity/1458",
+    "tag:chat.example,2024:activity/1458",
+    "https://calendar.example/activity/01PT88EBTCJ9JSRGJSG6EE7AWJ",
+    "urn:uuid:0cd6dc84-56cc-42a3-9d82-e113279475ec"
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

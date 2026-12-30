@@ -1,0 +1,149 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "JoinAction": "https://schema.org/JoinAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/join/07p9mmFqfLcyMCln6__GC",
+  "type": [
+    "Join",
+    "JoinAction"
+  ],
+  "attachment": [
+    "https://aggregator.example/objects/1f3e7830-20d2-4d76-ac7c-84c5aa318407",
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/dTWTJPHVMvl3leEbc2YJs",
+      "name": "perennials",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "attributedTo": [
+    "https://microblog.example/actor/gGeIV4IsxdvdKAl8iQuTy",
+    {
+      "type": "Service",
+      "id": "https://relay.example/user/nova/actor/5d61b6d4-b783-4021-9a9e-1ae1c8430daf",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "audience": [
+    "https://social.example/actor/7029",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/xu/actor/cf9b39a5-55f4-48dc-b83f-edf71cf7d91d",
+      "rel": "enclosure"
+    }
+  ],
+  "cc": [
+    "https://files.example/actor/01GGEAPVDQCYZDMFYBASTD609S",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/mika/actor/7918"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:cad89834-6d80-4c88-9712-d667bba5349f",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/8c4697af-26a5-4d86-8a0c-a336b2738db6",
+      "rel": "enclosure"
+    }
+  ],
+  "duration": "PT5H25M15S",
+  "endTime": "2024-11-15T21:59:13Z",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/RbMu7Ln4RNKO7qC0gHOnu.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/sGyCJoUmMgmZ34bS6f460.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    "https://chat.example/media/uEFA1YYev6QDcwPeRZJX7.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/xr3kFnOeu7NPWLmWfUCD7.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": "https://objectstorage.example/join/01MXQQZ722D83325EX29E42A9Y",
+  "instrument": {
+    "type": "Link",
+    "href": "did:plc:6ofMOGAd5mY0ANaarlhCv",
+    "mediaType": "image/png",
+    "rel": "canonical"
+  },
+  "mediaType": "text/plain",
+  "nameMap": {
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)",
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)"
+  },
+  "object": {
+    "type": "Note",
+    "id": "https://objectstorage.example/note/01GPDNDF7C9W1WAGK164XS097C",
+    "name": "orchard"
+  },
+  "origin": "https://social.example/user/quinn/join/5588",
+  "preview": [
+    {
+      "type": "Article",
+      "id": "tag:relay.example,2024:note/3740"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:27c40b7d-5ceb-4c92-b197-965d9cc992ad",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:ZejwCwkG13LX6jDkB5aJo",
+      "name": "vermiculture"
+    }
+  ],
+  "published": "2019-02-22T12:18:55Z",
+  "replies": "urn:uuid:3ea4ffb0-14b3-46a7-bb3d-50513f7ab580",
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2022-05-18T02:51:48Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/user/mika/actor/6728a074-29c8-4da1-9738-7df4b1cb2384",
+      "name": "Ana Balogun",
+      "mediaType": "text/html",
+      "rel": "https://objectstorage.example/user/lin/mention/35551724-ae98-4737-9291-36ba252091fb"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:84731bd8-df70-4969-814f-13d2e1fba83a",
+      "name": "#apiary"
+    }
+  ],
+  "to": "https://chat.example/objects/3712faeb-a75f-46bf-9654-78007118c951",
+  "updated": "2024-06-25T04:35:21Z",
+  "url": [
+    "https://gateway.example/join/5588",
+    "https://files.example/user/nova/join/5588",
+    "https://objectstorage.example/user/mika/join/5588"
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

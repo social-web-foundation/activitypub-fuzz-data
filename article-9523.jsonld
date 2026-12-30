@@ -1,0 +1,137 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/171b",
+    "https://gotosocial.org/ns",
+    {
+      "gts": "https://gotosocial.org/ns#",
+      "gts:canReply": {
+        "@id": "https://gotosocial.org/ns#canReply",
+        "@type": "@id"
+      },
+      "fep171b": "https://w3id.org/fep/171b/",
+      "fep171b:canReply": {
+        "@id": "https://w3id.org/fep/171b/canReply",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/user/xu/article/41529b97-5e53-4556-8550-5772d01eeb77",
+  "type": "Article",
+  "altitude": 79.8015,
+  "attachment": "https://files.example/article/mixliVSw8iGNX9XB4H6H3",
+  "attributedTo": [
+    "https://objectstorage.example/user/quinn/actor/1738",
+    "https://gateway.example/objects/a5c4db40-b44b-44a3-96f2-982d18fe7ff1"
+  ],
+  "audience": {
+    "type": "Organization",
+    "id": "https://objectstorage.example/user/sam/actor/d78b24ab-c32c-4289-b0f5-cc8aca0226b1",
+    "name": "Mika Mbeki"
+  },
+  "cc": {
+    "type": "Application",
+    "id": "https://gateway.example/user/mika/actor/82",
+    "name": "Xu Balogun",
+    "preferredUsername": "ana"
+  },
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/article/01P0XEGVGNP8DQ9DYP069CM0QE",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/article/JENFV93QT8oPE8vlqLdSf"
+    }
+  ],
+  "endTime": "2025-09-17T22:27:43Z",
+  "generator": [
+    "https://relay.example/article/01NKB3V7QS5V22BC7X0Y4T0N2F",
+    {
+      "type": "Link",
+      "href": "urn:uuid:41a11219-101c-435d-8935-a6272743a2d4",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/rwqRfkkj4lM817O54Xj03.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/SiLs7b4sJLV2iLq9VKCqj.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/46xBrDX_UvIdrOIpwY1XN.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/hf-0KbArhP4YOxoD9bV1n.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": [
+    "https://gateway.example/user/rio/place/39ef9f51-ec3f-4b78-a139-5272ff85862b",
+    {
+      "type": "Place",
+      "name": "Mika's greenhouse",
+      "latitude": -8.8642,
+      "longitude": -44.4268
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": {
+    "type": "Page",
+    "id": "did:plc:Xjzdqo4VFtERekbogagM2",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "published": "2019-11-21T01:49:38Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:aggregator.example,2025:collection/9523"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    "https://chat.example/user/mika/hashtag/9523",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/objects/9b08b817-e055-43e2-8110-4b5749e78b89",
+      "name": "#vermiculture"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://social.example/user/lin/actor/2433",
+    "mediaType": "image/jpeg",
+    "rel": "webmention"
+  },
+  "updated": "2025-06-28T15:40:43Z",
+  "contextHistory": "https://gateway.example/conversations/04LFw6-3sDZIbLCR_kz7c",
+  "interactionPolicy": {
+    "canLike": {
+      "automaticApproval": "as:Public"
+    },
+    "gts:canReply": {
+      "automaticApproval": "https://chat.example/followers/Tg1d3HQwYUhFNsST818AM",
+      "manualApproval": "as:Public"
+    }
+  },
+  "fep171b:canReply": [
+    "https://microblog.example/followers/TK6dotkj9OZFOYzPOTPrP",
+    "https://gateway.example/actors/wYOXcflwzMc8JOAsddEAr"
+  ]
+}

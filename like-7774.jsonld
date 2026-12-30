@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://social.example/like/7774",
+  "type": "Like",
+  "attributedTo": [
+    "tag:chat.example,2025:actor/5964",
+    {
+      "type": "Service",
+      "id": "https://calendar.example/actor/9395",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "quinn",
+      "inbox": "https://aggregator.example/user/nova/inbox"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/dev/actor/20fdb931-07db-4877-8a14-1f2a9f9e55b4",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/quinn/actor/aef133e7-fbc1-4ffe-b1b1-26bd6983e922",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:qINM4gVLAtilAJo0qP3RL",
+      "mediaType": "text/html"
+    }
+  ],
+  "bto": "as:Public",
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/6ZgIe_VwpJr6kvvFzeOcm"
+    },
+    {
+      "type": "Article",
+      "id": "tag:gateway.example,2024:note/6833"
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:9f1ebf92-a933-4cb7-9d91-c2b001ccbab6",
+      "name": "polytunnel",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "duration": "PT2H28M50S",
+  "endTime": "2023-08-04T23:17:53Z",
+  "generator": [
+    "https://gateway.example/like/Lw9ImNFkloAeC-FfIbAwa",
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/01K3N3P53WK82A36VVHDDYV44Z"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/like/01J3H362JPN715VGRXH6EJWYCD",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://photos.example/media/CSzlZKtP_VBNT3s6ZrdRN.jpg"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Mika's bench",
+    "latitude": 56.9912,
+    "longitude": -145.0701
+  },
+  "mediaType": "text/plain",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:cd1d78a5-f814-43ad-89b5-3899b88a7d8f"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/like/7774",
+      "mediaType": "text/html"
+    }
+  ],
+  "origin": [
+    "tag:objectstorage.example,2025:like/7774",
+    {
+      "type": "Page",
+      "id": "did:plc:Mk2EiH9deVnlSgoZy9rai",
+      "name": "perennials",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/quinn/like/6e4094a0-1d51-42b0-92fb-d37f66b20c83",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "published": "2024-01-21T13:56:00Z",
+  "replies": "urn:uuid:a4d4227e-be2f-4a71-a4b2-d71d141dd7e5",
+  "result": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:9a9f9ec6-e8a4-4d25-bac3-e3ba103715b4",
+      "name": "gardening",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/user/kai/note/2fa086ac-cda3-4b3a-9827-ad6153c6fa7d",
+      "name": "apiary",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "target": [
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01HQV3QFEZG6QE1BYVHQ35WJAN",
+      "name": "polytunnel",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/5512",
+      "name": "perennials",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "to": [
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/actor/9926",
+      "name": "Mika Balogun"
+    },
+    {
+      "type": "Service",
+      "id": "tag:social.example,2025:actor/6684",
+      "name": "Dev Okafor",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Person",
+      "id": "https://microblog.example/user/xu/actor/081d06d2-a185-48e3-aa12-f4ac70213b3f",
+      "name": "Xu Okonkwo",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "undoActivity": "https://social.example/undo/3AOQvQ2uYbY5gecP3skXx"
+}

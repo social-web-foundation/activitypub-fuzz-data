@@ -1,0 +1,138 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "urn:uuid:30908cda-95b8-4420-879f-12f92c025d5d",
+  "type": "Follow",
+  "actor": [
+    "https://objectstorage.example/actor/01F8RY6TYDPFX0ND96Q2MZJGD9",
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/9494",
+      "name": "Kai Mbeki",
+      "inbox": "https://relay.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01NN98AXHKPCMR316EJZ20ZW5S"
+    }
+  ],
+  "altitude": 8.2115,
+  "attachment": [
+    "https://chat.example/follow/01EM2K5MSDDZ9M86TMN6HWPNW9",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/dev/follow/8598"
+    }
+  ],
+  "audience": "https://calendar.example/user/dev/actor/abb91f54-3a7d-44c3-b9c5-70a15abb60a3",
+  "bto": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/mika/actor/34ed2314-c205-4376-be86-20c261d48664",
+    "mediaType": "text/html"
+  },
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/01FYV8QDR1E8T8Q7MVDA7VQNMD",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:actor/3644",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": {
+    "type": "Note",
+    "id": "https://gateway.example/user/nova/note/9735"
+  },
+  "duration": "PT2H3M47S",
+  "icon": {
+    "type": "Image",
+    "url": "https://chat.example/media/zpguNeDzLOM2C-THgc2ic.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "instrument": [
+    "https://relay.example/user/dev/follow/4fcfbd7c-8769-46f0-a62b-10748957418c",
+    {
+      "type": "Article",
+      "id": "urn:uuid:eafff419-ffb2-4968-a058-fc9da0f44e43"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/follow/01H4PAEKRKT7YAXCDG885DJR3Y"
+    }
+  ],
+  "location": [
+    "urn:uuid:4a7e50bf-9496-43ba-9f6b-34a5d28a7c2b",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/nova/place/617c935c-e1c1-48d6-9544-74707dfbd290",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "nameMap": {
+    "ga": "Seedlings harden off in the cold frame until June. (ga)",
+    "mi": "Seedlings harden off in the cold frame until June. (mi)"
+  },
+  "object": [
+    "https://photos.example/follow/8598",
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:follow/8598"
+    }
+  ],
+  "origin": [
+    "https://calendar.example/follow/8598",
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:follow/8598",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "https://gateway.example/follow/01P9WC1ZX4H55V504GAEBNE10S",
+    "mediaType": "image/png",
+    "rel": "alternate"
+  },
+  "published": "2022-08-26T04:31:45Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:photos.example,2024:collection/8598"
+  },
+  "result": [
+    "https://aggregator.example/user/quinn/follow/0fcecf5a-0b3b-4bf7-9b3a-7d08f6216b20",
+    {
+      "type": "Link",
+      "href": "did:web:calendar.example:users:nova",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2019-05-16T08:15:51Z",
+  "updated": "2019-07-24T05:29:23Z",
+  "url": [
+    "https://photos.example/follow/01FGTC665RVMMA4BE2FVA46EM7",
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/a4ee6a70-f62c-48f1-ae22-a2be1e74c1a1",
+      "attributedTo": {
+        "type": "Person",
+        "id": "https://chat.example/user/dev/actor/4362",
+        "name": "Mika Okafor",
+        "inbox": "https://social.example/user/ana/inbox"
+      }
+    }
+  ],
+  "to": "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+}

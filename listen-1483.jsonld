@@ -1,0 +1,138 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "type": "Listen",
+  "actor": {
+    "type": "Link",
+    "href": "https://social.example/user/rio/actor/1c2b70c3-25c5-4783-8c73-5ab5cdcd013f",
+    "mediaType": "image/jpeg"
+  },
+  "altitude": 83.4403,
+  "attachment": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/quinn/listen/77736804-763c-48c7-8701-6200c109c2d4",
+    "rel": "webmention"
+  },
+  "audience": [
+    {
+      "type": "Application",
+      "id": "https://gateway.example/actor/itDbtaXDXyrNv2uAQS1QI",
+      "name": "Sam Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/b3433811-ba73-4a51-9c2d-fe296c2114f6",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bcc": [
+    "urn:uuid:a84a66b4-722e-4363-a5cb-f0728a99cb8c",
+    {
+      "type": "Application",
+      "id": "https://chat.example/user/quinn/actor/07d7694f-c644-4e9c-8218-ad321e0ad33b",
+      "name": "Lin Okonkwo",
+      "inbox": "https://relay.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/xu/actor/f558ca7a-302f-4e0f-aff2-25d392cb10cc",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bto": {
+    "type": "Group",
+    "id": "https://chat.example/objects/05d569e1-c053-4e8d-a8eb-e5abe9b2a0f2",
+    "name": "Kai Okonkwo"
+  },
+  "context": [
+    "https://relay.example/user/sam/listen/1483",
+    "https://calendar.example/listen/01HF43EGQJBEHCFFVNTSV101HB"
+  ],
+  "generator": [
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/objects/08249858-4792-4486-a851-1c830464c4db",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/ZCzVkJDmSrcbY158Y0R8s",
+      "name": "gardening"
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/394",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "image": [
+    "https://objectstorage.example/media/T5hmLyjf74DLLpM74hCGf.jpg",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/8pkFRQMhWOwf7Oq8L427z.jpg"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/c85b737d-9949-4667-a40d-2fbc49aa211f",
+    "mediaType": "text/plain"
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Dev's bench",
+      "latitude": 42.695,
+      "longitude": 146.5523,
+      "radius": 227.97,
+      "units": "m"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/place/1b0976dc-097f-4424-b800-9fb2b065f859",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    "https://calendar.example/listen/KWlynKLBJEQvxTXx1_ghC",
+    "https://gateway.example/listen/1483",
+    "https://relay.example/user/dev/listen/1483",
+    "tag:microblog.example,2024:listen/1483"
+  ],
+  "origin": [
+    "urn:uuid:46c8c1d0-b3c0-41d8-8330-d901207b3eca",
+    {
+      "type": "Article",
+      "id": "tag:gateway.example,2026:note/8432",
+      "name": "seedlings"
+    }
+  ],
+  "preview": "tag:files.example,2026:listen/1483",
+  "published": "2020-07-21T23:46:19Z",
+  "replies": "https://photos.example/collection/1483",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": "https://gateway.example/user/ana/hashtag/cea98ac3-1ec0-4d10-b53b-6fab2035c881",
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/xu/listen/1483",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/listen/DJ8YBnX_VYyRNbJ3Qmj4X",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/listen/1483",
+      "rel": "alternate"
+    }
+  ],
+  "url": "urn:uuid:8259f913-9d0e-4fab-98d6-ccd890d5df83",
+  "to": "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+}

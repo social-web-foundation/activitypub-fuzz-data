@@ -1,0 +1,153 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://social.example/block/5625",
+  "type": "Block",
+  "actor": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:fa0533e0-a35a-413d-b1f7-3ff2ca412d6e",
+      "name": "Quinn Okafor",
+      "inbox": "https://files.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:550e5b38-c074-4f1b-88cb-990959f2efd9"
+    }
+  ],
+  "altitude": 71.1701,
+  "audience": {
+    "type": "Application",
+    "id": "did:web:chat.example:users:nova",
+    "name": "Xu Balogun",
+    "preferredUsername": "rio"
+  },
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "tag:chat.example,2026:actor/9099",
+      "name": "Lin Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:actor/6726",
+      "rel": "alternate"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:2ad753ac-fff2-4416-a093-26282d87ef85",
+      "name": "Dev Dlamini",
+      "inbox": "https://calendar.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/aea7807d-a91b-4736-82d4-424008e367a9",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "cc": "https://aggregator.example/actor/KC0lK2ro4gWvXFVcBbfzV",
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "duration": "PT3H27M41S",
+  "endTime": "2020-12-12T00:49:16Z",
+  "image": {
+    "type": "Link",
+    "href": "https://chat.example/media/vPAvpTqMKEFD7nTkUxL1A.jpg"
+  },
+  "inReplyTo": [
+    "https://gateway.example/block/2reQ9C8uuTCIJT8DDyU0-",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/objects/1e068cfb-40bc-4f27-999f-d53f1e0e0ca8",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/block/hCh3mbXAecwZZl5mpk0tY",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "instrument": [
+    "tag:photos.example,2026:block/5625",
+    {
+      "type": "Link",
+      "href": "https://relay.example/block/01HKV0RKJ3NX49QBB2X621WJKG",
+      "mediaType": "text/plain"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Sam's bench",
+      "latitude": 65.9553,
+      "longitude": -111.6045
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/b64a5ed4-7815-41d6-afe9-a159b61c7105",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "origin": {
+    "type": "Note",
+    "id": "urn:uuid:918b6281-90da-4541-b5d1-523ea31b8f92"
+  },
+  "published": "2023-11-10T00:23:22Z",
+  "replies": "https://chat.example/user/xu/collection/5625",
+  "result": {
+    "type": "Link",
+    "href": "https://gateway.example/block/01PDABA7XG4VJXKC55D5FGP91A",
+    "mediaType": "image/jpeg",
+    "rel": "alternate"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2025-06-11T15:17:22Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "target": [
+    "https://gateway.example/block/01KBYJ44MHJZ2CZAB3G1EXN96K",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/user/ana/note/4436",
+      "name": "harvest",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:block/5625",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "updated": "2021-12-23T18:38:42Z",
+  "url": {
+    "type": "Link",
+    "href": "https://social.example/block/5625",
+    "attributedTo": [
+      {
+        "type": "Group",
+        "id": "https://social.example/user/quinn/actor/6539",
+        "name": "Nova Mbeki",
+        "preferredUsername": "mika"
+      },
+      {
+        "type": "Link",
+        "href": "https://microblog.example/user/dev/actor/8560",
+        "rel": "alternate"
+      }
+    ],
+    "height": 212,
+    "mediaType": "video/mp4",
+    "rel": "https://microblog.example/objects/fc72bd87-7040-42b6-8ef5-fb8e9089f4ab"
+  },
+  "networkTime": 10678059491680251309
+}

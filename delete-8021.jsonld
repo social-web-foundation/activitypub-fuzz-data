@@ -1,0 +1,142 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://photos.example/user/quinn/delete/8021",
+  "type": "Delete",
+  "altitude": -14.3541,
+  "attributedTo": {
+    "type": "Service",
+    "id": "https://gateway.example/actor/8444",
+    "name": "Nova Balogun"
+  },
+  "audience": [
+    "https://social.example/user/dev/actor/8e5e4b15-2c69-4e00-8f7f-378b7e154799",
+    "https://gateway.example/actor/TLmFZmbL6A7esa5z--qtS"
+  ],
+  "bcc": [
+    "https://social.example/user/quinn/actor/b83748e5-3f74-4316-b8e2-17bf8da95c26",
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/objects/02aa0404-3ec7-434e-8818-a16d43496244",
+      "name": "Mika Dlamini",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:91ynHbCjavhryyxhK4pwi",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "bto": {
+    "type": "Service",
+    "id": "https://chat.example/actor/8657",
+    "name": "Lin Dlamini",
+    "preferredUsername": "mika",
+    "inbox": "https://gateway.example/user/lin/inbox"
+  },
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/note/01N12YQY1EMCBXH04NMQ1ZS3AS",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/delete/0-ScLMp9t0d6VuF2CR_Yz",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "endTime": "2023-09-26T20:07:19Z",
+  "generator": "https://objectstorage.example/user/kai/delete/8021",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/d8be493c-b6ec-4933-b495-c4c3be4a44f2",
+    "mediaType": "image/png",
+    "rel": "alternate"
+  },
+  "location": [
+    "did:plc:JJuZP56HPBuuZLNamofFz",
+    {
+      "type": "Place",
+      "name": "Ana's garden",
+      "latitude": 60.7662,
+      "longitude": -18.8481,
+      "radius": 174.71,
+      "units": "cm"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "object": [
+    "tag:objectstorage.example,2025:delete/8021",
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2025:delete/8021",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:38839063-382c-4d18-9322-f443c167dc8b",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Article",
+      "id": "urn:uuid:37da8837-cf83-4757-bebf-f0dd2c1022b2",
+      "name": "gardening"
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:5bee7511-21bf-472e-b745-028b14cfc695",
+      "name": "vermiculture",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "published": "2021-12-15T06:29:40Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/collection/UEZCS-OwEX2UBLLJTUDDr"
+  },
+  "result": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:d607de4c-5be8-4db5-b308-6d217de00e17",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/delete/8021",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "tag": [
+    "https://objectstorage.example/user/xu/hashtag/8021",
+    {
+      "type": "Note",
+      "id": "did:plc:gPoKaCdohVUTzqIpj5IMz",
+      "name": "#perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/hashtag/8021",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "to": [
+    "tag:social.example,2024:actor/4487",
+    {
+      "type": "Service",
+      "id": "https://chat.example/actor/01FFP6X6B5JDXFRKF19B9MAXZ9",
+      "name": "Lin Mbeki",
+      "inbox": "https://microblog.example/user/nova/inbox"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://files.example/objects/58d384ab-b040-4dc6-817c-b0f5c19199d7",
+  "type": "Application",
+  "attachment": [
+    "https://files.example/objects/34a21895-c81d-403b-b300-6f75107d961d",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/xu/application/f99dfd86-219e-41eb-a604-4cbb17d9396e",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": {
+    "type": "Organization",
+    "id": "urn:uuid:221e858e-a1ef-4632-9a9e-40fd503ab92f",
+    "name": "Quinn Okafor"
+  },
+  "bcc": "as:Public",
+  "bto": [
+    "https://files.example/user/dev/actor/843334a1-8447-45e0-898c-019214d9e941",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/dev/actor/8171",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "cc": [
+    "did:web:social.example:users:mika",
+    {
+      "type": "Link",
+      "href": "did:web:relay.example:users:kai",
+      "rel": "webmention"
+    }
+  ],
+  "context": "https://relay.example/objects/478a26cd-d5ca-49a3-ae8b-bcf6f4b1cb12",
+  "duration": "PT7H52M2S",
+  "endTime": "2023-10-15T18:27:09Z",
+  "followers": "tag:chat.example,2025:application/8585",
+  "following": "https://calendar.example/objects/2ec3159f-d903-4e57-a034-acf55374ecef",
+  "liked": "did:web:calendar.example:users:rio",
+  "likes": "https://files.example/application/01FC54VG8GT9WC6F6MB2BYC7TP",
+  "mediaType": "application/ld+json",
+  "name": "The collective votes on new plots every equinox.",
+  "outbox": "tag:aggregator.example,2025:application/8585",
+  "preferredUsername": "rio",
+  "preview": {
+    "type": "Page",
+    "id": "https://relay.example/user/xu/note/d9570518-a907-4279-9ce6-89022ad6421b",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "replies": "tag:calendar.example,2026:collection/8585",
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2020-07-01T09:21:05Z",
+  "summaryMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "to": [
+    "https://chat.example/actor/plYJbS1Pkj1696JnC-YZA",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/m2Hns2m7cbg4SSjRzbeOs",
+      "mediaType": "video/mp4"
+    }
+  ]
+}

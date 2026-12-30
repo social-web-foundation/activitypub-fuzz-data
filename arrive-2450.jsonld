@@ -1,0 +1,242 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "did:web:objectstorage.example:users:nova",
+  "type": "Arrive",
+  "actor": [
+    "did:plc:LjN7YRsUNHhGRbhH6GqJZ",
+    {
+      "type": "Group",
+      "id": "https://social.example/user/dev/actor/532",
+      "name": "Dev Okonkwo"
+    }
+  ],
+  "altitude": -81.3871,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/3f91de2f-8e7f-4313-bfb5-0da7a792b6da",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/arrive/9579211b-21a7-43f5-8a0e-49d333d90a77",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/ana/arrive/2450",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:9e533ea7-309d-4776-8a7c-998381b38e0e",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "attributedTo": [
+    "https://microblog.example/objects/7a16f5e7-016d-4200-bd7c-71124bc457c9",
+    "https://chat.example/user/kai/actor/156",
+    "tag:objectstorage.example,2025:actor/6360",
+    "https://microblog.example/actor/01F8RS4FNAP07WQ5HVW36HP5H2"
+  ],
+  "audience": "https://relay.example/user/nova/actor/c7d25c9e-5911-4bec-a682-e5850c6343de",
+  "bto": [
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/user/mika/actor/6146",
+      "name": "Mika Dlamini",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/actor/01ND0G63BAQ93TA2S9PV0MC7H1",
+      "name": "Mika Okafor",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/user/xu/actor/d9560705-0f62-48b0-8abb-ceb5e0208ee4",
+      "name": "Ana Dlamini"
+    }
+  ],
+  "cc": "as:Public",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "tag:microblog.example,2026:arrive/2450",
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/nova/note/38494dd1-c770-4768-bd09-b3cc3ec51b2d",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/95529879-054d-4c6f-88ce-5a93d6913d48"
+    }
+  ],
+  "endTime": "2024-08-26T04:43:12Z",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "tag:aggregator.example,2025:note/7489",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/objects/e1cea803-f894-4258-8ea8-e6163659efb1",
+      "name": "compost"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://gateway.example/media/fWJ8-b-Bb0qKyHtblKxVY.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": {
+    "type": "Note",
+    "id": "did:key:zGSAL42ec5P7A7uZEUC6xI"
+  },
+  "instrument": [
+    {
+      "type": "Page",
+      "id": "https://files.example/note/gGKF0SJ5RJoMc1zlgfT9L",
+      "name": "apiary",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:bdd08b78-dd81-4b96-8a23-308759859ad8",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Article",
+      "id": "urn:uuid:daa2abed-7fbc-417b-a7f0-6160206a25ee",
+      "name": "vermiculture",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "did:plc:07I721zDaCZt7am5LuQre",
+      "name": "seedlings",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2025:place/2450",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/place/01PRXHYAYH1T8AVG03JYN95ZMY",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/place/2450",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/place/2450",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "origin": [
+    "https://gateway.example/objects/1dc852f1-3c3d-4367-9118-fce53e44799c",
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/eddaab8f-9ddc-44c7-971e-2e6c930aa0cf",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "preview": [
+    "tag:chat.example,2024:arrive/2450",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/arrive/2450",
+      "mediaType": "text/html"
+    }
+  ],
+  "published": "2020-11-08T05:19:44Z",
+  "result": {
+    "type": "Article",
+    "id": "did:key:zIvUGBurdmjDeNMbIAdc0L",
+    "name": "greenhouse"
+  },
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:microblog.example,2026:actor/20",
+      "name": "Xu Dlamini",
+      "height": 2491,
+      "hreflang": "mi",
+      "preview": [
+        {
+          "type": "Note",
+          "id": "https://social.example/note/reGqfl6t66toCdDQsUDFZ",
+          "name": "greenhouse",
+          "content": "Rainwater barrels line the north fence by the tool shed."
+        },
+        {
+          "type": "Note",
+          "id": "https://files.example/note/01KZ75ZHWFH2XAVTH6HHR3FVS3",
+          "name": "gardening",
+          "content": "A rooftop garden feeds the office through the winter."
+        }
+      ],
+      "rel": "https://calendar.example/user/lin/mention/c39bd4e5-e9da-41a9-8396-e69682f1a1ab"
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/6b1c3048-ae0f-4fb3-966d-88ff53b921ec",
+      "name": "#orchard"
+    }
+  ],
+  "target": {
+    "type": "Article",
+    "id": "https://microblog.example/user/xu/note/9d839003-a16a-45b9-be39-c51cee8c41bf",
+    "name": "vermiculture"
+  },
+  "to": [
+    {
+      "type": "Link",
+      "href": "tag:files.example,2024:actor/8302"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/30d8db34-788b-436a-bf7d-84006c37750e",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/kai/actor/9346",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "updated": "2026-06-23T20:32:22Z",
+  "url": [
+    "https://aggregator.example/objects/c8c0e84b-e70f-47a1-be9d-45d93ad72ca4",
+    {
+      "type": "Link",
+      "href": "urn:uuid:479bf871-88b8-45bd-bb39-0bfcec219662",
+      "height": 7487,
+      "hreflang": "de"
+    }
+  ],
+  "undoActivity": "https://aggregator.example/undo/kfKwX8XEEzzAFsPwadGcf"
+}

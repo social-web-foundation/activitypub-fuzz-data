@@ -1,0 +1,148 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/socialweb/blocked/2.0.0"
+  ],
+  "id": "https://microblog.example/user/dev/service/2800",
+  "type": "Service",
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/service/1QRBMIbWJanmi8G2Wl1PO",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/service/dZGaIcHIPR0ZUpies0nTu"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zQZX3SkD1fTlCwdT434BmG"
+    }
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/01FZ4XY7AQ4W8KX8YH82Y9W8T8",
+    "mediaType": "text/html"
+  },
+  "audience": [
+    "https://chat.example/actor/7097",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/1625",
+      "mediaType": "image/png"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "https://photos.example/user/kai/actor/7926",
+      "name": "Nova Mbeki"
+    },
+    {
+      "type": "Person",
+      "id": "tag:photos.example,2026:actor/548",
+      "name": "Nova Okonkwo"
+    },
+    {
+      "type": "Service",
+      "id": "https://calendar.example/objects/d37e82e1-bf3d-4653-bd19-7a3f2ccd8338",
+      "name": "Kai Balogun",
+      "preferredUsername": "mika"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": {
+    "type": "Link",
+    "href": "https://files.example/actor/01JNVFKYG3MK70T2F9EV2VW18T",
+    "mediaType": "text/html"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT2H13M25S",
+  "following": "did:web:photos.example:users:sam",
+  "icon": "https://calendar.example/media/oS40idIR1pkJgpsegvP4b.jpg",
+  "inReplyTo": [
+    "https://calendar.example/objects/7aa36e53-1db3-4e95-a09f-4ae23676211d",
+    "https://microblog.example/service/2800",
+    "https://relay.example/service/uChgoJ46sGk1_5xS2z1kK",
+    "https://photos.example/service/01M2XFC229VDBV1T31QWCC51JA"
+  ],
+  "likes": "https://aggregator.example/user/xu/service/2800",
+  "location": [
+    "https://microblog.example/objects/0cca46f3-8729-46d5-a89a-05c23502fbbb",
+    {
+      "type": "Place",
+      "name": "Kai's greenhouse",
+      "latitude": -46.5576,
+      "longitude": 78.6937
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/f3865f2f-452d-4b80-9d1d-b85d59ec02b5",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "text/plain",
+  "nameMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "outbox": "https://objectstorage.example/user/lin/service/2800",
+  "preview": [
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:service/2800",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/mika/service/8e3d82b8-5f1d-46fe-91b3-ef2316f03703",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:service/2800",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "tag:social.example,2025:collection/2800"
+  },
+  "shares": "https://gateway.example/user/mika/service/2800",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2021-12-10T09:51:08Z",
+  "streams": "https://files.example/user/mika/service/2800",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/objects/da1e9996-358a-4e1b-8e08-614e589b38af",
+      "name": "Rio Okafor",
+      "attributedTo": [
+        "urn:uuid:437aadb2-7f99-42d2-aa60-bfecae9ae53d",
+        {
+          "type": "Link",
+          "href": "did:key:zEkTPuTGnO3L6bLXH2XLAU"
+        }
+      ],
+      "height": 8769,
+      "hreflang": "mi",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:E2f370Ope7f5v8jqYpqdl",
+      "name": "#compost"
+    }
+  ],
+  "updated": "2025-03-12T09:33:00Z",
+  "url": "tag:relay.example,2025:service/2800",
+  "blocked": "https://objectstorage.example/blocked/dMO9esfCaaekn88Pau9hQ",
+  "blocks": "https://calendar.example/blocks/IUc0uMO55Oi5WUFZXyaK6"
+}

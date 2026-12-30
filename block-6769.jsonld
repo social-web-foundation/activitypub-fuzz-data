@@ -1,0 +1,164 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/user/xu/block/19d29048-4f71-45c8-9f90-b5a9744b372c",
+  "type": [
+    "Block",
+    "Ignore",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "https://chat.example/actor/01Q2EP96VV637P3G4FY5DMDBA6",
+      "name": "Ana Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/xu/actor/6671",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "altitude": 18.8449,
+  "attachment": [
+    "https://microblog.example/user/lin/block/6769",
+    {
+      "type": "Page",
+      "id": "https://social.example/note/01JNNX9EA3VNC7XRV4F86RTJTB"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:actor/7764",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/nova/actor/1aa471f5-1c5d-4df7-b33b-3d06c335ab4a",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/dev/actor/498deb2f-057f-4c28-97f4-5e8f15b84d71",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "tag:social.example,2025:actor/8882",
+    "rel": "enclosure"
+  },
+  "cc": {
+    "type": "Link",
+    "href": "https://social.example/actor/01PV1RYNZYKJ375NXY7SJ16KNG",
+    "mediaType": "video/mp4"
+  },
+  "contentMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "de": "Seedlings harden off in the cold frame until June. (de)"
+  },
+  "context": {
+    "type": "Link",
+    "href": "did:key:z4UvX2kcsXd77howWvWXJo",
+    "mediaType": "video/mp4",
+    "rel": "canonical"
+  },
+  "duration": "PT5H20M13S",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/user/dev/note/1511",
+      "name": "vermiculture",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "did:web:objectstorage.example:users:quinn"
+    },
+    {
+      "type": "Article",
+      "id": "https://files.example/user/dev/note/4923"
+    }
+  ],
+  "icon": [
+    "https://objectstorage.example/media/DrhKw_pNoX65hjaJPQLvg.jpg",
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/xoxO8Ph5U8Yly0fq9G5Ku.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    "https://chat.example/block/01HFDZGAKQR5NM2748FFGR9Q4H",
+    {
+      "type": "Article",
+      "id": "urn:uuid:2d97cf90-1c1e-4ed3-a646-37fdf327774f",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/block/6769",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "instrument": [
+    "https://aggregator.example/block/01PMGNACCZVBQ2XANQE70W429V",
+    "did:plc:SdJwaEINauw23ZSmGHCRz",
+    "tag:files.example,2025:block/6769"
+  ],
+  "location": [
+    "https://relay.example/objects/5e804e95-f1b5-45b5-b7e3-d8e1a300afcf",
+    {
+      "type": "Place",
+      "name": "Dev's allotment",
+      "latitude": 56.7836,
+      "longitude": -93.299
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": {
+    "type": "Article",
+    "id": "https://objectstorage.example/user/dev/note/f64cd9d2-120a-4d2d-8854-e1a5dfcb1a3b",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "origin": [
+    "https://calendar.example/block/6769",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/9dd73014-b13f-4556-b56b-d45188726807",
+      "mediaType": "text/plain"
+    }
+  ],
+  "published": "2019-12-28T03:42:04Z",
+  "result": [
+    "https://objectstorage.example/block/01GGNN7A317J2T5GY8KG87TZB5",
+    "https://chat.example/objects/3d095ed0-47e3-4d95-8353-e39f530b5441",
+    "urn:uuid:a872898b-f83c-4fbc-89c5-a42d18e832be",
+    "tag:objectstorage.example,2026:block/6769"
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-12-04T04:27:12Z",
+  "target": "https://aggregator.example/block/01ERPJM67ZN0THWMZVKXVJZS14",
+  "to": {
+    "type": "Link",
+    "href": "https://calendar.example/user/mika/actor/4e0bd742-4b0e-4c6d-93a7-0db25e0d8b96",
+    "mediaType": "image/png"
+  },
+  "updated": "2019-08-04T21:37:19Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

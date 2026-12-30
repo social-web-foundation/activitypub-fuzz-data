@@ -1,0 +1,165 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "schema": "https://schema.org/",
+      "geo": "https://schema.org/geo",
+      "GeoCoordinates": "https://schema.org/GeoCoordinates"
+    }
+  ],
+  "id": "https://calendar.example/place/01GCHMPN2SVCE85ZR7MFX8APJ9",
+  "type": [
+    "Place",
+    "schema:Place"
+  ],
+  "accuracy": 77.46,
+  "altitude": -20.7548,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/nova/place/93bd51bb-9661-4d2d-a177-af71f059a30e",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/place/01KAXV4PA1YD9E8HSN5GJ2M33V",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/place/5JE2yA_tD5yGdjjhhr1lv",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zwg0rgZ2zFH0AB67VDA4Zg",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://social.example/user/sam/actor/4afd5cee-18d2-4d46-b5a5-b3df28e66bc1"
+  },
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/lin/actor/f7b4c084-fb99-486e-87af-aedbfe6b856d",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/5009",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:quinn",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/nova/actor/6444",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "cc": "as:Public",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT11H7M45S",
+  "endTime": "2021-03-10T00:03:33Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://objectstorage.example/place/01MP1G5EH62P5R3BXAB7G64CRB",
+    "mediaType": "text/plain",
+    "rel": "enclosure"
+  },
+  "image": {
+    "type": "Image",
+    "url": "https://aggregator.example/media/oIKF3cw15e1QuOGYn9qGs.jpg",
+    "mediaType": "image/png"
+  },
+  "latitude": 71.7856,
+  "location": "https://relay.example/place/JwMlegAGFAPaly_N1c_IO",
+  "longitude": -40.4782,
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "ga": "Seedlings harden off in the cold frame until June. (ga)",
+    "en": "Seedlings harden off in the cold frame until June. (en)"
+  },
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/place/01FJ7CC6B3MCK90VJA5297DK85",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/place/WVLLyGIWAQy2nLlPXJBvL",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/place/01EYV9RJ4YMC4CJ4E750G7DNNT",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "radius": 271.28,
+  "replies": "tag:aggregator.example,2025:collection/8617",
+  "startTime": "2024-10-10T22:28:56Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://social.example/actor/01ME7TB6DY1SMWE2YYRV82QTDQ",
+      "name": "Mika Dlamini",
+      "preview": [
+        "https://microblog.example/objects/a604d8f8-61a7-4659-9f12-fb9594937907",
+        {
+          "type": "Document",
+          "id": "tag:files.example,2025:note/3907"
+        }
+      ]
+    },
+    {
+      "type": "Mention",
+      "href": "https://social.example/user/mika/actor/aca8b07f-c06f-4a14-be93-c4ee4e4519ce",
+      "name": "Sam Okafor",
+      "height": 2740,
+      "hreflang": "de",
+      "preview": [
+        "https://files.example/mention/8617",
+        {
+          "type": "Link",
+          "href": "https://chat.example/mention/8617",
+          "mediaType": "image/jpeg",
+          "rel": "alternate"
+        }
+      ],
+      "width": 543
+    }
+  ],
+  "to": [
+    "https://relay.example/objects/b49406ea-b236-4f3a-bdce-d1625fa21a6c",
+    "https://files.example/user/nova/actor/8770"
+  ],
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "8167 Maple Ave",
+    "vcard:locality": "Riverton",
+    "vcard:region": "CA",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "82280"
+  },
+  "geo": {
+    "type": "GeoCoordinates",
+    "schema:latitude": 71.7856,
+    "schema:longitude": -40.4782
+  }
+}

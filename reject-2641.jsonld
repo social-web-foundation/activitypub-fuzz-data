@@ -1,0 +1,165 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://social.example/user/sam/reject/2641",
+  "type": [
+    "Reject",
+    "Activity"
+  ],
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/01PYGKXHEK3CQKKD1Q8QQTQPPZ",
+      "name": "Rio Okafor",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:actor/5903",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attachment": "did:web:gateway.example:users:quinn",
+  "attributedTo": "https://microblog.example/actor/1265",
+  "audience": [
+    "https://calendar.example/user/rio/actor/334b4376-4af3-4188-b962-87cc076beccf",
+    {
+      "type": "Group",
+      "id": "https://photos.example/actor/01H6QQEY2H4GC79CKJPY3933RA",
+      "name": "Ana Balogun",
+      "preferredUsername": "rio"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "tag:aggregator.example,2026:actor/8339",
+      "name": "Xu Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:ana"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": [
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/actor/-op773k5ZXOWgmal85O4M",
+      "name": "Kai Okonkwo"
+    },
+    {
+      "type": "Group",
+      "id": "https://relay.example/user/mika/actor/7505",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Person",
+      "id": "did:plc:R0gPK8auT0yUM4dLbYRIf",
+      "name": "Xu Mbeki",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Person",
+      "id": "urn:uuid:2eb64a38-8476-4a53-a04d-eedce1161ecd",
+      "name": "Rio Mbeki",
+      "inbox": "https://gateway.example/user/mika/inbox"
+    }
+  ],
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": "https://objectstorage.example/objects/613cfad0-74c6-4b7a-b530-c104d01815f2",
+  "duration": "PT1H25M49S",
+  "generator": [
+    "https://microblog.example/user/quinn/reject/2641",
+    "did:plc:8f4SCovhDs2m46i4OjxsR",
+    "https://chat.example/reject/01GC9BKP8BQEEKSE475477CJ3G"
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/bHCAm21U246XFLfak8Nwl.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/e4qparoaN_Mp39VAvLyNW.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/reject/2641"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/dev/reject/b736c22d-cc43-47db-8e13-7bd42bbaed46",
+      "rel": "canonical"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Kai's allotment",
+    "latitude": 51.7417,
+    "longitude": -72.7213
+  },
+  "mediaType": "text/plain",
+  "nameMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "object": [
+    "https://gateway.example/reject/2641",
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/8RknABG3nZ1ynaF1HX5z5"
+    }
+  ],
+  "preview": [
+    "https://aggregator.example/user/rio/reject/2641",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/7993"
+    }
+  ],
+  "published": "2024-06-27T07:32:36Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/user/quinn/collection/09bd95fd-7552-46ce-bc56-2a246b1b92af"
+  },
+  "result": [
+    "https://objectstorage.example/objects/cc7c575c-e65b-4f97-b512-4124598d7efe",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/01FTN7FY2BFQD07XC5G4SHCS1T",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2026:reject/2641"
+    }
+  ],
+  "startTime": "2022-02-18T08:42:44Z",
+  "tag": [
+    "https://social.example/user/mika/hashtag/2641",
+    "https://aggregator.example/user/nova/hashtag/2641",
+    "https://calendar.example/user/kai/hashtag/476bb92f-a03b-4d5a-ac09-7c36af422107",
+    "https://gateway.example/user/ana/hashtag/297e3b32-f98c-4138-a3c2-80b78908630d"
+  ],
+  "target": [
+    "https://chat.example/user/lin/reject/d5b7aa73-c2c3-4d7b-89f4-c591dab9e9c1",
+    "https://gateway.example/reject/2641"
+  ],
+  "to": [
+    "did:key:zm1cf6BIaeBPSqW1STJAN9",
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/objects/59e738f7-a4a7-401c-ad71-922c90c53ad8",
+      "name": "Mika Okafor"
+    }
+  ],
+  "updated": "2022-02-09T13:07:30Z",
+  "undoActivity": "https://objectstorage.example/undo/aQ4Y1hUbqd-pr_iH94ziN"
+}

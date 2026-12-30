@@ -1,0 +1,223 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ShareAction": "https://schema.org/ShareAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/announce/L-_uUVCdg0arQXvshHaA0",
+  "type": [
+    "Announce",
+    "ShareAction"
+  ],
+  "actor": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:dc0daa29-cb27-47a5-9afb-f7273ae8b411",
+      "name": "Kai Mbeki",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/user/rio/actor/7208",
+      "name": "Sam Okafor"
+    }
+  ],
+  "altitude": -35.7389,
+  "attachment": {
+    "type": "Document",
+    "id": "https://photos.example/note/01Q94WBW6PCRVHERTEVZ6NTY28",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:8a35a325-cb3d-4034-a829-50b12e8cd12e",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01K1N9YV7BY8SW8GFQF92AGX1H",
+      "mediaType": "text/plain"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "did:web:chat.example:users:sam",
+    "mediaType": "text/html"
+  },
+  "bto": [
+    "https://gateway.example/objects/559349c2-08f4-4c93-956c-e5bf870dc5f5",
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:nova",
+      "mediaType": "image/png"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "https://chat.example/actor/Jtu8G-bm3skAzbOyZ6lFn",
+    "rel": "webmention"
+  },
+  "generator": [
+    "https://relay.example/user/nova/announce/8fadccb1-6d44-40d0-9e3f-82cc8b4948d0",
+    {
+      "type": "Page",
+      "id": "https://social.example/note/9353"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/announce/5776",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/ZRj9dG9-jaOA5JZY05TmR.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/CEqyxKg-iCI3ThHJrA4TV.jpg"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/announce/5776",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/announce/5776",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/announce/5776",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/announce/01K5NM344VMKKPY60M2XFKVAYX",
+      "mediaType": "text/html"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Sam's allotment",
+      "latitude": -52.4138,
+      "longitude": -169.1491
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/ana/place/5776",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/announce/BXqiZS83kQLqXzI-Mh76U",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/lin/announce/16344fa2-de08-48a9-a72f-06b31f0c9979",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "origin": [
+    "https://social.example/announce/01HASMDD5VZ07P3E6RM2NHGCBG",
+    "https://chat.example/announce/01NW1K6ER0AKP8J204SB07YN2B",
+    "https://microblog.example/announce/pOIOhl88x09ql9_hD7KiS",
+    "https://calendar.example/announce/5776"
+  ],
+  "preview": [
+    "tag:calendar.example,2024:announce/5776",
+    {
+      "type": "Note",
+      "id": "did:plc:7D0smsQeYigR71rMQB0xx",
+      "name": "orchard",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:56ff7daf-1dca-4ff7-b0b2-16014a08bccf"
+    }
+  ],
+  "published": "2024-03-10T21:40:34Z",
+  "result": [
+    {
+      "type": "Article",
+      "id": "https://files.example/user/xu/note/4981",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/announce/5776",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "target": "https://chat.example/user/xu/announce/5776",
+  "to": [
+    "https://microblog.example/user/quinn/actor/2109",
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/user/ana/actor/1270",
+      "name": "Dev Mbeki",
+      "inbox": "https://gateway.example/user/rio/inbox"
+    }
+  ],
+  "updated": "2024-03-08T03:32:06Z",
+  "url": {
+    "type": "Link",
+    "href": "https://chat.example/objects/3dda30b3-01b2-412c-917a-ca8bfe89ef46",
+    "attributedTo": [
+      {
+        "type": "Link",
+        "href": "https://calendar.example/actor/01H6VJD72YKWDXK2BK5AYWXZG4",
+        "mediaType": "image/jpeg",
+        "rel": "canonical"
+      },
+      {
+        "type": "Link",
+        "href": "did:key:zUTqyK0FiiJyxmvmVanm76",
+        "mediaType": "image/jpeg",
+        "rel": "alternate"
+      },
+      {
+        "type": "Link",
+        "href": "did:plc:hGVad79l3bEEdwpBKq0H3",
+        "rel": "webmention"
+      }
+    ],
+    "height": 7440,
+    "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "preview": {
+      "type": "Link",
+      "href": "https://social.example/user/xu/link/5776",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    },
+    "rel": "tag:chat.example,2025:link/5776"
+  },
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

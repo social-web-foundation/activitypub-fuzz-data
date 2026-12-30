@@ -1,0 +1,151 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DislikeAction": "https://schema.org/DislikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:relay.example,2026:dislike/6878",
+  "type": [
+    "Dislike",
+    "Activity",
+    "DislikeAction"
+  ],
+  "actor": [
+    "https://microblog.example/user/ana/actor/9dd13b0b-3f88-4f7d-ace9-0ecccd77e031",
+    "tag:relay.example,2025:actor/1977"
+  ],
+  "altitude": 12.3531,
+  "attachment": [
+    "https://objectstorage.example/dislike/01NFPV06PR80PBB5VAN7VBA7XK",
+    {
+      "type": "Note",
+      "id": "urn:uuid:0d0f6775-0a07-42f6-b31f-ebb8ad1c3e1f",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "attributedTo": [
+    "https://objectstorage.example/user/rio/actor/5315",
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/qQKeVg8OTuAqSQ8f91JUE"
+    }
+  ],
+  "bcc": [
+    "https://aggregator.example/objects/abe45a0d-f45c-4a83-81cb-985eae95ddee",
+    "https://relay.example/actor/01P14D0ZCYHT5JHR174E5HHMC3",
+    "https://photos.example/user/dev/actor/dddb3042-44ab-4318-bcda-2762557b56b6"
+  ],
+  "cc": [
+    "https://files.example/objects/96398224-99fd-40af-a8c3-ac86e59bd5a6",
+    "https://microblog.example/objects/153f98d4-0537-4526-b171-84635b1354f6",
+    "https://microblog.example/user/sam/actor/767f56f5-6664-47df-9174-0d09e51a62dc",
+    "did:key:z1838W5sRWvRJWozvg6Czp"
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    "https://chat.example/dislike/Blia8AwQ-7qLHaDix8a2Z",
+    {
+      "type": "Link",
+      "href": "https://files.example/dislike/1Nay4H_-7k7Ls8LzabTKq",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "endTime": "2023-11-10T11:29:54Z",
+  "icon": [
+    "https://gateway.example/media/6wQMBCSpz3sVABVQT0Izf.jpg",
+    "https://aggregator.example/media/l1e4kCoNZqw0a1ZVY4GI3.jpg",
+    "https://aggregator.example/media/qpboKsryersdgf3tU5K7k.jpg"
+  ],
+  "inReplyTo": {
+    "type": "Note",
+    "id": "https://social.example/user/lin/note/9c092e12-3888-4c54-a54d-88e4d6fc5ff6"
+  },
+  "instrument": {
+    "type": "Link",
+    "href": "did:plc:yvrb2W6Buw6hy3GrT0VWb",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Xu's allotment",
+    "latitude": -40.1528,
+    "longitude": 64.9998,
+    "radius": 259.12,
+    "units": "inches"
+  },
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "object": "https://relay.example/dislike/6878",
+  "origin": [
+    "tag:files.example,2024:dislike/6878",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/mika/note/787",
+      "name": "greenhouse"
+    }
+  ],
+  "preview": [
+    "https://objectstorage.example/objects/cb76024d-0493-4ee7-976b-f0220ef5d714",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/quinn/dislike/6878",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "published": "2021-05-13T07:45:09Z",
+  "replies": "https://photos.example/objects/c370c369-2e5b-4edf-b0d7-0ae166b41a96",
+  "result": {
+    "type": "Article",
+    "id": "tag:calendar.example,2025:note/3040",
+    "name": "compost"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://calendar.example/user/dev/actor/84ea8fde-a7de-4a5f-93c4-b68b9c03b247",
+      "name": "Xu Okafor"
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/objects/09b72d58-ddbf-45ec-97e6-a357e5940ee7",
+      "name": "#gardening"
+    }
+  ],
+  "target": [
+    "https://files.example/dislike/EJ80h5398owmCXmOTu0xG",
+    {
+      "type": "Article",
+      "id": "https://files.example/objects/4051ab46-a7bd-4e83-97ee-435e4f22b274",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "to": [
+    "https://chat.example/user/kai/actor/5729",
+    {
+      "type": "Group",
+      "id": "https://files.example/actor/01P1KXN0M46AEYGHKV3EPYYFQY",
+      "name": "Nova Okafor",
+      "inbox": "https://objectstorage.example/user/dev/inbox"
+    }
+  ],
+  "updated": "2021-11-20T14:18:19Z",
+  "url": [
+    "https://calendar.example/objects/1191cc3f-ee33-420a-beae-20462ba5a449",
+    "https://gateway.example/user/ana/dislike/3a2854f8-9f2a-41ec-90e5-da4ca13b37a0",
+    "https://gateway.example/dislike/6878",
+    "https://calendar.example/dislike/6878"
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

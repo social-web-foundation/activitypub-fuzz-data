@@ -1,0 +1,152 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LikeAction": "https://schema.org/LikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/user/dev/like/6942",
+  "type": [
+    "Like",
+    "Activity",
+    "LikeAction"
+  ],
+  "attachment": [
+    "https://chat.example/objects/8e6af506-5351-47cf-b194-1c017204ad1e",
+    {
+      "type": "Article",
+      "id": "tag:calendar.example,2024:note/4352",
+      "name": "apiary"
+    }
+  ],
+  "attributedTo": [
+    "https://files.example/actor/5Meo7sS5EyDC34SUCcnR0",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01FH16NH0V0CJQHMY8Z45HZ00C",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:kai",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:437e7f84-d53a-41c9-86d4-acc03a4d8481",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/mika/actor/3309",
+      "rel": "enclosure"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Service",
+      "id": "https://chat.example/objects/1a7d4841-1bc2-471b-9636-cde2ab952947",
+      "name": "Ana Mbeki",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2026:actor/5599",
+      "mediaType": "text/html"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/9514",
+      "name": "Nova Okafor",
+      "preferredUsername": "kai",
+      "inbox": "https://relay.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2025:actor/5499",
+      "mediaType": "text/html"
+    }
+  ],
+  "contentMap": {
+    "mi": "A rooftop garden feeds the office through the winter. (mi)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "context": {
+    "type": "Link",
+    "href": "https://aggregator.example/like/qOhry85qZ147mSAc6C7Mq",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "duration": "PT9H32M22S",
+  "generator": [
+    "did:plc:Zt1W6lbdgl8OTStqFqcBw",
+    {
+      "type": "Note",
+      "id": "did:web:chat.example:users:quinn",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/ccee2683-b403-4824-b52e-cc6b68152a4d",
+      "mediaType": "text/html"
+    }
+  ],
+  "icon": [
+    "https://chat.example/media/Kq367y5yrwHRyGCJ4WSdj.jpg",
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/nlohAixo3uZgTgjRS9MTO.jpg"
+    }
+  ],
+  "image": [
+    "https://photos.example/media/3v-k4M28OJHbsjuDp0LMa.jpg",
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/Lkd6v4LpGGHMwGN0AT1KK.jpg"
+    }
+  ],
+  "nameMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "ga": "The collective votes on new plots every equinox. (ga)"
+  },
+  "object": {
+    "type": "Page",
+    "id": "https://aggregator.example/note/JZBZHnc6i8X1q6h2PFR6o",
+    "name": "orchard"
+  },
+  "preview": "https://chat.example/like/wMUR6tMGRc9duMqZl5ELt",
+  "replies": "https://aggregator.example/user/ana/collection/6942",
+  "result": [
+    "https://objectstorage.example/like/Io2NN8CE51qpaRxgRi-2x",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/like/7ZRsI-Plj8uRoJwauPDoj"
+    }
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-01-24T18:59:36Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "to": [
+    "https://chat.example/actor/9569",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:a2e0e470-4c53-4284-af00-e185b1855b5b",
+      "name": "Sam Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    }
+  ],
+  "updated": "2025-05-26T11:43:32Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

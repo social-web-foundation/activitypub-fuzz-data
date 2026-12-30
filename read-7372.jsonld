@@ -1,0 +1,218 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://gateway.example/objects/03fca0f1-34f0-48ba-a819-3d02982cecd8",
+  "type": "Read",
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://calendar.example/user/lin/actor/499f1cb3-1338-498a-b140-55205c305446",
+      "name": "Ana Mbeki",
+      "preferredUsername": "ana",
+      "inbox": "https://calendar.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/ana/actor/b32671d2-c387-42cb-98f2-ad9c7e351005",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "altitude": -87.7545,
+  "attachment": "tag:files.example,2025:read/7372",
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://gateway.example/user/rio/actor/611bb33a-df5d-45ef-b432-7e493228bf90",
+      "name": "Nova Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/dev/actor/4f4c7bfc-8562-405c-8b21-95a9f0acbfc8",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://microblog.example/user/kai/actor/3479",
+      "name": "Rio Dlamini",
+      "preferredUsername": "dev",
+      "inbox": "https://objectstorage.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/kViC9DPNoTYAYfT7dSvP-",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/actor/01FXP13C0ZXT49ZS1C8VGVY8M1",
+      "name": "Sam Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://calendar.example/user/nova/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://chat.example/actor/1945",
+      "name": "Xu Dlamini",
+      "preferredUsername": "xu"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "duration": "PT5H37M24S",
+  "endTime": "2023-10-18T11:17:01Z",
+  "inReplyTo": [
+    "https://photos.example/read/01K59PVAPWHQ3QJ7AEWMDYVZT2",
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/7916",
+      "name": "compost",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:72524da5-bf8c-4433-a1c7-0dc244921547",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": [
+    "https://social.example/read/E5x4O_h1COme2i7RInRPH",
+    {
+      "type": "Link",
+      "href": "tag:social.example,2026:read/7372"
+    }
+  ],
+  "location": "https://relay.example/user/kai/place/c2b45bcb-41b8-4f59-a443-1cd4e38bdf8f",
+  "mediaType": "application/ld+json",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "origin": {
+    "type": "Article",
+    "id": "tag:photos.example,2025:note/8650",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/user/quinn/note/4174"
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/490",
+      "name": "perennials"
+    },
+    {
+      "type": "Note",
+      "id": "https://files.example/note/4067",
+      "name": "perennials"
+    }
+  ],
+  "published": "2021-02-10T15:52:24Z",
+  "replies": "https://files.example/user/lin/collection/3e033b71-d8be-48f3-9be9-4a56d66b7a9d",
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/read/7372"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/88f77643-890a-4780-8444-282e270e611a",
+      "rel": "webmention"
+    }
+  ],
+  "startTime": "2022-08-22T22:39:06Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "target": {
+    "type": "Link",
+    "href": "https://photos.example/objects/4c597cc6-0022-487f-bcc4-28626334fcdd",
+    "mediaType": "video/mp4",
+    "rel": "canonical"
+  },
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://photos.example/user/ana/actor/2489",
+      "name": "Quinn Dlamini",
+      "inbox": "https://calendar.example/user/kai/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://chat.example/actor/01F4WVQW26H7DFYRW7CM2FMWN0",
+      "name": "Sam Dlamini"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2026-07-15T17:14:00Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:read/7372",
+      "attributedTo": {
+        "type": "Link",
+        "href": "https://chat.example/actor/6119",
+        "rel": "webmention"
+      },
+      "height": 116,
+      "mediaType": "text/html",
+      "rel": "urn:uuid:8b3878b9-85a2-4099-b8ba-a20f8db039f4",
+      "width": 9477
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zOZUAarrQIsKIwqx4dulfW",
+      "attributedTo": [
+        "https://objectstorage.example/user/dev/actor/3697",
+        "https://gateway.example/user/ana/actor/7731",
+        "https://microblog.example/user/kai/actor/e8a4e3bd-821f-4160-a9e3-fc5eb7905f51",
+        "https://gateway.example/user/kai/actor/6643"
+      ],
+      "height": 6661,
+      "hreflang": "de",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "did:key:zBKFccEJL1YA4ypJuIPI71"
+        },
+        {
+          "type": "Link",
+          "href": "did:web:calendar.example:users:ana"
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/objects/dd11d72f-c72b-4757-9f7e-da39ad3fe12f",
+          "mediaType": "image/png"
+        }
+      ]
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/read/7372",
+      "height": 5712,
+      "mediaType": "video/mp4",
+      "nameMap": {
+        "fr": "Seedlings harden off in the cold frame until June. (fr)",
+        "en": "Seedlings harden off in the cold frame until June. (en)"
+      },
+      "preview": [
+        "urn:uuid:87320189-4472-4538-85b3-2b7960a2939e",
+        {
+          "type": "Article",
+          "id": "https://photos.example/user/sam/note/6841",
+          "name": "seedlings"
+        }
+      ],
+      "width": 2401
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/0c742d37-475e-482d-8c0f-7148c75b5f9c",
+      "hreflang": "fr",
+      "width": 3084
+    }
+  ]
+}

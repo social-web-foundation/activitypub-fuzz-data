@@ -1,0 +1,174 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ListenAction": "https://schema.org/ListenAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:6d798aad-e2f8-4c5f-afd5-dc0957ab7fda",
+  "type": [
+    "Listen",
+    "ListenAction"
+  ],
+  "actor": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/bemjIXaZUZN5dnkedhXyg",
+      "name": "Ana Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/bb8cf5d3-f6d7-4efd-b92a-9928d1d7b601",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/fd0f7e78-7d35-4bcd-8959-faee6a1eefb7"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/WaEU4WQhKVJziwd30a0TH",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zl3HkGb6fdj7ewSsqMAhi9",
+      "mediaType": "text/html"
+    }
+  ],
+  "bcc": [
+    "tag:photos.example,2024:actor/6569",
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/810",
+      "name": "Xu Okafor"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "did:web:relay.example:users:nova"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01MN9M42NTXRPS3QPYZ1J5A8WX",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "context": [
+    "urn:uuid:ef7a2f02-6289-417e-8f34-761b95ececdc",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/listen/f4ccCwIQgI5yPrEEXbDm6"
+    }
+  ],
+  "duration": "PT7H47M56S",
+  "endTime": "2022-01-01T22:09:50Z",
+  "generator": [
+    "https://photos.example/objects/964673df-00fd-4770-9d0b-f751a8f00ead",
+    {
+      "type": "Note",
+      "id": "urn:uuid:7453c87b-e794-4a43-ae69-c1ce641591ac",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/0eacdacb-3d21-4fe6-ad04-f60e9be166a8",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:kai",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "instrument": "https://aggregator.example/user/dev/listen/351cafae-3432-4c53-b42b-135e82f49881",
+  "location": [
+    {
+      "type": "Place",
+      "name": "Xu's bench",
+      "latitude": 17.3953,
+      "longitude": 174.5142
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zhKejyhlG02iVP1FAMzrEb",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Article",
+      "id": "did:web:gateway.example:users:kai",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/listen/5695"
+    }
+  ],
+  "preview": [
+    "did:web:photos.example:users:xu",
+    "https://relay.example/user/kai/listen/5695",
+    "https://gateway.example/user/mika/listen/5695",
+    "https://social.example/user/kai/listen/140f29b4-2744-4354-8dec-829d9d87e618"
+  ],
+  "result": {
+    "type": "Page",
+    "id": "urn:uuid:b55d3d1a-2a09-4bf5-ac76-71bfb2daf48f",
+    "name": "apiary",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-03-23T13:33:41Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    "https://files.example/user/ana/hashtag/5695",
+    {
+      "type": "Note",
+      "id": "https://photos.example/hashtag/01JDEA4R1XYWZ2KA2EFSKNFNPR",
+      "name": "#polytunnel"
+    }
+  ],
+  "target": [
+    "https://files.example/objects/c6cdcb67-50ce-4c3e-ab1b-90a3f6461bc6",
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/5516",
+      "name": "gardening"
+    }
+  ],
+  "updated": "2025-01-19T23:25:15Z",
+  "url": {
+    "type": "Link",
+    "href": "https://objectstorage.example/listen/b5HHQilSJGbqawwysbp3f",
+    "attributedTo": [
+      "urn:uuid:02b57b2d-d892-478f-a948-b08eaabfb5d0",
+      {
+        "type": "Link",
+        "href": "https://files.example/actor/3351",
+        "mediaType": "image/jpeg"
+      }
+    ],
+    "height": 6130,
+    "hreflang": "en",
+    "mediaType": "audio/mpeg",
+    "width": 2271
+  },
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

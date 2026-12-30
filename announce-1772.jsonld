@@ -1,0 +1,174 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "tag:microblog.example,2025:announce/1772",
+  "type": "Announce",
+  "actor": {
+    "type": "Person",
+    "id": "https://social.example/actor/pJrQ-DoxPIWAlaOcx3LHh",
+    "name": "Ana Dlamini",
+    "preferredUsername": "dev"
+  },
+  "altitude": -8.722,
+  "attachment": {
+    "type": "Link",
+    "href": "https://objectstorage.example/announce/01N9MHJVVCPRZQDH3053H5ZZHX",
+    "rel": "canonical"
+  },
+  "attributedTo": [
+    "https://files.example/actor/vrVVOYGlcGYHCaF6NARuX",
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/actor/8huB045Gwhw46x000yAfQ",
+      "name": "Mika Balogun",
+      "preferredUsername": "ana",
+      "inbox": "https://aggregator.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/40f1fdc2-4adc-4300-ba9a-500a4e17da31",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "audience": [
+    "tag:files.example,2024:actor/6780",
+    {
+      "type": "Link",
+      "href": "urn:uuid:3d9b82ff-7b2c-421b-be58-ea17505e5d85",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bcc": "urn:uuid:bd301a93-89d1-494d-bda5-2e9d5f4d100a",
+  "context": {
+    "type": "Link",
+    "href": "https://gateway.example/user/sam/announce/1772",
+    "mediaType": "application/ld+json",
+    "rel": "preview"
+  },
+  "duration": "PT5H37M30S",
+  "endTime": "2021-11-10T05:09:39Z",
+  "generator": [
+    "https://social.example/objects/d41edefb-93fe-4451-962b-b611685a7678",
+    {
+      "type": "Article",
+      "id": "tag:photos.example,2026:note/9374",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/d4a0f373-ccf0-460e-a4b1-0e09cbbadce6",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "icon": "https://files.example/media/tafNDJk9YyXQ_BkYZoaPg.jpg",
+  "image": {
+    "type": "Link",
+    "href": "https://chat.example/media/RXA_O15LknpcCObDvLsTN.jpg"
+  },
+  "location": [
+    "did:key:zsBg2y6CCjmPmwxZ7mcOpT",
+    "https://calendar.example/place/HNuTy8mJS8oP_HjTuDopC",
+    "https://photos.example/place/1772",
+    "https://files.example/place/1772"
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": [
+    "did:key:zxtlavqX63gYyWtwl0lLsF",
+    {
+      "type": "Document",
+      "id": "https://microblog.example/objects/ca2741d4-dbc9-4e7f-8c74-ac1cc248d0f2",
+      "name": "vermiculture"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://social.example/user/mika/announce/1772",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/ana/announce/9e9b0fd6-adf3-432c-8da6-fe80d4333f06",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/xu/announce/767646de-9631-43f1-add2-985c4c60d33c",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "preview": [
+    "did:plc:2qag1T71n1x61V770aYr0",
+    {
+      "type": "Page",
+      "id": "urn:uuid:8027de4c-43b8-494a-8be6-098b2040437f",
+      "name": "polytunnel"
+    }
+  ],
+  "published": "2025-03-01T22:31:02Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:web:gateway.example:users:nova"
+  },
+  "startTime": "2021-08-14T23:39:35Z",
+  "summaryMap": {
+    "de": "Seedlings harden off in the cold frame until June. (de)",
+    "en": "Seedlings harden off in the cold frame until June. (en)"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://microblog.example/actor/214",
+    "name": "Nova Mbeki",
+    "height": 2864,
+    "hreflang": "en",
+    "rel": "https://relay.example/objects/6a255aec-07ca-4881-b8c9-31866c035a2c"
+  },
+  "target": [
+    {
+      "type": "Page",
+      "id": "https://gateway.example/objects/a167f01c-05e9-4ddf-be07-7ebf0332b6d3"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/ana/announce/b82d0c4b-e6e5-40d4-9a37-4e787b169c6e"
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "did:web:calendar.example:users:lin",
+      "name": "Rio Okafor",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Person",
+      "id": "tag:chat.example,2024:actor/3197",
+      "name": "Quinn Dlamini",
+      "inbox": "https://microblog.example/user/mika/inbox"
+    }
+  ],
+  "updated": "2023-07-08T23:18:32Z",
+  "url": [
+    "https://photos.example/user/quinn/announce/1772",
+    {
+      "type": "Link",
+      "href": "urn:uuid:c6511f7c-d6ba-4762-a4da-7b1e8ca6043c",
+      "mediaType": "application/ld+json",
+      "preview": [
+        "did:key:zhLGf5wlX22THwTBB2vo9y",
+        {
+          "type": "Link",
+          "href": "https://relay.example/objects/d586e8de-02da-4b02-8205-4a0d7cdda26f",
+          "rel": "preview"
+        }
+      ],
+      "rel": "https://photos.example/link/01Q6WMDTV4N6YG88A0W3QQQ6J5",
+      "width": 1549
+    }
+  ],
+  "networkTime": 2385541771365887200
+}

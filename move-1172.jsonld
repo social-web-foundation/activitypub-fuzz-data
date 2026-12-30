@@ -1,0 +1,169 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "did:web:chat.example:users:ana",
+  "type": [
+    "Move",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Application",
+      "id": "https://microblog.example/user/quinn/actor/8799",
+      "name": "Kai Okafor",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:actor/3050",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "altitude": -65.0778,
+  "attachment": [
+    "https://social.example/user/kai/move/65d4454f-a1cc-46d4-a85a-20d7657fca6b",
+    "tag:microblog.example,2025:move/1172",
+    "https://files.example/user/kai/move/60b80252-8888-4fa9-8e17-6389b4df7219"
+  ],
+  "attributedTo": {
+    "type": "Service",
+    "id": "tag:objectstorage.example,2026:actor/9951",
+    "name": "Kai Okafor",
+    "preferredUsername": "sam"
+  },
+  "audience": [
+    "tag:objectstorage.example,2024:actor/9856",
+    "https://calendar.example/user/ana/actor/46fec6e7-15af-41ce-9bc5-8b213923c6ea"
+  ],
+  "bcc": "https://photos.example/user/dev/actor/4516",
+  "bto": [
+    "urn:uuid:d11b0930-2604-4894-b8ed-bfcefc448041",
+    "urn:uuid:757445a4-1ea8-4551-b516-9054bee655e4",
+    "https://chat.example/actor/3851",
+    "https://chat.example/actor/3040"
+  ],
+  "cc": "as:Public",
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    "did:web:relay.example:users:xu",
+    "https://objectstorage.example/user/quinn/move/1172"
+  ],
+  "endTime": "2020-11-15T04:50:00Z",
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/vkl5OXnKCoYjdRr5LYSuL.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/IfVLIVVZoeJkw1HPRDwtD.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Page",
+    "id": "https://microblog.example/user/mika/note/7291"
+  },
+  "instrument": "tag:microblog.example,2026:move/1172",
+  "location": {
+    "type": "Link",
+    "href": "https://chat.example/place/1172"
+  },
+  "mediaType": "text/plain",
+  "object": [
+    "https://relay.example/objects/59e34334-3f2d-4604-9464-db938b07a204",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/note/DCnOG7kjAy6lhAmhyNnsD",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "origin": [
+    "urn:uuid:29985f54-1d08-4d88-bdf2-aa1785f541d4",
+    "https://microblog.example/user/xu/move/1172",
+    "https://calendar.example/objects/ccb71c1c-0492-44c9-9e9d-6e807cc17e78"
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:7bd979b1-6061-4fca-9091-bdb975262157"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "https://microblog.example/actor/9848",
+    "name": "Quinn Okafor",
+    "preview": [
+      "tag:gateway.example,2026:mention/1172",
+      {
+        "type": "Document",
+        "id": "tag:microblog.example,2026:note/1740"
+      },
+      {
+        "type": "Link",
+        "href": "https://objectstorage.example/mention/1172",
+        "mediaType": "text/plain",
+        "rel": "enclosure"
+      }
+    ],
+    "rel": "did:key:z7QjqEXbb4dARMrs9BDdEx"
+  },
+  "target": [
+    "https://relay.example/user/rio/move/467fa329-f866-4f70-91a7-d61297b0fed6",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/lin/note/6484",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/9799"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/5380"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:8M1dAa1BrMwATRXgyGL55"
+    }
+  ],
+  "updated": "2020-12-17T01:37:23Z",
+  "url": [
+    "https://microblog.example/user/dev/move/66f5fd69-0a4d-449b-a8b6-da3a3297d66c",
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/cb6ab720-1d5f-41e1-9e0c-b2c10a513925",
+      "attributedTo": [
+        {
+          "type": "Person",
+          "id": "https://gateway.example/actor/8Q4hlotqxil5Eo7U4FzEQ",
+          "name": "Dev Okafor",
+          "preferredUsername": "ana"
+        },
+        {
+          "type": "Organization",
+          "id": "tag:relay.example,2025:actor/9454",
+          "name": "Xu Balogun",
+          "preferredUsername": "mika"
+        }
+      ],
+      "rel": "https://photos.example/link/01EKNZBE3YFZCP2FBHZCCKQQ3A"
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

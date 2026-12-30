@@ -1,0 +1,159 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/f799"
+  ],
+  "id": "https://gateway.example/orderedcollection/1852",
+  "type": "OrderedCollection",
+  "orderedItems": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:f94338f4-e3aa-4dc8-903e-6fccc41da5a8"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/mika/note/1852",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/note/Dwcm0mP8Wolok1Hy0mOJG",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/note/dYq78BHz_yXPgGYm6nPb4",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "totalItems": 4,
+  "altitude": 29.9514,
+  "attachment": [
+    "https://calendar.example/orderedcollection/1852",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/865eafb8-5a2a-41d2-ba52-7f33a3a3c0e7",
+      "mediaType": "text/html"
+    }
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://chat.example/actor/128",
+    "mediaType": "image/jpeg",
+    "rel": "alternate"
+  },
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2026:actor/8610",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/nova/actor/9fa55cde-de48-40b6-8167-deb04d5aa314",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01EV40BA0VGJ2S8ZG64D4M3ZSV",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/825b91e3-2581-4cdd-9591-284637a4f1f3",
+      "rel": "webmention"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Group",
+      "id": "https://relay.example/user/rio/actor/8eafce53-36f1-4d49-a9b0-499682328777",
+      "name": "Ana Okafor",
+      "inbox": "https://calendar.example/user/sam/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/01N8ZEXJ5CJ45QCVV7C5249S8J",
+      "name": "Nova Dlamini"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "https://relay.example/objects/96836dc5-2e07-4634-baa3-c4c9429f9e31"
+  },
+  "context": {
+    "type": "Link",
+    "href": "https://files.example/orderedcollection/1852"
+  },
+  "current": {
+    "type": "Link",
+    "href": "did:key:zWeYyUdBP08f0ZW9hB0N4I",
+    "mediaType": "text/plain",
+    "rel": "enclosure"
+  },
+  "duration": "PT8H4M9S",
+  "endTime": "2023-02-14T23:09:22Z",
+  "first": {
+    "type": "OrderedCollectionPage",
+    "id": "urn:uuid:46221473-f7b3-422d-86c5-62da1fd70371",
+    "partOf": "https://files.example/collection/kMECXPHapyMPp64vrZj5D"
+  },
+  "generator": [
+    {
+      "type": "Link",
+      "href": "did:key:zTbKZPV2XM14B1WsKjyqG1"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/orderedcollection/1852",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/ana/orderedcollection/1852"
+    }
+  ],
+  "icon": "https://calendar.example/media/nCm8AX4iASk6TTbNHezO6.jpg",
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/qxXsvQxTHbNLQsfLyrm70.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/VUK1j91YT372avx5L_OjC.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/a5E3C3es4i6FHDGtTkvZL.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/77s1k6LWNyNSOag8QrmZI.jpg"
+    }
+  ],
+  "last": "tag:calendar.example,2024:page/1852",
+  "location": "https://chat.example/place/01MJR7Z83MQFSQZ9T69G5N3JB7",
+  "mediaType": "application/ld+json",
+  "startTime": "2026-02-10T22:40:34Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": {
+    "type": "Link",
+    "href": "urn:uuid:2b3d0cdd-a7aa-4cd1-bce2-c59dcd8766d8",
+    "mediaType": "image/jpeg"
+  },
+  "to": [
+    "did:web:aggregator.example:users:quinn",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/b6b531f2-078b-45eb-ba7a-d3d655b2eeca",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "updated": "2024-08-06T21:28:30Z",
+  "deliveryController": "https://calendar.example/actors/v3kiYLtCKhU6gTr0ZK32n"
+}

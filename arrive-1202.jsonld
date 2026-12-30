@@ -1,0 +1,140 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://social.example/user/dev/arrive/1202",
+  "type": "Arrive",
+  "actor": [
+    "https://relay.example/actor/01KW5CZ3QN9VY5ASS2P41A0HWC",
+    {
+      "type": "Person",
+      "id": "tag:photos.example,2024:actor/5678",
+      "name": "Ana Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/4707",
+      "mediaType": "image/png"
+    }
+  ],
+  "altitude": -22.5101,
+  "attributedTo": [
+    "https://objectstorage.example/user/xu/actor/426",
+    "https://microblog.example/actor/01PFPEV242N7TE5S8NNYBKVP5M",
+    "did:web:chat.example:users:xu"
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://files.example/actor/01PHJE8CKX33ADJ54NAP6C9S19",
+    "mediaType": "video/mp4"
+  },
+  "bcc": "as:Public",
+  "bto": {
+    "type": "Link",
+    "href": "did:plc:RvR1O4nJlTNYWdHrrbx3t",
+    "mediaType": "audio/mpeg"
+  },
+  "cc": "as:Public",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/d9432bde-b695-4865-a31e-b4e863955bac",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/dev/arrive/f964e1b0-5a47-44c3-95d1-da8bfc5735d4",
+      "mediaType": "text/html",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:arrive/1202"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/arrive/gXhV9leM-wrxYd6RA1GlY",
+      "rel": "preview"
+    }
+  ],
+  "duration": "PT11H51M28S",
+  "endTime": "2024-07-01T12:58:42Z",
+  "generator": [
+    "https://files.example/user/sam/arrive/29874c26-59a7-41a9-8fa3-afd369f45aa8",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/quinn/note/1799",
+      "name": "harvest",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/mika/arrive/1202",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "image": [
+    "https://gateway.example/media/tdbIHf7ojoYCSmKSa62hi.jpg",
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/TPSzvWFcp6C1Ia7Rk9LWw.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "mediaType": "image/png",
+  "nameMap": {
+    "en": "A rooftop garden feeds the office through the winter. (en)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "preview": "https://objectstorage.example/objects/84d75912-c3d1-4478-a309-58a2a5d9f574",
+  "published": "2020-03-07T01:17:45Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/collection/1202"
+  },
+  "result": {
+    "type": "Document",
+    "id": "https://relay.example/user/quinn/note/3849"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2026-12-16T19:47:47Z",
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    "https://chat.example/objects/39844609-12ef-4121-802f-128ac799526a",
+    "did:web:photos.example:users:kai",
+    "https://objectstorage.example/hashtag/01HYSWSEC21X218YP4TXJBNCND"
+  ],
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/01MCQ6H78J797ZP3EWD60AMN06",
+      "name": "Quinn Okafor",
+      "inbox": "https://objectstorage.example/user/quinn/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "urn:uuid:57aaa8c5-2223-4a44-be4d-46d09f450042",
+      "name": "Sam Mbeki",
+      "preferredUsername": "lin",
+      "inbox": "https://files.example/user/lin/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "urn:uuid:ad89bdbb-9b89-43b4-8453-cf93a596b3f7",
+      "name": "Sam Okafor"
+    },
+    {
+      "type": "Application",
+      "id": "https://gateway.example/objects/123bd240-f398-4512-b48a-f2911b4e0710",
+      "name": "Mika Mbeki"
+    }
+  ],
+  "updated": "2026-10-16T04:44:28Z",
+  "undoActivity": "https://microblog.example/undo/oPLQaRVjlqFr0ekdabE9q"
+}

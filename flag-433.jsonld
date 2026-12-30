@@ -1,0 +1,159 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/user/ana/flag/b6ef272f-c8b0-4a34-99c3-645627de4f93",
+  "type": [
+    "Flag",
+    "Action"
+  ],
+  "actor": [
+    "https://microblog.example/objects/86ed4e7e-38de-4481-819d-d42aefa4c793",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/nova/actor/beed4885-f519-4d87-b8cd-595c7416b3c5",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "tag:chat.example,2026:note/3264",
+      "name": "harvest",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/01P9P43RPSJ3CQHDSH7KC4R0K9",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "attributedTo": [
+    "https://chat.example/actor/7448",
+    {
+      "type": "Person",
+      "id": "https://calendar.example/actor/-y5yuJcMznbgwJTARjhjs",
+      "name": "Lin Balogun",
+      "preferredUsername": "sam"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/Uu3isukrs9HzZyWKKc3WE",
+      "name": "Rio Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/nova/actor/400",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "cc": {
+    "type": "Application",
+    "id": "https://files.example/actor/01PSJFEGF1DEPSRREGMEHH5RBT",
+    "name": "Quinn Okonkwo"
+  },
+  "contentMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/quinn/flag/33de0a74-9bee-4655-ae0a-e5ae15c61ed2"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/quinn/flag/433"
+    }
+  ],
+  "duration": "PT11H4M58S",
+  "endTime": "2022-01-17T12:29:51Z",
+  "generator": [
+    "urn:uuid:535b0b9c-6dc6-4f3c-8b2d-dae359d8097b",
+    {
+      "type": "Page",
+      "id": "did:plc:62iwbL6aisyc6q7I0nwKw",
+      "name": "harvest",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "icon": [
+    "https://calendar.example/media/rfaOPythiTXjF3sUuTbxZ.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/oBsEWPB9hKYEEJvYzt7__.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/rJRtX4gWWFGxXI96cRMNe.jpg"
+  },
+  "instrument": {
+    "type": "Link",
+    "href": "urn:uuid:ccfd5fa8-7926-4659-9f7b-baee753d80e7",
+    "mediaType": "text/html"
+  },
+  "location": [
+    "did:key:zKfQouoIjBb52OdNAFKvWS",
+    {
+      "type": "Place",
+      "name": "Quinn's bench"
+    }
+  ],
+  "object": [
+    "https://relay.example/user/dev/flag/433",
+    {
+      "type": "Document",
+      "id": "urn:uuid:1d478611-e2a3-4a22-8274-881f6a2dd054"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2026:flag/433",
+      "rel": "alternate"
+    }
+  ],
+  "origin": [
+    "urn:uuid:3e519a49-f0f2-41ca-84f5-813555fc0ca3",
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/MoWJThfgc_zWKCI4Ur8MB"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:ba17e991-5ad9-4ead-88c5-efa2ab5d8ec8",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "preview": "https://files.example/flag/h520R2uGVyOtX82Ah5Wl4",
+  "published": "2022-04-17T00:15:57Z",
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:f43d729e-b63c-49a8-b617-dbcf433c4ed7"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2020-02-03T02:43:57Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "to": [
+    "https://microblog.example/objects/5b24ee7e-6ab0-4df5-8be7-6dddaedc8878",
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/2341"
+    }
+  ],
+  "url": "urn:uuid:d8179a76-5ce0-4fb4-a39e-db02054da3a7",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

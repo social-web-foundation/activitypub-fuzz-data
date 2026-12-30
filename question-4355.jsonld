@@ -1,0 +1,195 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AskAction": "https://schema.org/AskAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/user/mika/question/c0e5d28f-fea0-4a37-ac09-2dff2eac4ba0",
+  "type": [
+    "Question",
+    "AskAction"
+  ],
+  "anyOf": [
+    "https://calendar.example/question/4355",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/question/4355",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "closed": [
+    {
+      "type": "Page",
+      "id": "https://photos.example/user/nova/note/efa77bb8-60da-4761-886f-8e0b513b710b",
+      "name": "seedlings"
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/user/mika/note/2406",
+      "name": "orchard"
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:d935f784-9197-4701-949b-332a903a7325",
+      "name": "harvest",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/985764bd-dfe0-4700-ba80-23af8ca7a343",
+      "name": "vermiculture"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/user/rio/note/4d8d88bc-2676-4ec1-8051-6929e6223e94"
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:e5be0be9-9ff8-4387-9c00-5443992c5beb",
+      "name": "seedlings"
+    }
+  ],
+  "attributedTo": {
+    "type": "Group",
+    "id": "did:plc:TrX8mhb30BaGld2OgpwsH",
+    "name": "Kai Mbeki"
+  },
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01GGK2155CR8JSG779JEHM9JMA",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01HPYEWKZKDPGFHQV32D70VN88",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/tKEqn87mOq5Lv-DUCiXJE",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/nova/actor/35d7ed36-cd79-4613-ace2-f992d814d241",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    }
+  ],
+  "cc": [
+    "https://relay.example/user/rio/actor/90b6a9ba-a679-45c0-86e7-6950b990a0f5",
+    "urn:uuid:36565595-0714-419a-94a6-1e6820560746",
+    "https://calendar.example/user/nova/actor/1bb39a4c-30a4-4257-b35c-4a14ecfa8356",
+    "urn:uuid:9b418b12-284d-4901-a9a5-0a676987b8e8"
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": "tag:microblog.example,2025:question/4355",
+  "duration": "PT8H54M17S",
+  "endTime": "2025-04-14T05:57:33Z",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/IXZERfE11c8P7Htdc7vpV.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/nMv7lXrJW75bNgbwzj35S.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/zVa2NFqlNCaBoZ1dfLXIM.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/t6CKpRqplJsHJUQW12HC2.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/E9oIFVu6YPCtOXboP8_cc.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "did:key:zly9sedD7gdfXB7KoKUUa2",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/question/4355",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/0f06706d-53fa-4769-8ba8-d2eaf82458f8",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/ed263344-fdef-4fa8-b622-20d9d77793ae",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "location": "https://chat.example/place/4355",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "published": "2020-02-18T05:23:11Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/collection/4355"
+  },
+  "result": {
+    "type": "Link",
+    "href": "https://social.example/question/4355"
+  },
+  "startTime": "2021-11-24T19:00:44Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://social.example/user/kai/hashtag/0da56c7d-6cbf-4513-94b6-94c9cc4422c9",
+      "name": "#gardening"
+    },
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/a83f1722-a7ec-442a-a7e8-29aa72b40687",
+      "name": "#harvest"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01HATY9DK9AXFJFSF4H4Z62ZDW",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/14d8a765-e724-4541-a511-33cac810523e",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/kai/actor/9971"
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

@@ -1,0 +1,140 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "did:plc:DK1D8k0ibERlpqlgxcG1e",
+  "type": "Leave",
+  "actor": "https://photos.example/actor/zalmFbvQa1_Cc8DqKiiIW",
+  "altitude": 88.4576,
+  "audience": "https://objectstorage.example/user/lin/actor/2849",
+  "bcc": [
+    "https://social.example/actor/5647",
+    {
+      "type": "Application",
+      "id": "https://files.example/user/xu/actor/7c7dec90-c8c5-4f22-a28a-4bb44b4ac190",
+      "name": "Mika Okafor",
+      "preferredUsername": "dev",
+      "inbox": "https://files.example/user/sam/inbox"
+    }
+  ],
+  "bto": {
+    "type": "Person",
+    "id": "did:web:aggregator.example:users:quinn",
+    "name": "Quinn Balogun",
+    "inbox": "https://photos.example/user/lin/inbox"
+  },
+  "cc": [
+    "https://gateway.example/objects/1ade4019-fe00-412b-ba17-b600271fa6d6",
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/01NB712PFCJCX057027C26EAW8",
+      "name": "Xu Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/502f8b8b-a648-45b4-b94c-74652b4ffc63"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    "https://objectstorage.example/leave/2TgBbePuk6JyqtHre4gLF",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/lin/note/4930",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/leave/7097",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "duration": "PT2H29M30S",
+  "generator": [
+    "https://microblog.example/user/quinn/leave/7097",
+    "https://chat.example/objects/adf0d0c0-3cc8-453f-a64e-849ab41c0dfd"
+  ],
+  "instrument": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/7461",
+      "name": "greenhouse",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/quinn/leave/b4629152-7dd2-45f4-a16e-d3fdfd123b92",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Rio's garden",
+      "latitude": 66.8125,
+      "longitude": -10.8884,
+      "radius": 455.66,
+      "units": "cm"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/lin/place/7097",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": {
+    "type": "Page",
+    "id": "https://social.example/note/01Q8FVG2M1GEY3RY6G76VF1Y02",
+    "name": "orchard",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "published": "2024-03-21T23:07:43Z",
+  "result": [
+    "https://gateway.example/leave/q-stUuctvq5UCTmhm10Qt",
+    {
+      "type": "Document",
+      "id": "https://files.example/user/dev/note/988"
+    }
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-09-04T15:29:03Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/hashtag/01ETNVBZPHE06GV0NT68C5SKYV",
+      "name": "#orchard"
+    },
+    {
+      "type": "Note",
+      "id": "https://social.example/user/ana/hashtag/74149c70-3d21-4c6d-bcec-b306533f84f7",
+      "name": "#perennials"
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/hashtag/7097",
+      "name": "#apiary"
+    }
+  ],
+  "to": [
+    "https://chat.example/actor/9265",
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/01NYDWG81PFR2F3J97ARMCRSRY",
+      "name": "Mika Okafor",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/eeadfdf1-c755-4511-8d0a-f90895e24714"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ]
+}

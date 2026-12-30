@@ -1,0 +1,228 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "urn:uuid:0f22455e-602a-41b8-b5e4-be0af924f1f1",
+  "type": "Follow",
+  "actor": [
+    "https://social.example/user/sam/actor/af4d91b2-141a-440b-9bac-da41c8f451c3",
+    {
+      "type": "Group",
+      "id": "https://social.example/user/lin/actor/2490",
+      "name": "Ana Okafor",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/521b1180-54ba-404b-9eee-aa444cd44fcf",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attachment": {
+    "type": "Note",
+    "id": "did:web:chat.example:users:sam"
+  },
+  "attributedTo": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/objects/9babd787-ea81-4e06-95f4-4d138f0dedf2",
+      "name": "Mika Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/actor/0aab8450-f7ae-42cd-bc8f-7555c7976d4c",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": "tag:social.example,2024:actor/5480",
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/rio/note/4000"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/rio/follow/9170",
+      "rel": "webmention"
+    }
+  ],
+  "duration": "PT9H58M40S",
+  "generator": [
+    "did:web:gateway.example:users:ana",
+    "https://photos.example/user/kai/follow/9170",
+    "https://microblog.example/user/ana/follow/27e50486-58b8-4a9c-a3d5-17960d27fd9e"
+  ],
+  "image": [
+    "https://photos.example/media/_HZlWDpFTsvkWphgP-XYU.jpg",
+    {
+      "type": "Image",
+      "url": "https://files.example/media/NeBCxqe7jVHQejkpE9p0M.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/xQ804rOuqMBihTNeOA6Vl.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/follow/B38sq8cpl3-JgxLHa0NCK",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/follow/01MFGYMGEBQDRWF0E4Q37J1VX5",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/follow/10a57b0e-cad4-4218-8098-97d631a3eaae"
+    }
+  ],
+  "instrument": {
+    "type": "Document",
+    "id": "urn:uuid:fae93323-e839-4251-8716-289db2ea2232"
+  },
+  "location": [
+    "https://gateway.example/place/9170",
+    {
+      "type": "Place",
+      "name": "Nova's allotment",
+      "latitude": 16.3809,
+      "longitude": -167.819
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/c6af339a-7fb5-474c-b660-b1b4507bbf0b",
+      "mediaType": "image/png"
+    }
+  ],
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": [
+    "https://relay.example/user/mika/follow/9170",
+    {
+      "type": "Link",
+      "href": "urn:uuid:3fd4a231-989d-47f1-b8c2-b82b42e7bf33",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/follow/9170"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/ana/follow/9170",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/follow/9K0RkCMWxJoWx-UDjmdMH",
+      "rel": "webmention"
+    }
+  ],
+  "published": "2020-08-18T00:51:28Z",
+  "replies": "tag:objectstorage.example,2026:collection/9170",
+  "result": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:ee031d27-aa86-4453-a87e-f217f157a79e"
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/user/lin/note/fd2e902b-993a-4481-a8e1-b09a9fa26bb7",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Article",
+      "id": "tag:files.example,2024:note/9516",
+      "name": "greenhouse",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://relay.example/objects/f26b5c17-d275-4221-bf57-9dc77f735591",
+      "name": "Lin Mbeki",
+      "attributedTo": [
+        {
+          "type": "Group",
+          "id": "urn:uuid:6d00370d-d927-449f-9387-9cfe2d56358a",
+          "name": "Sam Okonkwo",
+          "inbox": "https://gateway.example/user/nova/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:ffed62e9-e35b-4e43-8ccd-136bf1389c7b",
+          "mediaType": "image/jpeg",
+          "rel": "enclosure"
+        }
+      ],
+      "height": 4628,
+      "hreflang": "en",
+      "preview": [
+        "urn:uuid:3e7e64b1-bac5-4d5a-98d3-6115e31cd516",
+        "https://relay.example/user/rio/mention/9170"
+      ]
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/hashtag/meCAnQ_5tDw9dOxqnBRSA",
+      "name": "#orchard"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "did:plc:MGvte66WRlMxIgjkEzD6v"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/77b9be5c-6171-4d9e-b985-5b7c67a22fcb",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/follow/OO7uuRyCY0BGQtI5eu-ol",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/follow/bQp1GMWtQ6gO5FU4dQ_Ks",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "to": [
+    "https://chat.example/user/xu/actor/2726",
+    {
+      "type": "Service",
+      "id": "tag:objectstorage.example,2026:actor/7511",
+      "name": "Sam Mbeki",
+      "preferredUsername": "xu",
+      "inbox": "https://relay.example/user/mika/inbox"
+    }
+  ],
+  "url": [
+    "https://microblog.example/follow/9170",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/follow/9170",
+      "attributedTo": "did:key:zKUo8R3wObxSDxkEyCXNOl",
+      "height": 7382,
+      "mediaType": "image/jpeg",
+      "rel": "urn:uuid:0cfb791a-fc30-41a5-b552-678ba7d4d757",
+      "width": 1606
+    }
+  ],
+  "rejectActivity": "https://aggregator.example/reject/IM-6RzJA1jhGIPFBfSPdO"
+}

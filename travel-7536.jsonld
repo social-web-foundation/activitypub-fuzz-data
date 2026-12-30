@@ -1,0 +1,95 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "did:web:objectstorage.example:users:nova",
+  "type": "Travel",
+  "actor": {
+    "type": "Person",
+    "id": "https://gateway.example/user/kai/actor/38d0f6cd-d5b5-4ffe-a9d6-39df67611203",
+    "name": "Lin Dlamini"
+  },
+  "bcc": [
+    "urn:uuid:620d9868-ba5b-46da-8212-ad2dd4bd77a2",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/1729",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    }
+  ],
+  "cc": "https://microblog.example/actor/01EK3WHCAWDSE94QSFTG5HP741",
+  "endTime": "2025-10-22T21:35:15Z",
+  "icon": {
+    "type": "Link",
+    "href": "https://relay.example/media/AJJKHj3CbV3ijlazMQHEp.jpg"
+  },
+  "image": [
+    "https://gateway.example/media/I2jQUA1MevquejkJCGQHS.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/v6mA91AS6G9q5lFKPwUL9.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/w1p0tG34qrWWqv9kiGYVz.jpg"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Article",
+      "id": "https://social.example/user/sam/note/dfe458f9-0759-4caa-86c7-c205f8d65f61",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/mika/travel/7536",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    "https://aggregator.example/place/7536",
+    {
+      "type": "Place",
+      "name": "Ana's greenhouse",
+      "latitude": 53.3006,
+      "longitude": 127.4957
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/place/01MH42RRT0YFHQKYHAKT8D3V39",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "preview": [
+    "https://relay.example/user/quinn/travel/b74d7f7b-57e1-41bd-ab16-6291670b280f",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/a2soGflvvQsXvnOxgYu7g",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "replies": "https://social.example/collection/FwpcN0Eeo4xYlTf3paEm-",
+  "result": [
+    "urn:uuid:4ffc1162-4580-4d91-be88-b5bc3caaed8d",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/travel/4dcb46ac-9148-4d02-96e2-a73f29b28589"
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "to": [
+    "did:web:microblog.example:users:rio",
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ]
+}

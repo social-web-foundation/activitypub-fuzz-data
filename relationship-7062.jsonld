@@ -1,0 +1,143 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://files.example/user/rio/relationship/b97870c4-2ebd-45b5-9e45-fc252daef080",
+  "type": "Relationship",
+  "subject": "https://aggregator.example/user/quinn/actor/8ed194fa-e140-4d2d-b2ee-9ce462dfb375",
+  "relationship": "http://purl.org/vocab/relationship/colleagueOf",
+  "object": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:639ff2b2-d617-4d7b-9e14-f27e613355b3",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/xu/actor/7b615e5b-8d8a-4e28-9849-66874a36f11a",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/01JM2782F1R8VGK7WW847GQV2S",
+      "name": "Rio Dlamini",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/WnWpOLQvlzrTqdsacqVY4",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/rio/actor/5fe9ea2d-a8e7-406f-8023-e2b54ba45eb7",
+    "mediaType": "application/ld+json"
+  },
+  "bto": [
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/OGz2pf6DkWRjl7ptX2JwO",
+      "name": "Sam Balogun",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:sam",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "context": [
+    "https://microblog.example/relationship/7062",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/objects/c167d365-07c3-48c8-8f9c-b1f2266afe6e",
+      "name": "orchard",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "duration": "PT3H22M14S",
+  "endTime": "2025-11-05T17:00:58Z",
+  "generator": [
+    "tag:files.example,2024:relationship/7062",
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/NC6RpwR1YKuwLNbXi5Hzh"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/Bti-lA0EIJQZdhGeS6V32.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/9xQuVFIIfT7Rd2Q5bl_S6.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "tag:photos.example,2025:relationship/7062",
+    "https://aggregator.example/user/quinn/relationship/7062",
+    "https://gateway.example/user/quinn/relationship/8d1a137b-702c-478e-a320-d139bdc95285"
+  ],
+  "location": [
+    "https://aggregator.example/objects/7b9650ea-575d-4244-a360-8031b7ad3131",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/xu/place/14ad8576-985c-4817-84f8-390d9f7e69d4"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "preview": {
+    "type": "Document",
+    "id": "https://photos.example/user/nova/note/0d9b803a-fc76-4e93-9a60-a6f5fe3677f0"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "https://photos.example/collection/01MWSDRFZYZEFZTCRGX4Q21C9R"
+  },
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/html"
+  },
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "to": [
+    "https://social.example/actor/848",
+    {
+      "type": "Person",
+      "id": "https://photos.example/objects/76da0256-d3ba-4a3e-b03d-9131ecc1ced2",
+      "name": "Dev Okafor",
+      "inbox": "https://photos.example/user/kai/inbox"
+    }
+  ],
+  "updated": "2023-07-04T14:39:47Z",
+  "url": [
+    "https://objectstorage.example/relationship/zemlANmk-C0MoYeTNz00N",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/relationship/gDIFS3nmXgJkfnsOfCxDW",
+      "attributedTo": [
+        {
+          "type": "Organization",
+          "id": "https://calendar.example/objects/e3ea8340-e8cc-41dd-9864-a07702ec7287",
+          "name": "Ana Dlamini",
+          "preferredUsername": "kai"
+        },
+        {
+          "type": "Link",
+          "href": "https://relay.example/objects/205f2797-4243-430a-ac23-c1901d5b83bd",
+          "mediaType": "text/html"
+        }
+      ],
+      "height": 3241,
+      "hreflang": "en",
+      "rel": "https://gateway.example/link/7062",
+      "width": 5494
+    }
+  ]
+}

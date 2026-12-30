@@ -1,0 +1,164 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://aggregator.example/user/lin/tombstone/255",
+  "type": "Tombstone",
+  "formerType": "Article",
+  "deleted": "2022-08-20T23:36:44Z",
+  "altitude": -59.0403,
+  "attachment": [
+    "https://gateway.example/tombstone/01Q34HHQ7NH4XX026D88NSMDT8",
+    {
+      "type": "Link",
+      "href": "https://chat.example/tombstone/255",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://calendar.example/actor/qjiyEC9pOGDmTymOb2OuS",
+    "mediaType": "application/ld+json",
+    "rel": "canonical"
+  },
+  "bcc": {
+    "type": "Link",
+    "href": "https://relay.example/actor/01HQJ407FJVMVJHH901J5QSA0H",
+    "mediaType": "video/mp4"
+  },
+  "bto": "as:Public",
+  "cc": [
+    {
+      "type": "Application",
+      "id": "https://microblog.example/actor/01NK2TA79898TF136VC1C8216G",
+      "name": "Xu Mbeki",
+      "inbox": "https://aggregator.example/user/ana/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "tag:aggregator.example,2026:actor/8147",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Application",
+      "id": "https://files.example/user/kai/actor/1129",
+      "name": "Rio Okonkwo"
+    },
+    {
+      "type": "Service",
+      "id": "https://files.example/user/mika/actor/774d106f-831b-491d-986c-8aecb63aa51c",
+      "name": "Rio Mbeki",
+      "inbox": "https://gateway.example/user/xu/inbox"
+    }
+  ],
+  "contentMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "context": "did:key:zyoSAgfKIAOBXPLn1uuLay",
+  "duration": "PT9H59M30S",
+  "endTime": "2021-09-10T11:38:44Z",
+  "inReplyTo": [
+    "https://files.example/tombstone/01P1Z25Q220DKKKB17ZMF0E2P0",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/tombstone/255",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "published": "2024-01-08T03:50:00Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:web:gateway.example:users:dev"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "urn:uuid:6b7ddf72-9b9e-47cd-84d3-a503a70c9a5f",
+      "name": "Rio Dlamini",
+      "attributedTo": [
+        "https://social.example/user/sam/actor/61077701-2ebe-45ef-94a4-f9f8f96f5fee",
+        {
+          "type": "Organization",
+          "id": "https://social.example/objects/90cf17f3-fbbb-4d3b-a102-7b5bbb5a6f6b",
+          "name": "Xu Dlamini"
+        },
+        {
+          "type": "Link",
+          "href": "https://calendar.example/objects/aa36ef7b-2c18-4aeb-aa42-857ecac6eb59",
+          "mediaType": "image/jpeg",
+          "rel": "canonical"
+        }
+      ],
+      "hreflang": "de",
+      "mediaType": "text/html",
+      "width": 7215
+    },
+    {
+      "type": "Mention",
+      "href": "https://calendar.example/user/mika/actor/36337af6-727b-402e-8bf4-0cfde91242df",
+      "name": "Quinn Mbeki",
+      "attributedTo": "https://relay.example/actor/VUQ3aytGcx-8zxZEc1Fb7",
+      "height": 2215,
+      "hreflang": "ga"
+    },
+    {
+      "type": "Mention",
+      "href": "https://calendar.example/actor/MFX90mKuPEjfG_TmeuA2l",
+      "name": "Nova Okafor",
+      "height": 2852,
+      "preview": [
+        {
+          "type": "Note",
+          "id": "https://files.example/objects/ba46ffcc-15e1-4941-ae30-358ed022e62d"
+        },
+        {
+          "type": "Document",
+          "id": "https://social.example/objects/81255eba-2cd9-4a9d-9c63-908d5851d5e1",
+          "content": "The collective votes on new plots every equinox."
+        },
+        {
+          "type": "Document",
+          "id": "https://aggregator.example/objects/452b4cdf-df8c-4592-aa8f-83bcaa47cdcd",
+          "name": "compost"
+        }
+      ],
+      "rel": "https://chat.example/mention/01NM4AXMPM1883M16F2PNKWABZ"
+    },
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/actor/bZlltsZPdbvj82bSkHGcl",
+      "name": "Xu Mbeki",
+      "attributedTo": {
+        "type": "Group",
+        "id": "https://gateway.example/user/nova/actor/3e64337e-d364-4a9d-9d55-9aad9722ffe7",
+        "name": "Xu Mbeki",
+        "inbox": "https://calendar.example/user/nova/inbox"
+      },
+      "height": 8747,
+      "hreflang": "fr",
+      "mediaType": "image/jpeg",
+      "rel": "https://aggregator.example/objects/e9d91577-0b47-497e-a8d9-37f63ccc9470",
+      "width": 874
+    }
+  ],
+  "to": [
+    {
+      "type": "Application",
+      "id": "tag:microblog.example,2025:actor/4234",
+      "name": "Xu Okafor",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2026:actor/315",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "networkTime": 6998157390144072287
+}

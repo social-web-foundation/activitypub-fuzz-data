@@ -1,0 +1,256 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AskAction": "https://schema.org/AskAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:e9093e5a-dfce-41f2-80b8-428bda53c699",
+  "type": [
+    "Question",
+    "AskAction"
+  ],
+  "oneOf": {
+    "type": "Link",
+    "href": "https://gateway.example/objects/85ffa075-30f2-42b3-832b-cd70ca8ece04"
+  },
+  "closed": "2023-02-07T23:47:07Z",
+  "actor": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:6df2f418-cba0-4cdb-9b5a-49e52c30a649",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/2600"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/sam/actor/d6c66560-4b48-409a-ac0d-fc399ffa25aa",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "altitude": 49.1788,
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/TBDRHuWMKjorL0mOLMcji",
+      "name": "Rio Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/1232",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "urn:uuid:e0986cc4-84de-4458-b728-68c9939dad14",
+      "name": "Xu Dlamini",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/user/xu/actor/43",
+      "name": "Ana Mbeki",
+      "inbox": "https://microblog.example/user/ana/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://relay.example/user/ana/actor/4875",
+      "name": "Mika Dlamini",
+      "preferredUsername": "rio",
+      "inbox": "https://calendar.example/user/nova/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "urn:uuid:cf6d0360-2dcc-4564-a229-4d8ceadfc699",
+      "name": "Kai Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://objectstorage.example/user/mika/inbox"
+    }
+  ],
+  "bto": {
+    "type": "Group",
+    "id": "https://objectstorage.example/user/nova/actor/7f31401f-8d3b-44c4-af8f-5ba7ce16a286",
+    "name": "Kai Dlamini",
+    "preferredUsername": "xu",
+    "inbox": "https://relay.example/user/nova/inbox"
+  },
+  "cc": [
+    "urn:uuid:e17a9646-e63e-4ab0-bac9-aba84ebcc56d",
+    "tag:gateway.example,2025:actor/3517"
+  ],
+  "contentMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "duration": "PT7H25M21S",
+  "endTime": "2026-02-17T05:59:38Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://relay.example/question/ovTG3FWs4iklNKZV8K2ue",
+    "mediaType": "text/plain"
+  },
+  "icon": [
+    "https://photos.example/media/9SVTgP8KTjaX804RNhIlL.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/joCGkFsk6e8nTAUmZ1Mju.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/_B9fVd6at2G3G-xAnmhCG.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "https://relay.example/user/sam/note/610"
+  },
+  "instrument": [
+    {
+      "type": "Note",
+      "id": "did:plc:acDoelcTzRNVudnXVmham",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/7Apn_VJg5CWU5T6TrWEeN"
+    },
+    {
+      "type": "Article",
+      "id": "tag:gateway.example,2026:note/135",
+      "name": "perennials"
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/place/E0Rbja66yDbLZguu1ZWlc",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/e4224523-de29-4858-b0c9-825a2479541e",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "name": "Seedlings harden off in the cold frame until June.",
+  "preview": {
+    "type": "Document",
+    "id": "https://social.example/note/vu7fH8hfS6srTv1dhjHie",
+    "name": "orchard"
+  },
+  "published": "2025-06-20T20:14:30Z",
+  "result": [
+    "https://microblog.example/question/01NGHQQYPJ527ZMD6DCYMVEAXR",
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/lin/note/6820",
+      "name": "harvest"
+    }
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2020-12-04T05:45:19Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "urn:uuid:6c1100b7-43e7-46a1-9bd5-d335b4f6f72f",
+      "name": "Lin Okafor",
+      "height": 2621,
+      "hreflang": "de",
+      "preview": "tag:photos.example,2024:mention/5083",
+      "rel": "did:web:social.example:users:rio"
+    },
+    {
+      "type": "Note",
+      "id": "did:web:photos.example:users:sam",
+      "name": "#greenhouse"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://aggregator.example/actor/UIppGOl7bftTB8irpRk2w",
+    "rel": "alternate"
+  },
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/question/kFfKJOIxqL7ItDb4MvmKK",
+      "attributedTo": [
+        "https://gateway.example/objects/559e3175-0665-45e3-87c7-ec4382b727ed",
+        {
+          "type": "Link",
+          "href": "https://files.example/user/rio/actor/3ec5758e-f50c-4458-a243-bae14836e222",
+          "mediaType": "audio/mpeg",
+          "rel": "enclosure"
+        }
+      ],
+      "mediaType": "application/ld+json",
+      "preview": [
+        "https://aggregator.example/link/5083",
+        "tag:files.example,2025:link/5083",
+        "https://chat.example/user/mika/link/5ca84faf-d388-41d2-8cae-97b0b860b381",
+        "https://photos.example/user/nova/link/53bf1f0a-56b1-4582-9954-bca03d04514f"
+      ],
+      "rel": "urn:uuid:17ba43e0-de6d-4cf0-8499-7d3f0054a948",
+      "width": 7634
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/69521f1a-65e8-419b-bd2d-ceb4a154636b",
+      "hreflang": "de",
+      "mediaType": "image/jpeg",
+      "preview": [
+        {
+          "type": "Article",
+          "id": "https://gateway.example/note/01KE66W4A2MM44Y45H5FHE9PV5"
+        },
+        {
+          "type": "Page",
+          "id": "did:plc:PNZJrsyP9vGgcEZwRy6Xx",
+          "name": "orchard",
+          "content": "A rooftop garden feeds the office through the winter."
+        }
+      ]
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/question/5083",
+      "height": 4392,
+      "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://microblog.example/user/kai/link/5083",
+          "mediaType": "text/plain"
+        },
+        {
+          "type": "Link",
+          "href": "https://social.example/link/8XvzQY7rB8nwd1kIT8pOG",
+          "mediaType": "audio/mpeg",
+          "rel": "canonical"
+        },
+        {
+          "type": "Link",
+          "href": "https://files.example/objects/15e5460f-2a9e-4148-8e82-e81f8ad2fa4a",
+          "mediaType": "application/ld+json"
+        }
+      ],
+      "rel": "https://chat.example/link/01HRZSCJTXYP6ZDY20PHFDDAY4",
+      "width": 9234
+    }
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

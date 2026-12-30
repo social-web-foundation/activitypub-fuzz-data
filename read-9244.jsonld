@@ -1,0 +1,149 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "type": "Read",
+  "actor": [
+    "tag:photos.example,2025:actor/4091",
+    {
+      "type": "Organization",
+      "id": "tag:gateway.example,2025:actor/9832",
+      "name": "Xu Okafor",
+      "preferredUsername": "ana",
+      "inbox": "https://calendar.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01FNN0805RX4PHZC5X8WHZ5HT5",
+      "mediaType": "image/png"
+    }
+  ],
+  "attachment": [
+    "https://calendar.example/objects/77b5602e-7d8d-467c-9825-bc5d77e7f463",
+    {
+      "type": "Article",
+      "id": "tag:gateway.example,2025:note/9941",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "attributedTo": "https://gateway.example/user/nova/actor/1981",
+  "audience": [
+    "did:web:microblog.example:users:mika",
+    "https://gateway.example/user/quinn/actor/ca114b1a-711f-4bcc-9426-8a8861783fc7",
+    "tag:objectstorage.example,2024:actor/2188",
+    "https://aggregator.example/actor/2346"
+  ],
+  "bcc": "tag:chat.example,2026:actor/1518",
+  "bto": "https://social.example/objects/0a7f7946-d7e3-4251-9de3-9f0f669a4580",
+  "context": [
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/objects/5a372056-c1df-41e5-99cc-0d7de01de74e",
+      "name": "orchard",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2026:read/9244",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "duration": "PT10H33M41S",
+  "endTime": "2024-11-09T19:20:08Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://calendar.example/objects/c654af78-d355-497e-8d42-a83a59f0d6fe",
+    "mediaType": "image/png"
+  },
+  "icon": {
+    "type": "Image",
+    "url": "https://microblog.example/media/NBjfJcWVB23_4I7kiZJFo.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://photos.example/user/sam/read/3168b1c9-1652-4856-9da3-ecb90011f3eb",
+    {
+      "type": "Page",
+      "id": "https://social.example/user/dev/note/1369",
+      "name": "harvest",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/xu/read/159b3b5e-18eb-49ab-85f8-e60b161ce8f8",
+      "mediaType": "image/png"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/5345edf3-3eea-49b7-8eab-f52646d5de4c",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/read/9d5c640b-83cb-4be2-97c7-840128df5c2d",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e5c3a8fd-c81a-446d-980c-03b323bb94ef",
+      "rel": "canonical"
+    }
+  ],
+  "object": "urn:uuid:863cb2d6-9229-4c6c-b969-a6122754864d",
+  "origin": [
+    "https://microblog.example/user/dev/read/9244",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/kai/read/9244",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "result": {
+    "type": "Link",
+    "href": "https://social.example/objects/ad832905-a9c1-4a39-a020-6cad58497b3d",
+    "rel": "canonical"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2020-08-27T08:51:50Z",
+  "target": [
+    "https://relay.example/user/mika/read/9244",
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/01EP7TDDRHN040967BSJRES4HA",
+      "name": "apiary"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2024:read/9244",
+      "rel": "canonical"
+    }
+  ],
+  "to": [
+    {
+      "type": "Group",
+      "id": "did:web:relay.example:users:dev",
+      "name": "Sam Dlamini",
+      "inbox": "https://gateway.example/user/rio/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://social.example/actor/cWmc7q9WiYTz1GMweMAIi",
+      "name": "Mika Mbeki",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/user/ana/actor/2883",
+      "name": "Mika Dlamini",
+      "inbox": "https://social.example/user/dev/inbox"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://microblog.example/user/dev/listen/6215",
+  "type": "Listen",
+  "actor": {
+    "type": "Link",
+    "href": "https://aggregator.example/actor/TPPyz5vPKe5jDCF2voYB_"
+  },
+  "altitude": -66.4748,
+  "attachment": "https://calendar.example/objects/fd8b4f9e-7937-4f16-8972-a3b537e989ba",
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/user/nova/actor/9084",
+      "name": "Rio Balogun",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/ipmVgHG2lVdkm4rAq5vD4"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": [
+    "https://microblog.example/objects/e4639ecf-8a3b-4659-bed0-8e5bcca76055",
+    {
+      "type": "Organization",
+      "id": "tag:chat.example,2024:actor/258",
+      "name": "Sam Mbeki",
+      "inbox": "https://chat.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01HCBHDMPT9M2XM9AJNXE3W53C",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "context": [
+    "https://social.example/objects/04cc23e7-785f-4533-9b2f-6d82e6af8817",
+    "https://social.example/user/kai/listen/6dd59208-1497-4063-b534-a1833d56f71a",
+    "https://aggregator.example/listen/6215"
+  ],
+  "duration": "PT4H23M2S",
+  "endTime": "2022-05-20T08:23:29Z",
+  "generator": [
+    "did:web:relay.example:users:quinn",
+    {
+      "type": "Link",
+      "href": "did:key:zMBlxHjDvy1rhA8oCpZ1ZO",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://aggregator.example/listen/6215",
+    "mediaType": "image/png"
+  },
+  "location": [
+    "https://microblog.example/user/rio/place/6215",
+    {
+      "type": "Place",
+      "name": "Xu's allotment"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:65831889-fb1d-4081-aaec-a0526b472296"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "origin": [
+    "did:web:microblog.example:users:dev",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/sam/note/4898"
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "https://aggregator.example/listen/H-5qDHNr2jHgG481eXTF6",
+    "mediaType": "image/jpeg",
+    "rel": "enclosure"
+  },
+  "published": "2023-06-02T00:52:56Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/collection/-c89nYXzv1pzieXQxI539"
+  },
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2020-05-13T11:41:24Z",
+  "tag": {
+    "type": "Note",
+    "id": "urn:uuid:879b0f35-010f-459a-982f-0c7174955348",
+    "name": "#gardening"
+  },
+  "to": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:1220bced-f69d-42b7-aad0-39031fd5d487",
+      "name": "Kai Okafor",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Person",
+      "id": "https://files.example/actor/fO0fKTqQsZvlXUaad7ok9",
+      "name": "Quinn Okonkwo",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/actor/01HA2R9PQGHHSJSWT1W2VSS748",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "kai",
+      "inbox": "https://chat.example/user/kai/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://social.example/actor/9853",
+      "name": "Kai Dlamini",
+      "preferredUsername": "ana",
+      "inbox": "https://photos.example/user/rio/inbox"
+    }
+  ],
+  "undoActivity": "https://files.example/undo/d7RI0bDb2M4LMU1FTRJBN"
+}

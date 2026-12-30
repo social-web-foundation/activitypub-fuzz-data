@@ -1,0 +1,150 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ShareAction": "https://schema.org/ShareAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:objectstorage.example,2024:announce/1616",
+  "type": [
+    "Announce",
+    "ShareAction"
+  ],
+  "altitude": -44.7792,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://social.example/note/9605",
+      "name": "compost"
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/e3c59962-f967-419d-b22c-0341bf11cf27",
+      "name": "orchard",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "audience": "did:plc:6CL8x7x2XxKGNMM5rFbLn",
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/objects/1bd13b01-b23f-4c2b-82a0-fc8b32459d58",
+      "name": "Nova Mbeki",
+      "preferredUsername": "quinn",
+      "inbox": "https://social.example/user/sam/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/01FK4BEBHTMV2T2HPKRD01AHK3",
+      "name": "Mika Okafor"
+    },
+    {
+      "type": "Group",
+      "id": "https://relay.example/user/ana/actor/cf0de862-3dad-421f-a991-390f8c553cfa",
+      "name": "Nova Dlamini",
+      "preferredUsername": "xu"
+    }
+  ],
+  "bto": "https://microblog.example/objects/63e61c5f-fc6f-406c-b6d2-f38e9b4932ef",
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:94ae45e1-ff35-4f67-811a-b03c5ddd3ab2",
+      "name": "apiary"
+    },
+    {
+      "type": "Document",
+      "id": "https://social.example/objects/5ac97c18-9e44-4d2c-8b63-80f0ced16506",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:Ax72UiGuNZleEdWym0xzE",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "did:web:gateway.example:users:kai"
+    }
+  ],
+  "duration": "PT2H35M31S",
+  "endTime": "2023-01-09T20:12:51Z",
+  "generator": [
+    "https://social.example/announce/01KN3ZMR4YB30WW2MYDXQ2RP2W",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/KFpn7HS3es2p2AUBN6UkT",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://files.example/media/OR3vsJ8maxUhacRbZIM0F.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/RPObWRZonIUj2uW8jOfLO.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/dfnbzR816XGrAm9gK40PF.jpg"
+    }
+  ],
+  "image": [
+    "https://chat.example/media/jx-TKtS_gn0cl7gTHKejQ.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/yRI-Bts3qe4EO4a5rbK7o.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/8R_24BQSxncLs6FNkDZtX.jpg"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "published": "2022-10-15T14:26:01Z",
+  "result": [
+    "https://photos.example/objects/ee70cb78-0eee-4db4-b942-d10e53416462",
+    {
+      "type": "Note",
+      "id": "https://files.example/user/mika/note/eac407c9-f254-4c04-968e-187c88b65d44",
+      "name": "polytunnel",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "startTime": "2023-04-21T18:18:24Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "to": [
+    "https://gateway.example/actor/4528",
+    "urn:uuid:cb0faa6b-f472-4fe2-87d5-a6cdaa82d9c3",
+    "https://chat.example/user/mika/actor/852"
+  ],
+  "updated": "2019-05-06T18:48:13Z",
+  "url": [
+    "https://chat.example/announce/1616",
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:announce/1616",
+      "hreflang": "de",
+      "mediaType": "application/ld+json",
+      "preview": [
+        "https://social.example/link/01KYE0H5HN4G3T4W1WZ841X2DH",
+        {
+          "type": "Link",
+          "href": "did:web:microblog.example:users:dev",
+          "rel": "enclosure"
+        }
+      ],
+      "rel": "https://gateway.example/link/01JSFVR3ZH087V10YZ6330M6GJ"
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

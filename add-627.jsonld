@@ -1,0 +1,200 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AddAction": "https://schema.org/AddAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/objects/4c85e223-0385-4c50-ac31-393e44fbbd10",
+  "type": [
+    "Add",
+    "Activity",
+    "AddAction"
+  ],
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://relay.example/objects/750456ae-4ea8-43b1-8851-60ad41e0e990",
+      "name": "Nova Okonkwo",
+      "inbox": "https://gateway.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/quinn/actor/237",
+      "mediaType": "text/html"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/add/2a6dbd61-584d-4a6a-b4e1-c922afa727f7"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/add/627",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:add/627",
+      "rel": "canonical"
+    }
+  ],
+  "attributedTo": {
+    "type": "Person",
+    "id": "https://calendar.example/objects/c3b3c5f1-f442-4ddd-a8c1-dd98a93af058",
+    "name": "Xu Mbeki"
+  },
+  "audience": [
+    "did:key:zPErKMwcMhkFsazXiODukX",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/nova/actor/4dd164eb-5992-4233-b7bf-5de0b74796b3"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/nova/actor/3c9b394d-78ed-4ab4-ac5b-fa4ba5114860",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/7096",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "cc": [
+    "tag:microblog.example,2024:actor/6038",
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/1249",
+      "name": "Nova Dlamini"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://objectstorage.example/add/gHzMgF33EHgEaFVSb1uyZ",
+    {
+      "type": "Link",
+      "href": "https://relay.example/add/627",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "duration": "PT9H47M1S",
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/1QI2M7HHyF_c-W1uWZWnF.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/Iwb5igPX_2A2Imo6EX5S-.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/h7e1hI3CgrQ01Hzp-ULis.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://social.example/add/t3hHBjLdpoY63Ac92mBNg",
+    {
+      "type": "Link",
+      "href": "https://chat.example/add/627",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Page",
+      "id": "tag:relay.example,2025:note/4337",
+      "name": "orchard",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/01HG28A4WG81D3W1BBCJMCEPY3"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Kai's bench",
+      "latitude": -46.1269,
+      "longitude": -44.3853
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/722f11ec-25ec-4ca1-9016-d43c266de393"
+    }
+  ],
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": {
+    "type": "Document",
+    "id": "https://relay.example/user/kai/note/6b865327-60d6-470f-b40d-305339e76f58",
+    "name": "apiary",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "origin": [
+    "urn:uuid:47120304-f802-4231-a4b5-66bac3a672ae",
+    "https://photos.example/add/ISAn2M1f1tawuY6YOtevW"
+  ],
+  "preview": [
+    "did:key:zYPEsq5XNui1Rig0s7bCCn",
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/quinn/note/fab3dd61-9ffd-4408-9e2d-6b1a2de74c37",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:4ca4987f-d32b-4cba-abe1-7a1816818f6c",
+      "rel": "canonical"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/collection/Nzl1KtDqO09aXf_XfMgdb"
+  },
+  "result": [
+    "https://relay.example/add/01MTS8F68ZKH13SVNSEAVHKN94",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/01KG1M07ZAXHS1JDFC2PMMXDTP"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2024:add/627",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "tag": [
+    "did:key:zSJ407XFeBcUXUrfdfhOi7",
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/f34456e3-5594-4f9a-946a-147829d322a3",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "target": [
+    "tag:photos.example,2025:add/627",
+    {
+      "type": "Link",
+      "href": "did:plc:gmVWUrWGrOGZqArv9WBIm",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "url": [
+    "https://files.example/add/grW75KddXzTZPbCCv4A34",
+    "https://chat.example/objects/1a03694a-d691-41bb-b212-be1d239897bd"
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

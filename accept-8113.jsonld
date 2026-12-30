@@ -1,0 +1,188 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AcceptAction": "https://schema.org/AcceptAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:b29689f8-3d33-4484-b4d2-0585fe239175",
+  "type": [
+    "Accept",
+    "Activity",
+    "AcceptAction"
+  ],
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:75bbffae-d60b-42ea-935d-aa881b0904b5",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/801",
+      "name": "Nova Dlamini",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "altitude": 56.9687,
+  "attachment": [
+    "https://objectstorage.example/user/ana/accept/8113",
+    "https://aggregator.example/user/ana/accept/8113",
+    "tag:microblog.example,2026:accept/8113"
+  ],
+  "attributedTo": {
+    "type": "Application",
+    "id": "https://chat.example/user/kai/actor/dd364e73-2490-4786-b143-212c3b65f8eb",
+    "name": "Mika Mbeki"
+  },
+  "audience": [
+    "https://chat.example/objects/fbedd6a4-930c-4176-82c3-055390f26da0",
+    {
+      "type": "Person",
+      "id": "https://relay.example/objects/3517d2d2-08e8-43c7-9f19-637a572ca0e8",
+      "name": "Kai Mbeki",
+      "preferredUsername": "sam",
+      "inbox": "https://photos.example/user/kai/inbox"
+    }
+  ],
+  "bto": [
+    "https://social.example/actor/qnsdy_n4MWSzNmMtKYP1r",
+    {
+      "type": "Link",
+      "href": "did:plc:o6E6apagX5sFQRkaYykgk",
+      "mediaType": "text/plain"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    {
+      "type": "Article",
+      "id": "https://social.example/note/k7wGX6VNxSw6iWf_G0CR-",
+      "name": "harvest"
+    },
+    {
+      "type": "Article",
+      "id": "did:plc:ln9z4abSamzhz8YILeoqt",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/hxUVbD1NqNCHze2AiANjL",
+      "name": "gardening"
+    },
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/9296bff3-1a84-4967-8829-7c621abea074"
+    }
+  ],
+  "duration": "PT6H18M4S",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/nova/accept/2c8966d6-2ce0-47b8-a8f7-37a66e5a7943",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/accept/01F4VDXSDZNPWZEHC0S0R9K307"
+    }
+  ],
+  "icon": "https://photos.example/media/b8pVtGYizV2PrfsnfLPAz.jpg",
+  "image": "https://chat.example/media/pab7Qmdd6Yi4dCwEUeKQi.jpg",
+  "location": [
+    "urn:uuid:8157b138-1724-444f-aa65-95bac73fcbb7",
+    {
+      "type": "Place",
+      "name": "Ana's allotment",
+      "radius": 276.71,
+      "units": "cm"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/place/8113",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "object": [
+    "https://relay.example/user/sam/accept/cf77b4cf-de7d-4cba-8aa4-ca73d0528c21",
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/01P2M1W6MFJWANFC04PE9H8ZYT"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:10a8abd9-739a-4b2d-a574-4037e6924e30",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/note/quD08RovBEpe5tN83w0Yn",
+      "name": "orchard",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/user/lin/note/6517",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/lPp4deZ3jsrUMhY1No_A2",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/user/lin/note/3e6c8602-c308-4e17-a85c-f016499a5e0a"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Article",
+      "id": "did:plc:f1vyu363ufb0WpuBOY9Rb",
+      "name": "gardening",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/accept/8113",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "published": "2020-07-27T10:25:37Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/objects/f9d62d8f-cc81-4d6a-b169-3883f834aacd"
+  },
+  "result": {
+    "type": "Article",
+    "id": "https://objectstorage.example/user/nova/note/9669"
+  },
+  "startTime": "2020-01-21T07:48:39Z",
+  "tag": [
+    "https://photos.example/objects/6a025937-913f-4f8f-b20a-4eeba9824523",
+    {
+      "type": "Note",
+      "id": "https://photos.example/hashtag/01N2HJ4BRMF4R45FPS6D9AZCFX",
+      "name": "#gardening"
+    }
+  ],
+  "target": [
+    "tag:files.example,2026:accept/8113",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/accept/8outvy_Ays_f8_pDPgVLu"
+    }
+  ],
+  "updated": "2024-07-05T05:49:01Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

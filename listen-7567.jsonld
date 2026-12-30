@@ -1,0 +1,185 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ListenAction": "https://schema.org/ListenAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/listen/7567",
+  "type": [
+    "Listen",
+    "ListenAction"
+  ],
+  "actor": [
+    "https://photos.example/objects/a45ceff2-cc12-497d-8517-4251f3ff8be9",
+    {
+      "type": "Group",
+      "id": "https://photos.example/actor/IEVJo6CzUxSVuSg0uUoSW",
+      "name": "Nova Okafor",
+      "preferredUsername": "xu",
+      "inbox": "https://chat.example/user/quinn/inbox"
+    }
+  ],
+  "altitude": 63.3228,
+  "attachment": [
+    "urn:uuid:eef5de5a-f185-4fc5-a4b1-43cae64d46af",
+    {
+      "type": "Article",
+      "id": "did:web:relay.example:users:sam",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/07939dc5-9722-4831-823a-65be47841123"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Person",
+      "id": "https://photos.example/user/rio/actor/adb8ec65-4592-4c1d-92e7-ee1b0eeac1b0",
+      "name": "Rio Okafor",
+      "inbox": "https://relay.example/user/rio/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/objects/a287c24e-8f27-4080-8046-275876243d0f",
+      "name": "Lin Dlamini",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Service",
+      "id": "https://chat.example/user/nova/actor/8718",
+      "name": "Rio Mbeki"
+    }
+  ],
+  "audience": [
+    "https://photos.example/objects/637e3786-8027-453f-b256-e979c64dd932",
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/01GR8EJXZER1ZZC8S338B06NEA",
+      "name": "Kai Mbeki"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Application",
+      "id": "https://photos.example/actor/01ER9F1NXEA2P9M4WV2DCH3GT7",
+      "name": "Kai Dlamini"
+    },
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/us3yfWiLWfKd-GF3fIPM5",
+      "name": "Kai Dlamini"
+    },
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/objects/c96add50-062b-439e-982a-e538440f4928",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "dev",
+      "inbox": "https://social.example/user/nova/inbox"
+    }
+  ],
+  "cc": [
+    "https://relay.example/actor/01NAEWV4036PF90R59GKTJETGH",
+    "tag:microblog.example,2026:actor/7180",
+    "https://gateway.example/actor/01HY4F540TVGNQ0SXB999TZ0KF"
+  ],
+  "context": {
+    "type": "Link",
+    "href": "https://relay.example/user/dev/listen/ed0df293-83d6-4e14-b53d-74efa0c5cb73",
+    "mediaType": "text/plain"
+  },
+  "duration": "PT7H55M13S",
+  "endTime": "2020-08-15T01:48:16Z",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/jfM4i1ftpiVDbX_wWKJUv.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/a4_BWloH5kw81jMUHYH3o.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/XeqoKhYKzAUYQp_G1gI1A.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/e4OG-ceATm79h5CQVZl1a.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/WtCiI0hwzkcVATgCfmplh.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/Z8Iwhn5KCnY5V_OQE4fmQ.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": [
+    "https://gateway.example/listen/_mSMtOv5PnGD_q8DNLD0Z",
+    "https://microblog.example/user/ana/listen/bfe06790-9556-4385-9eb2-e2b071869182",
+    "did:web:files.example:users:ana"
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/35f6770c-e88d-4665-9d74-f79aea9d344e",
+      "mediaType": "image/png",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/place/01PW3V7QE1KF505294YJDK86KM",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/place/fQwXpsahrGr0QvjaTHfT0",
+      "rel": "webmention"
+    }
+  ],
+  "name": "A rooftop garden feeds the office through the winter.",
+  "preview": {
+    "type": "Article",
+    "id": "https://calendar.example/user/dev/note/68da8b57-4e02-4f22-814b-ae38740dd70b",
+    "name": "polytunnel",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "published": "2022-10-16T19:23:56Z",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "tag": [
+    "tag:relay.example,2025:hashtag/7567",
+    {
+      "type": "Note",
+      "id": "urn:uuid:e308cea8-e322-4383-bbb4-fbb8ff6d41ac",
+      "name": "#seedlings"
+    }
+  ],
+  "target": [
+    "https://chat.example/listen/01K08YAWK5PVRJTWYD9PAH37QD",
+    {
+      "type": "Document",
+      "id": "tag:objectstorage.example,2025:note/2365",
+      "name": "polytunnel"
+    }
+  ],
+  "updated": "2019-12-21T16:12:35Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

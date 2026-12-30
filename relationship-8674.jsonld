@@ -1,0 +1,122 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://chat.example/relationship/8674",
+  "type": "Relationship",
+  "subject": {
+    "type": "Service",
+    "id": "https://social.example/actor/01MJTJQTC3DYPRYV5E6MQ5RS9P",
+    "name": "Sam Mbeki",
+    "inbox": "https://chat.example/user/lin/inbox"
+  },
+  "relationship": "http://purl.org/vocab/relationship/acquaintanceOf",
+  "object": [
+    "https://files.example/user/ana/actor/00f8c192-cb05-40a6-bb02-faa291e9c22b",
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/user/kai/actor/f8f05711-189b-47be-9010-a6fbd183a1a6",
+      "name": "Rio Balogun",
+      "preferredUsername": "mika",
+      "inbox": "https://photos.example/user/kai/inbox"
+    }
+  ],
+  "altitude": -68.5425,
+  "attachment": [
+    "did:web:aggregator.example:users:nova",
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/01P6QYYFXVTWNPECWZW3ZXMSYQ",
+      "name": "apiary"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "https://gateway.example/actor/01FNM4Y66GF7M1XAD8MXCAY657",
+      "name": "Xu Okonkwo",
+      "inbox": "https://relay.example/user/lin/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/user/ana/actor/7951",
+      "name": "Lin Okafor",
+      "preferredUsername": "nova",
+      "inbox": "https://objectstorage.example/user/sam/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://social.example/actor/01K83R8XW0RJ87Q45C3FDMGKRT",
+      "name": "Mika Balogun",
+      "inbox": "https://files.example/user/mika/inbox"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/Us20fgpwWCdjXa_BjYnYw",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/sam/actor/c7bd0145-97f1-4ff2-9e8a-3c6f72369a3f",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01MWG2Q16035E0QDWE8ZNTK0J5"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:75836aa4-4c6d-41a2-803c-b01b83a43eeb"
+    }
+  ],
+  "cc": [
+    "did:web:chat.example:users:quinn",
+    {
+      "type": "Application",
+      "id": "https://social.example/objects/880c679e-f4db-46b6-8d4f-4a74b3b4fa9b",
+      "name": "Ana Balogun",
+      "preferredUsername": "kai"
+    }
+  ],
+  "duration": "PT4H36M35S",
+  "endTime": "2023-05-03T16:58:45Z",
+  "generator": "tag:calendar.example,2026:relationship/8674",
+  "image": "https://calendar.example/media/ywTZGDjsHpFEwmR_MF_js.jpg",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://files.example/user/lin/relationship/1a5db91a-22cd-4068-a96e-bd707da8d5db",
+    "rel": "webmention"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Ana's allotment",
+    "latitude": -52.6332,
+    "longitude": -29.649
+  },
+  "mediaType": "text/plain",
+  "nameMap": {
+    "en": "A rooftop garden feeds the office through the winter. (en)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "published": "2019-12-21T05:04:04Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:web:gateway.example:users:nova"
+  },
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": "https://relay.example/objects/6054b9b6-5cfb-4444-af12-178eb1b27690",
+  "to": [
+    "tag:gateway.example,2024:actor/5874",
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/01M0623QTNQ7M2CTK95Y8S0Y37",
+      "name": "Dev Balogun"
+    }
+  ],
+  "updated": "2025-01-01T11:54:51Z",
+  "networkTime": 5128906828192641585
+}

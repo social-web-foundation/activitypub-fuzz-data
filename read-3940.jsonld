@@ -1,0 +1,151 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://microblog.example/user/mika/read/61297884-feb5-46a0-9bb4-cddc761b0583",
+  "type": "Read",
+  "actor": [
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/43izhh8qWVxuFNW-uD4HT",
+      "name": "Lin Dlamini",
+      "inbox": "https://relay.example/user/dev/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/user/nova/actor/7649",
+      "name": "Sam Balogun"
+    },
+    {
+      "type": "Group",
+      "id": "did:web:calendar.example:users:rio",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "rio",
+      "inbox": "https://objectstorage.example/user/sam/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/objects/e7fa473e-acf8-46b8-9b74-f5a2373374fc",
+      "name": "Mika Dlamini"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/read/O8bojcmTvV6fmWldgIDyx"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:bb25a341-8448-4a26-a3da-acc25dacaa7a",
+      "mediaType": "image/png"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://social.example/user/xu/actor/4eea9a24-6159-443d-a2fe-452712cee1e9",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/sam/actor/3333"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/DX2Z4PXd8NypMzqGBfK7X",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:3f360cd1-d96c-44c6-a07d-7f3d81b014bf"
+    }
+  ],
+  "audience": {
+    "type": "Organization",
+    "id": "https://chat.example/objects/61826d67-b190-48e3-bbfa-510ee1f93ef0",
+    "name": "Ana Okonkwo"
+  },
+  "bcc": "as:Public",
+  "bto": {
+    "type": "Link",
+    "href": "did:key:z4ItuZzdJFil4jiyuWPbkB",
+    "mediaType": "text/html"
+  },
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": [
+    "https://relay.example/read/SP4cI0E88sAqt2dgY5U3q",
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2024:read/3940",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "generator": [
+    "urn:uuid:72b905aa-0f1a-4f07-9abe-1f087c070c4b",
+    {
+      "type": "Page",
+      "id": "did:key:zs0uiAaF242WBcmFO4wVdu",
+      "name": "harvest"
+    }
+  ],
+  "mediaType": "text/html",
+  "nameMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "object": "https://social.example/read/epDwdoICURWLQfoiFi1xu",
+  "origin": [
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:mika",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/ana/read/3940",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/037c21f0-a930-4d0a-a7c7-2086ee4ea24d",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "preview": {
+    "type": "Page",
+    "id": "https://calendar.example/user/rio/note/2c5fffbd-45ef-42e9-95b6-935da005c2a7",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "published": "2025-06-15T14:19:12Z",
+  "replies": "https://gateway.example/objects/aa63be5b-c4ce-4c09-9b24-21f7eff25a5c",
+  "result": "https://chat.example/read/01NGG9BMX8QNVN7VRA670AE1JX",
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2024-12-21T05:48:39Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": {
+    "type": "Link",
+    "href": "https://gateway.example/user/mika/hashtag/71791077-a19b-4db6-ba3e-73298bf0d786",
+    "mediaType": "video/mp4"
+  },
+  "to": {
+    "type": "Service",
+    "id": "tag:calendar.example,2026:actor/6675",
+    "name": "Rio Okafor",
+    "inbox": "https://relay.example/user/mika/inbox"
+  },
+  "updated": "2020-07-24T13:47:16Z",
+  "url": [
+    "https://aggregator.example/user/sam/read/f7277539-403f-4abe-908c-8560e5e5895c",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/xu/read/9bb008dc-9cee-4347-bd13-01f11c732102",
+      "mediaType": "audio/mpeg",
+      "name": "Rainwater barrels line the north fence by the tool shed.",
+      "rel": "tag:aggregator.example,2025:link/3940",
+      "width": 8735
+    }
+  ]
+}

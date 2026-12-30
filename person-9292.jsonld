@@ -1,0 +1,137 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "tag:aggregator.example,2024:person/9292",
+  "type": "Person",
+  "attributedTo": {
+    "type": "Group",
+    "id": "urn:uuid:8691376b-b5f4-4f18-bbc8-e276478a9f95",
+    "name": "Kai Okafor",
+    "preferredUsername": "xu",
+    "inbox": "https://microblog.example/user/quinn/inbox"
+  },
+  "audience": [
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:sam",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/9461",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/ana/actor/5861",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:d458e2e5-4555-46dc-ae97-155b440ec701"
+    }
+  ],
+  "bcc": "as:Public",
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/8465",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/209b2494-5f48-4188-8ded-bacc36a7219e",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/dd404c13-e46d-4e35-82cf-6800a666e8bb",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "cc": [
+    "https://aggregator.example/actor/d-e7n18MPAzLpf2PDv5Kb",
+    "https://microblog.example/actor/01GB2D3SY6XPVKNH85MVR7K297",
+    "https://chat.example/actor/01JEN16DT79WM0DNNQBP3M18G6"
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/01ENE1DX09D12Q8NEN3WGNEXKM",
+      "name": "apiary",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "https://social.example/objects/95c0583d-e829-4c4a-ac7c-a3ae2b26af42",
+      "name": "orchard"
+    },
+    {
+      "type": "Article",
+      "id": "tag:chat.example,2025:note/5746",
+      "name": "seedlings"
+    }
+  ],
+  "duration": "PT6H14M2S",
+  "followers": "https://chat.example/person/9292",
+  "following": "urn:uuid:2cace7c5-2fb1-479b-9702-4c0aa235bafc",
+  "icon": [
+    "https://social.example/media/a68O1co6ig7gitisLxOPh.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/VmlKPISHsUarWoknE-Jxi.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://relay.example/media/IwRSDrhSSGisqYK5ZanRS.jpg"
+  },
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/lin/person/055ede61-c8da-41ca-b164-3793da1e2716",
+    "rel": "canonical"
+  },
+  "inbox": "tag:aggregator.example,2024:person/9292",
+  "likes": "https://aggregator.example/objects/75353ff9-3421-4cab-86aa-924873511a50",
+  "mediaType": "application/ld+json",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "outbox": "https://aggregator.example/objects/20de6bcc-6382-41c4-869c-958ee07b78fa",
+  "preview": [
+    "https://aggregator.example/user/dev/person/befc4487-86eb-4e94-9ba5-2ef242cb3a63",
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/user/ana/note/7443"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/dev/person/9292",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "published": "2023-07-17T05:23:17Z",
+  "replies": "https://relay.example/user/lin/collection/648d55dd-d3c3-4628-9cd9-15cad6bc4f90",
+  "shares": "https://relay.example/user/lin/person/6bf5ba8b-e17b-40ff-8740-c9b0c181593b",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/markdown"
+  },
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "to": [
+    "did:web:social.example:users:mika",
+    {
+      "type": "Application",
+      "id": "https://gateway.example/actor/01MJG9A5W7Q1VMYE1BXCAH6BWH",
+      "name": "Rio Dlamini",
+      "preferredUsername": "ana"
+    }
+  ],
+  "updated": "2026-12-12T01:12:01Z",
+  "networkTime": 13109920981866760378
+}

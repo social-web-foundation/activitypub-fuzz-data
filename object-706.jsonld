@@ -1,0 +1,152 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://microblog.example/object/706",
+  "type": "Object",
+  "altitude": -42.3626,
+  "attributedTo": [
+    "urn:uuid:5fc3fa9e-d067-48c9-a260-5940cb2ee9e8",
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/actor/01MW5GG728AR9Y2YS7T0JKFT9E",
+      "name": "Quinn Balogun",
+      "preferredUsername": "lin"
+    }
+  ],
+  "audience": [
+    "https://aggregator.example/actor/01NJY5ZW2TYDXWN0TNWAMHZ62K",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01HT6FA22YTQT3PJHD9FXJWG42"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Person",
+      "id": "https://microblog.example/actor/D_iLzGr_sWLpaERuhzCk_",
+      "name": "Dev Dlamini",
+      "preferredUsername": "ana",
+      "inbox": "https://relay.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:calendar.example:users:ana",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Group",
+      "id": "https://files.example/actor/01KAP9R027RA52PJN9YZ0KJQS2",
+      "name": "Dev Mbeki",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2026:actor/8568",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/object/01MTRE7AT1M6NHV60W6A2ZYZTD",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/object/706",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/1c666731-f967-495a-bd15-b4ce6ca96225"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/object/01F8WHC8KSP7YMKVAAKHM9KRVD",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:ee0c997b-07ce-49c7-beee-e4ed6529a0b2",
+      "rel": "alternate"
+    }
+  ],
+  "inReplyTo": "https://aggregator.example/object/tqwMY5eP4djfdD6V3vw3V",
+  "location": [
+    {
+      "type": "Place",
+      "name": "Lin's greenhouse",
+      "latitude": -59.9124,
+      "longitude": -167.6843
+    },
+    {
+      "type": "Place",
+      "name": "Lin's allotment"
+    }
+  ],
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": {
+    "type": "Link",
+    "href": "did:key:zWhhIe7OCniYUSquFdHNLL",
+    "mediaType": "application/ld+json"
+  },
+  "published": "2019-12-04T17:48:16Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:relay.example,2024:collection/706"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2019-05-05T21:24:33Z",
+  "summaryMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://relay.example/actor/gwndmqzC6k6vRs1j4av_X",
+    "name": "Mika Okonkwo",
+    "attributedTo": [
+      {
+        "type": "Group",
+        "id": "https://social.example/user/sam/actor/803",
+        "name": "Rio Balogun",
+        "preferredUsername": "dev"
+      },
+      {
+        "type": "Application",
+        "id": "https://relay.example/actor/REobcE0Di5rcwQfcDkmpz",
+        "name": "Dev Balogun",
+        "preferredUsername": "dev"
+      },
+      {
+        "type": "Person",
+        "id": "tag:photos.example,2026:actor/1501",
+        "name": "Dev Mbeki"
+      }
+    ],
+    "height": 9501,
+    "hreflang": "en",
+    "mediaType": "image/jpeg",
+    "rel": "tag:social.example,2026:mention/706"
+  },
+  "updated": "2024-03-06T03:56:17Z",
+  "url": [
+    "did:web:calendar.example:users:sam",
+    "https://calendar.example/user/lin/object/706",
+    "https://microblog.example/user/dev/object/706"
+  ],
+  "networkTime": 18427523483808424617
+}

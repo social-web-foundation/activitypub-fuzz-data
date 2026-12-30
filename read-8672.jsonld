@@ -1,0 +1,159 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://chat.example/user/nova/read/db040827-08b4-485e-b468-554ab92949d6",
+  "type": "Read",
+  "attributedTo": {
+    "type": "Link",
+    "href": "did:key:z1uHo2GKuQ58FX2YqJD8kw"
+  },
+  "audience": [
+    "https://microblog.example/objects/d64b19e7-c790-4f20-8f0b-b76ceabcea23",
+    "https://aggregator.example/actor/01GYP6PSH5Y6X09754XH0NAGW2",
+    "tag:calendar.example,2025:actor/380"
+  ],
+  "bto": "https://social.example/actor/01H5JE130R1K4C51J4QJKF0H1E",
+  "cc": [
+    {
+      "type": "Application",
+      "id": "https://photos.example/user/mika/actor/ff96163a-4b7a-4293-b847-145b0ba3dd31",
+      "name": "Rio Okafor",
+      "preferredUsername": "dev",
+      "inbox": "https://microblog.example/user/xu/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://gateway.example/actor/01KJQEF9GDR7R6AY8DDDGTG4GP",
+      "name": "Lin Balogun",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Group",
+      "id": "tag:social.example,2024:actor/6975",
+      "name": "Sam Mbeki"
+    },
+    {
+      "type": "Service",
+      "id": "https://photos.example/actor/7111",
+      "name": "Quinn Dlamini"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://social.example/objects/92389329-eb30-478f-ab9b-99a6a6622eb1"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/read/La_WRtmeOyTl3Op3d3sdP"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/O61g_gEvIdYzK4zKYO5dZ.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/8GepETSiFKQoe3gxhWEt_.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/ER9gmrOHpH0tbd22UshpX.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/B3y742XpZqewLolHpZMAS.jpg"
+    }
+  ],
+  "inReplyTo": "https://calendar.example/read/hVEhSTyz0Cyhd_tyGeJcg",
+  "location": [
+    "did:plc:j0GW1uzfZUXTVkly2Tfwm",
+    {
+      "type": "Place",
+      "name": "Rio's greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/e18eb26a-4107-47a1-9ca8-b9cf1eff16a9",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "text/plain",
+  "nameMap": {
+    "mi": "A rooftop garden feeds the office through the winter. (mi)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "object": {
+    "type": "Link",
+    "href": "https://aggregator.example/read/01PHXJCXC0BTAQ9MPTK4RD0GTF",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "origin": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:a85f008e-ddf5-4563-9b5b-0d6057630c81",
+      "name": "orchard",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/user/kai/note/156",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://calendar.example/user/dev/note/5049c1de-3ebd-4cc5-b80f-f521d5205ea9",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "replies": "https://chat.example/collection/8672",
+  "result": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/e64f6b80-73b1-47a6-96b0-d091ff74fd80",
+    "rel": "enclosure"
+  },
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2020-07-17T08:34:01Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "target": [
+    "https://aggregator.example/read/T_qmWxG10Fx5NaU8h8uZT",
+    {
+      "type": "Article",
+      "id": "https://relay.example/objects/269a525d-4add-4262-9809-69990b5b59eb",
+      "name": "perennials"
+    }
+  ],
+  "to": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:ad4bb92b-be91-4644-8724-3420f0036ccf",
+      "name": "Nova Mbeki"
+    },
+    {
+      "type": "Person",
+      "id": "did:key:zdWeNYgBMKrnA5X2UtSlhy",
+      "name": "Quinn Mbeki"
+    },
+    {
+      "type": "Person",
+      "id": "https://photos.example/actor/4636",
+      "name": "Mika Balogun",
+      "preferredUsername": "mika"
+    }
+  ],
+  "updated": "2021-11-01T11:36:35Z",
+  "url": [
+    "https://files.example/objects/b8e0e605-31c0-4f15-9e9a-d92c184113e7",
+    "urn:uuid:d855b10e-48f6-4f1b-a953-791dfa6b23fc"
+  ],
+  "undoActivity": "https://aggregator.example/undo/NFj4zBmLc5es8m4FgaGvc"
+}

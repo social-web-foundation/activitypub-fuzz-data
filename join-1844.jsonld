@@ -1,0 +1,149 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "JoinAction": "https://schema.org/JoinAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/user/nova/join/0e387841-85db-4c20-bfe8-1855c335dcc4",
+  "type": [
+    "Join",
+    "JoinAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://relay.example/actor/qg2QmightjXiMaI8yktww",
+    "mediaType": "text/html",
+    "rel": "canonical"
+  },
+  "altitude": -51.605,
+  "audience": [
+    "https://relay.example/user/lin/actor/666",
+    {
+      "type": "Organization",
+      "id": "https://chat.example/user/dev/actor/284064f9-e720-45f0-8d0d-0233137b7bf3",
+      "name": "Xu Balogun",
+      "preferredUsername": "xu"
+    }
+  ],
+  "bto": "https://chat.example/objects/775337aa-ca6d-4efc-984a-9519d760ba5d",
+  "cc": [
+    "https://social.example/user/xu/actor/9114",
+    {
+      "type": "Application",
+      "id": "https://files.example/objects/811f530c-80de-42c9-bd34-23fc683c2022",
+      "name": "Mika Balogun"
+    }
+  ],
+  "context": [
+    "https://gateway.example/user/kai/join/1844",
+    {
+      "type": "Note",
+      "id": "tag:relay.example,2024:note/8947",
+      "name": "vermiculture"
+    }
+  ],
+  "duration": "PT2H17M5S",
+  "generator": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/UEQPMORSwIol4BpLRmhFZ",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/join/1844",
+      "mediaType": "image/png"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/XGgz14CdXcyV0D1vkvY2H.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/CFpj8hrxa-F-M1LyKFatO.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    "https://relay.example/user/rio/join/c0e3de3e-189a-488b-adc5-9329a38971b3",
+    "urn:uuid:6414d101-7eec-4696-afc4-aa4c76a07ae0",
+    "https://relay.example/join/01PT65ZTGNCBS1T04G5H6K5ZYC"
+  ],
+  "location": {
+    "type": "Link",
+    "href": "https://calendar.example/place/wH2rr1De7leZcPprzMj9U",
+    "mediaType": "image/jpeg"
+  },
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/join/1844",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/c45e4626-51b7-45b8-b25d-d3c932d39825"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/d5f7674d-3eaa-4413-b53c-0778674a113d",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/join/1844",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "preview": [
+    "https://photos.example/join/01MYZF1N3VV7RKB0VN32K9DG6A",
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/yKLmUd3L7TXsVWaAsbOSV",
+      "name": "compost",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/join/1844",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "replies": "https://relay.example/collection/01GPK4CZC65W1XEV3TJ6ZNHFDY",
+  "result": {
+    "type": "Note",
+    "id": "https://photos.example/note/2600",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "startTime": "2022-02-13T03:52:09Z",
+  "target": [
+    "https://calendar.example/join/01JSXGDBMCXXN03WA4ET5QADJY",
+    {
+      "type": "Page",
+      "id": "https://social.example/user/mika/note/85e706b9-1dcd-4235-9e2b-14fea32c588d",
+      "name": "apiary"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:3368e0db-7bdf-4a16-a72f-cf6f04dc84da",
+      "rel": "alternate"
+    }
+  ],
+  "to": {
+    "type": "Group",
+    "id": "https://microblog.example/actor/Yz4hqC1ruAYrZiwSvBMNm",
+    "name": "Rio Okonkwo",
+    "preferredUsername": "mika"
+  },
+  "url": "https://aggregator.example/user/nova/join/1844",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

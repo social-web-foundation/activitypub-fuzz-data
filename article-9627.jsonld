@@ -1,0 +1,156 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://chat.example/article/01MS04WMHCZSJY4KAYP51B02YZ",
+  "type": "Article",
+  "attachment": [
+    "https://gateway.example/article/IgtThTH_1n5lGj62W25f_",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/quinn/article/9627",
+      "mediaType": "image/png"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://gateway.example/objects/9ac95fec-978d-459c-ab48-8644a3931fc2",
+      "name": "Ana Balogun",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/user/dev/actor/4851",
+      "name": "Lin Dlamini",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Group",
+      "id": "https://relay.example/objects/d8d78836-ebf4-4485-8dc1-2cc3470fdf13",
+      "name": "Nova Okonkwo",
+      "inbox": "https://photos.example/user/nova/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "did:web:social.example:users:mika",
+      "name": "Sam Balogun",
+      "preferredUsername": "rio",
+      "inbox": "https://gateway.example/user/ana/inbox"
+    }
+  ],
+  "audience": [
+    "https://chat.example/objects/57f8525a-c534-446d-9f80-70459afa99ef",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/dev/actor/9913",
+      "mediaType": "image/png"
+    }
+  ],
+  "bto": "https://photos.example/actor/GcvSMi2ZXTbwV6qm-cFnB",
+  "cc": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:83505043-92e1-4965-81af-ab1e38e47311",
+      "name": "Sam Dlamini",
+      "inbox": "https://relay.example/user/rio/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/objects/35bc8479-1a29-45d1-be4f-7a3c36704dfb",
+      "name": "Nova Mbeki",
+      "inbox": "https://photos.example/user/dev/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/2640",
+      "name": "Kai Balogun"
+    },
+    {
+      "type": "Service",
+      "id": "did:key:zw0QUBNusMFST6jl6iL3yC",
+      "name": "Dev Dlamini",
+      "inbox": "https://calendar.example/user/sam/inbox"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": {
+    "type": "Link",
+    "href": "https://calendar.example/user/kai/article/3b7445b1-13fd-4dd5-94fe-8c4591b52ef5",
+    "rel": "webmention"
+  },
+  "duration": "PT6H53M21S",
+  "generator": "https://chat.example/article/9627",
+  "icon": [
+    "https://gateway.example/media/RvoawYfE1KyaSAOsoNkKi.jpg",
+    "https://aggregator.example/media/Drp-dFo_h9uKOdYRTv5tm.jpg",
+    "https://microblog.example/media/nWL3UbOmfh90nwxGBS7ym.jpg",
+    "https://calendar.example/media/X7CQhC2blu4FLIO3XA4aV.jpg"
+  ],
+  "image": [
+    "https://chat.example/media/_ce5muIy3TY6eDntvJeWF.jpg",
+    {
+      "type": "Link",
+      "href": "https://social.example/media/C7kGVIMmXyyI6umhFCldU.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://calendar.example/article/01HTH8H3Q6DK9HJESQ5MKPC0P6",
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/SKW8gF6SefmyOhBVBoUHe",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "preview": [
+    "https://files.example/user/sam/article/5340f8eb-b5b0-42e7-a303-704ff71c9a24",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/article/01MRPYVSGV9R4GABYFM7GDJCRA",
+      "mediaType": "text/html"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "tag:objectstorage.example,2026:collection/9627"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2020-11-09T07:22:17Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/objects/11c576cf-da55-4153-b559-adac945ba7cc",
+      "name": "Mika Balogun",
+      "attributedTo": "tag:relay.example,2025:actor/2247",
+      "mediaType": "text/html",
+      "preview": {
+        "type": "Link",
+        "href": "tag:files.example,2026:mention/9627",
+        "mediaType": "audio/mpeg",
+        "rel": "enclosure"
+      },
+      "width": 9538
+    },
+    {
+      "type": "Note",
+      "id": "tag:gateway.example,2024:hashtag/9627",
+      "name": "#compost"
+    }
+  ],
+  "to": [
+    {
+      "type": "Application",
+      "id": "https://microblog.example/actor/FVHlNllb_vzv6QEQl6LZg",
+      "name": "Nova Mbeki",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/941"
+    }
+  ]
+}

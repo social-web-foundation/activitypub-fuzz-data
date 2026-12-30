@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/0391"
+  ],
+  "id": "https://files.example/user/ana/page/ee0a062e-430d-47f2-8152-5f2550728ad6",
+  "type": "Page",
+  "attachment": [
+    "https://objectstorage.example/page/7315",
+    {
+      "type": "Document",
+      "id": "https://social.example/user/dev/note/01aaf906-a6fd-4fe0-a301-b49b586b2699",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/page/01G0H5YHFCG7HKM4B12BGWXTC2",
+      "rel": "canonical"
+    }
+  ],
+  "attributedTo": {
+    "type": "Application",
+    "id": "https://files.example/user/quinn/actor/c5e10f25-0545-47fa-86d4-36ed604d7308",
+    "name": "Dev Mbeki",
+    "preferredUsername": "rio"
+  },
+  "audience": [
+    {
+      "type": "Link",
+      "href": "tag:social.example,2024:actor/1343",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01HVJH7NXV8N2EZSE23KRXYQ2M",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": {
+    "type": "Organization",
+    "id": "https://chat.example/actor/XSkh2bxAvGViaiRNhe3Tj",
+    "name": "Mika Okafor"
+  },
+  "bto": [
+    "tag:files.example,2026:actor/5606",
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/01NZ9EMA96X4WHQR669HW9R2J0",
+      "name": "Nova Dlamini"
+    }
+  ],
+  "cc": [
+    "urn:uuid:91d2bf20-aaf5-4d62-96fc-74fcf6cd5b9a",
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/gTPKswPliO_jXotZ_7xrD",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "context": "https://gateway.example/objects/22434315-140a-4302-97f7-4e14ddc5e603",
+  "generator": {
+    "type": "Link",
+    "href": "https://files.example/user/dev/page/7315",
+    "mediaType": "image/png"
+  },
+  "icon": {
+    "type": "Link",
+    "href": "https://social.example/media/GgPfMxsjU5DStXAH6MPFh.jpg"
+  },
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/ZQhk2zzKfl9j5Ia5pg91n.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://files.example/media/ziBQhcC63fmAVM0iUtflm.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/M-AkdtXArKB2WtZDHRU0g.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/6SygewNclc4RCs6-UCLVt.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Rio's greenhouse",
+      "latitude": 10.1005,
+      "longitude": -56.6219
+    },
+    {
+      "type": "Place",
+      "name": "Sam's greenhouse",
+      "latitude": -12.5806,
+      "longitude": 75.572
+    },
+    {
+      "type": "Place",
+      "name": "Ana's allotment",
+      "latitude": -56.8169,
+      "longitude": 36.9132,
+      "radius": 90.4,
+      "units": "km"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "published": "2019-02-05T04:49:36Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://photos.example/collection/q_5TvhPY2qgTVL0AodvtK"
+  },
+  "startTime": "2020-10-22T13:35:33Z",
+  "summaryMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "tag": [
+    "tag:social.example,2025:hashtag/7315",
+    {
+      "type": "Note",
+      "id": "tag:chat.example,2024:hashtag/7315",
+      "name": "#perennials"
+    }
+  ],
+  "updated": "2024-06-13T13:36:46Z",
+  "url": [
+    "https://calendar.example/page/01KR0BMCAW6YQQZWW1AK447ZY9",
+    {
+      "type": "Link",
+      "href": "urn:uuid:a900d2ff-f0d3-424f-88b3-567c05d2dcf8",
+      "attributedTo": {
+        "type": "Service",
+        "id": "https://calendar.example/actor/3245",
+        "name": "Xu Mbeki"
+      },
+      "hreflang": "de",
+      "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+      "preview": {
+        "type": "Link",
+        "href": "did:plc:ZajhZmKJXga7sJBJpOajF"
+      }
+    }
+  ],
+  "contextProof": "https://social.example/add/M-fZIL_CQWE8DLZ0l9sZX"
+}

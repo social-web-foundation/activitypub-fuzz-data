@@ -1,0 +1,165 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/intransitiveactivity/OaQMhUigBa9EC7m7ih4cV",
+  "type": [
+    "IntransitiveActivity",
+    "Action"
+  ],
+  "actor": [
+    "did:web:photos.example:users:sam",
+    "https://gateway.example/user/quinn/actor/56321b31-16f0-434d-9279-f8b63f704e4b"
+  ],
+  "altitude": 32.5482,
+  "attachment": [
+    "https://social.example/objects/fa0021fe-11e9-4989-a701-916e9c8b106b",
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/a0d4b2e5-0253-47d8-ab76-7440ee4c850c",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "attributedTo": [
+    "tag:files.example,2025:actor/9273",
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/objects/b716ab38-39f3-459f-94a8-8bcb7c76044d",
+      "name": "Ana Mbeki",
+      "preferredUsername": "ana",
+      "inbox": "https://relay.example/user/nova/inbox"
+    }
+  ],
+  "audience": [
+    "did:web:photos.example:users:sam",
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/UhFqrbh7G7LHMz-imjGzs",
+      "mediaType": "text/html"
+    }
+  ],
+  "bcc": [
+    "https://gateway.example/actor/01N4B2F8DFQWHWPA7TSSHA5MMS",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/59d59283-b002-4576-a923-21c7a06e8ad4",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/6366",
+      "name": "Xu Balogun",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/kai/actor/a5f85071-7fd1-4f0a-80c6-ccd499e15162",
+      "rel": "alternate"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://objectstorage.example/user/quinn/intransitiveactivity/0f2d57b1-98e2-4095-9e09-1c05e47bef45",
+    "did:key:zKXPfKjhLg4nYK1HIM9kh0",
+    "https://chat.example/intransitiveactivity/01GDHWT0R667A39W662WK17DYN"
+  ],
+  "duration": "PT11H59M28S",
+  "endTime": "2025-08-24T20:15:16Z",
+  "icon": [
+    "https://gateway.example/media/Ah3_imDoi08zf8rxWIczW.jpg",
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/2H7qQJiqf4fDtVlDvNCJF.jpg"
+    }
+  ],
+  "image": "https://files.example/media/R_dClTuQtH04sFlukQiEt.jpg",
+  "inReplyTo": [
+    "https://chat.example/user/kai/intransitiveactivity/918bc9dd-c085-412e-a6df-961bd7d89e85",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/mika/intransitiveactivity/3cc5bbc5-d3f9-4d2c-a104-d21cd6449cf2"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Sam's greenhouse",
+      "latitude": -6.5895,
+      "longitude": 177.7166,
+      "radius": 71.4,
+      "units": "feet"
+    },
+    {
+      "type": "Place",
+      "name": "Nova's bench",
+      "latitude": 66.7237,
+      "longitude": 162.4387
+    },
+    {
+      "type": "Place",
+      "name": "Rio's greenhouse",
+      "latitude": -41.2817,
+      "longitude": 135.926
+    }
+  ],
+  "mediaType": "text/html",
+  "origin": [
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/3VRAI9s3u8yT1SfItisx8"
+    },
+    {
+      "type": "Note",
+      "id": "tag:calendar.example,2026:note/1653",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/6d51334f-866a-46ad-9275-023565fc17c0",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "https://files.example/user/lin/note/687",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "published": "2021-04-28T21:34:20Z",
+  "replies": "https://calendar.example/user/ana/collection/6730",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2020-06-25T11:40:14Z",
+  "summaryMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "target": "https://social.example/user/xu/intransitiveactivity/6730",
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/oEkPiOQQs6kaKRnhuzIzy",
+      "name": "Rio Dlamini",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/a1d8a0cd-39bd-4426-bc46-a71ebb0c21df",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "updated": "2023-08-09T01:17:02Z",
+  "url": "urn:uuid:a31b459a-453a-4244-92d9-4e4803ce7c27",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

@@ -1,0 +1,213 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ShareAction": "https://schema.org/ShareAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/announce/01F0G0BYBNDFTGJJSAPJ7DNR2H",
+  "type": [
+    "Announce",
+    "ShareAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "did:web:calendar.example:users:ana",
+    "mediaType": "text/plain",
+    "rel": "enclosure"
+  },
+  "attachment": {
+    "type": "Article",
+    "id": "https://photos.example/note/01PMXCM2V2Z0KWZ7SC4GHCMY8C",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/4443",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01GANWRFJF8WEE44KE33GJSF1W",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/830",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    "tag:files.example,2024:actor/7999",
+    {
+      "type": "Service",
+      "id": "tag:calendar.example,2025:actor/584",
+      "name": "Ana Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01PWNKFB9CZA1RKE6R73XAFHSS",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "did:web:social.example:users:sam",
+    "mediaType": "audio/mpeg",
+    "rel": "alternate"
+  },
+  "bto": [
+    "https://files.example/actor/01FRVJS52E4RD2WKM23T036ZQJ",
+    {
+      "type": "Organization",
+      "id": "did:plc:LVA5649cDCBt2qo0G9LhT",
+      "name": "Sam Balogun"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/sam/actor/5986",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/kai/actor/337cee05-13cb-48d4-9af9-2ec607694368",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/5762",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "contentMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "context": [
+    "https://social.example/announce/01H6RPQA2T9RB7MJMQY4BZT77X",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/kai/announce/3176",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "duration": "PT7H28M13S",
+  "endTime": "2019-01-27T00:07:29Z",
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/quinn/announce/9fa6b2c5-5f19-4a5a-bf3a-ae2890580867",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:RkoKyjgXaoum8B5OnJ04L",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:114f3dd7-977b-4d5a-8c00-13b06878c398",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/5ba932b0-a05f-4ee8-9528-f073aefd6d54",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "location": [
+    "https://microblog.example/place/3176",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/quinn/place/f15da9e7-6de6-42a1-940d-db3f91750b41",
+      "rel": "alternate"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": "https://gateway.example/announce/01PM15DEV7KP8VBADA8X4A87M9",
+  "origin": [
+    "https://microblog.example/user/ana/announce/3176",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/user/lin/note/1458",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/01MFHJQPCJEKGJ46J41N8NDNXW",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/b17be3ee-feec-437f-b44c-4c1aaf009c0d",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "published": "2019-09-16T16:39:30Z",
+  "replies": "https://aggregator.example/user/sam/collection/0bacc9a4-be26-405c-a870-a1369a1994df",
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2022-09-21T06:00:32Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://social.example/objects/35274245-ecd9-491f-8d00-48009f006fc7",
+      "name": "Rio Mbeki",
+      "hreflang": "ga",
+      "preview": [
+        "https://social.example/mention/KYkcxp43ruXblGjY2QtK0",
+        {
+          "type": "Document",
+          "id": "https://microblog.example/note/8153",
+          "name": "polytunnel"
+        }
+      ],
+      "rel": "urn:uuid:0c0fd5fd-5964-43fa-b836-82a61ab765fd",
+      "width": 3744
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/kai/hashtag/82cdd74c-1cf7-46c2-9e92-52858a4ac600",
+      "name": "#orchard"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/51a4b0cb-5e0d-43ca-bfc5-483785900758",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/6f5047f3-cbb3-43c5-8fc7-f8a06cfeb1d8",
+      "rel": "preview"
+    }
+  ],
+  "to": "urn:uuid:07816a5e-f6e5-43e1-955a-bd1edf1c27f8",
+  "url": [
+    "did:key:zM3SN0IiQqVvFTBARyIaP4",
+    "https://photos.example/objects/088ecef5-3b40-4879-9630-19ba5631b16b",
+    "urn:uuid:66526842-26a9-4696-81af-a7ce5d96573f",
+    "did:plc:r2dx9BD08pam4a93bvN0j"
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

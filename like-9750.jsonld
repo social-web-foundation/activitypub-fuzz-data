@@ -1,0 +1,231 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LikeAction": "https://schema.org/LikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:36406e7c-453f-4c28-9cbd-a9a5cdf30570",
+  "type": [
+    "Like",
+    "LikeAction"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:actor/6836"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/9843",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "altitude": 45.9225,
+  "attachment": [
+    "https://files.example/like/-vkG5f2ULyceVK6XmjwVI",
+    {
+      "type": "Document",
+      "id": "https://photos.example/objects/4bcebf26-bd77-4cc9-916f-92827ffc87f9"
+    }
+  ],
+  "attributedTo": [
+    "https://relay.example/user/ana/actor/3354",
+    "urn:uuid:110f66e0-22d1-43c6-acde-58e5e1172cb7",
+    "https://calendar.example/actor/oN8sQD7IGZ0bOX1Btr0KZ"
+  ],
+  "audience": [
+    {
+      "type": "Person",
+      "id": "https://calendar.example/actor/01J6SYVNE0WH509KMZQZV5SSJV",
+      "name": "Dev Balogun"
+    },
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/ZT3uNZSzy_MiFBSZ7WNcU",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "rio"
+    }
+  ],
+  "bcc": "https://social.example/actor/01NQ8T307HCD8FGKW8TRA820KN",
+  "contentMap": {
+    "en": "A rooftop garden feeds the office through the winter. (en)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "context": [
+    "https://objectstorage.example/user/lin/like/9750",
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/objects/b8e36958-19b7-431a-982e-bfd83ea5c1d5",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/like/01GDB38QC6QZCZ0E5P7Z9XBEF8",
+      "rel": "preview"
+    }
+  ],
+  "duration": "PT4H15M28S",
+  "generator": [
+    "https://relay.example/like/01HDMK6278A6MY0XGETXB9D18S",
+    {
+      "type": "Document",
+      "id": "did:web:social.example:users:xu",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/78b4870e-6898-4418-b032-e0757271395d",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "image": [
+    "https://files.example/media/9zXFhk72e09qx1W62hYJ0.jpg",
+    "https://gateway.example/media/EHuzrrKGZ177yCzzH8dkx.jpg"
+  ],
+  "inReplyTo": [
+    "did:web:aggregator.example:users:ana",
+    "tag:relay.example,2025:like/9750"
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://files.example/like/01EK5VHQS47WK6W4FJVX586A09",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/like/01MJGDWVDK52A0YJFT2Z0VPCK9"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/like/9750",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2024:like/9750",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "location": [
+    "https://files.example/user/sam/place/9750",
+    {
+      "type": "Place",
+      "name": "Xu's allotment",
+      "latitude": 37.842,
+      "longitude": -11.2454
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/xu/place/9750",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "name": "Seedlings harden off in the cold frame until June.",
+  "object": [
+    "https://microblog.example/like/01JBRQA9YA35TPTN86YMBHR6ZH",
+    {
+      "type": "Link",
+      "href": "urn:uuid:3f983ee0-d369-4873-bf11-9a623c509a07",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "origin": [
+    "https://gateway.example/user/quinn/like/9750",
+    {
+      "type": "Page",
+      "id": "https://chat.example/user/quinn/note/6430",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/like/9750",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "preview": "did:key:za5c1Xk0ZAD6EfVrbgNhMc",
+  "result": {
+    "type": "Link",
+    "href": "https://calendar.example/like/9750",
+    "mediaType": "video/mp4"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2024-11-02T02:12:37Z",
+  "summaryMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "tag": [
+    "did:plc:Y8BAb4xdXMOwe9ewnkBxb",
+    "tag:objectstorage.example,2026:hashtag/9750"
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/kai/like/50e3a24d-6f33-4094-98b5-ac65b2cbc501",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/rio/like/9750",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/like/9750",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/6fe271bb-c9fc-4bec-88bd-a93b8898bf2f",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/0703db49-20f7-4dea-8a4c-6584f0e610dc",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "updated": "2025-12-16T10:20:45Z",
+  "url": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/79e40b6a-6914-4153-a117-b2feea82f46d",
+    "attributedTo": [
+      {
+        "type": "Organization",
+        "id": "https://chat.example/user/xu/actor/15c91286-8ea1-4ad6-bd68-50d8fe5f1eeb",
+        "name": "Rio Balogun"
+      },
+      {
+        "type": "Link",
+        "href": "https://gateway.example/actor/wLW7oAiA_2ssunA-kYW6w"
+      }
+    ],
+    "hreflang": "de",
+    "rel": "did:web:social.example:users:sam",
+    "width": 5290
+  },
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

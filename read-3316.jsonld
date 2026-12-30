@@ -1,0 +1,173 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://aggregator.example/objects/34f54578-88fd-4c14-a2e6-9e1329ca6151",
+  "type": "Read",
+  "altitude": 36.4834,
+  "attributedTo": [
+    "https://gateway.example/user/sam/actor/5618",
+    {
+      "type": "Application",
+      "id": "https://relay.example/objects/724061a2-e088-4dfb-99c0-b21f631b5f00",
+      "name": "Sam Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/8a1efb00-5436-47a6-bf12-d4da87e35e7d",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "audience": [
+    "tag:photos.example,2025:actor/5999",
+    {
+      "type": "Organization",
+      "id": "https://social.example/user/ana/actor/3431",
+      "name": "Mika Okafor",
+      "preferredUsername": "quinn",
+      "inbox": "https://aggregator.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/kai/actor/8768a4ba-49da-443b-a39d-1c069d0382bf",
+      "mediaType": "text/html"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "did:web:calendar.example:users:dev",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "sam",
+      "inbox": "https://aggregator.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01N6XACSCCN34QR8THSHQZGSKW"
+    }
+  ],
+  "bto": [
+    "tag:social.example,2026:actor/7216",
+    {
+      "type": "Link",
+      "href": "urn:uuid:9efd88da-8683-40f5-9811-fcebf89a9a3c"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "did:web:microblog.example:users:sam",
+    "mediaType": "audio/mpeg"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "endTime": "2023-11-01T06:21:51Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://aggregator.example/read/ebIv2KN-j-9u8z1EXkgy1",
+    "mediaType": "text/html"
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/M-SjA3ckjDgQQllff3ep8.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/Q2V6ehUE1wgGw0nQByZal.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/vlawXhcUl5msNpPsaQwnR.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://gateway.example/media/CFX-M3ZwDGwgkxoPR8mr_.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": "https://microblog.example/read/01J3VG8W4PEC732GP7V7SCSRFZ",
+  "instrument": [
+    "urn:uuid:1313048a-adb9-4497-9f05-d3f813109121",
+    "https://calendar.example/read/01KB02DYPBFZGTNV0TB0618027",
+    "https://photos.example/read/01GZGFJWNXQJ9Q3MPNEAKMXEWY"
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Nova's allotment"
+    },
+    {
+      "type": "Place",
+      "name": "Xu's greenhouse",
+      "latitude": -35.1142,
+      "longitude": 83.3963
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "preview": [
+    "urn:uuid:cc0a94f6-2886-4618-98a7-1ef2569dd3b0",
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/-82xGQqyQ9ZHJfh0nVxOb",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:read/3316",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "published": "2019-06-17T09:18:43Z",
+  "replies": "https://aggregator.example/collection/3316",
+  "result": [
+    "https://gateway.example/read/01KFTWX6C5MH0R1S1A53E78YS5",
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/quinn/note/b892431b-5b75-4899-976a-acec9498e957",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/dev/read/89380e53-f001-42c1-9ca5-b5c063d32057",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/html"
+  },
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/objects/3b3fd0d7-0235-42a2-bc2a-2fa31e709889",
+      "name": "#apiary"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/hashtag/01HH6BS91XS7RJGTKBTY4TBSXB",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "target": [
+    "https://social.example/objects/383992c7-5f69-408c-b375-1b9185057d02",
+    {
+      "type": "Link",
+      "href": "https://photos.example/read/3316",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "to": [
+    "https://social.example/user/sam/actor/9464",
+    "did:plc:S4IVgJRIFOfyBmbhFArg3",
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2020-08-08T18:42:02Z"
+}

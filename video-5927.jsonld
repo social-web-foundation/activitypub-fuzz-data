@@ -1,0 +1,75 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/fe34"
+  ],
+  "id": "tag:gateway.example,2025:video/5927",
+  "type": "Video",
+  "attributedTo": [
+    "https://gateway.example/user/quinn/actor/ed6234cb-c6ae-4583-bdff-6f416b2b13ca",
+    {
+      "type": "Group",
+      "id": "https://calendar.example/user/nova/actor/4e4f8489-804f-4ae4-870a-359c29a6a4bc",
+      "name": "Sam Mbeki",
+      "preferredUsername": "dev",
+      "inbox": "https://chat.example/user/lin/inbox"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": {
+    "type": "Link",
+    "href": "https://aggregator.example/objects/9b41356b-f42f-4ff6-9ed0-254c77533608",
+    "mediaType": "application/ld+json",
+    "rel": "canonical"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "did:web:objectstorage.example:users:quinn",
+    "https://photos.example/video/01MET6P3J95VB1AGYQK0NX20DQ",
+    "https://calendar.example/user/ana/video/5927",
+    "https://chat.example/video/l7ZXatf_iqNfT_2syVmqy"
+  ],
+  "duration": "PT4H7M38S",
+  "endTime": "2022-04-13T04:23:40Z",
+  "generator": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/4420",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:video/5927",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "icon": "https://files.example/media/o_nVmlIhuRjOIALmgYljF.jpg",
+  "inReplyTo": "did:key:zgJi1PBqoAH3Rr3BrKjNAm",
+  "location": [
+    "https://objectstorage.example/objects/2ce49a03-fcb1-4da6-b508-b4c949272c37",
+    {
+      "type": "Place",
+      "name": "Nova's bench",
+      "latitude": 3.8476,
+      "longitude": 76.0796
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "preview": {
+    "type": "Page",
+    "id": "https://files.example/note/kK9gL_mh8d4G7AKt_22WM",
+    "name": "gardening"
+  },
+  "published": "2021-07-21T06:37:41Z",
+  "replies": "did:plc:iU4arAZ0qi19hgnm9YyIm",
+  "startTime": "2023-10-07T03:02:55Z",
+  "updated": "2021-01-24T14:10:23Z",
+  "url": [
+    "https://aggregator.example/video/5927",
+    "https://photos.example/video/5927"
+  ],
+  "partialObject": false
+}

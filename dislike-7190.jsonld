@@ -1,0 +1,145 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DislikeAction": "https://schema.org/DislikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/user/kai/dislike/7190",
+  "type": [
+    "Dislike",
+    "Activity",
+    "DislikeAction"
+  ],
+  "actor": [
+    "https://calendar.example/actor/5099",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01GM9Y4AF4JX2JKZ7V9XQY4R3Q",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "altitude": 18.9373,
+  "attachment": [
+    "urn:uuid:3b58fe6e-6bfc-4756-8ba5-9d2d1fa05cb5",
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/rio/note/0497600e-73d8-491c-ba2b-e0a27e8b1241"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/dislike/7190",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "attributedTo": [
+    "https://relay.example/user/sam/actor/5410",
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/01F305W4PAKHDBP1T2NDSK5NNT",
+      "name": "Rio Okafor",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/ee283da7-5f16-400c-bf05-cc288bffcee2",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/376ae5c7-87ca-4afa-829b-db82f34cc8ad"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/actor/14b49f63-eaf2-4bb8-8b57-353773c0cdc1"
+    }
+  ],
+  "bcc": [
+    "https://gateway.example/user/rio/actor/514ea72c-db40-4d90-aee0-f8d851338dd3",
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/01GQ2SD66EQAA7S7C7ZZJQPAZZ",
+      "name": "Sam Dlamini",
+      "inbox": "https://objectstorage.example/user/rio/inbox"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "urn:uuid:0119473e-7a14-46a0-b5f7-aa1ce172363d",
+    "mediaType": "image/png"
+  },
+  "contentMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "ga": "The collective votes on new plots every equinox. (ga)"
+  },
+  "endTime": "2023-03-06T08:52:59Z",
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "did:web:social.example:users:kai"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e2ccec37-062a-4d94-ab64-5c64a96ae181",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/db838f99-f986-400e-b48e-66c2444ddbe3",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2025:dislike/7190",
+      "rel": "canonical"
+    }
+  ],
+  "location": [
+    "https://photos.example/user/mika/place/7190",
+    {
+      "type": "Place",
+      "name": "Nova's greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2025:place/7190"
+    }
+  ],
+  "nameMap": {
+    "en": "A rooftop garden feeds the office through the winter. (en)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "published": "2020-02-12T22:27:12Z",
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:94b95bfe-180e-41f7-b48a-607e8e369f11"
+  },
+  "tag": [
+    "did:key:zsHuaEBxaK3PKQIcS6Pl4c",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/objects/74f3141e-5b1d-4934-a0e2-136f3cb915de",
+      "name": "#vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/hashtag/W9R1iFJ5EU9qpjWSijqbj"
+    }
+  ],
+  "target": "https://objectstorage.example/dislike/7190",
+  "updated": "2022-05-28T06:59:59Z",
+  "url": [
+    "did:web:relay.example:users:nova",
+    "https://calendar.example/user/nova/dislike/7190",
+    "https://chat.example/dislike/7190",
+    "did:key:zcwjyMshQJlNhPhrxfDeY1"
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

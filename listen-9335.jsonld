@@ -1,0 +1,152 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://social.example/user/kai/listen/51fa5f81-cdb2-4e75-8983-ac055d5b9953",
+  "type": "Listen",
+  "actor": {
+    "type": "Application",
+    "id": "https://microblog.example/objects/bd7b3bc9-9251-4cce-b181-75bbe166adf6",
+    "name": "Lin Dlamini",
+    "preferredUsername": "dev"
+  },
+  "altitude": -36.2534,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/listen/9335",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/f60f171b-2150-42de-8274-64106e47ffe2"
+    }
+  ],
+  "attributedTo": [
+    "https://files.example/objects/5faee421-5780-4677-bd68-30fa22b1e729",
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/61f8f024-3791-4837-a445-8e470320cf51",
+      "mediaType": "image/png"
+    }
+  ],
+  "audience": {
+    "type": "Group",
+    "id": "https://chat.example/actor/01N3ZAQJC0Q1SCWRCZDZX04XBF",
+    "name": "Nova Dlamini",
+    "preferredUsername": "lin",
+    "inbox": "https://objectstorage.example/user/rio/inbox"
+  },
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://social.example/user/kai/actor/72c0efc4-eb81-4a4c-8c71-324a011b1860",
+      "name": "Kai Okafor",
+      "inbox": "https://chat.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/156",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "urn:uuid:ed3e88b0-2ad7-4166-af2d-7cb7a7c50433",
+    "rel": "canonical"
+  },
+  "cc": {
+    "type": "Organization",
+    "id": "https://social.example/objects/c13ec10d-4293-469c-bc6c-047abd182189",
+    "name": "Mika Mbeki",
+    "preferredUsername": "mika",
+    "inbox": "https://relay.example/user/ana/inbox"
+  },
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": [
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:listen/9335",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/3d336e7b-297e-4e73-b958-675352cd8324",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/listen/01HK8T1MQATPAJSB8JTM4GZ4DM",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/listen/9335"
+    }
+  ],
+  "duration": "PT3H16M7S",
+  "endTime": "2023-12-13T07:56:52Z",
+  "icon": {
+    "type": "Image",
+    "url": "https://gateway.example/media/GfkBCK_J4k5NDCYJkOQo6.jpg",
+    "mediaType": "image/png"
+  },
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/RjOLTnwG18IdQ-_1nU79h.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/pAkw_ffPeYxN_VwIJRCjJ.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Article",
+    "id": "https://social.example/note/01JXKE1BT50M9Z35KK0HQAE6VB",
+    "name": "orchard"
+  },
+  "instrument": {
+    "type": "Link",
+    "href": "https://chat.example/user/nova/listen/e240135a-9f8e-4243-83d6-f18a10c754de",
+    "mediaType": "text/plain"
+  },
+  "mediaType": "video/mp4",
+  "result": {
+    "type": "Link",
+    "href": "https://chat.example/listen/9335"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2024-11-17T22:58:34Z",
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/4006d46d-5b09-41d4-b974-8c713d2c131a",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/listen/9335",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:d7a97707-6532-45c3-a52c-5795543b7e28",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "url": [
+    "did:web:chat.example:users:rio",
+    "https://calendar.example/user/xu/listen/77e27eb2-a91d-4e11-9fc6-ecf56ecdc8c7"
+  ],
+  "undoActivity": "https://files.example/undo/pw7TTTbNKekTQk4H1tamc"
+}

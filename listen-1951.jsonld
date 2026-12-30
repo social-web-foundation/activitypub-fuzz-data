@@ -1,0 +1,151 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ListenAction": "https://schema.org/ListenAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/listen/4hmFSlAL3bnNWIGuJjcBQ",
+  "type": [
+    "Listen",
+    "ListenAction"
+  ],
+  "actor": {
+    "type": "Organization",
+    "id": "https://chat.example/actor/tLpSjKKF2N4OLToidF5Sh",
+    "name": "Nova Dlamini",
+    "preferredUsername": "xu",
+    "inbox": "https://aggregator.example/user/sam/inbox"
+  },
+  "attributedTo": [
+    "tag:relay.example,2026:actor/4833",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01M8T6KT86ZDV7MRVFMKH9V1BT",
+      "mediaType": "text/html"
+    }
+  ],
+  "audience": [
+    "tag:objectstorage.example,2024:actor/6946",
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/user/rio/actor/e1a25b39-9731-42c9-a113-c3a1a150fdfe",
+      "name": "Dev Balogun",
+      "preferredUsername": "xu",
+      "inbox": "https://gateway.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01GWD1RQDESSX6WGFVAW44AZEX",
+      "mediaType": "text/html"
+    }
+  ],
+  "bcc": "did:plc:aO8LcOyPn4fneH9IjCsJy",
+  "context": {
+    "type": "Link",
+    "href": "https://chat.example/listen/1951"
+  },
+  "generator": "https://photos.example/user/lin/listen/1951",
+  "icon": [
+    "https://relay.example/media/uIXrxedhazxeerFXoWyD6.jpg",
+    "https://photos.example/media/Rwn64h8Tq56aqgZTSNHpv.jpg",
+    "https://social.example/media/ru3U0Wdtr3HqZVD3xeAdh.jpg",
+    "https://calendar.example/media/u6jUqmm9Kf-iU_KU1F1wn.jpg"
+  ],
+  "image": "https://chat.example/media/hsndF2Itpo1E3gHjCGDxa.jpg",
+  "inReplyTo": [
+    "https://files.example/user/rio/listen/1951",
+    {
+      "type": "Article",
+      "id": "tag:aggregator.example,2026:note/6410",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/user/kai/note/9120",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/listen/01FZ2459H2SJQK6GFYDE70JJVP"
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/place/01N3FVA2J9HA49QVQE40EYDX0B",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:place/1951",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2026:place/1951",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/place/01GAFABK6H9H256E5CGR107760",
+      "rel": "alternate"
+    }
+  ],
+  "mediaType": "text/plain",
+  "origin": [
+    "urn:uuid:bfacbd3a-78a9-4217-aeee-5c412c121594",
+    {
+      "type": "Link",
+      "href": "https://social.example/listen/EjLwRiSRKM4t3JGAr_LGa",
+      "mediaType": "image/png"
+    }
+  ],
+  "preview": [
+    "https://microblog.example/user/nova/listen/1951",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/01H0QC13RZCAKCSX906TGQCMXT",
+      "name": "orchard",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "replies": "urn:uuid:0609160e-e53f-4808-ba6d-6163ffd31af3",
+  "result": [
+    "did:web:objectstorage.example:users:nova",
+    "urn:uuid:ffb82b52-0091-4eab-972b-5e9585e3ffea"
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/hashtag/1951",
+      "name": "#seedlings"
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/mika/hashtag/1951",
+      "name": "#polytunnel"
+    },
+    {
+      "type": "Note",
+      "id": "tag:social.example,2025:hashtag/1951",
+      "name": "#greenhouse"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2023-11-10T05:13:14Z",
+  "url": "https://relay.example/objects/c6b028d8-01fc-4d1e-adcb-9332e82183a6",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

@@ -1,0 +1,201 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/user/rio/intransitiveactivity/ab4e8278-e5d9-409a-bedd-284d0b4296b9",
+  "type": [
+    "IntransitiveActivity",
+    "Action"
+  ],
+  "actor": [
+    "did:plc:kw7JAkbvYYHG6RQSHWkTb",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/8190",
+      "rel": "enclosure"
+    }
+  ],
+  "altitude": 6.9173,
+  "attachment": [
+    "tag:objectstorage.example,2026:intransitiveactivity/7042",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/kai/intransitiveactivity/7042",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "attributedTo": [
+    "https://relay.example/user/xu/actor/3045",
+    {
+      "type": "Service",
+      "id": "https://photos.example/actor/01K4JY8M3BYXZ0CAJP0CX6V7XW",
+      "name": "Nova Okonkwo",
+      "inbox": "https://calendar.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/59622369-f098-4f2f-818a-2c155e7d9e7d",
+      "rel": "webmention"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/r_e-mhjwNhHGY19YMZCen",
+      "name": "Mika Okafor",
+      "inbox": "https://aggregator.example/user/ana/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://photos.example/user/xu/actor/e3581282-1e62-47cd-94c6-e54103a294d4",
+      "name": "Ana Okonkwo"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/Rq9vqDJ2-yDEWFXPR5bKC",
+      "name": "Xu Okafor",
+      "inbox": "https://calendar.example/user/xu/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://chat.example/objects/e2b20033-7195-4c38-abe3-abc697f8a041",
+      "name": "Ana Balogun",
+      "inbox": "https://relay.example/user/xu/inbox"
+    }
+  ],
+  "bcc": [
+    "https://aggregator.example/objects/325b84fe-5906-4707-9757-08442dfe53aa",
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/981",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "cc": "https://chat.example/actor/3674",
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/user/xu/note/6533"
+    },
+    {
+      "type": "Article",
+      "id": "urn:uuid:bf9f7118-f151-497f-8653-124db92db2f2",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "duration": "PT1H19M59S",
+  "endTime": "2021-11-19T10:42:13Z",
+  "icon": "https://gateway.example/media/sHQxhKOwupzYYJfoyiXH5.jpg",
+  "image": [
+    "https://social.example/media/pi2e_BFwZ_naEyT6I0Xbp.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/lK_hkaUne3FHiJd1py103.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": [
+    "urn:uuid:fe8f8303-11e6-413c-bf68-762a84e185d7",
+    "https://social.example/intransitiveactivity/zSv-ajnKZKRHhimDmEKtX"
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Ana's bench",
+    "radius": 425.86,
+    "units": "miles"
+  },
+  "mediaType": "video/mp4",
+  "nameMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "origin": [
+    "https://photos.example/user/xu/intransitiveactivity/6d36f5b6-f5f4-4a73-a24c-2814b7b5855d",
+    "https://objectstorage.example/intransitiveactivity/7042",
+    "urn:uuid:0cf9ec46-9774-475e-85c2-19c219e60566",
+    "did:web:social.example:users:quinn"
+  ],
+  "replies": "did:plc:hMwBDFeGATb9yJqsQkvCI",
+  "result": {
+    "type": "Link",
+    "href": "https://objectstorage.example/objects/526e5b94-1aed-4ba1-8caf-8df8172d7bec",
+    "mediaType": "audio/mpeg"
+  },
+  "startTime": "2022-01-22T06:41:04Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": {
+    "type": "Mention",
+    "href": "https://aggregator.example/actor/6822",
+    "name": "Nova Okafor",
+    "attributedTo": [
+      {
+        "type": "Application",
+        "id": "https://social.example/actor/01NZMDX5ECV7HWSXVFQ8XZ4ZPW",
+        "name": "Dev Okonkwo",
+        "inbox": "https://photos.example/user/kai/inbox"
+      },
+      {
+        "type": "Link",
+        "href": "https://relay.example/actor/01JF631Z428A9S060XTVSF4VHW",
+        "rel": "preview"
+      }
+    ],
+    "preview": [
+      "https://relay.example/user/rio/mention/d058816d-9026-4acb-982b-7690e4b6fc1e",
+      "urn:uuid:b6bf93be-cdf2-44f3-85f0-a2236476fe52",
+      "urn:uuid:0dc12854-c9dd-4e77-8f80-e174bf3353ea"
+    ],
+    "rel": "https://files.example/mention/FYS8yCiJGiNvO4wG9paSp"
+  },
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/sam/intransitiveactivity/de075ac6-d13d-483b-84ba-a1af618d7c99",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:da23d05e-33c6-4664-849b-04b05061d00f",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:1c73ee81-13b3-48d5-a767-9c35093c8a01",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/intransitiveactivity/7042",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://calendar.example/user/kai/actor/0e3c336a-2dae-40e8-a975-dfb20c1f7813",
+    "mediaType": "audio/mpeg"
+  },
+  "url": [
+    "https://calendar.example/intransitiveactivity/01JS84B4ZRTPFT9QE0BD5NBYBT",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/intransitiveactivity/7042",
+      "height": 4400,
+      "hreflang": "fr",
+      "preview": "https://gateway.example/link/7042",
+      "rel": "https://chat.example/objects/1589740f-9146-4b30-99a4-6235a256c36d",
+      "width": 1118
+    }
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

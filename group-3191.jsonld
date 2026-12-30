@@ -1,0 +1,143 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7628"
+  ],
+  "id": "https://microblog.example/objects/873ebd76-6eaa-4032-982a-08039565fc9d",
+  "type": "Group",
+  "attachment": {
+    "type": "Link",
+    "href": "https://objectstorage.example/group/3191",
+    "mediaType": "text/plain"
+  },
+  "attributedTo": [
+    "https://gateway.example/objects/a9c3a4cb-41a5-40bd-af28-3d29785a8249",
+    "https://objectstorage.example/objects/2d9b4a1a-1781-4d64-b648-84bb7fbb1e5e",
+    "https://chat.example/actor/9162"
+  ],
+  "audience": [
+    "did:web:aggregator.example:users:ana",
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/9581",
+      "name": "Nova Mbeki",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/ana/actor/4751",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Person",
+      "id": "https://chat.example/objects/1633ffe9-c9a0-41f1-86e3-d71391e2f251",
+      "name": "Kai Okafor",
+      "preferredUsername": "sam",
+      "inbox": "https://files.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:inNTUFiUuIOHbER7G3NA3"
+    }
+  ],
+  "cc": [
+    "did:web:gateway.example:users:dev",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/rio/actor/7964",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": {
+    "type": "Note",
+    "id": "did:web:microblog.example:users:dev"
+  },
+  "following": "https://aggregator.example/group/01F4YN2AT8VBKS0SYEA6BV8YHA",
+  "image": [
+    "https://calendar.example/media/5wAqANuZKvlK1b1j_hnfn.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/mmIChM34zVVy1boMDYYDA.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/DBDPzYPlCSyY5QReAZCuU.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://gateway.example/group/UL5hyU0t97PJ9FZOgh-Eq",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/3492abec-6e1f-4c9c-975b-8758970a30b3",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "inbox": "https://calendar.example/group/01KWYW2Q2S2N80T8BHJB7ZF60Q",
+  "liked": "https://objectstorage.example/group/01JTXE3Z1XJZE0VJ2VDEQD8XNP",
+  "likes": "https://photos.example/group/mdKeuUb-v_QB1_UeKTMgt",
+  "location": [
+    "https://calendar.example/place/3191",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/place/3191",
+      "mediaType": "text/plain"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "outbox": "https://relay.example/group/01P3WYDHP30A3XJT8RVXHRWZ0R",
+  "preview": [
+    "https://chat.example/group/3191",
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/2317",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/c7617450-a1f2-448f-ade2-e4e8ef12dab7",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "published": "2026-05-22T14:21:30Z",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/markdown"
+  },
+  "streams": "tag:gateway.example,2024:group/3191",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "https://calendar.example/objects/618419e7-909d-45be-b884-7febbc32f772",
+    "name": "Kai Dlamini",
+    "height": 2741,
+    "mediaType": "audio/mpeg",
+    "width": 9835
+  },
+  "to": {
+    "type": "Service",
+    "id": "urn:uuid:ba5b7ff8-03de-4ae1-a9a4-322034eb7c4d",
+    "name": "Lin Okafor"
+  },
+  "url": {
+    "type": "Link",
+    "href": "https://photos.example/group/01N6A2AQBQB3WTB33B9CR5TQNE",
+    "hreflang": "mi",
+    "mediaType": "image/png",
+    "preview": {
+      "type": "Link",
+      "href": "https://files.example/link/3191",
+      "mediaType": "image/jpeg"
+    },
+    "rel": "https://microblog.example/link/rG4RxFxEIJ8jocWJ94XKy",
+    "width": 2602
+  },
+  "movedTo": "https://aggregator.example/actors/pmd2WbPpI4bU_VByzrCoj"
+}

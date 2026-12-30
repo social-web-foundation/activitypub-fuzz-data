@@ -1,0 +1,160 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:gateway.example,2025:intransitiveactivity/2674",
+  "type": [
+    "IntransitiveActivity",
+    "Activity",
+    "Action"
+  ],
+  "actor": {
+    "type": "Service",
+    "id": "https://social.example/actor/01FE1GM7Z3SXCTAXE250WYMNZH",
+    "name": "Ana Mbeki",
+    "preferredUsername": "kai"
+  },
+  "altitude": -73.3842,
+  "attachment": {
+    "type": "Link",
+    "href": "tag:calendar.example,2025:intransitiveactivity/2674",
+    "mediaType": "application/ld+json",
+    "rel": "alternate"
+  },
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/2428",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01K7NNPHWJBNG9WFJRKKGJNF75",
+      "rel": "alternate"
+    }
+  ],
+  "audience": {
+    "type": "Person",
+    "id": "https://chat.example/user/nova/actor/8529",
+    "name": "Sam Balogun",
+    "preferredUsername": "dev"
+  },
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/objects/d0d277cd-59a6-4043-a665-82a438b08d3a",
+      "name": "Mika Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/f928aff3-5e5a-4099-9434-6c45acdc4e4d",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "tag:microblog.example,2025:actor/9786"
+  },
+  "context": {
+    "type": "Link",
+    "href": "tag:photos.example,2026:intransitiveactivity/2674",
+    "mediaType": "text/html"
+  },
+  "endTime": "2026-01-12T22:41:44Z",
+  "generator": [
+    "did:plc:ATplAN5ukadd3pN880Era",
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/I3b4Kdy_pxitmqE-xjT-o",
+      "name": "vermiculture",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/740bdbe5-6065-4237-844b-e01da729eaaf",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "icon": [
+    "https://calendar.example/media/ewvju6CXLe_kJ1LbMvY8v.jpg",
+    "https://files.example/media/qq6dCk3S_nV3ahLrSCFIf.jpg",
+    "https://aggregator.example/media/sXegQgrN6Dyn0UM8nIjyg.jpg",
+    "https://microblog.example/media/fCuS7CkkPzFIbq-DRwqhP.jpg"
+  ],
+  "inReplyTo": [
+    "urn:uuid:bc982c48-35a5-4903-bc75-3f13ef21d723",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/2248",
+      "name": "perennials",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/intransitiveactivity/2674",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "location": [
+    "https://social.example/objects/4637f98c-d56e-4b50-836f-26cdac963b48",
+    {
+      "type": "Place",
+      "name": "Quinn's bench",
+      "radius": 21.18,
+      "units": "m"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:52f7c6aa-9a01-4339-9ffa-eeaef80ca355"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/879abd7d-366d-4515-8cce-d11fe729cc3d",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:mvb1hjfBFJUPOWCzTM75s",
+      "mediaType": "text/html"
+    }
+  ],
+  "published": "2023-10-14T12:22:45Z",
+  "replies": "https://photos.example/collection/2674",
+  "startTime": "2026-07-06T14:06:56Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "target": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/objects/bf60fc44-dbdb-4fbe-8893-1bb97a3dd48d",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "did:plc:NZdjGn3B4zFmKN0G5QzKf",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "tag:social.example,2025:note/8777",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:8244613a-0669-4ecf-8f74-ceb254ec562b"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2021-08-13T12:51:58Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

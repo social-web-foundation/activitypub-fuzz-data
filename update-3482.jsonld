@@ -1,0 +1,212 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "UpdateAction": "https://schema.org/UpdateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/update/3482",
+  "type": [
+    "Update",
+    "UpdateAction"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:kai",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/01KDZ18BRX86EKQDA6AAMM4JZZ",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/sam/actor/2665"
+    }
+  ],
+  "altitude": 74.1346,
+  "attachment": [
+    "urn:uuid:7e62c752-a9e7-426e-8dad-a979c256bb39",
+    {
+      "type": "Note",
+      "id": "https://social.example/note/01PT8C69TKS0B9J95DM2CEDAHD",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/update/3482",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "attributedTo": [
+    "https://microblog.example/objects/6cd22411-3034-44a8-9148-69312dfdc61d",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/9a112c23-dd7a-486b-b3da-d7aa1d723f38",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://chat.example/user/quinn/actor/4706"
+  },
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/user/kai/actor/7941",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "sam",
+      "inbox": "https://calendar.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:actor/9018",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "bto": "https://files.example/actor/01KK14MAVJZPT2XNGE0D3CN6N0",
+  "cc": "urn:uuid:168fbfc7-ea85-43fa-a692-6b2248af9180",
+  "duration": "PT8H32M10S",
+  "endTime": "2024-12-20T20:48:02Z",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/_YUyjUxQ4NOtecfp8p1cp",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:bed56a94-c798-48a0-ac60-229c4a6926aa",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "icon": [
+    "https://relay.example/media/bSL93Phy_HXHj5v6-E1NN.jpg",
+    "https://gateway.example/media/L-0H9WiwGVfbtjL5ASjE3.jpg",
+    "https://gateway.example/media/KQd-hvMT7_5atXtKICJUw.jpg",
+    "https://relay.example/media/GBmiFS7amwOM5_PljCi_g.jpg"
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/RpKxtUgy6XPd69ts1O5VS.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/4WNVTrcjTdF47ByCGFdOl.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/nAyqdyALhqVmxz9D47o9K.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "urn:uuid:742345eb-7f7b-4f99-92a7-bd4d84cfdf47",
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/kai/note/1f94027f-c07d-4569-840b-b6ea7ad2403f",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/update/304062ff-2d2c-4fb6-994b-b74e05955e05",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Xu's greenhouse"
+    },
+    {
+      "type": "Place",
+      "name": "Sam's allotment"
+    },
+    {
+      "type": "Place",
+      "name": "Kai's allotment",
+      "latitude": 8.9178,
+      "longitude": 133.2862
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "origin": [
+    "tag:chat.example,2024:update/3482",
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:update/3482",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:c5c1453a-ec00-4675-a438-d46b171772ab",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/rio/update/3482",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/update/PJ2B0X2MKKqk7N2vEqzj7"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/sam/update/8d2e89f6-322a-44e5-9c90-4ed9fb16dd1f",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "published": "2025-02-05T12:34:10Z",
+  "replies": "https://microblog.example/collection/3482",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2025-05-12T16:08:58Z",
+  "tag": {
+    "type": "Mention",
+    "href": "https://aggregator.example/user/sam/actor/7258dfed-7ad8-4bb7-a607-80ba70443ef3",
+    "name": "Xu Okafor",
+    "attributedTo": [
+      "did:web:calendar.example:users:mika",
+      {
+        "type": "Application",
+        "id": "urn:uuid:d3d9f6a0-6e77-40cd-8184-6a0cd5989e25",
+        "name": "Dev Okafor",
+        "inbox": "https://calendar.example/user/ana/inbox"
+      }
+    ],
+    "preview": {
+      "type": "Link",
+      "href": "urn:uuid:81f4e03b-d759-4cb2-a15d-9259060b7894",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  },
+  "target": {
+    "type": "Note",
+    "id": "https://files.example/user/lin/note/6931beb3-718a-4710-9b7a-f748cc54376c",
+    "name": "greenhouse"
+  },
+  "url": "https://chat.example/update/3482",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

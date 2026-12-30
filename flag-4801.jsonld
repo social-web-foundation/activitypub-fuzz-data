@@ -1,0 +1,145 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/user/lin/flag/9b846285-fffb-4555-a0a3-262766b917df",
+  "type": [
+    "Flag",
+    "Activity",
+    "Action"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "urn:uuid:74ad01d6-6330-42af-ac69-289b4128bad6",
+    "mediaType": "text/plain",
+    "rel": "enclosure"
+  },
+  "altitude": 80.2564,
+  "attachment": {
+    "type": "Document",
+    "id": "https://chat.example/user/rio/note/5200",
+    "name": "gardening"
+  },
+  "attributedTo": [
+    "urn:uuid:a9705518-c873-40ab-a72a-1429ff8f1f9a",
+    {
+      "type": "Application",
+      "id": "https://relay.example/user/quinn/actor/0f99d2c9-62b7-447d-9e5b-bfb4b47f1be5",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01P5ZHWDC12SCNEP3TFE267JTS",
+      "rel": "enclosure"
+    }
+  ],
+  "audience": "tag:aggregator.example,2024:actor/2755",
+  "cc": "https://relay.example/user/kai/actor/30fece0b-dec4-490b-aa30-afbcb4e46eb8",
+  "content": "A rooftop garden feeds the office through the winter.",
+  "duration": "PT6H15M53S",
+  "endTime": "2023-03-17T10:54:04Z",
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/YIBrSac6mG_LNQLJ1BP8s.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/5PpJtydSeWmfAcjb-0LiM.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/WJltX-6Vs2_PxRA8sV7sz.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/QruyU-GmZ9ksfpq8vaUkT.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/CKtlllTPwGadWwqLuBKRX.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/mlZhxMRvNiZsn6gRmdGp5.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://microblog.example/flag/7oYrSswEZip-bYn5SYvMM",
+    {
+      "type": "Link",
+      "href": "https://relay.example/flag/4801",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "object": {
+    "type": "Link",
+    "href": "urn:uuid:887e1c51-ec21-4c93-9a0e-a9ff9e7522cb",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "preview": "https://photos.example/user/dev/flag/4801",
+  "published": "2022-04-21T12:50:43Z",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-12-22T04:06:27Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "to": [
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/objects/5bc47281-e2d1-4767-92fb-7a3000486a90",
+      "name": "Xu Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2026:actor/6706",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "updated": "2024-09-14T16:01:52Z",
+  "url": {
+    "type": "Link",
+    "href": "https://social.example/flag/eKCK54QV5ajd6_Hz-DN_t",
+    "attributedTo": [
+      {
+        "type": "Application",
+        "id": "https://aggregator.example/actor/01GJTHR9WMFB07WSWQPYW3XZC7",
+        "name": "Xu Dlamini",
+        "preferredUsername": "lin",
+        "inbox": "https://aggregator.example/user/lin/inbox"
+      },
+      {
+        "type": "Link",
+        "href": "https://chat.example/actor/01P3MP9XP99C79534W9KT2ARPX",
+        "mediaType": "audio/mpeg",
+        "rel": "preview"
+      }
+    ],
+    "preview": {
+      "type": "Link",
+      "href": "https://files.example/link/4801",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    "rel": "https://calendar.example/link/ijYywgqegNrrqt2ZV3wPb"
+  },
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

@@ -1,0 +1,142 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://calendar.example/user/xu/invite/5743",
+  "type": [
+    "Invite",
+    "Offer"
+  ],
+  "attachment": {
+    "type": "Link",
+    "href": "https://gateway.example/invite/s4zrF4rZZOyncbtwrFVV9",
+    "mediaType": "audio/mpeg",
+    "rel": "enclosure"
+  },
+  "attributedTo": {
+    "type": "Link",
+    "href": "did:web:calendar.example:users:sam",
+    "mediaType": "image/png",
+    "rel": "preview"
+  },
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "tag:relay.example,2026:actor/4508",
+      "name": "Mika Dlamini",
+      "inbox": "https://gateway.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01MDSJ6Y0CMH4W29EENF3X2W0Q"
+    }
+  ],
+  "bcc": [
+    "https://calendar.example/user/mika/actor/0fa0df12-f742-41b4-9ec6-0d68b8b8ae73",
+    {
+      "type": "Service",
+      "id": "urn:uuid:772241d5-d10f-4b75-a27d-4a2c691e255b",
+      "name": "Dev Balogun",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01NYWM1CEX761WNS2YD8813M31",
+      "mediaType": "text/plain"
+    }
+  ],
+  "cc": {
+    "type": "Group",
+    "id": "https://calendar.example/user/xu/actor/2229",
+    "name": "Kai Okonkwo",
+    "inbox": "https://aggregator.example/user/dev/inbox"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": {
+    "type": "Article",
+    "id": "did:web:relay.example:users:kai",
+    "name": "orchard",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "duration": "PT4H11M13S",
+  "generator": {
+    "type": "Document",
+    "id": "https://photos.example/user/mika/note/870a2524-c405-475d-a12c-063040e2016b"
+  },
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/invite/9LLxMo-vCK47Qy2L59WtR",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:QHIVGbi5KlP9wSbVSscLT",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://social.example/objects/acefe4e6-ed4b-41d4-9262-3f5b17ec1b4d",
+    "mediaType": "audio/mpeg",
+    "rel": "alternate"
+  },
+  "mediaType": "image/png",
+  "object": {
+    "type": "Link",
+    "href": "tag:photos.example,2024:invite/5743"
+  },
+  "origin": [
+    "urn:uuid:bc10b0a5-4489-4338-b8e4-28e01073fb1f",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/lin/invite/37ea9965-ed5a-4c27-9b3d-189b6c20d8be",
+      "mediaType": "text/html"
+    }
+  ],
+  "preview": [
+    "tag:files.example,2025:invite/5743",
+    {
+      "type": "Page",
+      "id": "did:web:calendar.example:users:quinn",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "published": "2024-10-05T20:28:30Z",
+  "replies": "https://photos.example/collection/5743",
+  "result": {
+    "type": "Link",
+    "href": "tag:calendar.example,2026:invite/5743"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2024-12-14T12:18:00Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "target": [
+    "https://gateway.example/user/mika/invite/e03b0df5-40f4-4910-8edb-816952d79b38",
+    {
+      "type": "Article",
+      "id": "https://social.example/note/01MPCFEA4PSXX7VH4ZANKBWA3T",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "to": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:7cbd01ac-9c0e-43cd-b058-f6b2d5374675",
+      "name": "Sam Okonkwo",
+      "inbox": "https://microblog.example/user/lin/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "urn:uuid:1ba801be-0993-4754-bbac-3189e1951495",
+      "name": "Nova Okonkwo"
+    }
+  ],
+  "updated": "2022-12-09T06:32:17Z",
+  "networkTime": 14264100040859598792
+}

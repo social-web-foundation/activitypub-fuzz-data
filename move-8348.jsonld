@@ -1,0 +1,160 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/user/mika/move/8348",
+  "type": [
+    "Move",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:f694611c-87b6-4ce6-a0f9-5319aa3d4611",
+      "mediaType": "text/html",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/dev/actor/6462"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/81a2e889-a715-4f9e-b725-d849c35b93d9",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01NYYTJH15KYFZZYZSVC9YHRA8",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "attachment": [
+    "https://microblog.example/move/8348",
+    "https://aggregator.example/move/RXLRcXbiqaQW8MQkGytJJ",
+    "urn:uuid:dc233dd9-d506-4b7d-b8ce-9cdfefe5508b",
+    "https://chat.example/objects/4431e225-8e73-41cd-8a84-3763e664d703"
+  ],
+  "attributedTo": [
+    "did:key:zCxKsrQcHmpqMBBQpO7JmO",
+    {
+      "type": "Person",
+      "id": "https://social.example/actor/01MK2HKM34E3BJQKKM3EG33W53",
+      "name": "Lin Balogun",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/kai/actor/1902",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "audience": "https://files.example/user/nova/actor/bae723ba-5246-4c29-ba56-b371bc3e9a75",
+  "cc": "as:Public",
+  "duration": "PT6H13M47S",
+  "endTime": "2021-06-14T03:04:24Z",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:38f9f605-b3c7-4ac7-ad32-6866bbb39e81",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/move/695c2c57-f6e0-4a92-9f23-e532ef0c05fe",
+      "mediaType": "image/png"
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://relay.example/media/wyMPgxDOzp6z6fXqpwsFf.jpg"
+  },
+  "inReplyTo": [
+    "https://relay.example/move/-XNTTRFiCwrDE1-wKSihI",
+    "https://relay.example/move/c2eXeRiT0NllekV8ELrXY",
+    "https://photos.example/user/sam/move/dbf2da9a-12c1-4aa3-a8a1-c9bae66a664a"
+  ],
+  "instrument": {
+    "type": "Note",
+    "id": "tag:calendar.example,2026:note/5702",
+    "name": "gardening"
+  },
+  "location": [
+    "https://chat.example/place/lGTRDc2TIoXJx7fHJtNHB",
+    "https://calendar.example/place/8348",
+    "https://objectstorage.example/place/p4tgxvjU2RBrF1YAV8tR0"
+  ],
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "origin": [
+    "tag:objectstorage.example,2025:move/8348",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/nova/note/4ecf0327-e744-4001-a218-88a2babb7c56",
+      "name": "seedlings",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "preview": [
+    "https://microblog.example/objects/ace905a9-519d-4d34-84e6-e2f57549cb65",
+    "https://social.example/user/ana/move/270c198e-4d65-4448-b313-2c4d28169070",
+    "https://objectstorage.example/move/01GF409NATA6HYB7C0DGSBY93P"
+  ],
+  "published": "2021-05-20T22:48:56Z",
+  "replies": "https://chat.example/user/sam/collection/0f85ab20-73b6-40f3-8ee9-9a46b21915fd",
+  "result": [
+    "https://microblog.example/move/8348",
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/01K94PEAAMFZYBNAR73Z6B21D1",
+      "name": "vermiculture",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/move/01K63T0QH8CQZ27TSQPYFNKJDK",
+      "mediaType": "image/png"
+    }
+  ],
+  "startTime": "2019-07-16T08:10:46Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    "https://relay.example/objects/bacf768a-753f-447e-86f9-5819266e0e3c",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/e84b0ad6-e264-49ca-8b5e-db05e7e8b200",
+      "name": "#seedlings"
+    }
+  ],
+  "target": [
+    "https://social.example/user/xu/move/db12b67d-10a4-4105-baeb-ee4378819e29",
+    {
+      "type": "Link",
+      "href": "urn:uuid:a19e4a54-0057-4779-9d52-ee74b6252f32",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "to": [
+    "https://relay.example/actor/01MSR03TJTFGZDEDK31DN88WFH",
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:actor/6463",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "updated": "2024-11-13T14:16:27Z",
+  "url": "https://calendar.example/move/01M1Q0RDHB4P5DCZ44MJMCCBZH",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

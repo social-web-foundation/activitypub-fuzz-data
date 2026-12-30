@@ -1,0 +1,142 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Flag",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "https://social.example/objects/fdd2bf5d-56ab-4fbc-93b7-0a3c577a0070",
+      "name": "Sam Balogun",
+      "preferredUsername": "sam",
+      "inbox": "https://aggregator.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/actor/6166e599-4914-4421-92b4-128a9d492774",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "did:plc:qASfOdI09JDriwU4qZOiu",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/flag/C1WnghFBQBiyEDoNAihjY",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/aea5301e-a35c-4ef1-adb6-648a136189d2",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": "https://aggregator.example/actor/XPvZvYBa7ASPIZUNaYmif",
+  "bcc": "as:Public",
+  "bto": [
+    "https://objectstorage.example/actor/7095",
+    "tag:relay.example,2026:actor/7136",
+    "tag:objectstorage.example,2024:actor/5075"
+  ],
+  "cc": "https://aggregator.example/actor/wiK8A7jZEpQWHdm2ggFyA",
+  "duration": "PT2H35M40S",
+  "endTime": "2019-01-24T14:38:15Z",
+  "generator": [
+    "tag:social.example,2025:flag/4489",
+    {
+      "type": "Article",
+      "id": "https://social.example/note/6uSaD9rN1nr0EW7PwOxpi"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:1MwkEKfOn9Fu7cHHP2ukb",
+      "rel": "canonical"
+    }
+  ],
+  "icon": [
+    "https://photos.example/media/p2Rl9btiLQWHBP5T8CWz7.jpg",
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/Du3v_IYB45ksVuU0jtkIW.jpg"
+    }
+  ],
+  "image": "https://relay.example/media/YBPc_E72b5CfZSWDAT3PU.jpg",
+  "inReplyTo": {
+    "type": "Note",
+    "id": "https://chat.example/note/9046",
+    "name": "seedlings",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "instrument": [
+    "https://files.example/objects/1b5da498-1488-455d-a40f-d5ff1dacc377",
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2025:flag/4489",
+      "mediaType": "text/plain"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "https://chat.example/place/4489",
+    "mediaType": "text/html",
+    "rel": "alternate"
+  },
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "en": "A rooftop garden feeds the office through the winter. (en)",
+    "de": "A rooftop garden feeds the office through the winter. (de)"
+  },
+  "published": "2023-12-25T02:13:22Z",
+  "replies": "did:web:aggregator.example:users:kai",
+  "result": {
+    "type": "Note",
+    "id": "https://calendar.example/note/01MZQVS4RGPJF53CDW35CVY7QR",
+    "name": "gardening",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "startTime": "2020-05-18T15:34:13Z",
+  "tag": [
+    "did:plc:7MxslGdhzp33bBfPtsgSd",
+    "https://relay.example/user/xu/hashtag/4489"
+  ],
+  "to": {
+    "type": "Group",
+    "id": "https://calendar.example/user/xu/actor/5210",
+    "name": "Xu Balogun"
+  },
+  "url": {
+    "type": "Link",
+    "href": "urn:uuid:2b73e389-7030-4fab-bb52-0c0eaf989e6b",
+    "name": "The collective votes on new plots every equinox.",
+    "preview": [
+      {
+        "type": "Note",
+        "id": "https://files.example/user/nova/note/0bc28986-65b4-446f-a8bd-89fb2dd25aa9",
+        "name": "greenhouse",
+        "content": "Rainwater barrels line the north fence by the tool shed."
+      },
+      {
+        "type": "Link",
+        "href": "urn:uuid:7ed4b2ca-2fc0-401a-961b-40c6ef25e02b",
+        "rel": "enclosure"
+      }
+    ],
+    "rel": "urn:uuid:f25b5d12-4b34-45a1-bfb1-0964a6b1b1fd",
+    "width": 7176
+  },
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

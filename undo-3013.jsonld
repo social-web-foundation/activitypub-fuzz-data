@@ -1,0 +1,159 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://files.example/undo/3013",
+  "type": "Undo",
+  "actor": {
+    "type": "Link",
+    "href": "https://files.example/user/dev/actor/418",
+    "mediaType": "text/plain"
+  },
+  "altitude": 27.1109,
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "https://social.example/note/01JBPDEQ8M4D0JMHZWPEQZ2BT8",
+      "name": "seedlings"
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/mika/note/9639",
+      "name": "seedlings",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/user/lin/note/bb953474-e6d6-4723-b12c-149ac01c9460",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "audience": [
+    {
+      "type": "Person",
+      "id": "https://microblog.example/user/rio/actor/bb615be3-455b-4eea-9a0c-eba8a910bc86",
+      "name": "Kai Okafor",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/actor/8601",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://files.example/user/kai/actor/3034",
+    "mediaType": "image/jpeg"
+  },
+  "bto": "urn:uuid:3ecf7582-8b95-4173-85cf-8cf351240c9b",
+  "cc": [
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/user/ana/actor/5696",
+      "name": "Lin Balogun",
+      "inbox": "https://gateway.example/user/nova/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "tag:calendar.example,2025:actor/3560",
+      "name": "Lin Okonkwo"
+    }
+  ],
+  "duration": "PT11H44M5S",
+  "endTime": "2025-03-17T17:28:05Z",
+  "icon": [
+    "https://objectstorage.example/media/-9H2lDIyWfr0nmKsgeL7D.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/P1-T4WzUlb-pNzdKAOqj7.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    "https://files.example/media/CP-mXNreuIXiE3uMhd5TQ.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/LDYQYYyzwsN1Q8VIKl7IR.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/abeepw9ojk9JJyc2FZszW.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://calendar.example/undo/3013",
+    {
+      "type": "Note",
+      "id": "urn:uuid:922bf5b9-f3b8-44ec-abb1-7ff52c6fa2dd"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/undo/TU6bgXLqtnkux_mwy9SKW",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Rio's greenhouse",
+    "latitude": -6.7726,
+    "longitude": 16.7842
+  },
+  "mediaType": "text/plain",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "origin": "did:plc:Bz8FfGzG6PZkSM9UoaG1w",
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/kai/note/98eca638-f6d8-4ed2-88df-e0d83a5da719",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:9579c68e-b52e-4fbe-aa9e-d279d2cd6755",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "tag:files.example,2025:collection/3013"
+  },
+  "result": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:90c80a49-3128-48bd-9c67-b6a3b256b583",
+      "name": "polytunnel",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/undo/01H74SAS1MF7GM4WY0TNM5XBNN",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "startTime": "2019-06-04T14:44:18Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "target": {
+    "type": "Link",
+    "href": "did:web:photos.example:users:rio"
+  },
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/objects/060ba74d-9ce7-49e8-b547-332a1bcaba75",
+      "name": "Quinn Balogun",
+      "preferredUsername": "nova"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2020-12-17T14:38:55Z",
+  "url": {
+    "type": "Link",
+    "href": "https://chat.example/user/xu/undo/3013",
+    "height": 2884,
+    "mediaType": "application/ld+json"
+  }
+}

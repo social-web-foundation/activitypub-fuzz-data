@@ -1,0 +1,134 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "JoinAction": "https://schema.org/JoinAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/objects/65422a5e-fcc8-48d6-9443-ff2b638c393e",
+  "type": [
+    "Join",
+    "Activity",
+    "JoinAction"
+  ],
+  "actor": [
+    "https://photos.example/actor/2171",
+    {
+      "type": "Person",
+      "id": "https://microblog.example/actor/4zoxB3NA6Ggc4nP_UpAa9",
+      "name": "Mika Dlamini",
+      "inbox": "https://gateway.example/user/sam/inbox"
+    }
+  ],
+  "altitude": 0.4202,
+  "attributedTo": [
+    "did:web:social.example:users:kai",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/quinn/actor/0ff930d4-882c-4882-85d4-416db8ddd60b",
+      "mediaType": "text/html"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "tag:chat.example,2026:actor/9885",
+      "name": "Lin Okafor",
+      "preferredUsername": "xu",
+      "inbox": "https://social.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:ana",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bcc": {
+    "type": "Organization",
+    "id": "https://chat.example/objects/67ca33a8-414d-458b-b553-919f8f7b5d1d",
+    "name": "Sam Okafor",
+    "preferredUsername": "mika"
+  },
+  "cc": [
+    "https://social.example/actor/7357",
+    "tag:social.example,2024:actor/3202",
+    "https://objectstorage.example/user/nova/actor/0e66b083-f2f5-4d63-8861-d9cf34754170"
+  ],
+  "context": [
+    "https://chat.example/user/lin/join/9956",
+    "https://chat.example/user/xu/join/9956",
+    "https://photos.example/objects/a302f22f-fa65-4780-922e-1bd0a77a0f8d",
+    "https://calendar.example/user/rio/join/9956"
+  ],
+  "duration": "PT2H44M16S",
+  "endTime": "2025-07-08T00:49:31Z",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "https://social.example/note/_NRc_wl3KAKfotcswA-9N",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01N1M7YJHAZW1HD8YBMGQ1PV53",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "https://files.example/note/BxyPkfntjIIwwPkCEmX7n",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "instrument": [
+    "https://relay.example/user/dev/join/daf1cb6c-3901-4dae-b140-704a99e14e7e",
+    {
+      "type": "Document",
+      "id": "https://files.example/user/dev/note/7702",
+      "name": "perennials",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "nameMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "ga": "The collective votes on new plots every equinox. (ga)"
+  },
+  "object": "https://aggregator.example/join/01NTH0A7DQDNDN508E99WEZDXB",
+  "origin": "urn:uuid:a1be538a-1a77-45ee-85ac-cb8b1dbe4b24",
+  "published": "2026-10-19T10:58:07Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/objects/5a5d089e-28fe-421c-b2a2-29dd5457fe22"
+  },
+  "result": [
+    "https://photos.example/join/7gOPd-83RKmt0I9FShmfb",
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2025:join/9956"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2021-12-15T15:29:38Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": {
+    "type": "Note",
+    "id": "https://aggregator.example/user/lin/hashtag/f789f578-4e17-40f8-a375-a451d27b9a9b",
+    "name": "#apiary"
+  },
+  "target": [
+    "https://gateway.example/join/01K0857JF6JWRRQDCHJGTXAS7T",
+    "https://relay.example/join/q0Lz1j_VTT7ZlG3bl6al2"
+  ],
+  "to": {
+    "type": "Link",
+    "href": "tag:objectstorage.example,2025:actor/595",
+    "mediaType": "text/plain"
+  },
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

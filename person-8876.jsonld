@@ -1,0 +1,115 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/identity/v1",
+    {
+      "Person": "as:Person",
+      "Organization": "as:Organization",
+      "name": "as:name",
+      "url": {
+        "@id": "as:url",
+        "@type": "@id"
+      },
+      "image": {
+        "@id": "as:image",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/user/lin/person/8876",
+  "type": "Person",
+  "altitude": 79.8892,
+  "attachment": [
+    "https://gateway.example/user/sam/person/8876",
+    "https://files.example/user/kai/person/8876"
+  ],
+  "audience": [
+    "did:key:zGwgsS720A7XUTlzZSyBkR",
+    {
+      "type": "Link",
+      "href": "urn:uuid:cfa5e6b7-e78d-4c7d-a3e8-77344b93acf6",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "bcc": {
+    "type": "Organization",
+    "id": "https://chat.example/objects/80904a16-2848-4550-a96c-81e6c8416e59",
+    "name": "Nova Balogun",
+    "preferredUsername": "mika"
+  },
+  "bto": "urn:uuid:fb9843bb-0d42-45c5-862a-af4c48920fcf",
+  "cc": "as:Public",
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "duration": "PT9H39M28S",
+  "endTime": "2023-11-07T14:49:22Z",
+  "followers": "urn:uuid:53aef33c-cf91-4839-967f-8feaf5bd3c52",
+  "following": "https://files.example/person/8876",
+  "icon": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/82t1hfrjD6LDcgHcrfekH.jpg"
+  },
+  "inReplyTo": [
+    "https://photos.example/person/01MGNYRHA9X3HQAPC747WBGKB4",
+    {
+      "type": "Article",
+      "id": "https://files.example/note/9113",
+      "name": "harvest"
+    }
+  ],
+  "inbox": "https://social.example/person/8876",
+  "liked": "https://gateway.example/person/8ksbsj0slTr4aY4rYclK-",
+  "likes": "https://chat.example/user/nova/person/d0404266-433e-49db-b442-2b1b792992a7",
+  "location": [
+    "https://photos.example/user/quinn/place/8876",
+    "https://objectstorage.example/place/oUMZQ_05HnItV4vkJXDkD",
+    "https://social.example/place/01HE2WQSPH6NVYC37F6GTP637S"
+  ],
+  "mediaType": "text/plain",
+  "outbox": "https://aggregator.example/person/6WHYAAHik_VRwEgEv9G1f",
+  "preferredUsername": "nova",
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/kai/person/8876"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2025:person/8876",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/dev/person/8876",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/person/8876",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "published": "2022-08-07T19:59:59Z",
+  "shares": "https://calendar.example/user/kai/person/fa35ac48-38e4-4b33-baa4-eecff28ae272",
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/markdown"
+  },
+  "summaryMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+  },
+  "tag": [
+    "https://aggregator.example/hashtag/8876",
+    {
+      "type": "Note",
+      "id": "https://relay.example/hashtag/01MCXR7C9547NM0XG9HK3MQFWD",
+      "name": "#harvest"
+    }
+  ],
+  "givenName": "Ana",
+  "familyName": "Balogun"
+}

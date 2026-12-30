@@ -1,0 +1,158 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany"
+  ],
+  "id": "https://objectstorage.example/user/sam/event/f730e41b-694c-4661-9fb0-d6a591e9ee20",
+  "type": "Event",
+  "attachment": [
+    "https://photos.example/event/01G9AQJESERNE3BHYN5TZ15W3F",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/01J6351KKMPQE2KNP1CYPV9KKE",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/event/5788",
+      "rel": "preview"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Organization",
+      "id": "https://chat.example/user/lin/actor/8ee7db27-f831-4a3f-b9b2-91157b267a37",
+      "name": "Mika Balogun"
+    },
+    {
+      "type": "Application",
+      "id": "urn:uuid:07a8f703-0066-4e7b-8500-47d53d4e0ddf",
+      "name": "Xu Mbeki",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/8297",
+      "name": "Kai Mbeki",
+      "inbox": "https://chat.example/user/sam/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/objects/c171b76c-1575-43f0-84e5-0078a149c3bf",
+      "name": "Mika Balogun",
+      "inbox": "https://aggregator.example/user/lin/inbox"
+    }
+  ],
+  "audience": "urn:uuid:46c6aa66-b1df-44bb-ac82-0fe69aa5498e",
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:26e2fd60-40d9-4b60-ae08-4a04589f7b66"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:mika"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:vECyLBTWYfUumOTaMk7iz",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/kai/actor/6e5f2277-17c2-4fdb-a31d-3c085e1317aa",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Application",
+      "id": "https://social.example/user/lin/actor/5576",
+      "name": "Xu Mbeki",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/m4BD9dr7ezTT197LcVEUQ",
+      "name": "Dev Dlamini"
+    }
+  ],
+  "contentMap": {
+    "ga": "Seedlings harden off in the cold frame until June. (ga)",
+    "de": "Seedlings harden off in the cold frame until June. (de)"
+  },
+  "context": [
+    "https://calendar.example/objects/8937ce64-ce63-4dc7-af15-5ade33c09bc7",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/event/hepTy2GkseQl_uFsvUx92",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "endTime": "2021-06-12T19:33:53Z",
+  "generator": "tag:aggregator.example,2026:event/5788",
+  "image": [
+    "https://relay.example/media/8Axk76ggfBoKfUbM3bBQc.jpg",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/qvEq--2k7X1BvXTWcLZ3W.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://microblog.example/user/lin/event/75c9ed5b-86e3-4370-a429-01a2e0a54328",
+    {
+      "type": "Article",
+      "id": "https://social.example/note/01F2N5JQ7DSJWPNN6JMDBC7FEN",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Sam's allotment",
+      "radius": 478.8,
+      "units": "cm"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:FmMfG6LsVIy1sLSOfu0PL",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "preview": [
+    "https://aggregator.example/event/5788",
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/01HCTZBMWXNPSNXC471K9NDBJP"
+    }
+  ],
+  "published": "2021-12-23T18:09:14Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://photos.example/user/rio/collection/1d7926e7-f100-4fbf-86be-46dee3917441"
+  },
+  "startTime": "2024-12-20T23:31:33Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/hashtag/5788",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/user/kai/actor/7698",
+      "sensitive": true
+    }
+  ],
+  "updated": "2025-11-14T07:25:25Z",
+  "url": [
+    "urn:uuid:37474f08-7afb-48a1-bd93-437fb0567345",
+    "https://relay.example/objects/65ab96eb-b037-4cc6-b178-a2bdde71d2d2",
+    "https://microblog.example/user/nova/event/d31bb9d6-a7b0-4cae-b605-4edf308593b5"
+  ]
+}

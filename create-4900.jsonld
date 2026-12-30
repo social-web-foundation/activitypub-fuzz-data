@@ -1,0 +1,154 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "CreateAction": "https://schema.org/CreateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/create/4900",
+  "type": [
+    "Create",
+    "CreateAction"
+  ],
+  "actor": {
+    "type": "Group",
+    "id": "https://calendar.example/user/dev/actor/405",
+    "name": "Ana Okonkwo",
+    "preferredUsername": "xu"
+  },
+  "altitude": -41.5421,
+  "attachment": [
+    "https://objectstorage.example/create/PGD91M5jZeGeYeNECxWX4",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/xu/note/441ce9d5-783b-49f6-9e80-cf905d0f100d",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/sam/create/4900"
+    }
+  ],
+  "attributedTo": [
+    "https://social.example/actor/8946",
+    {
+      "type": "Organization",
+      "id": "did:plc:QaYap8waNlKRFZJ1Ekgjo",
+      "name": "Quinn Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/JTiaxGJSSfdX6f-2H9XVU",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/rio/actor/55f250a9-c02b-4c56-8066-e0aa39a8e406",
+    "rel": "webmention"
+  },
+  "cc": [
+    "https://microblog.example/actor/01NDK40HMC2B4CCQJ6QEZ8PEHH",
+    {
+      "type": "Link",
+      "href": "urn:uuid:3074e951-83ce-40bb-8177-aa9bbb668c93"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/user/quinn/note/f7aa61d0-b9d0-44f4-8fd8-e3b6ddc0b304",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Article",
+      "id": "https://relay.example/note/9629",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/2531",
+      "name": "compost",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "duration": "PT5H41M15S",
+  "endTime": "2026-04-13T07:11:44Z",
+  "generator": {
+    "type": "Article",
+    "id": "tag:chat.example,2025:note/1761"
+  },
+  "icon": [
+    "https://aggregator.example/media/LTdiUBhJlE-ExMBZzBNMm.jpg",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/JXLPe_DcdJTnbv_MDH1Lf.jpg"
+    }
+  ],
+  "image": [
+    "https://microblog.example/media/nKuly1w6wVegKsQunBXV_.jpg",
+    "https://objectstorage.example/media/Z4B7ZeYdlXYHa0po3ZSRT.jpg"
+  ],
+  "inReplyTo": {
+    "type": "Article",
+    "id": "https://gateway.example/note/9003"
+  },
+  "location": "tag:social.example,2025:place/4900",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/objects/2b35cca0-535c-4455-acd5-dbca03c03f82",
+      "name": "orchard",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/97e619bc-50ee-4549-ae50-c1181359ed01",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "preview": "urn:uuid:95b4adca-d43f-476b-adb0-eb6ef54de9e2",
+  "published": "2023-10-17T07:01:07Z",
+  "replies": "https://files.example/collection/01FJMEPHA0G4YHQ9BSG8YXSRN1",
+  "result": [
+    {
+      "type": "Page",
+      "id": "tag:objectstorage.example,2024:note/916",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/create/Q3Pf-biHXAVS49AajV0qU",
+      "mediaType": "text/plain"
+    }
+  ],
+  "startTime": "2019-11-28T12:45:57Z",
+  "summaryMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+  },
+  "tag": [
+    "tag:chat.example,2026:hashtag/4900",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/hashtag/01H744QZRBPX1SV5Z36ZJHXN3C",
+      "name": "#apiary"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/hashtag/ItG73HE98YvoSjchP64Fe",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2021-09-11T19:50:27Z",
+  "url": "https://files.example/user/lin/create/f8a08227-5410-4a19-9b07-cca07f8e1278",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

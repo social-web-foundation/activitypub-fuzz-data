@@ -1,0 +1,137 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany",
+    "https://w3id.org/fep/7628",
+    {
+      "as": "https://www.w3.org/ns/activitystreams#",
+      "as:movedTo": {
+        "@id": "https://www.w3.org/ns/activitystreams#movedTo",
+        "@type": "@id"
+      },
+      "fep7628": "https://w3id.org/fep/7628#",
+      "fep7628:movedTo": {
+        "@id": "https://w3id.org/fep/7628#movedTo",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://files.example/user/sam/group/5791",
+  "type": "Group",
+  "altitude": -45.4667,
+  "attachment": {
+    "type": "Link",
+    "href": "tag:photos.example,2026:group/5791"
+  },
+  "attributedTo": [
+    "urn:uuid:25f9d8ed-9547-41d3-81e6-f5ad86910d26",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:d666cd92-ace8-42e3-bec9-e8e2db9ffbe6",
+      "name": "Dev Balogun",
+      "preferredUsername": "mika",
+      "inbox": "https://relay.example/user/mika/inbox"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://photos.example/actor/01KGTWRJ4PSS3FJK7V10TK5BWW",
+    "mediaType": "image/png",
+    "rel": "webmention"
+  },
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "https://calendar.example/user/kai/actor/2201",
+      "name": "Ana Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://relay.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/sam/actor/15598b7c-d9af-4653-a66c-27e413e9e246",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "https://social.example/objects/07d93932-0fe1-4417-9a63-f91deba3f1a9",
+    "mediaType": "image/png"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": "https://files.example/group/01GMFV91GF4PE4ZF2WQ57F58V7",
+  "duration": "PT11H16M4S",
+  "endTime": "2020-03-01T18:21:54Z",
+  "following": "https://social.example/group/5791",
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "https://files.example/note/2784",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:ee69d944-a68c-40a8-8bb9-028aa5991f05",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "liked": "urn:uuid:f4f955a7-caea-46d7-a996-a7565bd5d594",
+  "likes": "https://objectstorage.example/group/01FBF13BSHRX1W0QM0YD6X8HTW",
+  "location": {
+    "type": "Place",
+    "name": "Ana's garden",
+    "latitude": -33.3283,
+    "longitude": 86.6352
+  },
+  "name": "A rooftop garden feeds the office through the winter.",
+  "outbox": "https://photos.example/user/nova/group/d6888269-b517-4e17-933f-76fd76a6738a",
+  "preferredUsername": "sam",
+  "preview": [
+    "https://microblog.example/objects/8dd6d008-3f31-4dcc-b983-ce4643b7f6e6",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/rio/note/277",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/group/Rkh1oDT79rfudH173CV-6",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "shares": "https://relay.example/group/5791",
+  "startTime": "2025-10-01T13:36:30Z",
+  "streams": "https://gateway.example/objects/5a4a3ba8-8436-4d24-b93e-353f85206d36",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "to": [
+    "urn:uuid:34bfcf63-c55b-4961-91e3-ed679cb2e67c",
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/01FVHYS5EZ9RHJ5AG5W15AB964",
+      "name": "Quinn Okonkwo",
+      "preferredUsername": "mika",
+      "inbox": "https://aggregator.example/user/quinn/inbox"
+    }
+  ],
+  "updated": "2024-10-01T08:08:53Z",
+  "url": "https://social.example/user/rio/group/5791",
+  "vcard:hasFN": "Ana Balogun",
+  "vcard:hasEmail": "mailto:sam@calendar.example",
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "9603 Maple Ave",
+    "vcard:locality": "Springfield",
+    "vcard:region": "NY",
+    "vcard:country-name": "United States",
+    "vcard:postal-code": "74478"
+  },
+  "vcard:hasURL": "https://calendar.example/users/sam",
+  "vcard:hasUID": "c7d8488d-e037-41cd-8372-89ff059eedf6",
+  "manuallyApprovesFollowers": true,
+  "as:movedTo": "https://chat.example/actors/Gn0ygP0YJq8Y-RJfXQKSW",
+  "fep7628:movedTo": "https://chat.example/actors/Gn0ygP0YJq8Y-RJfXQKSW"
+}

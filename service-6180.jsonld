@@ -1,0 +1,158 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "did:web:photos.example:users:lin",
+  "type": "Service",
+  "altitude": 81.3739,
+  "attachment": [
+    "tag:files.example,2026:service/6180",
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/1808"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://chat.example/user/xu/actor/fab4b9b6-8516-4575-abf6-b2406e47efba",
+      "name": "Ana Balogun",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:IVRRaqeJIvviZmoN0wqre",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "did:web:aggregator.example:users:kai",
+      "name": "Quinn Balogun",
+      "preferredUsername": "kai",
+      "inbox": "https://chat.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/dev/actor/9973",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/R30Lujaet-Ggbkn8q0WMD",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:rio"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:347d7d47-011d-411e-86fd-b3daf28fe356",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/dev/actor/31503336-f5ba-467c-bfbf-b64d55b1eb44",
+      "mediaType": "text/html"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "tag:gateway.example,2026:actor/8762",
+    "mediaType": "image/jpeg",
+    "rel": "canonical"
+  },
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    "https://files.example/service/6180",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/01KQF65RBR7PWH4QYNSBZMCYJX"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/service/01NDKG3Q07RSBZG41DHQDHR444",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT11H25M51S",
+  "endTime": "2025-01-04T13:46:35Z",
+  "followers": "https://calendar.example/service/01JWTP8WNVDY8DBQ17S0YD6MV0",
+  "generator": "https://objectstorage.example/user/mika/service/630f6378-5a56-4b55-8716-5fc43c637434",
+  "icon": {
+    "type": "Image",
+    "url": "https://microblog.example/media/si_26p1drf9weTUY_vnDA.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    "did:plc:TikQodZOzAuOLmiJLGOh6",
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/01PMTP5RS5K38FCNREZ8CJCCM5",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "inbox": "https://calendar.example/service/oMGPGcFJDwP4Zfi6nfake",
+  "liked": "https://photos.example/user/dev/service/5224399a-ff1d-49fe-b1b5-dcee350b15f2",
+  "likes": "https://gateway.example/user/sam/service/6180",
+  "location": [
+    "https://microblog.example/user/kai/place/9a2aeae0-e745-4d59-84ec-b6af890ea58d",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/kai/place/6180"
+    }
+  ],
+  "mediaType": "text/html",
+  "nameMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "preferredUsername": "ana",
+  "preview": {
+    "type": "Article",
+    "id": "urn:uuid:80ab66af-c990-49ef-8db3-e5fb27c57e13",
+    "name": "gardening"
+  },
+  "published": "2026-10-23T16:52:03Z",
+  "replies": "https://aggregator.example/collection/6180",
+  "streams": "https://photos.example/user/dev/service/6180",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    "https://photos.example/user/xu/hashtag/6180",
+    "https://photos.example/objects/4f9c5a05-cdc2-4a7b-ab1e-17b9368589c8",
+    "https://files.example/user/nova/hashtag/6180",
+    "did:key:zgBkxT3VAmqyd5EdI4XE9m"
+  ],
+  "to": "https://files.example/user/nova/actor/6747",
+  "updated": "2026-06-12T13:07:54Z",
+  "url": {
+    "type": "Link",
+    "href": "https://calendar.example/user/quinn/service/6bb1c491-9ab4-47e7-a893-97650d2f3fcd",
+    "height": 2047,
+    "mediaType": "image/jpeg",
+    "preview": [
+      "https://chat.example/link/rFH6oOiiqQuJKoob2-K_G",
+      "did:key:zmqGt0HKVCltRBtZ0AAdBi",
+      "did:key:zZJBKHkrzq8ggFwoM6NgSO",
+      "https://files.example/link/6180"
+    ],
+    "rel": "https://chat.example/objects/8834c9e3-c848-4689-a28c-07c21f393009"
+  },
+  "assertionMethod": [
+    {
+      "id": "did:web:photos.example:users:lin#assertion-key",
+      "type": "Multikey",
+      "controller": "did:web:photos.example:users:lin",
+      "publicKeyMultibase": "z6Mkp2uQYTmoBwpxsYooD766gQuT6QBPXJzjNuSvdXkcAXsq"
+    }
+  ]
+}

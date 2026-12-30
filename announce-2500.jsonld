@@ -1,0 +1,139 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/a427",
+    {
+      "source": "as:source",
+      "target": {
+        "@id": "as:target",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": "Announce",
+  "attachment": [
+    "tag:calendar.example,2025:announce/2500",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/01K5MKRNVHJW25M4YTD55G1G89"
+    }
+  ],
+  "attributedTo": [
+    "tag:gateway.example,2024:actor/8723",
+    "tag:social.example,2026:actor/1246",
+    "did:web:calendar.example:users:ana"
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://gateway.example/actor/01FZK2MNBPZF49561CJKHTGM62"
+  },
+  "bto": [
+    "https://objectstorage.example/user/ana/actor/7851",
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/objects/258065e0-b5f3-4ed2-b32a-6f467f20a489",
+      "name": "Dev Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/mika/actor/e2cf35c6-0731-4a01-9d29-5d3fd47dd124",
+      "mediaType": "image/png"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/2040",
+      "name": "Ana Balogun"
+    },
+    {
+      "type": "Application",
+      "id": "https://social.example/objects/e9b65a46-69a3-46c3-8157-72a3e0c2409c",
+      "name": "Xu Mbeki"
+    }
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": [
+    "https://gateway.example/announce/2500",
+    {
+      "type": "Page",
+      "id": "https://chat.example/objects/db6588ab-71fe-42e8-9612-f7c59682639a"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/xu/announce/9e99cac7-49d2-4a3f-bcc0-0b1d3d423bdc",
+      "mediaType": "text/html"
+    }
+  ],
+  "duration": "PT4H40M20S",
+  "generator": {
+    "type": "Note",
+    "id": "did:key:zvLRpm1v7lvfpfeBpkEcqU"
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/Dd6eVUETxXBwGDJLxIvJU.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/DYBXyPL5lSm3kMYxTuNcP.jpg"
+    }
+  ],
+  "image": [
+    "https://objectstorage.example/media/k2KvCQLYMJ365BRG_WHiR.jpg",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/QOzr3m_PuwI1UkDtc0sxk.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "tag:gateway.example,2026:announce/2500",
+    {
+      "type": "Note",
+      "id": "did:plc:GUdEUiWwFOcSxW2cZ7Oog",
+      "name": "seedlings",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "instrument": {
+    "type": "Document",
+    "id": "tag:objectstorage.example,2024:note/9604",
+    "name": "harvest",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "mediaType": "application/ld+json",
+  "origin": "https://gateway.example/announce/2500",
+  "preview": {
+    "type": "Link",
+    "href": "https://calendar.example/announce/01JMSKXR5TWVW46AYH3HJEJJA2",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "result": [
+    {
+      "type": "Document",
+      "id": "tag:chat.example,2026:note/3630",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Page",
+      "id": "tag:chat.example,2026:note/5164",
+      "name": "vermiculture"
+    }
+  ],
+  "summary": "The collective votes on new plots every equinox.",
+  "target": [
+    "tag:objectstorage.example,2025:announce/2500",
+    "tag:aggregator.example,2025:announce/2500",
+    "https://files.example/announce/2500"
+  ],
+  "to": "urn:uuid:b404a4bf-72a1-4ab3-9f11-a2988710103a",
+  "updated": "2023-04-08T09:29:25Z",
+  "object": {
+    "type": "ServerMove",
+    "actor": "https://origin.example/actor",
+    "object": "https://origin.example/.well-known/server-migration/1"
+  }
+}

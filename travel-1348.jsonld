@@ -1,0 +1,150 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://chat.example/travel/1348",
+  "type": "Travel",
+  "actor": [
+    "urn:uuid:ab87936a-fcc4-4b1a-9dc1-4a65c47ef66d",
+    {
+      "type": "Person",
+      "id": "urn:uuid:a57e74fc-ba52-42c1-9953-b5d7047ba560",
+      "name": "Mika Mbeki"
+    }
+  ],
+  "audience": {
+    "type": "Service",
+    "id": "urn:uuid:aacff943-6410-4a3f-bfd2-ce318087bd5e",
+    "name": "Ana Okonkwo",
+    "inbox": "https://gateway.example/user/dev/inbox"
+  },
+  "bcc": [
+    "https://files.example/objects/cdbd3f9e-b972-40da-b852-f00483b43a86",
+    "tag:relay.example,2025:actor/9400",
+    "https://social.example/objects/6f8f56aa-497f-4e48-b099-869e9d53fa8e",
+    "https://microblog.example/actor/Bw1ewOfKs2eVN2qNSqJPf"
+  ],
+  "bto": [
+    "https://photos.example/user/xu/actor/056a7056-837f-4170-8b13-5feb82c6a9fa",
+    {
+      "type": "Person",
+      "id": "https://photos.example/actor/01F505FY9C7WJBE58TQPP273M4",
+      "name": "Ana Balogun",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:f8efd065-1c63-4311-a613-3ae92074db20",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "cc": [
+    "did:plc:NNv6za2eaihomdDVTJ5ia",
+    {
+      "type": "Link",
+      "href": "urn:uuid:80c1357a-bb3c-40ab-9516-e03738c4c501"
+    }
+  ],
+  "contentMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "endTime": "2026-04-06T11:08:24Z",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/kai/note/3258",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/travel/1348",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "https://gateway.example/travel/1348",
+    {
+      "type": "Link",
+      "href": "did:plc:3RR82zh1bsiZea3c750FS",
+      "rel": "preview"
+    }
+  ],
+  "instrument": [
+    "https://social.example/travel/1348",
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/f230e15a-9ccf-46e1-8d62-1728e63800fc",
+      "name": "compost",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/sam/travel/ee41fb84-ccde-4da0-87e9-b8ab4b613c19",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "urn:uuid:af6d2220-5eb4-44a8-a711-f8c535f52afb",
+    "rel": "enclosure"
+  },
+  "mediaType": "image/png",
+  "nameMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "origin": {
+    "type": "Note",
+    "id": "did:key:zZ1MLYvBrW4mAFsABmR7jd",
+    "name": "harvest",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "preview": [
+    "tag:chat.example,2025:travel/1348",
+    {
+      "type": "Link",
+      "href": "did:plc:lON9aenGa1agioP7YeWxr",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "published": "2022-06-26T22:48:08Z",
+  "replies": "https://calendar.example/collection/01P7HSAQ7HKQ7FNFFG3T56JQ2T",
+  "result": [
+    "https://chat.example/objects/529ea138-94ad-4eb6-ae54-f3b733043704",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/kai/travel/06362d0a-a019-4c7b-bfeb-68c84c982fd3"
+    }
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2024-02-12T10:45:52Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "target": [
+    "https://photos.example/travel/01M5BZJM9JSEP19760A60D9EZ0",
+    "https://microblog.example/user/mika/travel/b429be1f-5428-457c-abc9-a3db59804b83",
+    "https://chat.example/travel/01N0M7C7B2SA8W07REY7H5Z9YV"
+  ],
+  "to": [
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/2908",
+      "name": "Nova Balogun"
+    },
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/Wilw47hif8plXPdtVyT6z",
+      "name": "Xu Okafor",
+      "preferredUsername": "quinn",
+      "inbox": "https://microblog.example/user/nova/inbox"
+    }
+  ],
+  "updated": "2020-08-13T03:27:45Z",
+  "undoActivity": "https://relay.example/undo/MQYJOyUFQ4MFAZWh-2w3S"
+}

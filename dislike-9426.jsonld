@@ -1,0 +1,147 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:calendar.example:users:mika",
+  "type": "Dislike",
+  "actor": [
+    "https://calendar.example/user/quinn/actor/1146",
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/1204",
+      "name": "Kai Okafor",
+      "inbox": "https://relay.example/user/mika/inbox"
+    }
+  ],
+  "altitude": 65.485,
+  "attachment": [
+    "https://objectstorage.example/dislike/ZueDDVHpTSRui8Y4L6DxI",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/fqDt9a3Epcqm_mPTtwufJ"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/ana/actor/31553793-929c-4f07-bf04-4e3c5759a20e",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Application",
+      "id": "https://relay.example/user/kai/actor/42ef6e7d-60e4-4234-aa85-7d4eebc6fddc",
+      "name": "Kai Balogun"
+    },
+    {
+      "type": "Application",
+      "id": "https://files.example/user/mika/actor/ac58eb05-822f-4028-a9e6-77642a4fbbe8",
+      "name": "Xu Okafor",
+      "inbox": "https://chat.example/user/kai/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/01FSSV82SS5RRM5ND49ZV74B7G",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Application",
+      "id": "https://chat.example/actor/01PXMQBZ8C0J011VGMH9WB98PS",
+      "name": "Kai Okafor",
+      "inbox": "https://chat.example/user/mika/inbox"
+    }
+  ],
+  "cc": "as:Public",
+  "context": {
+    "type": "Link",
+    "href": "did:web:photos.example:users:ana",
+    "mediaType": "image/png",
+    "rel": "preview"
+  },
+  "duration": "PT4H44M7S",
+  "endTime": "2019-10-19T14:28:08Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://aggregator.example/objects/b3387d90-4131-4a8e-b1cd-5a4ca7e747b0",
+    "rel": "alternate"
+  },
+  "icon": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/MoOttXFMQEtVQuAmSdVUd.jpg"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Ana's bench",
+    "latitude": -59.0091,
+    "longitude": -151.7571,
+    "radius": 488.8,
+    "units": "m"
+  },
+  "object": "tag:gateway.example,2025:dislike/9426",
+  "origin": {
+    "type": "Link",
+    "href": "https://calendar.example/user/mika/dislike/9426",
+    "mediaType": "audio/mpeg"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "tag:social.example,2026:collection/9426"
+  },
+  "result": [
+    {
+      "type": "Page",
+      "id": "tag:photos.example,2025:note/4676",
+      "name": "gardening",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/7cd9686b-07c0-4f3f-ae99-a3e34e7212e1",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    "https://objectstorage.example/user/lin/hashtag/12d254ed-9c6a-44a7-9589-18db508ff4f8",
+    {
+      "type": "Note",
+      "id": "tag:social.example,2024:hashtag/9426",
+      "name": "#seedlings"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2025-06-09T07:21:36Z",
+  "url": [
+    "urn:uuid:0b26f218-19de-4d63-bf8f-43af41fc8774",
+    {
+      "type": "Link",
+      "href": "did:plc:dcsV9skspbxXydhcNPypd",
+      "hreflang": "fr",
+      "preview": [
+        "did:web:calendar.example:users:rio",
+        {
+          "type": "Article",
+          "id": "https://aggregator.example/objects/83d4e905-ff89-4c99-8b27-4307074c0ee7",
+          "name": "apiary",
+          "content": "A rooftop garden feeds the office through the winter."
+        },
+        {
+          "type": "Link",
+          "href": "did:web:aggregator.example:users:kai",
+          "mediaType": "text/plain"
+        }
+      ],
+      "width": 6415
+    }
+  ]
+}

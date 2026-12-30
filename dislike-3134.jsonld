@@ -1,0 +1,169 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DislikeAction": "https://schema.org/DislikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/dislike/3134",
+  "type": [
+    "Dislike",
+    "DislikeAction"
+  ],
+  "actor": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:c5e0e6e1-b1e4-4703-b8c4-697149375596",
+      "name": "Xu Dlamini",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Application",
+      "id": "did:web:files.example:users:xu",
+      "name": "Quinn Dlamini",
+      "inbox": "https://relay.example/user/nova/inbox"
+    }
+  ],
+  "altitude": -36.8573,
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:ab2375c2-40f6-450a-83fe-8e1100a67865",
+      "name": "Xu Balogun",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/mika/actor/4333"
+    }
+  ],
+  "bcc": {
+    "type": "Group",
+    "id": "tag:objectstorage.example,2025:actor/4923",
+    "name": "Dev Balogun"
+  },
+  "bto": [
+    "https://objectstorage.example/actor/01MGY5YQVSTEMNKZ6K7TCTM50D",
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01ETP8KF3BY7E16PV2KFZE6KZY"
+    }
+  ],
+  "context": [
+    {
+      "type": "Page",
+      "id": "did:key:zf1yyuoMuOf7bOzJyxp7wI",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/quinn/dislike/63dfcd62-0f35-44d2-8103-08bd12315b33",
+      "rel": "webmention"
+    }
+  ],
+  "icon": [
+    "https://chat.example/media/Q3JuuaEAJ3bA5XAH36aS_.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/pZsPOdAfPkETOsD5a6GKd.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "https://aggregator.example/user/ana/dislike/aa6dfd28-6ae7-4153-95b8-25fd690a362c",
+    {
+      "type": "Link",
+      "href": "urn:uuid:4d62ed5d-6758-4b4c-aef2-642a1674be44",
+      "mediaType": "text/plain"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Mika's allotment",
+      "latitude": 11.9226,
+      "longitude": 18.0938
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/place/3134",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": [
+    "did:key:zrm2mqGWn0lnY0zoqczB9X",
+    "https://objectstorage.example/dislike/87n6hcyhDKDsg6TUbJmis",
+    "https://objectstorage.example/user/quinn/dislike/2a26e41a-bb56-486a-aeae-7822f6dcc6f1",
+    "did:plc:IPWJRlGmU1c6VSnlcbwVw"
+  ],
+  "origin": [
+    "https://chat.example/dislike/01K2YC2J75K0QKPCKRVRZBQJJ0",
+    {
+      "type": "Link",
+      "href": "urn:uuid:212d7120-6010-4b1b-be47-895be3feedcf",
+      "mediaType": "text/plain"
+    }
+  ],
+  "preview": {
+    "type": "Page",
+    "id": "https://microblog.example/note/EfKdJowwk1eqg3KLbtcxg",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "published": "2024-01-11T12:24:50Z",
+  "replies": "urn:uuid:08909c13-e1f9-4f81-b9ad-04d3233ae66f",
+  "result": [
+    "https://photos.example/objects/0f1ace87-d3d8-4904-bb4f-bfdee5d85aa1",
+    {
+      "type": "Article",
+      "id": "https://gateway.example/user/dev/note/8227",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2026:dislike/3134",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-07-14T07:45:08Z",
+  "tag": [
+    "https://gateway.example/hashtag/3134",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/sam/hashtag/36f90d6c-915c-490a-a586-edbbbd41f431",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "target": [
+    "urn:uuid:6ea0854c-0ea5-4df6-8509-da73525e7b95",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/quinn/note/7147"
+    }
+  ],
+  "updated": "2021-05-17T03:20:55Z",
+  "url": {
+    "type": "Link",
+    "href": "tag:files.example,2025:dislike/3134",
+    "height": 7721,
+    "mediaType": "image/png",
+    "preview": {
+      "type": "Link",
+      "href": "did:key:z6ZydIWMWX8mH6AunAaMv9",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  },
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

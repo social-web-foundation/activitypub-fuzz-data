@@ -1,0 +1,167 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "FollowAction": "https://schema.org/FollowAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/user/quinn/follow/a1aae843-a7a1-4352-8305-6d757932e107",
+  "type": [
+    "Follow",
+    "FollowAction"
+  ],
+  "actor": [
+    {
+      "type": "Person",
+      "id": "https://photos.example/objects/7712e23e-911c-4cef-b210-c405f4c1090d",
+      "name": "Dev Okonkwo"
+    },
+    {
+      "type": "Group",
+      "id": "https://relay.example/objects/e19b6904-7c88-4fcd-beeb-2642c9430104",
+      "name": "Dev Balogun",
+      "preferredUsername": "sam",
+      "inbox": "https://relay.example/user/nova/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://chat.example/actor/01FRGBNSR3NQBE7NJZY154C8E0",
+      "name": "Sam Mbeki"
+    },
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/6078",
+      "name": "Sam Dlamini"
+    }
+  ],
+  "altitude": -42.2632,
+  "audience": {
+    "type": "Organization",
+    "id": "https://aggregator.example/user/lin/actor/6152",
+    "name": "Ana Okonkwo",
+    "inbox": "https://chat.example/user/kai/inbox"
+  },
+  "bcc": {
+    "type": "Link",
+    "href": "https://photos.example/actor/2983",
+    "mediaType": "audio/mpeg",
+    "rel": "enclosure"
+  },
+  "bto": [
+    "tag:chat.example,2024:actor/4700",
+    "https://files.example/user/kai/actor/8368"
+  ],
+  "cc": [
+    "tag:aggregator.example,2026:actor/5300",
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/actor/I0dQiSO9xivi2AoLQvIfd",
+      "name": "Nova Mbeki"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": {
+    "type": "Article",
+    "id": "https://social.example/objects/a0550a8b-3317-4876-a40e-ac2bf72b0c0a",
+    "name": "vermiculture",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "duration": "PT8H11M18S",
+  "endTime": "2022-12-22T15:20:47Z",
+  "icon": [
+    "https://relay.example/media/g7Wgh-E-LSa8Uh7HLKSmw.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/cWkCw8zhKlQ1HGHqIGmzm.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/K82Jg14UidGWLlYPAX92m.jpg"
+    }
+  ],
+  "image": [
+    "https://calendar.example/media/ddNywl_BUeDDcNessKq31.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/P_kgs3KG0ZJmAuzFVrnn_.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://social.example/follow/1786",
+    "mediaType": "text/plain"
+  },
+  "instrument": [
+    "https://files.example/user/sam/follow/fdc5a496-d493-42a6-bf1d-df0abadb54d5",
+    {
+      "type": "Page",
+      "id": "urn:uuid:2c02b01d-a59b-4340-9d14-4acdc8b81b0e"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/follow/ruW7Wq-gNwF43TfcEXySl"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "https://relay.example/place/01KT09N9EXMHV9M9AV51K66K57",
+    "mediaType": "image/png"
+  },
+  "name": "The collective votes on new plots every equinox.",
+  "object": {
+    "type": "Link",
+    "href": "https://gateway.example/follow/1786",
+    "mediaType": "image/png"
+  },
+  "published": "2025-11-21T23:04:16Z",
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://files.example/user/ana/note/3677"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:nova",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    "https://social.example/hashtag/01G72MV3HBR5W6S7DDWRR9MWM8",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/16291b92-d17e-477d-9cfe-0d0099fe97b8",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/kai/actor/ab07add2-4bf4-4640-b125-bb3c36e2b2e2",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/nova/actor/7ea0bcab-1b21-4ec0-be05-511664201c5b",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/quinn/actor/2362"
+    }
+  ],
+  "updated": "2024-08-03T07:23:00Z",
+  "url": "https://gateway.example/follow/01MX9D85MNQ0X3FG8JC58FNYXX",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

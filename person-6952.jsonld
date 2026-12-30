@@ -1,0 +1,133 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/34ec"
+  ],
+  "id": "https://social.example/user/quinn/person/6952",
+  "type": "Person",
+  "attachment": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/lin/person/6952",
+    "mediaType": "text/html"
+  },
+  "bcc": [
+    "https://photos.example/actor/9377",
+    "https://calendar.example/actor/01JAQG61XXPAERA7YV78RE2ADQ"
+  ],
+  "bto": [
+    "https://microblog.example/objects/302b8f0c-bc6a-42ea-a16c-f8f6fb68abd4",
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/actor/QnmG1LBnD97RjcWnSqr9M",
+      "name": "Mika Mbeki",
+      "preferredUsername": "lin"
+    }
+  ],
+  "context": [
+    "urn:uuid:9e040fda-1fd6-41cc-a66f-56354263a65e",
+    {
+      "type": "Article",
+      "id": "https://files.example/note/01KRBSY2EFPN06FHQDSA1QXNSS",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/person/5ee825e6-47e4-4cbb-af97-93edf1b42e4e",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "endTime": "2019-12-16T19:07:48Z",
+  "followers": "https://gateway.example/person/6952",
+  "following": "https://aggregator.example/objects/0dcc4c05-2e56-4e35-be64-5d3b19a92702",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/person/6952",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/person/6952"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/person/6952",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:wDfCskLsagtMFCgC3gi0n",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/w6ZrpgVs1w4V6EyGRuu-c.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/Ps0tsKKG50GfjRkVy8i8k.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "did:key:zfoJfIVEVfXiHEf9PzvpaM"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:person/6952",
+      "mediaType": "text/html"
+    }
+  ],
+  "liked": "https://gateway.example/person/FGX4JNLa8rI81q6i1tNdq",
+  "likes": "https://objectstorage.example/user/nova/person/d40c009f-94bb-4f05-8bdb-6a4db587df51",
+  "location": {
+    "type": "Place",
+    "name": "Mika's allotment"
+  },
+  "name": "Seedlings harden off in the cold frame until June.",
+  "outbox": "https://photos.example/person/6952",
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/user/nova/collection/e1014441-41e0-4609-8810-f75362ad9fac"
+  },
+  "shares": "urn:uuid:e3a5880b-1f54-4a14-b6ec-ddb008e3f770",
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-03-24T03:21:21Z",
+  "streams": "https://chat.example/person/01FCMWS0Z2M0CWNQH0AGXDBBA2",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/hashtag/01K5HH452V4FFKPWCXVEE4JA7D",
+      "name": "#perennials"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c6b2a4c8-af51-437e-b94b-4482ddf2507a",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "updated": "2025-04-16T04:03:07Z",
+  "vcard:hasFN": "Rio Dlamini",
+  "vcard:hasEmail": "mailto:dev@aggregator.example",
+  "vcard:hasTelephone": {
+    "type": [
+      "vcard:Home",
+      "vcard:Cell"
+    ],
+    "vcard:hasValue": "tel:+1-555-0107"
+  },
+  "endpoints": {
+    "notifications": "https://aggregator.example/notifications/CIbw9JuqF3wxA5GsTaTqV"
+  }
+}

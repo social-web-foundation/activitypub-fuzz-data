@@ -1,0 +1,152 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/8a8e"
+  ],
+  "id": "https://photos.example/objects/62b5a465-12d3-4d87-bf5d-3a821250259c",
+  "type": "Image",
+  "altitude": -39.4593,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/GgmXeTcYgtAqe4tQKRxSK"
+    },
+    {
+      "type": "Note",
+      "id": "https://files.example/note/3529",
+      "name": "gardening"
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/objects/c08ddb62-3d38-4a1e-aeaa-1c78b62a132d",
+      "name": "compost",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "did:web:relay.example:users:dev",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/jMHP1gZ-WmzlKcC_doHk6",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/h_AzKd8D6esOC0L-snNWg",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "audience": [
+    "https://relay.example/user/kai/actor/652fe59f-2a21-4cbe-a1d0-94d2a91d4199",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01NN3DFN93EQ4RX90REMF0QWRF",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "did:plc:ThaYkhxgUQPWXT5XZY6Wv",
+      "name": "Ana Okafor",
+      "preferredUsername": "rio",
+      "inbox": "https://photos.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01GJ612AYKAZR1YKS6MHP5SDYY",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bto": [
+    "https://objectstorage.example/user/dev/actor/2927",
+    "https://gateway.example/user/rio/actor/6795",
+    "tag:chat.example,2024:actor/3649"
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": {
+    "type": "Link",
+    "href": "https://photos.example/user/xu/image/6573",
+    "rel": "enclosure"
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/_JloKJirPUUNUWROUOxxF.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/gyavjTRqYhMjgvz8uXLA8.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/CTLwOq5Ya5Ndaq2cfy_fs.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    "https://objectstorage.example/media/aN0-r1uYqfsSzDEBqEGH7.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/5Ih4zFGr0_PFuftTqvBb3.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": "urn:uuid:643fe11c-e136-4e2c-b034-9d08e5ad4833",
+  "mediaType": "image/png",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": {
+    "type": "Link",
+    "href": "did:plc:fg09tCjmbK4l8V7hY46KM",
+    "mediaType": "audio/mpeg"
+  },
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://photos.example/user/nova/actor/62ecb28c-376f-4dd5-853e-868333e8fe1a",
+      "name": "Mika Okafor",
+      "height": 5481,
+      "hreflang": "mi"
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/hashtag/6573",
+      "name": "#polytunnel"
+    }
+  ],
+  "to": [
+    "https://microblog.example/user/ana/actor/9779",
+    {
+      "type": "Organization",
+      "id": "https://photos.example/actor/01J2W2VDV6C39VZ2S2JFQD06Q5",
+      "name": "Mika Okonkwo"
+    }
+  ],
+  "updated": "2020-07-24T07:08:27Z",
+  "url": [
+    "https://objectstorage.example/image/6573",
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:kai",
+      "mediaType": "text/plain",
+      "preview": [
+        "https://files.example/user/nova/link/6573",
+        "tag:photos.example,2026:link/6573"
+      ],
+      "rel": "https://gateway.example/user/kai/link/6573"
+    }
+  ],
+  "isBannerImage": true
+}

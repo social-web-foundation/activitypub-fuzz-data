@@ -1,0 +1,143 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://calendar.example/follow/4022",
+  "type": "Follow",
+  "actor": [
+    "https://gateway.example/actor/01KWCJR27X9NRZNGVSR7243P75",
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/01EXHT67FCCAGVB9CD8XEPJKGZ",
+      "name": "Sam Mbeki",
+      "preferredUsername": "sam"
+    }
+  ],
+  "altitude": 12.8972,
+  "attributedTo": {
+    "type": "Organization",
+    "id": "urn:uuid:6769bd91-c0c7-44d9-a54b-e5191fb20d08",
+    "name": "Rio Dlamini",
+    "preferredUsername": "nova",
+    "inbox": "https://gateway.example/user/xu/inbox"
+  },
+  "audience": [
+    {
+      "type": "Person",
+      "id": "tag:gateway.example,2026:actor/2984",
+      "name": "Xu Dlamini",
+      "preferredUsername": "nova",
+      "inbox": "https://calendar.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01KKKFVK5RE703TDGBQ0498Q00",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bcc": [
+    "tag:calendar.example,2026:actor/2904",
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/-aGjFj26IwyBLNdFMI7V8",
+      "name": "Sam Mbeki"
+    }
+  ],
+  "bto": [
+    "urn:uuid:119a386e-7f60-4da4-9ae0-a50f61448e23",
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/5385",
+      "name": "Lin Okafor",
+      "inbox": "https://files.example/user/lin/inbox"
+    }
+  ],
+  "cc": [
+    "https://microblog.example/objects/955a6ce6-e7d8-496a-bfda-436b7ba6023b",
+    "https://calendar.example/objects/fd5f504a-801a-4096-80c6-8d0a81689117"
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "duration": "PT9H19M48S",
+  "endTime": "2025-06-20T02:47:13Z",
+  "image": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/2w1zxC82_41LYdrcoEjIP.jpg"
+  },
+  "instrument": {
+    "type": "Note",
+    "id": "https://calendar.example/note/01K8QZXB22PP8SXJCG66TYQPE6",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "location": {
+    "type": "Link",
+    "href": "https://files.example/user/rio/place/4022",
+    "mediaType": "video/mp4"
+  },
+  "mediaType": "text/html",
+  "object": [
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/01H4SWHDVHQN5YSM8DT6S6BZNY",
+      "name": "harvest",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/follow/pwDbAZxiP4OOxEpb6ULZX",
+      "rel": "webmention"
+    }
+  ],
+  "origin": [
+    "https://relay.example/user/sam/follow/adf91f03-999c-4b3e-968c-2ea6e77fa5f8",
+    "https://objectstorage.example/follow/4022"
+  ],
+  "preview": [
+    "https://photos.example/objects/ea926e0b-55e9-49a6-aa61-848ff442485a",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/user/ana/note/5421"
+    }
+  ],
+  "published": "2021-07-12T17:19:34Z",
+  "replies": "https://relay.example/user/mika/collection/4022",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/bbcode"
+  },
+  "summaryMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/sam/hashtag/4022",
+      "name": "#gardening"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zQNNsxSi6EHd5m3XOMsSUl",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "target": [
+    "https://gateway.example/user/rio/follow/4022",
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2025:follow/4022",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:377bd47c-f910-42b4-a00b-ed56e8bf1ac4",
+      "name": "Lin Mbeki"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2024-11-01T22:58:37Z"
+}

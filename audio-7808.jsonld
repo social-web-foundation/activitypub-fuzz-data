@@ -1,0 +1,89 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/268d"
+  ],
+  "id": "https://aggregator.example/user/mika/audio/7808",
+  "type": [
+    "Audio",
+    "Document"
+  ],
+  "audience": [
+    "https://social.example/actor/01P581C5DZEN2NZ4Q7EM534SFH",
+    {
+      "type": "Application",
+      "id": "https://relay.example/user/rio/actor/c01e33a8-d1eb-4bd7-bff4-cac30d618b0a",
+      "name": "Rio Mbeki"
+    }
+  ],
+  "bcc": "as:Public",
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    "https://files.example/user/ana/audio/df9efef5-fa01-43f3-a715-f5653de15489",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/dev/audio/9f7b08e3-4613-4696-9114-180fdc078ac4",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT8H27M17S",
+  "endTime": "2020-11-01T13:22:40Z",
+  "icon": [
+    "https://chat.example/media/BHPbimqXezBKFeOWXDZ92.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/L-JCr06-_YNC_xnJLe6QW.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/Fil2MBXfdqb7Wn0sM1AsR.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/SmDeNdD503OnvamSUB2AT.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "did:web:gateway.example:users:dev",
+    "name": "compost",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "mediaType": "video/mp4",
+  "nameMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "preview": [
+    "urn:uuid:bc89414c-e42b-4a2c-b626-b9f0c7beb92e",
+    "https://files.example/audio/01KYA8TVZJQH7GTKJK0Z32VGJN",
+    "https://chat.example/audio/ZY0m0GBc8O-tcKnRkrD6X",
+    "tag:chat.example,2026:audio/7808"
+  ],
+  "published": "2021-10-15T18:27:59Z",
+  "replies": "https://gateway.example/collection/01JSN58W1FKFFNVVQ2HT4JPYDG",
+  "startTime": "2019-12-02T01:23:24Z",
+  "tag": [
+    "https://relay.example/hashtag/7808",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/lin/hashtag/5b4413be-0c35-43d7-8dc3-38b66a281cb0",
+      "name": "#orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/mika/hashtag/7808",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "to": "https://calendar.example/actor/3127",
+  "updated": "2020-04-23T23:52:11Z",
+  "url": "tag:relay.example,2024:audio/7808",
+  "searchableBy": "https://chat.example/followers/HufwZRIjSZhpIBGROWQ3G"
+}

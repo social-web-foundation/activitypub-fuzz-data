@@ -1,0 +1,145 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://files.example/user/kai/remove/7b081989-2868-417a-bb63-22c2e444ef13",
+  "type": "Remove",
+  "attachment": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/quinn/remove/d5847d11-bf63-489f-b35a-c552c34780d6",
+    "mediaType": "image/png"
+  },
+  "attributedTo": {
+    "type": "Application",
+    "id": "urn:uuid:3295ff18-c0d5-4911-9afe-f367fa043683",
+    "name": "Ana Okafor",
+    "inbox": "https://gateway.example/user/kai/inbox"
+  },
+  "audience": [
+    "https://social.example/actor/01PQ1PHXJAYT3WPHPXJ8CNP7A1",
+    {
+      "type": "Person",
+      "id": "https://social.example/actor/5016",
+      "name": "Ana Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/01J0S1Y31E12WRB7T7ENHW0ZPN",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": "tag:aggregator.example,2024:actor/9273",
+  "bto": [
+    "https://calendar.example/actor/D-eDR_0EoYbC-usdxXRTn",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/user/ana/actor/4985",
+      "name": "Dev Okonkwo"
+    }
+  ],
+  "cc": "did:web:photos.example:users:dev",
+  "context": "tag:calendar.example,2025:remove/3735",
+  "endTime": "2020-04-15T06:20:24Z",
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/8so1jv1E62PA236D2EfSa.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/WQ1_dQBDHme3DP9YWLAhO.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/2C6VPDlJLCiOVVEPXB1OU.jpg"
+    }
+  ],
+  "image": [
+    "https://photos.example/media/y29MnqWU6pW9_XZqUynvN.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/iXpm56EWOQP_CCq4riHtC.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/8xvVR1egXOgPfmM0V5vSi.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "did:plc:hn88tLRMoSt7nogrgAlvl",
+    {
+      "type": "Article",
+      "id": "tag:objectstorage.example,2025:note/6400",
+      "name": "perennials"
+    }
+  ],
+  "location": "https://photos.example/place/HFNGaPulrYcKPT_GuLj0F",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "preview": "https://microblog.example/remove/3735",
+  "published": "2026-08-18T03:29:21Z",
+  "replies": "tag:calendar.example,2026:collection/3735",
+  "result": [
+    "https://relay.example/remove/sx-3WCKPAaHqIv3Ob0i2O",
+    {
+      "type": "Document",
+      "id": "https://files.example/note/9g0IBwRb-Za2LHYevSLR8"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/remove/3735",
+      "rel": "alternate"
+    }
+  ],
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2019-10-26T05:40:20Z",
+  "tag": {
+    "type": "Mention",
+    "href": "https://gateway.example/user/xu/actor/92b54327-9a75-4c68-8b64-bf5963c69620",
+    "name": "Xu Okonkwo",
+    "attributedTo": [
+      "urn:uuid:e99caa94-b829-4d41-8a97-204b2e50a921",
+      {
+        "type": "Group",
+        "id": "https://relay.example/actor/180",
+        "name": "Rio Okafor",
+        "inbox": "https://chat.example/user/dev/inbox"
+      },
+      {
+        "type": "Link",
+        "href": "https://files.example/objects/d2f4a5f8-1b72-450b-b879-f242a2c0591b",
+        "rel": "alternate"
+      }
+    ],
+    "height": 9905,
+    "mediaType": "image/jpeg",
+    "preview": {
+      "type": "Link",
+      "href": "tag:social.example,2025:mention/3735",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    "rel": "tag:photos.example,2026:mention/3735",
+    "width": 6095
+  },
+  "target": "https://objectstorage.example/objects/1ee3509a-055b-400a-b420-218bbb16ce72",
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://chat.example/objects/4eb54a95-e088-483d-b356-442e3cfade09",
+      "name": "Rio Dlamini"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2020-04-20T16:04:23Z",
+  "url": [
+    "https://objectstorage.example/objects/c624b7c9-bfaa-4098-a488-b4675e7db08f",
+    "https://aggregator.example/user/sam/remove/93caca73-814d-4cd4-897b-feeebd744dc0",
+    "https://gateway.example/objects/ec677e00-5705-4358-96b1-fdb6d7ff056f"
+  ]
+}

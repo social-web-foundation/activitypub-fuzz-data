@@ -1,0 +1,220 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://files.example/follow/3138",
+  "type": "Follow",
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/O2SRxMKxwqtizgyscxb6w",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/actor/1354",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "attachment": {
+    "type": "Link",
+    "href": "https://photos.example/user/quinn/follow/797b476b-e569-49fc-94c8-8ef279097b8a",
+    "mediaType": "image/jpeg",
+    "rel": "canonical"
+  },
+  "attributedTo": {
+    "type": "Group",
+    "id": "https://microblog.example/user/kai/actor/2011",
+    "name": "Xu Mbeki",
+    "preferredUsername": "ana"
+  },
+  "audience": [
+    {
+      "type": "Person",
+      "id": "https://calendar.example/actor/1NoJ2c1bocVCVei3IVL6I",
+      "name": "Lin Balogun",
+      "inbox": "https://aggregator.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/xu/actor/1fef3a3c-7026-4fc8-bdad-73202da21758",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://gateway.example/user/xu/actor/1194",
+      "name": "Rio Mbeki",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Group",
+      "id": "urn:uuid:affcfa9e-ab0e-4907-8787-2645ebf1fb06",
+      "name": "Kai Dlamini",
+      "preferredUsername": "mika",
+      "inbox": "https://calendar.example/user/ana/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://microblog.example/user/sam/actor/8230",
+      "name": "Mika Dlamini",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Service",
+      "id": "tag:objectstorage.example,2024:actor/8895",
+      "name": "Kai Okonkwo"
+    }
+  ],
+  "duration": "PT9H7M33S",
+  "endTime": "2020-02-10T11:26:06Z",
+  "icon": "https://microblog.example/media/9KP5xIwksolegdwf0Qnw8.jpg",
+  "image": [
+    "https://gateway.example/media/jGFgXygEm5R_CW5aEYlZV.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/46fqX6gSZK10JkyY4Mq85.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/7uJlFXgWEMjMu2yoKKrMS.jpg"
+    }
+  ],
+  "inReplyTo": "https://photos.example/follow/3138",
+  "instrument": [
+    {
+      "type": "Page",
+      "id": "https://chat.example/objects/7c8d9d2d-d34b-4993-8290-040e86463148"
+    },
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/01G2VVB30KK182TF0BD08ZFBSZ",
+      "name": "vermiculture",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Quinn's garden",
+    "latitude": -15.3306,
+    "longitude": 127.5497
+  },
+  "mediaType": "text/plain",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/follow/BgIu1P2i34FfWJzDvYtve",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/quinn/follow/3138"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/quinn/follow/3138",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://files.example/note/01FMMBJR27306V7FNFEXT57H1P",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Document",
+      "id": "tag:microblog.example,2025:note/8927",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "tag:aggregator.example,2026:note/3588",
+      "name": "gardening"
+    }
+  ],
+  "published": "2020-05-12T22:59:45Z",
+  "result": {
+    "type": "Page",
+    "id": "https://relay.example/note/01KEDVWGYFE46F1A1KXBPS1SF0",
+    "name": "compost"
+  },
+  "startTime": "2025-02-21T04:23:39Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": {
+    "type": "Mention",
+    "href": "https://objectstorage.example/actor/KoWMz2HOXhaFrhtXZ9FzP",
+    "name": "Dev Okonkwo",
+    "attributedTo": [
+      "https://microblog.example/actor/4385",
+      {
+        "type": "Application",
+        "id": "https://calendar.example/user/xu/actor/8ceab85a-f14b-4ac6-93a5-af66fd7cfc24",
+        "name": "Mika Okonkwo",
+        "preferredUsername": "lin",
+        "inbox": "https://microblog.example/user/rio/inbox"
+      }
+    ],
+    "height": 6882,
+    "hreflang": "en",
+    "mediaType": "image/png"
+  },
+  "to": [
+    "https://calendar.example/actor/dMJX5uPU5Fa3CzGWyR31O",
+    {
+      "type": "Service",
+      "id": "https://photos.example/user/sam/actor/fd70ac3b-c60e-4489-824f-38c59cd8817d",
+      "name": "Nova Dlamini",
+      "preferredUsername": "rio"
+    }
+  ],
+  "updated": "2024-06-13T23:14:17Z",
+  "url": [
+    "https://social.example/user/rio/follow/3138",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/follow/01G9PBH7WT58E7WZHN4QPHJ1Z6",
+      "attributedTo": [
+        {
+          "type": "Person",
+          "id": "https://social.example/user/sam/actor/919",
+          "name": "Sam Dlamini",
+          "inbox": "https://objectstorage.example/user/xu/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "https://chat.example/actor/3304",
+          "mediaType": "image/png"
+        }
+      ],
+      "mediaType": "text/html",
+      "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "urn:uuid:a324ef50-72d3-4924-9567-2bc37997d585",
+          "mediaType": "video/mp4",
+          "rel": "enclosure"
+        },
+        {
+          "type": "Link",
+          "href": "tag:photos.example,2024:link/3138",
+          "mediaType": "audio/mpeg"
+        },
+        {
+          "type": "Link",
+          "href": "https://social.example/user/mika/link/800ce456-054b-4ae0-a3a6-16a2581da36d",
+          "mediaType": "audio/mpeg"
+        }
+      ],
+      "rel": "https://files.example/user/ana/link/67a2ae5f-2006-4b61-9f45-a34bae757a92",
+      "width": 7637
+    }
+  ],
+  "networkTime": 17123180041544029322
+}

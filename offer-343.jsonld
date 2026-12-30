@@ -1,0 +1,229 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:673dabc2-d469-4562-8be5-ba3e4872f807",
+  "type": [
+    "Offer",
+    "Action"
+  ],
+  "actor": [
+    "https://files.example/actor/01JN7AA6X8K3DA402Y1F4MDGZY",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:83ec6253-a2d7-4d27-9f57-6e054001595d",
+      "name": "Sam Okafor",
+      "preferredUsername": "xu",
+      "inbox": "https://relay.example/user/quinn/inbox"
+    }
+  ],
+  "altitude": 14.0239,
+  "attachment": [
+    "https://files.example/offer/343",
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/WDiZn50EDXp2J7A3kp4hj",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:kai"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/6047",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:8bb1e870-b560-4ec9-a0ff-5c38c362a8f3",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bcc": {
+    "type": "Organization",
+    "id": "urn:uuid:f925892e-be9b-40f1-b8a5-891a001bf700",
+    "name": "Rio Okafor",
+    "inbox": "https://calendar.example/user/xu/inbox"
+  },
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/2499",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:2c2d0ee9-7253-4e75-b4ba-31fa795836e4",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zyhp1rGAwrg5illt0A8utE",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "cc": [
+    "https://chat.example/objects/eef76a55-c451-42ef-976a-21d04632d0dc",
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01G4DXS7P7FR69FR9N7FDEYNC3",
+      "rel": "preview"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    "https://photos.example/offer/343",
+    {
+      "type": "Link",
+      "href": "https://chat.example/offer/343",
+      "mediaType": "text/html"
+    }
+  ],
+  "duration": "PT6H42M4S",
+  "endTime": "2020-01-28T22:01:36Z",
+  "icon": {
+    "type": "Link",
+    "href": "https://chat.example/media/BKyq2-Vtp2ax9SfeVrWhC.jpg"
+  },
+  "inReplyTo": {
+    "type": "Article",
+    "id": "https://files.example/user/lin/note/60038c25-a929-42e1-8260-ad5899317b12"
+  },
+  "instrument": "https://objectstorage.example/objects/7ffbabab-68e5-4e89-ae0c-e236adea73d4",
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/place/01NWGGC4Z2RX9ECJKJ6DATT300",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/xu/place/39c4e9d5-cd87-44ad-b013-4d0691ac0af3",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2025:place/343",
+      "mediaType": "text/html"
+    }
+  ],
+  "mediaType": "text/html",
+  "object": {
+    "type": "Page",
+    "id": "https://aggregator.example/note/01MT2QA0S56HRW02XMRPB4TGRH"
+  },
+  "origin": {
+    "type": "Note",
+    "id": "urn:uuid:7e80e150-c078-4fbd-9c94-c2b6ee3056b2",
+    "name": "orchard"
+  },
+  "preview": "https://objectstorage.example/offer/01PBQ8JZ61GC64XRZKYZP0QZWF",
+  "published": "2025-05-24T20:27:47Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:aggregator.example,2024:collection/343"
+  },
+  "result": [
+    {
+      "type": "Link",
+      "href": "did:plc:k3xJ4JewU6w0gv6sqGvN5",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:b34b99c0-b5bf-4f0f-a37d-7e6d03766bcb",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/lin/offer/d0c129ce-1097-40a6-903e-a514ec217e97",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/offer/343",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/markdown"
+  },
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "did:key:zlKjagMgkkB4J5PWOCAQTY",
+      "name": "Rio Okafor",
+      "attributedTo": [
+        "tag:calendar.example,2024:actor/4562",
+        {
+          "type": "Person",
+          "id": "https://social.example/user/quinn/actor/bbe73499-9d41-422f-afc1-b61ba85107f1",
+          "name": "Sam Okonkwo"
+        },
+        {
+          "type": "Link",
+          "href": "https://gateway.example/actor/01JE4JW4EC9RC5QF27M3CZ94T5",
+          "mediaType": "text/html",
+          "rel": "preview"
+        }
+      ],
+      "height": 622,
+      "hreflang": "en",
+      "preview": [
+        "https://chat.example/mention/01NGKDG65NQQF7AV4NX7KFSDV4",
+        {
+          "type": "Document",
+          "id": "urn:uuid:5ac7c427-5237-4ec5-947d-f636d84f1982"
+        },
+        {
+          "type": "Link",
+          "href": "tag:chat.example,2024:mention/343",
+          "mediaType": "application/ld+json"
+        }
+      ]
+    },
+    {
+      "type": "Note",
+      "id": "https://social.example/hashtag/-xyoeVX28iqGRitIXYTLp",
+      "name": "#harvest"
+    }
+  ],
+  "to": [
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/o_zUzxSUL0pMNxhh8RMaG",
+      "name": "Kai Okafor",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/objects/2cad5e78-171c-4926-9c00-ee77fd692209",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "quinn",
+      "inbox": "https://aggregator.example/user/lin/inbox"
+    }
+  ],
+  "url": {
+    "type": "Link",
+    "href": "tag:photos.example,2025:offer/343",
+    "height": 9329,
+    "hreflang": "de",
+    "mediaType": "image/jpeg",
+    "rel": "urn:uuid:82174a2e-e3ee-4f06-b7bb-752ff0bd9b0d"
+  },
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

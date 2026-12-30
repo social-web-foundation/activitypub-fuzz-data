@@ -1,0 +1,149 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7628"
+  ],
+  "id": "https://aggregator.example/user/rio/group/9431",
+  "type": "Group",
+  "attributedTo": [
+    "urn:uuid:eede935d-58e2-4a5a-a26b-bc6eed0e6d67",
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/user/mika/actor/913",
+      "name": "Mika Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:8fdfae40-ee08-42c7-8d28-7e4e8a55221f"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://relay.example/user/mika/actor/29815cfb-2105-4f56-9db0-28cf940edbbd",
+      "name": "Quinn Balogun"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/user/quinn/actor/1343",
+      "name": "Quinn Okonkwo"
+    },
+    {
+      "type": "Application",
+      "id": "did:plc:IfWBMU0USbgQgQ09MBkcU",
+      "name": "Dev Okafor",
+      "preferredUsername": "nova"
+    }
+  ],
+  "cc": [
+    "https://calendar.example/user/lin/actor/9bb557cf-6b26-4015-8253-a252edbac34d",
+    "https://social.example/objects/b5a6a765-8b6c-4c82-af43-621e9d6ead98",
+    "https://photos.example/actor/5592"
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "did:key:zm3PjK2uvaP2L3aiF2CWdE"
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2024:group/9431",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/sam/group/269e54c8-ca65-43ef-8eb4-b07d2cd57bf7"
+    }
+  ],
+  "followers": "urn:uuid:960975e3-29f6-4697-974d-d620151cecc8",
+  "following": "https://calendar.example/group/9431",
+  "generator": [
+    "urn:uuid:c49dd972-8480-48e0-b27d-6f0fa25fe464",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/note/6968",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "icon": [
+    "https://social.example/media/G7qN3bUEJvv7Ed-u810x8.jpg",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/AetU5G4z29OS65-EC6Fq4.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/group/hEe6WjLuX7xdZjHdddC9A"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:group/9431"
+    }
+  ],
+  "inbox": "https://relay.example/group/GEhe9ODMjjeD-mit3utt1",
+  "liked": "https://photos.example/group/9431",
+  "likes": "https://relay.example/user/xu/group/b55fcfda-8766-44e6-aa38-a8078a3da9a2",
+  "mediaType": "text/html",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "outbox": "https://files.example/user/kai/group/db45e027-c432-42e2-a36d-c66d2ab2f215",
+  "preferredUsername": "kai",
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/nova/note/090c9cd7-de00-4183-8117-4e431d1a940d"
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:8f0909e6-fc61-412b-87be-516c2616bee1",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/objects/26a2e63f-5e82-4832-933a-6dd3625344b1"
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/nova/note/ae52f82d-36ea-4878-a444-051a4570dc89",
+      "name": "orchard",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "shares": "urn:uuid:c3eda42b-2a09-49a2-9940-06487666fc43",
+  "startTime": "2020-03-28T04:46:49Z",
+  "streams": "https://social.example/user/mika/group/82410b97-49c1-4112-bbf2-a5770c2912ea",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": {
+    "type": "Mention",
+    "href": "https://calendar.example/objects/50c65554-3b35-4c92-a876-0e667834e29a",
+    "name": "Quinn Mbeki",
+    "attributedTo": {
+      "type": "Service",
+      "id": "https://files.example/actor/01HXQAP8ANBN69ZGAJ6MNF1Y4Q",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "dev",
+      "inbox": "https://relay.example/user/ana/inbox"
+    },
+    "height": 6284,
+    "hreflang": "ga",
+    "rel": "https://chat.example/user/nova/mention/dadf3264-f753-4e4d-8f33-977ca84d313d",
+    "width": 7969
+  },
+  "to": [
+    "did:key:zqKAHDB291QTPLiveFTkvM",
+    "https://objectstorage.example/actor/gPXIsFwIwvH769VlJgvVq",
+    "https://gateway.example/user/kai/actor/8997",
+    "https://photos.example/objects/f0836d08-5619-4b7b-b182-4a2257775308"
+  ],
+  "updated": "2021-11-11T12:03:13Z",
+  "vcard:hasFN": "Mika Okafor",
+  "vcard:hasEmail": "mailto:nova@chat.example",
+  "vcard:hasTelephone": {
+    "type": "vcard:Home",
+    "vcard:hasValue": "tel:+1-555-0109"
+  },
+  "vcard:hasOrganizationName": "Objectstorage Cooperative",
+  "movedTo": "https://chat.example/actors/-CYVKsiR5MTJs13r6cLl5"
+}

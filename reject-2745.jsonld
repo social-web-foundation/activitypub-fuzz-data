@@ -1,0 +1,142 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "RejectAction": "https://schema.org/RejectAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:10ff4ff2-4317-4daf-97d0-c15b87fbcdc5",
+  "type": [
+    "Reject",
+    "RejectAction"
+  ],
+  "altitude": -19.3876,
+  "attributedTo": {
+    "type": "Application",
+    "id": "https://aggregator.example/actor/3LqGpjvdBewpy_kNqcT3I",
+    "name": "Mika Balogun",
+    "preferredUsername": "sam",
+    "inbox": "https://social.example/user/nova/inbox"
+  },
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/sam/actor/6238",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:tDCcRGYKjuOelzPBHEb9A",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:dev",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:b37bc948-fa1c-4c05-b81f-1c5ab1bb0e25"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://chat.example/user/nova/actor/7430eb5d-1085-48e2-a0b2-744c1bf50059",
+    "mediaType": "image/jpeg"
+  },
+  "cc": {
+    "type": "Group",
+    "id": "tag:aggregator.example,2026:actor/4725",
+    "name": "Dev Balogun",
+    "inbox": "https://gateway.example/user/quinn/inbox"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "https://aggregator.example/user/mika/reject/2745",
+    "https://relay.example/reject/2745",
+    "did:web:photos.example:users:rio"
+  ],
+  "duration": "PT3H30M37S",
+  "endTime": "2022-08-25T04:45:38Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://aggregator.example/reject/2745",
+    "mediaType": "image/jpeg"
+  },
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/3GiPF48pIapTrYl7SfhwO.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/m3GfuxH9oeljjfBoi7OQt.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://aggregator.example/objects/5a030762-34a9-42e9-84a4-88db03d73e70",
+    "https://calendar.example/user/mika/reject/2745"
+  ],
+  "instrument": "https://aggregator.example/user/dev/reject/2745",
+  "location": [
+    "urn:uuid:15f21da7-840e-4599-98e6-5a7af5ba497e",
+    "https://microblog.example/place/_hAUBqVrVrptC9KNu1Bmu",
+    "https://microblog.example/user/ana/place/f2d7db8d-2bbc-4161-8f76-4e81704fd749"
+  ],
+  "mediaType": "application/ld+json",
+  "object": [
+    "https://social.example/reject/2745",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/nova/reject/e533c4d5-e43d-4b3c-830c-673c4fa06eed",
+      "mediaType": "text/plain"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/MhN6hT4GLXzSsAV5lCd-U",
+      "name": "orchard",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "tag:gateway.example,2026:note/622",
+      "name": "orchard",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Article",
+      "id": "https://calendar.example/objects/b05d09ca-a044-497b-a0b0-6935ac7b7d5a",
+      "name": "harvest",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "preview": {
+    "type": "Page",
+    "id": "https://aggregator.example/note/01JDC29F74H596CVDTHGJXHJJA",
+    "name": "harvest",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "result": [
+    "https://social.example/user/rio/reject/2745",
+    {
+      "type": "Article",
+      "id": "https://social.example/user/quinn/note/3121",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "startTime": "2025-07-03T23:44:34Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": "tag:microblog.example,2026:hashtag/2745",
+  "updated": "2025-02-15T21:37:28Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

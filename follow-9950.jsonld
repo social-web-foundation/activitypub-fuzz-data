@@ -1,0 +1,106 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "urn:uuid:183de8ce-7780-4e10-925b-1f27e1371cba",
+  "type": "Follow",
+  "actor": [
+    "https://files.example/objects/07dc643f-cf9d-4db1-a610-72dfd927d749",
+    "urn:uuid:4ae78b8e-0603-4750-ab3b-9fbf4808b3dd"
+  ],
+  "attributedTo": [
+    "https://objectstorage.example/user/xu/actor/65bb93c7-ae88-4de3-b050-7fe91c1b8870",
+    "https://files.example/user/dev/actor/11012c56-a6e0-48c5-bf71-b08eb9acd807"
+  ],
+  "audience": [
+    {
+      "type": "Person",
+      "id": "https://gateway.example/user/rio/actor/8322c879-7768-47dd-884b-35300ad4fff1",
+      "name": "Mika Mbeki",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/actor/01NEX951AFSG9VJZDW4DN9TNP6",
+      "name": "Rio Mbeki",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Person",
+      "id": "https://photos.example/actor/8097",
+      "name": "Xu Dlamini"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://gateway.example/user/ana/actor/af635658-6d66-4731-ad6b-d3e3cc7a74ba",
+    "mediaType": "audio/mpeg",
+    "rel": "enclosure"
+  },
+  "content": "Seedlings harden off in the cold frame until June.",
+  "duration": "PT8H1M1S",
+  "generator": "https://relay.example/objects/b884d14a-54ce-4983-85a0-3f9617604a84",
+  "image": [
+    "https://objectstorage.example/media/aJaqjbOIdT6pYvfZ0oDrg.jpg",
+    "https://objectstorage.example/media/ucGjpL1d3jNP-8-VGefIn.jpg",
+    "https://chat.example/media/IQ6cTPR64KRiEnedv6483.jpg"
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Nova's greenhouse"
+  },
+  "mediaType": "text/plain",
+  "nameMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "object": [
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/kai/note/651e062a-3d90-42bc-bc4e-2a7f17ba2bee",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/follow/87f8d194-6908-4644-8344-52ad44b682d5",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "published": "2021-01-23T21:38:55Z",
+  "result": [
+    {
+      "type": "Link",
+      "href": "did:plc:6bAiqMEIeOfjG9Hx67BHa",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/lin/follow/9950"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/quinn/follow/916196c4-f3b3-413b-9171-ad025d8fbee3"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/ddfeff60-cf5d-4863-82dd-f12ab81271e4",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "startTime": "2019-12-17T04:03:49Z",
+  "target": "https://microblog.example/user/quinn/follow/329c5b12-21ee-4f25-b4bb-116007e6d68e",
+  "to": [
+    "tag:calendar.example,2026:actor/2182",
+    {
+      "type": "Service",
+      "id": "https://chat.example/actor/4592",
+      "name": "Lin Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/e3YKmydIik5CGw-eeti-K",
+      "mediaType": "text/plain"
+    }
+  ]
+}

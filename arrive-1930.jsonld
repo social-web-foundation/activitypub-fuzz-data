@@ -1,0 +1,187 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ArriveAction": "https://schema.org/ArriveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:2e090a72-2d67-4adc-8a92-22607fe3fd11",
+  "type": [
+    "Arrive",
+    "ArriveAction"
+  ],
+  "actor": {
+    "type": "Organization",
+    "id": "https://photos.example/actor/01P6KQAEWN3E46Y45RWC3VZ8BQ",
+    "name": "Rio Okafor",
+    "preferredUsername": "dev",
+    "inbox": "https://microblog.example/user/dev/inbox"
+  },
+  "altitude": -28.8445,
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "https://social.example/user/sam/note/aaaf0ab0-31f1-44e6-951f-514dbab3fd86",
+      "name": "apiary"
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:coicjwp3fk1bcbiYnyajN",
+      "name": "orchard",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "https://files.example/note/TMW5dcV6epd_i7MeR4SuB"
+    },
+    {
+      "type": "Article",
+      "id": "did:web:chat.example:users:ana"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/737f5de6-22c9-49ef-853c-6f21de8e851c",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zOyAPbMm24WABpeY1iA5J8",
+      "mediaType": "text/html"
+    }
+  ],
+  "audience": {
+    "type": "Group",
+    "id": "https://files.example/user/ana/actor/621f4cf4-45f6-4912-b713-5721ac397f81",
+    "name": "Sam Balogun",
+    "preferredUsername": "ana"
+  },
+  "bcc": [
+    "https://photos.example/objects/0d0bb0e9-43ca-4b62-99d9-f04c9ea6d47b",
+    {
+      "type": "Person",
+      "id": "tag:relay.example,2025:actor/8007",
+      "name": "Quinn Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/1907",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "bto": [
+    "https://social.example/actor/01Q2K17XS9S2YYV6YHH7YACGP7",
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/O4vIu0ICBMeyeJtSgtj4J",
+      "name": "Kai Okonkwo",
+      "inbox": "https://objectstorage.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/8104",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Group",
+      "id": "urn:uuid:bde53861-2153-412b-b143-a390d8789eb7",
+      "name": "Dev Dlamini",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01FZ2G47WWN8TH3P86ZTBWC73Z",
+      "mediaType": "text/plain"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/arrive/01GXB51M5DHSVRJG2H5TTAHYPB",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/arrive/0DneSCUu2XzW32tVivyi0",
+      "mediaType": "text/html"
+    }
+  ],
+  "duration": "PT5H39M22S",
+  "generator": {
+    "type": "Link",
+    "href": "https://objectstorage.example/arrive/01GJSDW6V3VMHBP2N793RY40TF",
+    "mediaType": "audio/mpeg"
+  },
+  "icon": "https://objectstorage.example/media/tpO8vLNe39urtNj_UDJXA.jpg",
+  "image": "https://relay.example/media/TMsiu_cUlF0UAMaoz1kw4.jpg",
+  "location": {
+    "type": "Place",
+    "name": "Nova's allotment",
+    "radius": 408.4,
+    "units": "m"
+  },
+  "mediaType": "video/mp4",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "preview": {
+    "type": "Link",
+    "href": "did:web:aggregator.example:users:quinn",
+    "mediaType": "application/ld+json",
+    "rel": "alternate"
+  },
+  "replies": "https://gateway.example/collection/1930",
+  "result": [
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2026:arrive/1930",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:4542b405-e851-4c1b-baf1-b13360d49eea",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:4804e0cd-732b-487e-afa6-26289e0e1ea1",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/html"
+  },
+  "target": [
+    "tag:chat.example,2025:arrive/1930",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/1130"
+    }
+  ],
+  "to": [
+    "https://chat.example/actor/Ib_fkz4HE8xK0drqO4yp8",
+    {
+      "type": "Group",
+      "id": "urn:uuid:758fd8bf-b21b-443f-85c3-e139a57b6667",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:316d544e-325f-42ca-8205-9abe7613997e",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

@@ -1,0 +1,155 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://photos.example/user/dev/update/1549e5c5-651e-40a3-805b-88e1e70ad14c",
+  "type": "Update",
+  "actor": {
+    "type": "Link",
+    "href": "did:web:microblog.example:users:lin",
+    "mediaType": "image/jpeg"
+  },
+  "altitude": -42.0111,
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:7aa5f664-ad02-474b-aa4b-847cfcb0b833",
+      "name": "harvest",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:0256597c-95a1-4365-b606-78985cef4a27",
+      "name": "polytunnel"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Person",
+      "id": "https://microblog.example/user/kai/actor/b88f63f3-5ef2-4d3d-9076-4b4eab4c4d4c",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Application",
+      "id": "https://chat.example/user/kai/actor/b122f4b2-5c6a-4d64-8772-1df13abf12c1",
+      "name": "Xu Balogun",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Service",
+      "id": "https://chat.example/objects/0470f0d0-2cf8-4280-bb47-c91237ee8faf",
+      "name": "Quinn Balogun",
+      "preferredUsername": "lin"
+    }
+  ],
+  "audience": [
+    "https://calendar.example/objects/6745768b-9f9e-430a-a9f1-4ff4611d9031",
+    {
+      "type": "Service",
+      "id": "https://photos.example/objects/e0683b25-1737-494b-a0f2-06a3d3c2dd25",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "mika"
+    }
+  ],
+  "bcc": [
+    "tag:relay.example,2026:actor/3375",
+    {
+      "type": "Application",
+      "id": "tag:gateway.example,2025:actor/6193",
+      "name": "Dev Mbeki",
+      "inbox": "https://relay.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/xu/actor/4761"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/01H7D2YKEG2Q2XV5AYWKTBNFHJ",
+      "name": "Mika Okafor"
+    },
+    {
+      "type": "Organization",
+      "id": "https://chat.example/actor/4693",
+      "name": "Dev Okafor"
+    },
+    {
+      "type": "Organization",
+      "id": "did:plc:BxjcbAi8Gbiru9xqkt6w7",
+      "name": "Kai Mbeki"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/vlVkSHRy3jF4jHyF7n8z0",
+      "name": "Kai Mbeki",
+      "preferredUsername": "kai"
+    }
+  ],
+  "contentMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "context": {
+    "type": "Note",
+    "id": "https://photos.example/objects/b2f7f120-75ee-4758-b6a2-8b960aff5284",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "endTime": "2019-01-06T18:49:57Z",
+  "image": {
+    "type": "Image",
+    "url": "https://gateway.example/media/8P3Mtg5f6uF5WxBr9fvKO.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "instrument": [
+    "https://gateway.example/update/yM27v8nycm155z1Fs7Pv1",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/nova/note/7142"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/update/0010cf07-8c8c-4d17-8517-31ba2788be5c"
+    }
+  ],
+  "location": "https://photos.example/place/01F3WT4TXPBF0KB2M1VYBMAB7K",
+  "mediaType": "application/ld+json",
+  "preview": {
+    "type": "Link",
+    "href": "https://relay.example/update/570",
+    "mediaType": "application/ld+json"
+  },
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    "https://microblog.example/hashtag/UYRoEFfh7AMuAHedvxxo5",
+    "did:web:social.example:users:nova",
+    "tag:files.example,2025:hashtag/570",
+    "https://files.example/user/rio/hashtag/570"
+  ],
+  "target": {
+    "type": "Link",
+    "href": "https://microblog.example/user/xu/update/570"
+  },
+  "updated": "2025-11-13T16:09:22Z",
+  "url": [
+    "https://aggregator.example/update/JjysKsdeYjHlvCxAAMW0G",
+    {
+      "type": "Link",
+      "href": "urn:uuid:df48a78f-8ad8-4f2b-8e8d-8144e6e3df9d",
+      "attributedTo": [
+        "https://microblog.example/actor/VGZSGr0_e2CxAMs9pRG7J",
+        {
+          "type": "Link",
+          "href": "https://objectstorage.example/actor/6114",
+          "mediaType": "text/html",
+          "rel": "canonical"
+        }
+      ],
+      "hreflang": "mi"
+    }
+  ],
+  "undoActivity": "https://files.example/undo/9pwjNcL4l0iQRoIulBHBf"
+}

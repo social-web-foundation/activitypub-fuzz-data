@@ -1,0 +1,107 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/de8d"
+  ],
+  "type": "Group",
+  "attachment": [
+    "https://chat.example/objects/cec3a2e8-f97b-42b7-a16a-b7ddb6c9b28f",
+    {
+      "type": "Page",
+      "id": "https://microblog.example/user/kai/note/8860",
+      "name": "apiary"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/6d5f8ec3-8499-48b5-84ec-b09863f5c0d6",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "audience": [
+    "did:web:chat.example:users:dev",
+    "https://objectstorage.example/objects/4190eb40-9893-4459-9f0b-caadc9d1b2b4"
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://chat.example/actor/01JBAAK7ATKYY486TEKX32PE9S",
+      "name": "Quinn Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:actor/1706",
+      "mediaType": "text/html"
+    }
+  ],
+  "bto": "did:plc:8pYbH3AqaVl9eyaqtVa85",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "tag:gateway.example,2024:group/1527",
+    {
+      "type": "Article",
+      "id": "https://relay.example/note/01JEMXTD3FZ2XT9FSJ12D6YN9F",
+      "name": "seedlings",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "duration": "PT11H2M25S",
+  "endTime": "2020-06-25T13:34:09Z",
+  "followers": "https://aggregator.example/group/1527",
+  "generator": {
+    "type": "Link",
+    "href": "did:key:zsZjuUECows3EwJDGdZOrv"
+  },
+  "icon": [
+    "https://chat.example/media/-B4cVWwAORrBvPlUR0TO7.jpg",
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/iGwLps4voEySS6A87mIoZ.jpg"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://microblog.example/media/YxGVxqAiv3hVhhLFA-2xk.jpg"
+  },
+  "inReplyTo": [
+    "urn:uuid:20115393-bf85-4f2c-bf67-a7d29a3552fa",
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/xu/note/3704",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/19b053d5-3b39-4d60-97bf-c0932584b93e",
+      "mediaType": "text/html"
+    }
+  ],
+  "liked": "https://objectstorage.example/user/ana/group/1527",
+  "location": {
+    "type": "Place",
+    "name": "Nova's allotment",
+    "latitude": 19.5033,
+    "longitude": -161.7879
+  },
+  "mediaType": "image/jpeg",
+  "name": "The collective votes on new plots every equinox.",
+  "outbox": "did:web:gateway.example:users:rio",
+  "preferredUsername": "rio",
+  "replies": {
+    "type": "Collection",
+    "id": "https://photos.example/collection/uX1RUk6wemHbRFIUmB3Yk"
+  },
+  "shares": "https://gateway.example/user/mika/group/e9e02122-0097-4588-ba93-bf2428853b19",
+  "startTime": "2020-08-02T20:51:13Z",
+  "updated": "2020-09-22T05:44:50Z",
+  "url": [
+    "urn:uuid:33a0211a-a46b-412f-a09e-2be2b00684b8",
+    "urn:uuid:b50b5242-365c-44d0-905b-dd0257f4f21e"
+  ],
+  "vcard:hasFN": "Nova Mbeki",
+  "vcard:hasEmail": "mailto:mika@aggregator.example",
+  "id": "https://social.example/actors/ORT09zuupAQ6J8WvijIx6",
+  "endpoints": {
+    "emojiCatalog": "https://relay.example/emoji/EDEl5HX5TVllNmOgyprXR"
+  }
+}

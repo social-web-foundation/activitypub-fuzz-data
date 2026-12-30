@@ -1,0 +1,140 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:4bb170e5-69a7-44c5-b9de-c58ad65cd2d9",
+  "type": [
+    "TentativeReject",
+    "Action"
+  ],
+  "attachment": [
+    "https://gateway.example/user/sam/tentativereject/2e3522dc-6ffd-4542-b133-1d91ed035a91",
+    {
+      "type": "Article",
+      "id": "did:key:zhLTaxPhixaaXWBgUdLQFg",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "audience": [
+    "https://objectstorage.example/user/lin/actor/1929b78b-7d83-4238-8ab9-94ea1b8e6cd1",
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/actor/01KQVJAWGSYTWRJEMKQATF6WZR",
+      "name": "Nova Mbeki",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/pXpV0InsOfhPde2WsALjV",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://gateway.example/objects/731abc63-b07d-44cd-a191-f9d9d8180877",
+    "mediaType": "text/plain"
+  },
+  "bto": [
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/01NCB0SDNW0WWESBGNEWBB4BE5",
+      "name": "Kai Okafor",
+      "preferredUsername": "dev",
+      "inbox": "https://calendar.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:f4f87b3c-2c75-4875-a468-878e112b695d",
+      "mediaType": "text/html"
+    }
+  ],
+  "cc": {
+    "type": "Organization",
+    "id": "https://social.example/actor/3517",
+    "name": "Ana Okonkwo"
+  },
+  "contentMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "duration": "PT11H3M30S",
+  "endTime": "2021-05-24T06:27:38Z",
+  "generator": "did:plc:H8u0L4qlJTnNArhMTHKYs",
+  "icon": {
+    "type": "Link",
+    "href": "https://files.example/media/mQSTXpZRMswtKMlyPPy8s.jpg"
+  },
+  "image": [
+    "https://microblog.example/media/y1-cPQReQcv6vei8iuJA7.jpg",
+    "https://gateway.example/media/f2AHBbx7Kn4VZJjX8oUWo.jpg"
+  ],
+  "inReplyTo": [
+    "https://files.example/objects/f7f61003-0bce-4616-b3da-a2d250688367",
+    {
+      "type": "Link",
+      "href": "https://chat.example/tentativereject/bqXNgpNN5ZWSSNcqfIdmo",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "instrument": [
+    "did:plc:4qFpjvGbOrNRQIqLLbTJo",
+    {
+      "type": "Link",
+      "href": "tag:social.example,2025:tentativereject/1762",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": {
+    "type": "Link",
+    "href": "https://objectstorage.example/objects/58902cdb-207f-424d-b89e-912dd1bbc94f",
+    "mediaType": "audio/mpeg",
+    "rel": "canonical"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/user/lin/collection/92be1d9f-137b-4825-a64e-35ab25d44cc0"
+  },
+  "summaryMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "tag": [
+    "https://calendar.example/user/sam/hashtag/1762",
+    "urn:uuid:611745ae-7fc1-4d8e-875c-15e65aff9600"
+  ],
+  "target": [
+    "https://microblog.example/objects/b9a057e7-b714-4075-823c-7014967b2a2d",
+    "https://gateway.example/user/quinn/tentativereject/1762"
+  ],
+  "to": [
+    "https://chat.example/actor/01Q26FA7ER6QHZ6JA0WJBQB6DY",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/6836",
+      "mediaType": "text/html"
+    }
+  ],
+  "url": [
+    "https://microblog.example/tentativereject/01JCJ7DCTP1046NNZW9MMHH085",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/tentativereject/1762",
+      "mediaType": "text/plain",
+      "nameMap": {
+        "ga": "The collective votes on new plots every equinox. (ga)",
+        "de": "The collective votes on new plots every equinox. (de)"
+      }
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

@@ -1,0 +1,158 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/user/sam/tentativeaccept/490da4dd-b747-4a0b-a80c-d2844c2d32d7",
+  "type": [
+    "TentativeAccept",
+    "Accept",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/quinn/actor/9e44a3c0-6831-46d7-b26a-084d14d54ec8",
+      "mediaType": "text/html",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/lin/actor/4095",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "altitude": -16.7389,
+  "attachment": [
+    "urn:uuid:445c49b2-57a4-4716-8031-f217481f8860",
+    {
+      "type": "Document",
+      "id": "https://social.example/user/dev/note/9589",
+      "name": "perennials",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "attributedTo": {
+    "type": "Group",
+    "id": "https://social.example/actor/6469",
+    "name": "Nova Mbeki"
+  },
+  "bcc": {
+    "type": "Link",
+    "href": "did:key:ztrRGfBsQc1LhbSvPrBW1U",
+    "mediaType": "application/ld+json"
+  },
+  "bto": [
+    "https://aggregator.example/actor/TaO_e5aGzxN7CwZMnxkrU",
+    {
+      "type": "Group",
+      "id": "https://files.example/user/xu/actor/2869",
+      "name": "Dev Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://photos.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/xu/actor/02097407-c75a-43ee-aa09-91a971967905",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "cc": [
+    "did:web:chat.example:users:sam",
+    {
+      "type": "Service",
+      "id": "tag:objectstorage.example,2025:actor/8975",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/cTObI6Tnj5_bVcW0a4q5n",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "duration": "PT1H38M59S",
+  "endTime": "2020-06-06T13:45:00Z",
+  "generator": [
+    "tag:aggregator.example,2026:tentativeaccept/8573",
+    "https://files.example/tentativeaccept/8573",
+    "https://gateway.example/tentativeaccept/01GCQJJ0KEPZRJFEV8RSR6BVJ5"
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/9kWREYWrHHuoXeuM977pr.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/pHQ9nqwxWjOI2qab5OIWW.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/Qc4Q4ibQWmdtkfU4oVABS.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/8LSpJSbRqoBf-pNcms1cp.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": [
+    "urn:uuid:56a5df34-7693-4870-9567-51a98271f2d3",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/5656",
+      "name": "seedlings",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "en": "Compost turning day falls on the first Saturday of May. (en)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "origin": [
+    "https://gateway.example/user/xu/tentativeaccept/25e46c8b-4a8b-4d87-839f-78d932fa5131",
+    {
+      "type": "Article",
+      "id": "urn:uuid:e9847d03-6848-42d9-9810-95dbc6356bff",
+      "name": "harvest"
+    }
+  ],
+  "published": "2025-04-08T22:02:20Z",
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:b7e822fc-d46c-4480-8f16-1aa10bdfac99"
+  },
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    "tag:chat.example,2025:hashtag/8573",
+    {
+      "type": "Link",
+      "href": "urn:uuid:ddea27c7-bde6-48f4-9e7b-6392984033c3",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "target": [
+    "https://gateway.example/tentativeaccept/tKDYsjkCz96tCpx7_tMvA",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/ana/note/0baac468-1ca4-48d6-ab0b-dd6f947d37db"
+    }
+  ],
+  "to": "https://photos.example/actor/01K3N64WZYNVA0H9NQK74AX5JZ",
+  "updated": "2026-01-20T23:29:38Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

@@ -1,0 +1,179 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://gateway.example/user/xu/create/9164",
+  "type": "Create",
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/actor/5397",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:lin"
+    }
+  ],
+  "attributedTo": [
+    "did:web:chat.example:users:ana",
+    "https://aggregator.example/user/mika/actor/1651",
+    "https://social.example/actor/6895"
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:actor/4809",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:ana",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/ba174b67-8f9f-4e89-82d0-d5993f8e1bd1"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/actor/1103",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": "as:Public",
+  "cc": [
+    "https://files.example/user/mika/actor/510",
+    {
+      "type": "Person",
+      "id": "https://photos.example/user/lin/actor/d0c7ff9d-84e8-4b96-9a0c-808d42141960",
+      "name": "Nova Okonkwo"
+    }
+  ],
+  "context": [
+    "https://photos.example/objects/64fb203a-5c51-48c3-bf70-849c6f697262",
+    "https://microblog.example/create/01GQW1R663B02PX8MMYE155W5Y",
+    "did:web:social.example:users:lin"
+  ],
+  "duration": "PT4H55M49S",
+  "endTime": "2023-07-05T20:10:13Z",
+  "generator": [
+    "https://gateway.example/objects/60ea9a47-c564-4cae-aa33-22cdfea14b5b",
+    {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:dev",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/place/9164",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "text/plain",
+  "object": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/d5d5755f-fb3a-4bfe-b310-06dc3d3a1fb5"
+    },
+    {
+      "type": "Document",
+      "id": "https://files.example/user/lin/note/1609",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/rio/note/e678f40f-7796-472a-b7aa-c22a47c19564",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "did:web:aggregator.example:users:mika",
+      "name": "greenhouse",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "origin": {
+    "type": "Note",
+    "id": "https://gateway.example/user/quinn/note/7476",
+    "name": "polytunnel",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "preview": {
+    "type": "Note",
+    "id": "https://files.example/note/4342",
+    "name": "greenhouse",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "published": "2020-12-11T21:50:42Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/user/sam/collection/9164"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2021-10-26T20:17:24Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/hashtag/iI_KTxTlcuBGnUoFXSVsR",
+      "name": "#polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:1wb6XoW8lriTEg6MURxbz",
+      "mediaType": "text/html"
+    }
+  ],
+  "target": {
+    "type": "Page",
+    "id": "urn:uuid:15f08037-0711-4493-a765-0634be231c89",
+    "name": "greenhouse",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "to": {
+    "type": "Link",
+    "href": "urn:uuid:eddd1483-ac3e-487b-88ab-72aef5e135b3",
+    "mediaType": "image/png"
+  },
+  "updated": "2025-04-10T15:37:47Z",
+  "url": [
+    "https://gateway.example/create/KLSvttmpkCVTske0rudtl",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/1b5c624a-a34e-47ad-8e58-6ebd66dc239f",
+      "attributedTo": [
+        {
+          "type": "Organization",
+          "id": "tag:files.example,2026:actor/80",
+          "name": "Xu Mbeki",
+          "preferredUsername": "dev"
+        },
+        {
+          "type": "Link",
+          "href": "https://aggregator.example/actor/3049"
+        }
+      ],
+      "height": 7736,
+      "mediaType": "video/mp4",
+      "nameMap": {
+        "fr": "Seedlings harden off in the cold frame until June. (fr)",
+        "en": "Seedlings harden off in the cold frame until June. (en)"
+      },
+      "rel": "https://gateway.example/link/9164"
+    }
+  ],
+  "undoActivity": "https://gateway.example/undo/C4q1r0bQXSESKDii6v9u4"
+}

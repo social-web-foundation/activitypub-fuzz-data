@@ -1,0 +1,146 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/a427",
+    {
+      "source": "as:source",
+      "target": {
+        "@id": "as:target",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/announce/420",
+  "type": "Announce",
+  "actor": {
+    "type": "Organization",
+    "id": "urn:uuid:86256764-ebf3-42e9-b6ca-b61822c63a16",
+    "name": "Nova Okonkwo",
+    "inbox": "https://photos.example/user/xu/inbox"
+  },
+  "altitude": -0.4244,
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "https://files.example/note/01JE2HKY7KSDGV2NE1ABEW0YEN",
+      "name": "seedlings",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/01N83HDYK4JFYWCJV8VM5S8KNW"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:281dfca9-fa32-4595-b1f6-fc044eda557a",
+      "name": "orchard"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:473c6e9b-009e-4f80-849d-78dbfde02dd2",
+      "name": "Kai Balogun",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/uX63CMaJu_J3qS7X7e0bd",
+      "name": "Nova Okafor"
+    },
+    {
+      "type": "Service",
+      "id": "https://chat.example/objects/45f6c7fb-bab3-4012-abcc-a30830ee88fd",
+      "name": "Mika Okonkwo"
+    }
+  ],
+  "audience": [
+    "did:key:zaYe6KHTUgTQUoKgqBW5AN",
+    "https://objectstorage.example/actor/01NXWJMSRW9QGQAQZ761WZ4BCJ"
+  ],
+  "bto": [
+    {
+      "type": "Person",
+      "id": "did:plc:IxO9MGK32oJXc4ZK0K9RU",
+      "name": "Nova Dlamini",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/lin/actor/1196"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "tag:gateway.example,2026:announce/420",
+    {
+      "type": "Note",
+      "id": "https://chat.example/objects/1b75069a-e851-439a-b8f8-eecc30fe1933",
+      "name": "apiary"
+    }
+  ],
+  "duration": "PT8H24M49S",
+  "generator": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/c0fda492-231b-498e-a49f-be170d8724ea"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/announce/reCzR2i_d7nHpvq4Uc94J",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "urn:uuid:c1b594a9-b46d-4f04-b60e-36ce885b8e8e",
+    "mediaType": "text/html"
+  },
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/9e77265b-3290-44d2-980c-ee6e177d0584",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:place/420"
+    }
+  ],
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": {
+    "type": "ServerMove",
+    "actor": "https://origin.example/actor",
+    "object": "https://origin.example/.well-known/server-migration/1"
+  },
+  "published": "2023-10-24T01:33:36Z",
+  "replies": "https://chat.example/collection/01J352900G4CBQADM7WAW49GE2",
+  "result": [
+    "https://microblog.example/user/quinn/announce/eebeac43-9a7d-4e1f-8aeb-2a62b10185e6",
+    "https://files.example/objects/f3e86e54-2a45-497a-9847-8ed6fc175e10",
+    "did:web:microblog.example:users:lin"
+  ],
+  "startTime": "2025-02-04T15:35:15Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    "tag:objectstorage.example,2024:hashtag/420",
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/mika/hashtag/1764ce89-667c-452d-9f03-49ec828474bd",
+      "name": "#compost"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "did:plc:uaFiRVPtdNijCrWpsAlhg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/announce/01P0ZQQZ1480W665PS5YA55P8D",
+      "mediaType": "video/mp4"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://files.example/arrive/5518",
+  "type": "Arrive",
+  "actor": [
+    "did:plc:qti9StaANwqNkLmPYJLBo",
+    "https://aggregator.example/objects/c028208f-cab9-429b-87b9-4335e7f414c3",
+    "https://photos.example/actor/XLqZgj3hUWH-3XQK6hMqL",
+    "https://gateway.example/user/ana/actor/8184"
+  ],
+  "attachment": {
+    "type": "Document",
+    "id": "https://files.example/user/mika/note/5287"
+  },
+  "attributedTo": {
+    "type": "Link",
+    "href": "did:web:files.example:users:quinn",
+    "mediaType": "text/plain"
+  },
+  "audience": "https://objectstorage.example/actor/01PH4J49FVJ6P6N4QB5HV0K5Q5",
+  "bcc": [
+    "urn:uuid:e009f279-12d5-4869-b67b-0dbe536636af",
+    {
+      "type": "Person",
+      "id": "https://files.example/user/kai/actor/29236bd7-a696-434f-bd9c-a05000f0453b",
+      "name": "Ana Balogun",
+      "preferredUsername": "sam",
+      "inbox": "https://aggregator.example/user/ana/inbox"
+    }
+  ],
+  "bto": [
+    "https://relay.example/user/sam/actor/f6034429-d5e3-4d99-b78a-e9ea9885151b",
+    {
+      "type": "Person",
+      "id": "https://social.example/user/rio/actor/6617",
+      "name": "Ana Okafor"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/4608",
+      "name": "Mika Mbeki",
+      "inbox": "https://relay.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/dev/actor/7658"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/c2gUCC9OzF24_hyjMSfsU.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/Ce-jcdPaIyZU7eWdO7vkl.jpg"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://gateway.example/media/aBXv6uKe0pMro3JE5pOvS.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://photos.example/objects/7c213e8a-7c24-42c1-a75b-8e3694e74a0a",
+    {
+      "type": "Page",
+      "id": "urn:uuid:effd09c4-0d50-4d70-839e-3e4ce661afcd",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/arrive/01K04T0MS6EJ2ZRWEHXETGQ64M"
+    }
+  ],
+  "instrument": "https://relay.example/objects/cbb7d3ea-41cb-4c3a-ae7a-4b3943d1137f",
+  "location": [
+    "https://gateway.example/objects/3c1e8a17-785d-4222-a6b1-2acb8d75d236",
+    "https://aggregator.example/user/lin/place/6938f998-f74b-4ce5-b40b-4272c5c3ab97",
+    "tag:objectstorage.example,2024:place/5518"
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "origin": [
+    "urn:uuid:7ec6880a-b19a-4b53-8811-9e4adb1aeffc",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/mika/arrive/5518",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/m4n3G9GztYvq52N74lkbO",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "tag:calendar.example,2024:note/5571"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/7815"
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/dev/note/2910",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "published": "2019-03-26T03:34:31Z",
+  "result": [
+    "https://calendar.example/objects/8d37455f-3165-4530-8ee0-0d6f63f5bfae",
+    {
+      "type": "Document",
+      "id": "tag:chat.example,2026:note/3003",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/quinn/arrive/5518",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "startTime": "2022-10-11T23:07:27Z",
+  "tag": {
+    "type": "Note",
+    "id": "https://microblog.example/hashtag/01GG3GAWWQ7C0H949PHK6EKKQD",
+    "name": "#harvest"
+  },
+  "to": [
+    {
+      "type": "Application",
+      "id": "tag:social.example,2025:actor/4690",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "xu",
+      "inbox": "https://relay.example/user/rio/inbox"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2020-04-12T04:39:03Z"
+}

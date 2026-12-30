@@ -1,0 +1,139 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "schema": "https://schema.org/",
+      "serviceType": "https://schema.org/serviceType"
+    }
+  ],
+  "id": "https://microblog.example/service/9872",
+  "type": [
+    "Service",
+    "schema:Service"
+  ],
+  "altitude": 3.1495,
+  "attachment": "https://social.example/user/quinn/service/2e2d490d-a03c-4072-b510-cd04e49646b5",
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "urn:uuid:47c57471-4149-4efd-ad51-ab1d270f9c6d",
+      "name": "Sam Balogun",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/sam/actor/56163de0-a9bd-458c-8c0b-d59644097186",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "did:plc:wIGjfznZEQa3jtE3XPJt3",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/82fc0417-5998-4c24-af8f-e49bd60f5d1a",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/M6s8RXlvzqtImoBHDsv_m",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": {
+    "type": "Organization",
+    "id": "https://chat.example/user/mika/actor/330b3524-0521-4831-9eab-fe1211f1dc05",
+    "name": "Rio Okafor",
+    "inbox": "https://aggregator.example/user/kai/inbox"
+  },
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/e605dd6b-fe59-4b04-a9c2-3f8c6301aba1",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:ana",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/nova/actor/6b2ff584-7afd-4d27-8869-98930be0b6bb",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01FJZTMFZ6FA7FDVYHPYSAK51Z",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "followers": "https://photos.example/service/9872",
+  "following": "https://files.example/objects/f073f994-8c9b-4422-8ca6-91ffd06a64d9",
+  "generator": [
+    "did:web:social.example:users:lin",
+    "https://social.example/user/mika/service/9872"
+  ],
+  "inbox": "https://microblog.example/user/mika/service/9872",
+  "liked": "did:web:aggregator.example:users:nova",
+  "likes": "https://relay.example/service/01ETFVNP5JAZP8TRX7E7ZMETZ3",
+  "location": [
+    "https://files.example/user/nova/place/cacc4544-76ef-4e00-907b-73a6df4ea8bd",
+    {
+      "type": "Place",
+      "name": "Xu's greenhouse",
+      "latitude": 52.1022,
+      "longitude": -175.7374
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "outbox": "https://relay.example/service/01KVWZYMS6SEBNF8F5906DSZ47",
+  "preview": {
+    "type": "Document",
+    "id": "https://aggregator.example/user/sam/note/9048"
+  },
+  "published": "2021-08-05T17:04:29Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/objects/2fe667d0-ebac-43b2-8bea-a685ad071524"
+  },
+  "shares": "https://photos.example/service/01N7FS4MX36VPFSMDD9JEWSE8E",
+  "startTime": "2024-12-14T21:49:53Z",
+  "summaryMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "de": "A rooftop garden feeds the office through the winter. (de)"
+  },
+  "tag": [
+    "urn:uuid:063e3497-2af4-485b-92c2-0fba1f01185c",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/nova/hashtag/d89bfb61-c0c8-4c76-a185-3ecc04ea5862",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "to": [
+    "https://objectstorage.example/user/xu/actor/f7388a6c-0ea6-4fca-9bf1-fbab66521199",
+    {
+      "type": "Group",
+      "id": "https://calendar.example/user/xu/actor/3158",
+      "name": "Rio Okafor",
+      "preferredUsername": "nova",
+      "inbox": "https://chat.example/user/sam/inbox"
+    }
+  ],
+  "updated": "2025-08-06T15:04:49Z",
+  "url": [
+    "https://calendar.example/user/rio/service/9ffb85e7-4256-40b1-8adc-07d88a76d1c7",
+    "https://chat.example/user/kai/service/e011ef3d-b46f-4886-bece-9ab059ac9058"
+  ],
+  "serviceType": "gardening"
+}

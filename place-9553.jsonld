@@ -1,0 +1,155 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "schema": "https://schema.org/",
+      "geo": "https://schema.org/geo",
+      "GeoCoordinates": "https://schema.org/GeoCoordinates"
+    }
+  ],
+  "id": "https://gateway.example/place/9553",
+  "type": [
+    "Place",
+    "vcard:Location",
+    "schema:Place"
+  ],
+  "accuracy": 38.34,
+  "attachment": {
+    "type": "Link",
+    "href": "https://photos.example/objects/86b06159-a974-421b-837e-dd5eead49ffe",
+    "mediaType": "application/ld+json"
+  },
+  "attributedTo": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:ec5188f3-8e6b-4029-8d10-7355f5a8d77c",
+      "name": "Rio Okafor",
+      "preferredUsername": "quinn",
+      "inbox": "https://relay.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/quinn/actor/4706"
+    }
+  ],
+  "bcc": {
+    "type": "Group",
+    "id": "urn:uuid:94838902-2049-46a9-9788-e18d51f14411",
+    "name": "Rio Mbeki",
+    "preferredUsername": "lin",
+    "inbox": "https://relay.example/user/dev/inbox"
+  },
+  "bto": [
+    "https://microblog.example/user/sam/actor/9388",
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/01PR1E9ZDEGCJGT4Q7RPQ6SN6F",
+      "name": "Rio Balogun",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    }
+  ],
+  "cc": "as:Public",
+  "context": [
+    "https://gateway.example/place/01K46RBRB8GJGPN4HEYVYVXM2E",
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:place/9553",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "duration": "PT9H57M19S",
+  "endTime": "2026-03-01T16:52:26Z",
+  "generator": [
+    "https://calendar.example/user/mika/place/9553",
+    {
+      "type": "Page",
+      "id": "https://calendar.example/user/quinn/note/1659",
+      "name": "orchard",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:HpT6050ZGepvY1b4X8zua"
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/2UzxXZ5SeMuoW3N8fTfiH.jpg"
+  },
+  "image": "https://photos.example/media/dwzO8xUfrJvwZwIYKxln6.jpg",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://calendar.example/place/01HE8FD6WZQ8TVBQ6AZPXM6625",
+    "mediaType": "image/jpeg"
+  },
+  "latitude": -7.9083,
+  "location": [
+    "did:key:zMMk0dD5bROtTu7IH2taqH",
+    {
+      "type": "Place",
+      "name": "Dev's garden",
+      "latitude": 5.7111,
+      "longitude": 152.3687,
+      "radius": 224.58,
+      "units": "m"
+    }
+  ],
+  "longitude": -53.8121,
+  "mediaType": "image/png",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "radius": 244.65,
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/user/quinn/collection/e6a5fb28-be21-464a-8969-b184ac35275f"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "summaryMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/lin/hashtag/1dc0709c-b585-4f47-865e-ee172dde701b",
+      "name": "#orchard"
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/hashtag/01GV7PFHSX2VCX27NG81597PT3",
+      "name": "#harvest"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/quinn/hashtag/8c520b12-b971-4da3-8a48-a9e361e17609",
+      "name": "#perennials"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://files.example/actor/KSUVeoAoLVYyouoVB4omP",
+    "mediaType": "text/html"
+  },
+  "units": "miles",
+  "updated": "2020-12-01T11:16:36Z",
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Work",
+      "vcard:Pref"
+    ],
+    "vcard:street-address": "2250 Cedar Ave",
+    "vcard:locality": "Riverton",
+    "vcard:region": "NY",
+    "vcard:country-name": "United States",
+    "vcard:postal-code": "72493"
+  },
+  "geo": {
+    "type": "GeoCoordinates",
+    "schema:latitude": -7.9083,
+    "schema:longitude": -53.8121
+  }
+}

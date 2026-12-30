@@ -1,0 +1,206 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/user/kai/activity/3018",
+  "type": [
+    "Activity",
+    "Action"
+  ],
+  "altitude": 61.2148,
+  "attachment": [
+    "https://relay.example/activity/3018",
+    {
+      "type": "Article",
+      "id": "urn:uuid:f144dca0-161b-40f6-87d8-ca8b3f7d31fa",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/activity/3018",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bcc": [
+    "https://aggregator.example/user/sam/actor/2147",
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:rio",
+      "mediaType": "text/plain"
+    }
+  ],
+  "cc": [
+    "https://social.example/user/ana/actor/6573",
+    {
+      "type": "Person",
+      "id": "urn:uuid:5f2cc4e3-ec13-45e3-b151-d22856b8e2dd",
+      "name": "Quinn Mbeki",
+      "inbox": "https://gateway.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01P39FPWGNRZ1CF4EMZM2JK639",
+      "rel": "webmention"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    {
+      "type": "Document",
+      "id": "did:plc:5hVOuhneXYy39DYAibpUQ",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:7201cbb4-2961-4d61-ae2e-09c5ce552fcd",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "duration": "PT2H32M1S",
+  "generator": {
+    "type": "Note",
+    "id": "https://gateway.example/note/1469",
+    "name": "perennials",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "image": [
+    "https://gateway.example/media/isnZWBwbwwviLVdcvaKhz.jpg",
+    "https://files.example/media/xF-Xk1bvBdaT9L30bDs0g.jpg",
+    "https://relay.example/media/9Uch3top2PvvB3yJ8Oo11.jpg",
+    "https://social.example/media/i3u5pXPAE2tr2YTTwwbKC.jpg"
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/place/01FB7G30R3WP088TAJ8A15G68R",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/573172f3-bad4-48ee-aec7-718013de05ac",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": [
+    {
+      "type": "Page",
+      "id": "https://social.example/user/xu/note/95772c14-918f-4c77-b073-a953b1cc2aba"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:077a137e-d321-41cb-9960-72139d479aab",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "origin": [
+    "https://chat.example/activity/01NARPXEQ5ECD0NVAZKXMHQ3XE",
+    "https://photos.example/user/quinn/activity/f2bda56f-b99c-45f5-a71c-d60fd1c20373"
+  ],
+  "published": "2024-06-09T13:06:50Z",
+  "replies": "tag:files.example,2025:collection/3018",
+  "result": {
+    "type": "Link",
+    "href": "https://relay.example/user/rio/activity/3018",
+    "mediaType": "application/ld+json"
+  },
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": {
+    "type": "Mention",
+    "href": "urn:uuid:e4ee0f10-9788-464b-bfd3-1508dfa6eb7f",
+    "name": "Nova Mbeki",
+    "rel": "https://calendar.example/user/xu/mention/b6b5edde-6d24-477e-970c-08d69ae2b466"
+  },
+  "target": [
+    {
+      "type": "Article",
+      "id": "tag:microblog.example,2026:note/6061",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "https://microblog.example/user/nova/note/1f3c2930-4a5d-4d28-a2d3-feac88e13579"
+    },
+    {
+      "type": "Note",
+      "id": "tag:social.example,2026:note/5768",
+      "name": "harvest",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/rio/actor/88eb64d7-b517-484e-9f7c-667abc03ff57"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/3926",
+      "rel": "canonical"
+    }
+  ],
+  "updated": "2019-04-11T06:54:55Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/activity/3018",
+      "attributedTo": "https://calendar.example/user/ana/actor/41bcfd0b-584e-4dd1-96cd-d4901173eeb2",
+      "height": 2884,
+      "hreflang": "mi",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://relay.example/user/lin/link/3018",
+          "mediaType": "application/ld+json"
+        },
+        {
+          "type": "Link",
+          "href": "https://relay.example/link/cx1mrFSsCBFZ38Rrr1QJY"
+        },
+        {
+          "type": "Link",
+          "href": "https://relay.example/user/lin/link/3018",
+          "mediaType": "text/html",
+          "rel": "alternate"
+        },
+        {
+          "type": "Link",
+          "href": "https://relay.example/user/lin/link/da179c17-e701-413f-86e1-23471919833a",
+          "mediaType": "audio/mpeg",
+          "rel": "alternate"
+        }
+      ],
+      "width": 4951
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/a7c1f5aa-d863-4d99-9796-07155c2ffe4d",
+      "attributedTo": {
+        "type": "Person",
+        "id": "https://objectstorage.example/user/rio/actor/534fa357-57b9-4b4b-b4b6-29b1abafcae2",
+        "name": "Ana Okonkwo",
+        "inbox": "https://aggregator.example/user/xu/inbox"
+      },
+      "height": 4822,
+      "hreflang": "mi",
+      "mediaType": "application/ld+json",
+      "nameMap": {
+        "ga": "The collective votes on new plots every equinox. (ga)",
+        "mi": "The collective votes on new plots every equinox. (mi)"
+      },
+      "rel": "https://calendar.example/objects/d0bbbee3-9318-4a14-b8d6-05b1861316a9"
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

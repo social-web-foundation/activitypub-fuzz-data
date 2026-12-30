@@ -1,0 +1,140 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/security/v1"
+  ],
+  "id": "https://calendar.example/application/7493",
+  "type": "Application",
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/application/7493",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/nova/application/7493"
+    }
+  ],
+  "attributedTo": [
+    "https://social.example/objects/3c76021d-603e-48ac-b847-78123be1abb4",
+    "tag:relay.example,2025:actor/3331",
+    "https://aggregator.example/user/dev/actor/7911"
+  ],
+  "audience": [
+    "tag:gateway.example,2025:actor/6369",
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/yCsHPl-DmzDaiTsQyvObD",
+      "name": "Nova Dlamini",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/UbtY-x1k4uFYY1yUXnDeJ",
+      "name": "Quinn Dlamini",
+      "inbox": "https://relay.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/21ef0db9-0403-4513-9952-770aab5d78da",
+      "mediaType": "text/html"
+    }
+  ],
+  "cc": {
+    "type": "Organization",
+    "id": "https://social.example/user/kai/actor/2546cdc4-cb61-40e5-88fa-9fb68df505ac",
+    "name": "Kai Dlamini",
+    "inbox": "https://relay.example/user/lin/inbox"
+  },
+  "content": "Seedlings harden off in the cold frame until June.",
+  "duration": "PT1H35M4S",
+  "endTime": "2026-09-25T05:18:20Z",
+  "followers": "https://chat.example/user/nova/application/bdccbf97-b004-4618-8704-90053868b2fd",
+  "following": "urn:uuid:8ee2beb5-be8a-4ee0-bb23-744dd134fbd9",
+  "generator": {
+    "type": "Note",
+    "id": "https://social.example/objects/70132f12-2bcf-4b79-b530-2608fabbe5b8",
+    "name": "seedlings",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/coSjbIam4de2tMnCaw5tm.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/QaQ2WPJa4UzZ8h-Ilx4az.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    "https://relay.example/media/FAZ960sQaLayrnSAUptXp.jpg",
+    "https://photos.example/media/Qmb4mZPhKXighiUPY-jBd.jpg"
+  ],
+  "inbox": "did:web:objectstorage.example:users:mika",
+  "likes": "https://microblog.example/application/7493",
+  "location": "https://gateway.example/user/xu/place/36a621de-752a-4dad-9c93-b2fa7e1afe59",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preferredUsername": "kai",
+  "preview": {
+    "type": "Link",
+    "href": "https://social.example/objects/6f5341a4-be38-47f5-a698-33c829a90483",
+    "mediaType": "image/jpeg"
+  },
+  "published": "2020-03-20T03:04:04Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/collection/xjKqvz5ZkQ0dEoh8dADos"
+  },
+  "shares": "https://calendar.example/objects/82dbe237-60e8-4876-a97e-da0115b08c37",
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "streams": "did:web:files.example:users:quinn",
+  "summaryMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "tag": {
+    "type": "Link",
+    "href": "urn:uuid:307576ba-f4f6-4f25-a1f3-fff77d5584a5"
+  },
+  "to": {
+    "type": "Organization",
+    "id": "tag:gateway.example,2026:actor/6039",
+    "name": "Rio Okafor",
+    "preferredUsername": "xu"
+  },
+  "url": {
+    "type": "Link",
+    "href": "did:plc:DrqiCN0Htae1GfFUpa7Pc",
+    "height": 8614,
+    "mediaType": "image/jpeg",
+    "nameMap": {
+      "de": "A rooftop garden feeds the office through the winter. (de)",
+      "mi": "A rooftop garden feeds the office through the winter. (mi)"
+    },
+    "preview": [
+      "https://chat.example/link/7493",
+      {
+        "type": "Link",
+        "href": "urn:uuid:2ee499fb-3505-4fb5-a9a5-171c69a06cff",
+        "mediaType": "text/plain",
+        "rel": "alternate"
+      }
+    ],
+    "rel": "https://calendar.example/user/dev/link/7493"
+  },
+  "publicKey": {
+    "id": "https://calendar.example/application/7493#main-key",
+    "type": "CryptographicKey",
+    "owner": "https://calendar.example/application/7493",
+    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA27m1U/5sUq0pJ+cEfoSS\n/p8bCAQ5ZINdazH2h1zEJaHVkynVHsVTccOU6jGJ/jHfhnLvHm+zlsWV9avvIaly\nH5ZfYtieozf8ePJ06pJGovcvoOdN9hBNtjH8SU+CLNKklKnZFucWP4eFNRjFxTGK\nAx9+Y02g5BmvZU43IvHkqWlJn8hlUsJiBW9paByq6tefH3ZVHeaKWX/+r1jbYwtq\nEAdBuk7/bZA04EVHQXLBnF5cJJxHRR7sBunU2DwQuadrkFw2mq0njH8FUxMHfoex\ngpNXbPZvYi6dC/D6MNrjxZ4xlg/Dkz+04Ldvr6T28EFIACaIjtJMAE9twDRiJVDV\n4QIDAQAB\n-----END PUBLIC KEY-----\n"
+  }
+}

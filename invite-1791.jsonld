@@ -1,0 +1,284 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://objectstorage.example/user/xu/invite/9453ebc1-0b29-4265-a5a9-61ecdba7c4a7",
+  "type": [
+    "Invite",
+    "Offer"
+  ],
+  "actor": [
+    "https://relay.example/objects/22da7a3a-ea09-43e1-a590-7873f072bea7",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/9365",
+      "rel": "canonical"
+    }
+  ],
+  "attachment": [
+    "did:web:microblog.example:users:rio",
+    {
+      "type": "Document",
+      "id": "urn:uuid:be13bde8-bf3a-4175-96f3-2d5f95f071c4"
+    }
+  ],
+  "attributedTo": {
+    "type": "Service",
+    "id": "urn:uuid:6a5b36d4-6366-4fa7-8f0a-943b0135dfb5",
+    "name": "Lin Mbeki"
+  },
+  "audience": [
+    "https://chat.example/user/nova/actor/1607",
+    "tag:chat.example,2024:actor/6864",
+    "tag:photos.example,2026:actor/9936"
+  ],
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "https://files.example/actor/Fmk66l_O10cdrkb338o5a",
+      "name": "Ana Balogun",
+      "inbox": "https://aggregator.example/user/nova/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/01KCHBF8K7ZFVRACKANAWJ6Y76",
+      "name": "Kai Mbeki",
+      "preferredUsername": "lin",
+      "inbox": "https://calendar.example/user/quinn/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://photos.example/objects/26a4685c-6476-405b-9295-a70e8246504c",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "rio",
+      "inbox": "https://chat.example/user/xu/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "urn:uuid:c3d0c04f-b0b0-4c3c-91eb-db9e4aab44d3",
+      "name": "Nova Okafor"
+    }
+  ],
+  "bto": [
+    "https://chat.example/actor/01JG204VYTWJ8BC9KA92Y1AHMJ",
+    {
+      "type": "Link",
+      "href": "urn:uuid:480b414e-7198-4a13-900e-3d032bf52508"
+    }
+  ],
+  "cc": "as:Public",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/invite/1791",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/68b41869-0d86-40e0-8c2c-e2950c7ef41a",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/quinn/invite/1791"
+    }
+  ],
+  "duration": "PT8H36M29S",
+  "endTime": "2024-05-05T01:11:51Z",
+  "generator": "urn:uuid:007292a6-96ef-4e2e-a958-f707559eeb26",
+  "image": [
+    "https://gateway.example/media/CWhD2Xw0x5ZISQPVLxNUf.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/R18dVhORkfhSaxeYxMksx.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/aa4bfYukvma-DyQKTSK_4.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:e1bfb731-d706-4471-b514-f75aec09cfb0",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/rio/invite/6c3264b2-f73a-4bb1-b286-8d2800586295",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/fb02c057-f98b-488b-aa15-685fa4abbcd8",
+      "mediaType": "text/html"
+    }
+  ],
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "object": [
+    {
+      "type": "Document",
+      "id": "https://photos.example/user/sam/note/bb28f202-3563-4c33-a2bd-8170976d963a"
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/01PCW6HYVHNNKAJ5H951YYB61R",
+      "name": "seedlings"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:93ce865f-a68b-42dc-9676-638b6b5ef66e"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:7d624f1f-3b8c-4bbd-8cd8-e813b588f22d",
+      "name": "harvest",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "https://social.example/invite/3Xfd1-LzPBbgBmDvhPJXB",
+    "mediaType": "application/ld+json",
+    "rel": "enclosure"
+  },
+  "published": "2020-01-25T06:53:21Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:microblog.example,2026:collection/1791"
+  },
+  "startTime": "2023-10-04T04:45:27Z",
+  "summaryMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "urn:uuid:baab4e29-e97f-4139-a8af-eca3f5f91aff",
+      "name": "Mika Dlamini",
+      "attributedTo": [
+        {
+          "type": "Group",
+          "id": "https://calendar.example/actor/8GkF1eXHmT9EIR_qR2b41",
+          "name": "Rio Dlamini",
+          "preferredUsername": "rio"
+        },
+        {
+          "type": "Organization",
+          "id": "https://photos.example/actor/g93XJ3FKPS2zv78OZh4HE",
+          "name": "Nova Dlamini",
+          "preferredUsername": "ana"
+        },
+        {
+          "type": "Organization",
+          "id": "https://social.example/user/sam/actor/2942",
+          "name": "Ana Mbeki",
+          "inbox": "https://chat.example/user/ana/inbox"
+        },
+        {
+          "type": "Service",
+          "id": "https://objectstorage.example/user/ana/actor/3a541c9f-b2b3-4832-bcc2-43e6e972e395",
+          "name": "Nova Balogun"
+        }
+      ],
+      "mediaType": "image/jpeg",
+      "width": 7965
+    },
+    {
+      "type": "Mention",
+      "href": "https://objectstorage.example/actor/00EC-l2e-dDHi4zpZ7kg5",
+      "name": "Kai Dlamini",
+      "height": 9436,
+      "hreflang": "de",
+      "preview": [
+        "tag:relay.example,2025:mention/1791",
+        {
+          "type": "Article",
+          "id": "https://relay.example/note/01P17KAH5NV6EP8QZ9JA39S4ZP",
+          "content": "Rainwater barrels line the north fence by the tool shed."
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:05172fbd-2178-4cbf-a86b-3284a6d40faa",
+          "mediaType": "image/png"
+        }
+      ],
+      "width": 6823
+    }
+  ],
+  "target": [
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/01NKM406D4MBBTE37Z5JJ7JVXN",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/o0MHtg3CkLVa7j2Wn-3At",
+      "name": "compost",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/dev/note/2d86e0c4-a8e1-4694-9223-898cc6de3ff7",
+      "name": "apiary",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2025-12-09T22:57:20Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://social.example/invite/01H7N2YEJXTF7CC93885YFQFAJ",
+      "attributedTo": [
+        {
+          "type": "Link",
+          "href": "urn:uuid:0c3e5c70-4916-49ac-a21f-e2a027474f1e",
+          "mediaType": "image/png"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:90a47bec-ec89-4d77-b5e5-dee828e3c5aa",
+          "mediaType": "image/png"
+        }
+      ],
+      "mediaType": "image/png",
+      "preview": [
+        {
+          "type": "Note",
+          "id": "tag:calendar.example,2026:note/2952",
+          "name": "vermiculture"
+        },
+        {
+          "type": "Article",
+          "id": "https://files.example/user/nova/note/e257245b-da3c-421a-8cc2-743440a7893a",
+          "name": "compost"
+        },
+        {
+          "type": "Note",
+          "id": "https://photos.example/user/dev/note/7301",
+          "name": "seedlings"
+        },
+        {
+          "type": "Document",
+          "id": "https://microblog.example/note/8701"
+        }
+      ],
+      "rel": "tag:aggregator.example,2024:link/1791"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:a52b9531-5df1-436e-acda-d5a276c4ccc4",
+      "hreflang": "en",
+      "mediaType": "text/plain"
+    }
+  ],
+  "undoActivity": "https://relay.example/undo/NNZNJITlPHzQawUYhtoFJ"
+}

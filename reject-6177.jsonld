@@ -1,0 +1,238 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "RejectAction": "https://schema.org/RejectAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/user/rio/reject/1ddc9cec-a5c3-40cc-bdcc-62136cea4b97",
+  "type": [
+    "Reject",
+    "RejectAction"
+  ],
+  "actor": "https://chat.example/user/lin/actor/961c1b31-c694-4e4f-a4fa-5892f012b58c",
+  "attachment": [
+    "https://social.example/user/kai/reject/c0b5cbf4-8aab-48aa-afff-47ed40f973c8",
+    "https://chat.example/user/xu/reject/3db495b3-4ef2-4763-aa85-a0dd2c0b5401"
+  ],
+  "attributedTo": [
+    "https://photos.example/objects/8d912b18-e9d0-4018-9d12-0981c59a5cea",
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/objects/a8d3e2de-1cfc-42e9-9bec-0fdedf3af1fc",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "nova"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "did:plc:MNJrdmytOiaVxQIxHG87a",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01MMTW72S3BEAHTAW7M9YVEJR4"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/_TA_H2L_Jjf5Mg6wu_deA",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/6585",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/-PGdVVpN6rmMVud24ryUL",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/2025",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "did:key:zsXndlw3b9t8wZQcKevCkj",
+    "rel": "canonical"
+  },
+  "cc": "https://chat.example/objects/ccca7f60-adc5-4d51-9738-a2e7ab743e61",
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "https://files.example/objects/4e6fac0b-b86a-46db-b84e-4f943ae4ecf0",
+    {
+      "type": "Link",
+      "href": "urn:uuid:b41068e9-4d03-4085-ad5b-0d30106dc47b",
+      "rel": "enclosure"
+    }
+  ],
+  "duration": "PT1H14M56S",
+  "endTime": "2022-03-03T07:29:20Z",
+  "generator": [
+    "tag:objectstorage.example,2024:reject/6177",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/6aa576a9-9367-4ceb-8896-9510863596dd"
+    }
+  ],
+  "icon": [
+    "https://microblog.example/media/9b3XKfWOaQSnmKJnFDTtR.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/lq3hc98srWPYrtVVwHBqF.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/tcjh6phYHPvgCfrhH6xx-.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://files.example/media/v7OC1wyfPcC4KqNuQ9O_y.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/_1gT6eT_gPF4bRuv9vlQr.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "tag:photos.example,2024:note/7425"
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/84desGSdQrJ1VzxLzptXq"
+    }
+  ],
+  "instrument": [
+    "urn:uuid:ab8d463e-c00d-494a-87b4-0e521af6d79f",
+    {
+      "type": "Page",
+      "id": "did:key:zTOc5h0Zj14XHpMNwKB94o",
+      "name": "perennials",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Xu's garden",
+      "latitude": -15.6807,
+      "longitude": 146.0555,
+      "radius": 183.54,
+      "units": "m"
+    },
+    {
+      "type": "Place",
+      "name": "Dev's allotment",
+      "latitude": 30.5052,
+      "longitude": 162.85
+    },
+    {
+      "type": "Place",
+      "name": "Xu's garden",
+      "radius": 230.85,
+      "units": "feet"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "origin": [
+    {
+      "type": "Page",
+      "id": "https://chat.example/objects/dd6eea20-448e-4baf-8fa1-9e175898928c",
+      "name": "seedlings",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/reject/a2c5dd34-345b-4e42-893e-98a9c1ad185a",
+      "mediaType": "text/plain"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/5537"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/quinn/reject/6177",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "published": "2024-02-11T21:23:02Z",
+  "result": [
+    "https://microblog.example/reject/tvZIcK-clGVkZqpPYcH9Y",
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/01J7N9X95W0R0FRDAZN5KZR0TK",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2024-01-02T12:20:08Z",
+  "summaryMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "tag": "did:key:zEQTaAyRLjOcmLlRjuRYW7",
+  "target": "https://photos.example/user/sam/reject/7bddf358-a768-4e41-aa3a-e0c8034feea7",
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://calendar.example/user/quinn/actor/7136",
+      "name": "Xu Okonkwo",
+      "inbox": "https://objectstorage.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/96865327-d058-4ea7-9e28-81c0a9a3129d"
+    }
+  ],
+  "updated": "2022-07-23T20:35:13Z",
+  "url": [
+    "https://microblog.example/reject/6177",
+    {
+      "type": "Link",
+      "href": "https://files.example/reject/01H5JEJZC33B8QREZH4FNX02BH",
+      "attributedTo": [
+        "https://files.example/user/dev/actor/8f956047-bbc2-4709-be9c-deb5d02199f7",
+        {
+          "type": "Organization",
+          "id": "https://files.example/actor/260",
+          "name": "Nova Okonkwo",
+          "preferredUsername": "kai",
+          "inbox": "https://photos.example/user/lin/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/user/kai/actor/5269",
+          "mediaType": "text/plain"
+        }
+      ],
+      "hreflang": "ga",
+      "width": 5145
+    }
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

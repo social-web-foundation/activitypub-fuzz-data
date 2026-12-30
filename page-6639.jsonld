@@ -1,0 +1,84 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/f12e"
+  ],
+  "id": "https://chat.example/user/quinn/page/afb235d2-5bea-40e8-b4be-629de1baa659",
+  "type": [
+    "Page",
+    "Document"
+  ],
+  "attachment": [
+    "https://files.example/page/HSCLa3zAWLz2DqyALTo5Z",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/lin/page/6639",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "attributedTo": [
+    "https://objectstorage.example/actor/01GMYTSJBDX3FNWG4MK4VN39R2",
+    {
+      "type": "Person",
+      "id": "https://microblog.example/objects/df9301eb-aacf-45ee-b145-9095340e7394",
+      "name": "Nova Okafor",
+      "preferredUsername": "xu",
+      "inbox": "https://aggregator.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01FGXG6387JXCXJDBQYZQ5JEBZ",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": [
+    "https://objectstorage.example/actor/hg_gYAyhos182ejlo_jWy",
+    "https://photos.example/user/lin/actor/5543",
+    "did:web:relay.example:users:sam"
+  ],
+  "context": {
+    "type": "Link",
+    "href": "did:web:objectstorage.example:users:quinn",
+    "mediaType": "video/mp4",
+    "rel": "webmention"
+  },
+  "duration": "PT3H50M13S",
+  "icon": "https://microblog.example/media/maixPbG3fQEng7RHJE3pW.jpg",
+  "mediaType": "image/jpeg",
+  "preview": [
+    {
+      "type": "Article",
+      "id": "did:plc:sbDTD3joPNlK0f6LPQjfu",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:45dec485-3e19-49da-bf9d-cd9d7835faa8",
+      "name": "polytunnel"
+    }
+  ],
+  "published": "2024-04-05T00:38:05Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/user/sam/collection/8c95e47a-ba87-45b9-9057-d2c2c82fb636"
+  },
+  "startTime": "2026-08-28T11:06:43Z",
+  "tag": [
+    "https://aggregator.example/user/lin/hashtag/80391d68-8776-4d99-92c2-4cef8e84155b",
+    "https://chat.example/hashtag/CwcxXGxWNlxgVXi8_egLH"
+  ],
+  "updated": "2024-11-17T02:06:45Z",
+  "attributions": {
+    "type": "Collection",
+    "items": {
+      "type": "Relationship",
+      "subject": "https://chat.example/user/quinn/page/afb235d2-5bea-40e8-b4be-629de1baa659",
+      "relationship": "https://schema.org/contributor",
+      "object": {
+        "type": "Link",
+        "href": "https://social.example/contributors/RDnWlHbMGt5VRpV20N_2Y"
+      }
+    },
+    "totalItems": 1
+  }
+}

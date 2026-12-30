@@ -1,0 +1,138 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "TravelAction": "https://schema.org/TravelAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:social.example,2025:travel/1140",
+  "type": [
+    "Travel",
+    "TravelAction"
+  ],
+  "attachment": "did:web:objectstorage.example:users:rio",
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/531",
+    "mediaType": "audio/mpeg",
+    "rel": "canonical"
+  },
+  "bcc": "as:Public",
+  "bto": "as:Public",
+  "cc": [
+    {
+      "type": "Application",
+      "id": "https://photos.example/objects/f09976be-2da4-4f24-90af-44d46f8c9c5f",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "lin",
+      "inbox": "https://aggregator.example/user/quinn/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "did:key:zD2IDunOM0d4MK88OC97wI",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "nova",
+      "inbox": "https://aggregator.example/user/rio/inbox"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT4H55M34S",
+  "generator": {
+    "type": "Document",
+    "id": "urn:uuid:2e57ae4c-a8cc-48d6-9902-845cdabaccb8",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "image": [
+    "https://photos.example/media/S2VxA9g42_i8vrvLD5KHO.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/QTXSvw4HCAhvfHxeE3BvN.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/JGcNQJO-tsm4mpvm1xBb8.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/6599"
+    },
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/01HXCGY48GTJ842Q8VQY435QW3",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "instrument": [
+    "https://relay.example/travel/nDSE24wxcDti2wSEFJvXT",
+    {
+      "type": "Article",
+      "id": "urn:uuid:4e672600-a6fd-4011-97fe-59a74c8283fa",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Quinn's greenhouse",
+      "latitude": 46.8401,
+      "longitude": -112.0777
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:HYKY8a0sCubEUiDUIddPh"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "origin": [
+    "did:key:zYupexWccgU8FWQPYcbsvf",
+    {
+      "type": "Document",
+      "id": "https://files.example/objects/8437bc4b-9e80-478a-816c-ab3fbbb84b6c",
+      "name": "orchard"
+    }
+  ],
+  "published": "2021-04-09T03:12:48Z",
+  "result": {
+    "type": "Link",
+    "href": "tag:photos.example,2025:travel/1140",
+    "mediaType": "text/plain"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://aggregator.example/user/ana/actor/7991",
+    "name": "Nova Balogun",
+    "height": 7686,
+    "preview": [
+      "https://chat.example/mention/ejBu4QtyBgPJTsSyL7_ji",
+      "https://gateway.example/mention/1140",
+      "https://photos.example/mention/derDPC2jmpdtHdZ1oH9Ng",
+      "https://social.example/objects/33df4b53-7f2d-49cd-9522-cdc671d6c447"
+    ],
+    "rel": "urn:uuid:e5a109bc-f9f0-481a-aaa0-39b8696eac0d",
+    "width": 6972
+  },
+  "to": [
+    "https://objectstorage.example/user/xu/actor/796",
+    "https://objectstorage.example/user/ana/actor/37a463e2-880a-4286-8614-8f74b2f4aa40",
+    "https://chat.example/user/lin/actor/ef527d4e-2b40-4fc4-9298-a6f32e1c2f68",
+    "https://relay.example/user/mika/actor/7190"
+  ],
+  "updated": "2020-10-20T02:57:49Z",
+  "url": [
+    "https://chat.example/travel/1140",
+    {
+      "type": "Link",
+      "href": "did:plc:a58Hss5YATrTBMrycRNRD",
+      "hreflang": "fr",
+      "rel": "did:web:files.example:users:kai"
+    }
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

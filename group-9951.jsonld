@@ -1,0 +1,200 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany",
+    "https://w3id.org/fep/7628",
+    {
+      "as": "https://www.w3.org/ns/activitystreams#",
+      "as:movedTo": {
+        "@id": "https://www.w3.org/ns/activitystreams#movedTo",
+        "@type": "@id"
+      },
+      "fep7628": "https://w3id.org/fep/7628#",
+      "fep7628:movedTo": {
+        "@id": "https://w3id.org/fep/7628#movedTo",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/objects/f5f2fd87-0a96-4716-ab61-999884bad7b8",
+  "type": "Group",
+  "attachment": "https://photos.example/user/sam/group/914aef79-ecf2-4003-a77b-3ecd50f64d2e",
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "urn:uuid:5b340d33-90a5-4245-8354-5b160662e52d",
+      "name": "Lin Okafor",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/actor/V3RYUAvzoovZIbMozvida",
+      "name": "Nova Balogun",
+      "inbox": "https://calendar.example/user/lin/inbox"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:actor/4160"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:actor/8424",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "did:web:calendar.example:users:kai",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "mika",
+      "inbox": "https://social.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/actor/db37308d-c8ba-458f-96f9-8ef04fca85d5",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bto": [
+    "https://microblog.example/user/xu/actor/f0a8585d-614b-46b2-884a-2456138e2c2d",
+    "https://social.example/user/rio/actor/8c7ca543-8e86-4f13-9b3d-38b2deede9a9",
+    "urn:uuid:a07a2a44-ea57-4f0f-93e7-8bf84cf1f36d",
+    "tag:social.example,2025:actor/842"
+  ],
+  "endTime": "2023-03-02T08:07:58Z",
+  "followers": "tag:calendar.example,2025:group/9951",
+  "following": "https://photos.example/group/lr21w-6CfisRPnmIbWZI_",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/CslfIbEVQ1cVlgb71ZSPL.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/x8AI0YnwHGD6p0LbZIJBd.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/igw328t93WbHEGHaMqqIs.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/Hd5eKGiAH8CSC7iMmLTcN.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inbox": "urn:uuid:c78db1fa-8686-479c-a95a-298ade500c08",
+  "liked": "https://social.example/group/9951",
+  "likes": "https://calendar.example/group/nVip3sTTdjVB0BbhVZkvx",
+  "location": {
+    "type": "Link",
+    "href": "https://gateway.example/user/dev/place/9951",
+    "mediaType": "image/png"
+  },
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "preferredUsername": "kai",
+  "preview": {
+    "type": "Article",
+    "id": "https://gateway.example/note/m3zyby6RrFLUQR2VyZzgy",
+    "name": "orchard",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "published": "2021-01-23T11:03:42Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://social.example/user/lin/collection/76557e7b-6336-41a2-b2fd-7903cfe337b6"
+  },
+  "shares": "tag:photos.example,2025:group/9951",
+  "startTime": "2020-10-23T14:31:51Z",
+  "streams": "https://photos.example/user/ana/group/7cb98237-a700-4943-84d9-4b95d87af4db",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/objects/5e2f9094-07aa-4cde-97a5-be2126422839",
+      "name": "Nova Mbeki",
+      "attributedTo": [
+        "https://gateway.example/objects/c5b45cdb-de3c-4c75-acc7-fd032f590616",
+        "https://social.example/user/lin/actor/dda89916-fe48-4fcd-b1ae-262ab864e0d7",
+        "https://files.example/actor/8097",
+        "https://calendar.example/user/quinn/actor/2091"
+      ],
+      "height": 1213,
+      "hreflang": "ga",
+      "mediaType": "video/mp4",
+      "preview": [
+        "https://gateway.example/objects/3bbb9f5b-c5cf-40a4-a8bf-4eb2c2cd1a63",
+        "https://relay.example/mention/9951",
+        "https://gateway.example/mention/01PKKWKDVXSSQ8352CB1310KAB",
+        "https://gateway.example/mention/9951"
+      ],
+      "rel": "tag:photos.example,2026:mention/9951",
+      "width": 9764
+    },
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/actor/2829",
+      "name": "Nova Dlamini",
+      "hreflang": "en",
+      "preview": [
+        {
+          "type": "Document",
+          "id": "did:key:zBu67h7I15TqcNrgS26VO6",
+          "content": "Compost turning day falls on the first Saturday of May."
+        },
+        {
+          "type": "Page",
+          "id": "https://files.example/note/4507",
+          "name": "orchard"
+        }
+      ],
+      "rel": "tag:microblog.example,2025:mention/9951",
+      "width": 6507
+    },
+    {
+      "type": "Mention",
+      "href": "https://calendar.example/actor/01HVGPTMASB80SFP3BWZ6ZQHEZ",
+      "name": "Sam Mbeki",
+      "height": 2374,
+      "hreflang": "en",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Mention",
+      "href": "https://chat.example/actor/01JEWA0RC0J5A6VETYEE5B66BA",
+      "name": "Sam Okafor",
+      "height": 4473,
+      "hreflang": "de",
+      "mediaType": "video/mp4",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://photos.example/mention/01NHHZWJ7RZ8R0Y3HVDJDQSKM0",
+          "mediaType": "text/html",
+          "rel": "canonical"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:97841fec-6b0d-40a7-be84-b001977048e3"
+        }
+      ],
+      "width": 6067
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2022-09-25T03:53:02Z",
+  "url": "https://files.example/group/01H86PMBA44TSC6TQEBBXZ6B4Y",
+  "vcard:hasFN": "Ana Dlamini",
+  "vcard:hasURL": "https://relay.example/users/kai",
+  "vcard:hasUID": "b194dbdb-60c7-4914-9ec3-e27296fe9c27",
+  "vcard:hasOrganizationName": "Objectstorage Cooperative",
+  "manuallyApprovesFollowers": false,
+  "as:movedTo": "https://gateway.example/actors/Y9SxdaFrOsuy0oEVja9qu",
+  "fep7628:movedTo": "https://gateway.example/actors/Y9SxdaFrOsuy0oEVja9qu"
+}

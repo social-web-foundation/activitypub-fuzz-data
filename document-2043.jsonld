@@ -1,0 +1,151 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany"
+  ],
+  "id": "https://calendar.example/user/dev/document/e3a9d595-5c2f-43f4-b291-d70b13e4e61e",
+  "type": "Document",
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/objects/50c14238-d380-464e-8eef-2063a0abefaa",
+      "name": "apiary"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/e02252d9-e353-455b-a49e-dddc9724ee63"
+    }
+  ],
+  "audience": [
+    "https://aggregator.example/user/sam/actor/6327",
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01G78H54FVBVE0MBHV1A4AA1XW",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/01EW0DF0P8RNP9WPGCQ6WRJKX7",
+      "name": "Kai Mbeki"
+    },
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/7540",
+      "name": "Sam Mbeki",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Organization",
+      "id": "urn:uuid:65cce57f-91e8-47db-8f9a-f72ef700a07a",
+      "name": "Mika Mbeki",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "bto": "https://objectstorage.example/actor/01N9XR0N7V6YANV7BZMVZJ7T17",
+  "cc": [
+    {
+      "type": "Link",
+      "href": "did:key:zX1s25n0mEbUQvn7PXshOd",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/8433",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:3440d7be-a114-4aba-a66c-e7324e357270",
+      "rel": "alternate"
+    }
+  ],
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/9947",
+      "name": "seedlings",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/01MZXCQNHF855MRY59QR2G7W2Y",
+      "name": "compost",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "duration": "PT4H20M41S",
+  "endTime": "2024-06-05T12:35:31Z",
+  "generator": {
+    "type": "Article",
+    "id": "https://microblog.example/user/kai/note/5893",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/HqewwjJ-gh5osVnOcsypS.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/OSZWzFDqWXGWB8cWtgIAx.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/3nbMwh6RVKNZv1Vgg0lsO.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/rHgDeT2CnfPxUYvHJ8cw_.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/VkUNU4-DaJvrhcuQDF5js.jpg"
+    }
+  ],
+  "nameMap": {
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "published": "2024-05-24T08:40:38Z",
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:25274c14-24ac-4ec8-8c81-a6aaf6ef0db2"
+  },
+  "summaryMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "tag": [
+    "did:key:z8rcSnfFLcmVxq4A5VTx7Y",
+    {
+      "type": "Note",
+      "id": "tag:aggregator.example,2025:hashtag/2043",
+      "name": "#greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:hashtag/2043",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Hashtag",
+      "name": "#harvest",
+      "href": "https://social.example/tags/harvest"
+    }
+  ],
+  "to": [
+    "urn:uuid:0f9d1425-7d74-4c83-bb99-08927f31f814",
+    "https://gateway.example/user/nova/actor/6089"
+  ],
+  "updated": "2019-12-12T15:55:07Z",
+  "url": "https://relay.example/document/y56PwFt7MeSOfk8eDpvzn"
+}

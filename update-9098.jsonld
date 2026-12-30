@@ -1,0 +1,148 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "UpdateAction": "https://schema.org/UpdateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/objects/03b19280-908a-4628-bbd9-d07f92709beb",
+  "type": [
+    "Update",
+    "UpdateAction"
+  ],
+  "actor": [
+    "https://objectstorage.example/actor/01NX6VYKE9RDJQ7106VKHPEQYC",
+    {
+      "type": "Link",
+      "href": "did:plc:SwFhn9EHcJJzmZ6xPMKxh",
+      "rel": "enclosure"
+    }
+  ],
+  "altitude": 44.0577,
+  "attachment": {
+    "type": "Page",
+    "id": "https://social.example/note/tOUOGVnBqLvwjLWEiU54p",
+    "name": "harvest"
+  },
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:e76acb6d-64e4-4adc-baf7-8bdcaeac749d",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/fc9496cc-8de3-4bd2-96e1-9844ef573628",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/dev/actor/1404",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/mika/actor/05051f39-ab96-4858-9e1f-ab152011f2dd"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/dev/actor/9703",
+    "mediaType": "video/mp4",
+    "rel": "webmention"
+  },
+  "bcc": [
+    "https://objectstorage.example/user/kai/actor/4ac13be8-e9be-4476-9705-0281d7388916",
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/3501",
+      "name": "Sam Okafor",
+      "preferredUsername": "quinn",
+      "inbox": "https://relay.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:cd3aaea3-609d-4d41-b94a-1d4fd242e938",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bto": [
+    "https://objectstorage.example/actor/01HCV5B6K4169QZVRZEFVJ6TGH",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/quinn/actor/1933"
+    }
+  ],
+  "cc": [
+    "https://photos.example/user/ana/actor/7303cb94-28e4-461a-9ec3-4e907c693f09",
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/user/quinn/actor/e07a690e-b3af-40c7-9dd4-e8c5344bf3c8",
+      "name": "Mika Mbeki",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/6TbzpuWmO-VcYNRhXHbJ9",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT10H44M35S",
+  "endTime": "2023-03-16T10:56:44Z",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/21xcfIgnmobxN9fMdQYJu.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/rJrdj9CepE13fTpjqO1qI.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://chat.example/update/01F9MEGHN213F07S4CPJ3G1B9J",
+    "mediaType": "audio/mpeg",
+    "rel": "preview"
+  },
+  "instrument": {
+    "type": "Document",
+    "id": "https://calendar.example/objects/796e56d4-0470-4642-9f1d-493276abbdcc"
+  },
+  "location": {
+    "type": "Link",
+    "href": "tag:gateway.example,2025:place/9098",
+    "mediaType": "application/ld+json",
+    "rel": "enclosure"
+  },
+  "mediaType": "image/jpeg",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": "https://gateway.example/update/01M1XD2Z5C6SM2TNSNR1RQKQ2D",
+  "published": "2021-03-06T17:52:30Z",
+  "startTime": "2025-08-15T10:34:10Z",
+  "tag": {
+    "type": "Link",
+    "href": "https://photos.example/hashtag/NNJ05ark1zu4YF6ClPUwX",
+    "mediaType": "audio/mpeg",
+    "rel": "canonical"
+  },
+  "to": "https://chat.example/user/dev/actor/6719",
+  "updated": "2024-04-22T23:56:06Z",
+  "url": {
+    "type": "Link",
+    "href": "https://microblog.example/update/9098",
+    "nameMap": {
+      "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+      "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+    },
+    "width": 6175
+  },
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

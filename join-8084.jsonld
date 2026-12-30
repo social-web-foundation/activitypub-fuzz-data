@@ -1,0 +1,209 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "JoinAction": "https://schema.org/JoinAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://files.example/user/mika/join/e87174fe-84b9-44a1-b73a-9645aa5c9a62",
+  "type": [
+    "Join",
+    "Activity",
+    "JoinAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://relay.example/actor/9876",
+    "mediaType": "application/ld+json"
+  },
+  "attributedTo": "https://relay.example/actor/2DG7qmuAjnkwVToDS1SHz",
+  "bcc": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:b6587a79-3ba7-48f6-98d9-b0dae0f8c861",
+      "name": "Rio Dlamini",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Group",
+      "id": "https://relay.example/actor/2N099JvjU8x_PjIoqzWv2",
+      "name": "Xu Dlamini"
+    },
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/01M2F8QJ13Q10BJV07KYSMT8TH",
+      "name": "Nova Dlamini",
+      "preferredUsername": "dev"
+    }
+  ],
+  "bto": "https://chat.example/actor/m7JcRlzbdElQhiiwvfdd6",
+  "cc": "https://gateway.example/actor/2225",
+  "contentMap": {
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "duration": "PT8H46M14S",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://photos.example/objects/25386966-9439-4f6c-8098-f94b722d5b1b",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/9886",
+      "name": "apiary"
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:RTYYGyMHcz29aKxR4rmbi",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/I_y0Usz6Rkakbm_KkdMeM",
+      "name": "vermiculture",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/HTKVmEbgVXPFUjhtGnlvD.jpg"
+  },
+  "image": [
+    "https://chat.example/media/v3gomu9MeQIytPLLuwhI3.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/-4I8dnGeENfYcsXHr7P6W.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/3OoggwKGnASRX14tzTmGv.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://aggregator.example/join/CSo8RParBpumq6Yb9O3vj",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/join/LcPeznxV2CMh_vySghTvA",
+      "mediaType": "text/html"
+    }
+  ],
+  "location": [
+    "https://calendar.example/place/gPueHM3LIrgkNS7z3kfoG",
+    {
+      "type": "Place",
+      "name": "Lin's allotment",
+      "radius": 374.19,
+      "units": "miles"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    {
+      "type": "Note",
+      "id": "did:plc:cgM32OORAxYqERgrQgEZh",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:b4dda8b4-9b0a-4aa4-a654-b1b4d722d5c6",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    }
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "tag:photos.example,2024:join/8084",
+    "mediaType": "image/jpeg"
+  },
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/01MP3SX6TTM3YR8FC4AGERC005"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/join/01GZZH10XC42YZW5Y8WQKCENAZ",
+      "rel": "enclosure"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/collection/grCebA4mHVvEf4HwKm1qd"
+  },
+  "result": [
+    {
+      "type": "Page",
+      "id": "did:plc:9pNYnqld5UChkLRaKMeF3",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/join/01FC3XN2XWDYQ4N5GSZZ3E55PY",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-11-04T01:04:16Z",
+  "summaryMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "en": "The collective votes on new plots every equinox. (en)"
+  },
+  "target": [
+    "urn:uuid:26e5841c-3da1-427a-bcdf-6d2d9b06bbd3",
+    "urn:uuid:89ae9ca7-45f9-4d24-b46f-dcb5e38adaba",
+    "https://calendar.example/join/slCLiShjmcYqKpf-13ZVv",
+    "https://calendar.example/join/8084"
+  ],
+  "to": [
+    "https://relay.example/objects/08506cdd-32af-409c-8ede-5d131075bc51",
+    {
+      "type": "Service",
+      "id": "urn:uuid:143ba7c9-ea05-4431-ac27-1887159c8e06",
+      "name": "Lin Dlamini",
+      "preferredUsername": "kai"
+    }
+  ],
+  "updated": "2021-04-02T14:58:36Z",
+  "url": [
+    "did:plc:7Ur03jnRoGhCbXXa0HzKq",
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:join/8084",
+      "height": 4827,
+      "preview": [
+        {
+          "type": "Document",
+          "id": "https://relay.example/note/01MWZPFW72PDKJC5PHN1NKYCTC",
+          "content": "The collective votes on new plots every equinox."
+        },
+        {
+          "type": "Article",
+          "id": "https://files.example/user/rio/note/6762"
+        },
+        {
+          "type": "Page",
+          "id": "https://photos.example/note/01M8DW0R59557V3EME04SEDNPC",
+          "name": "apiary"
+        },
+        {
+          "type": "Document",
+          "id": "tag:files.example,2024:note/9082"
+        }
+      ],
+      "rel": "https://calendar.example/link/01FWQQDQPYE8YZ5S1S93MB8FTC"
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

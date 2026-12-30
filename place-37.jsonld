@@ -1,0 +1,154 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "schema": "https://schema.org/",
+      "geo": "https://schema.org/geo",
+      "GeoCoordinates": "https://schema.org/GeoCoordinates"
+    }
+  ],
+  "id": "https://microblog.example/place/FTZlsZXSd5bmOD7WSScQh",
+  "type": [
+    "Place",
+    "schema:Place"
+  ],
+  "accuracy": 4.99,
+  "bcc": "as:Public",
+  "bto": [
+    {
+      "type": "Group",
+      "id": "tag:aggregator.example,2026:actor/6939",
+      "name": "Dev Okonkwo"
+    },
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/user/ana/actor/0ec6e7d7-7d19-45d4-b965-ee2d9bf5058b",
+      "name": "Mika Okafor",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "duration": "PT3H30M42S",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/place/01HKEXRXFBQ6VCW1H9H4SCTADR",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/place/oTVM8kqLmGRsQFyhFgvgk",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/place/jd9yz54lPEQQO0SkelHMq",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/2c377c87-ec4d-44d3-aa32-5f565a2f3fce",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/syZUD2r5kIwJDWFknLBmD.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://files.example/media/UBXSkDoNqLViajGywfhsg.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": "did:key:zKlDdglZuXXaffLz9Sejlk",
+  "latitude": 83.1999,
+  "location": [
+    "https://microblog.example/place/jxX-zvP9LEWzWBcnyiJ4J",
+    {
+      "type": "Place",
+      "name": "Mika's bench",
+      "latitude": 12.9402,
+      "longitude": -35.5313
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:8a366e34-705a-42e3-acb1-b86c8de3ce47",
+      "mediaType": "text/html"
+    }
+  ],
+  "longitude": 89.5085,
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "preview": [
+    "tag:calendar.example,2025:place/37",
+    {
+      "type": "Link",
+      "href": "https://photos.example/place/37",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "published": "2023-01-21T00:56:56Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/objects/7152067e-f9b6-44c8-b317-29e4563b8f50"
+  },
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-04-21T08:01:08Z",
+  "summaryMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://chat.example/actor/x6IXwypX2uD178_2KpCsx",
+      "name": "Mika Mbeki",
+      "hreflang": "fr",
+      "preview": [
+        {
+          "type": "Document",
+          "id": "urn:uuid:073bfd1c-b978-412f-be88-44037b50e3ae",
+          "name": "compost"
+        },
+        {
+          "type": "Document",
+          "id": "https://calendar.example/user/sam/note/a20cb9f5-3583-4652-a647-ba4165a79246",
+          "name": "apiary"
+        }
+      ],
+      "width": 6101
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:U0ihVy0rQM6Pa10UyNybu",
+      "name": "#compost"
+    }
+  ],
+  "units": "inches",
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "2209 Birch Ave",
+    "vcard:locality": "Fairview",
+    "vcard:region": "ON",
+    "vcard:country-name": "United States",
+    "vcard:postal-code": "30504"
+  },
+  "geo": {
+    "type": "GeoCoordinates",
+    "schema:latitude": 83.1999,
+    "schema:longitude": 89.5085
+  }
+}

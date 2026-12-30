@@ -1,0 +1,167 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ViewAction": "https://schema.org/ViewAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/user/sam/view/951b0f98-238b-4586-90a1-f3fe8d0e573c",
+  "type": [
+    "View",
+    "ViewAction"
+  ],
+  "actor": [
+    {
+      "type": "Application",
+      "id": "https://photos.example/actor/GIMnE0NR88QG0tg-8w1C-",
+      "name": "Quinn Mbeki",
+      "inbox": "https://relay.example/user/rio/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://social.example/user/dev/actor/5550",
+      "name": "Quinn Okonkwo"
+    },
+    {
+      "type": "Application",
+      "id": "did:plc:hzHbhtumnsgDxP2a3XqXG",
+      "name": "Ana Okonkwo",
+      "inbox": "https://files.example/user/xu/inbox"
+    }
+  ],
+  "attachment": [
+    "https://relay.example/objects/5292300c-8fa1-4684-8454-033b11075007",
+    {
+      "type": "Page",
+      "id": "https://social.example/note/3622"
+    }
+  ],
+  "attributedTo": [
+    "https://files.example/user/xu/actor/800c6836-1430-46e9-a596-138de8dd1240",
+    {
+      "type": "Person",
+      "id": "https://microblog.example/user/ana/actor/b7d672eb-8554-4471-ae1e-ba291ff692c9",
+      "name": "Sam Balogun",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/1t6WCF8OdN6P9vFhFOlWM",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://social.example/user/sam/actor/5677",
+      "name": "Kai Dlamini",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/nova/actor/8633"
+    }
+  ],
+  "bto": [
+    "https://objectstorage.example/user/ana/actor/4321",
+    "https://files.example/actor/LYyfaZOdM7GlWsdveQsuu"
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/81c50be5-82bf-4308-b962-e43c78af541b",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01Q99SY4WKM17PVA68BXBA77BA",
+      "mediaType": "text/plain"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "endTime": "2022-02-12T08:13:34Z",
+  "icon": {
+    "type": "Link",
+    "href": "https://microblog.example/media/uRueCKsvH-QhkCXtpyqA7.jpg"
+  },
+  "image": [
+    "https://calendar.example/media/75i1TFJIaXYriAp3mqQez.jpg",
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/zgBibtOxjvIsqu63Xdgb4.jpg"
+    }
+  ],
+  "instrument": [
+    "https://files.example/objects/5463c981-5ea4-4942-b6fb-196b0eb28ce4",
+    "https://social.example/user/lin/view/fb4d9c18-8d55-4560-935b-82167070b306"
+  ],
+  "location": [
+    "did:web:photos.example:users:lin",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/90a3cc59-336b-4195-994a-0af8e5974a4d",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "origin": [
+    "https://chat.example/user/sam/view/6c277659-f7b9-4172-a794-511ad500cc19",
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/kai/note/d97f9b0e-77d8-41dd-b774-1e9e3bd11faa"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/view/8060"
+    }
+  ],
+  "preview": "https://objectstorage.example/objects/5ab17742-273e-46fa-8f3b-228eb5eb8319",
+  "startTime": "2022-10-13T06:12:12Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://calendar.example/user/lin/actor/ea0f5fd5-1135-4261-97ec-8f389724cf5e",
+      "name": "Xu Balogun",
+      "hreflang": "de",
+      "mediaType": "text/html",
+      "rel": "tag:gateway.example,2024:mention/8060"
+    },
+    {
+      "type": "Note",
+      "id": "https://files.example/hashtag/01KDZDHKZPSM3ASCQGXZ1ZK5N1",
+      "name": "#polytunnel"
+    }
+  ],
+  "target": {
+    "type": "Link",
+    "href": "https://chat.example/view/8060",
+    "mediaType": "image/jpeg",
+    "rel": "enclosure"
+  },
+  "to": [
+    "tag:calendar.example,2024:actor/7192",
+    {
+      "type": "Application",
+      "id": "did:key:zxVnHDV53dGDRtYYCyYw9V",
+      "name": "Dev Okafor",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/xu/actor/7046",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "updated": "2022-04-23T21:46:53Z",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

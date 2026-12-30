@@ -1,0 +1,122 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/fe34"
+  ],
+  "id": "https://objectstorage.example/user/mika/image/5585",
+  "type": [
+    "Image",
+    "Document"
+  ],
+  "attachment": [
+    "did:key:zupmKWWvBNJPPda3uNTAx9",
+    "https://microblog.example/user/lin/image/4cebaac6-8eb8-4b9d-b2b1-834b976c1b31",
+    "https://photos.example/user/rio/image/66bcb8a2-7790-49ab-960b-2eedb50b7aa3"
+  ],
+  "attributedTo": [
+    {
+      "type": "Organization",
+      "id": "https://social.example/user/sam/actor/33fa94c1-1808-4f05-9680-cc3c234725c6",
+      "name": "Lin Balogun"
+    },
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/user/xu/actor/00359510-3b20-4866-8316-f4a74b43cd75",
+      "name": "Mika Mbeki",
+      "inbox": "https://objectstorage.example/user/dev/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://files.example/actor/9178",
+      "name": "Rio Okonkwo"
+    },
+    {
+      "type": "Organization",
+      "id": "https://files.example/user/lin/actor/1a335adb-81c8-4681-8c85-46d462d9f933",
+      "name": "Xu Okafor",
+      "preferredUsername": "rio"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/user/mika/actor/4957",
+      "name": "Ana Okafor",
+      "inbox": "https://calendar.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/Gi-2ZUZscT9POILNQt8Uv",
+      "rel": "webmention"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/yxiDNjx5zfU7VQWofZ6c_",
+      "name": "Nova Okafor",
+      "preferredUsername": "kai",
+      "inbox": "https://chat.example/user/quinn/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://gateway.example/user/nova/actor/9613",
+      "name": "Dev Mbeki",
+      "preferredUsername": "sam",
+      "inbox": "https://calendar.example/user/kai/inbox"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "generator": {
+    "type": "Document",
+    "id": "https://objectstorage.example/note/01GDFMFATNKQTNK1QTP58V881W",
+    "name": "seedlings"
+  },
+  "icon": {
+    "type": "Image",
+    "url": "https://social.example/media/5DTBd41EduzYtfa32KkoD.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://social.example/image/01F5AAK0MK95Y9QZ10D22JAV1D",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/image/5585",
+      "mediaType": "text/html"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "preview": {
+    "type": "Link",
+    "href": "https://objectstorage.example/image/kbtCSLGonuo37kEO99_nt",
+    "mediaType": "image/png",
+    "rel": "canonical"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "did:plc:tCXaygDQI7bjrnlPcXgAE"
+  },
+  "startTime": "2024-12-12T15:32:23Z",
+  "summaryMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "tag": [
+    "tag:objectstorage.example,2026:hashtag/5585",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/hashtag/5585",
+      "name": "#greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/25fc7cd9-d721-4648-9acc-259465c70448",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2022-11-26T14:34:45Z",
+  "partialObject": false
+}

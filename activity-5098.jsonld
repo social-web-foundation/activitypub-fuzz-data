@@ -1,0 +1,188 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://relay.example/activity/0PsDcnZyHEaO_WFp7kp25",
+  "type": "Activity",
+  "actor": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:91d869f3-ec4d-4705-89e2-4db506e25d26",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/4b9b7363-9d1b-4e31-b22a-c6e668411a42",
+      "mediaType": "image/png"
+    }
+  ],
+  "attachment": [
+    "https://objectstorage.example/activity/01PF0QP7BSR7W6PYQJNYM0TE5F",
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/55",
+      "name": "polytunnel"
+    }
+  ],
+  "audience": [
+    "did:web:photos.example:users:rio",
+    {
+      "type": "Service",
+      "id": "https://social.example/user/nova/actor/4493",
+      "name": "Rio Okafor",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:actor/9449"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01K1DHDJP74TN5CVJWC7NZABJV",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/01GGGWH39MHS66R1GDBR16FH6T"
+    }
+  ],
+  "bto": {
+    "type": "Group",
+    "id": "https://chat.example/actor/01MQWPZ1NFBP8QP1145JWDTR1D",
+    "name": "Ana Mbeki"
+  },
+  "cc": {
+    "type": "Service",
+    "id": "https://relay.example/actor/FKXzfzFL4yCrgLgsKH_xU",
+    "name": "Sam Okonkwo"
+  },
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": {
+    "type": "Link",
+    "href": "urn:uuid:f8b4a485-13c3-4e3a-a974-4a3180e893d7",
+    "rel": "webmention"
+  },
+  "duration": "PT6H1M53S",
+  "endTime": "2024-04-25T05:44:38Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/activity/01K9E4QKP60BJFS23E75XJ911V"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/activity/01KGF0W3TPAG9W0SV1QMRWHEYG",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/activity/5098",
+      "rel": "enclosure"
+    }
+  ],
+  "icon": [
+    "https://files.example/media/dp8GuZ6rQ8A-2MQJzGwdc.jpg",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/oFymmOEn9LM1cBNYuJrfA.jpg"
+    }
+  ],
+  "image": [
+    "https://objectstorage.example/media/OlKlWmfk2zWQtbGtmEJbg.jpg",
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/eDWSf65PofInidYZOLU2l.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Dev's allotment",
+      "latitude": -28.4303,
+      "longitude": 51.6495
+    },
+    {
+      "type": "Place",
+      "name": "Nova's allotment",
+      "latitude": -46.8695,
+      "longitude": 1.4628
+    },
+    {
+      "type": "Place",
+      "name": "Kai's allotment",
+      "radius": 451.79,
+      "units": "feet"
+    },
+    {
+      "type": "Place",
+      "name": "Nova's bench",
+      "latitude": -28.8259,
+      "longitude": -151.7986
+    }
+  ],
+  "nameMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/77944744-f066-4e0b-8ab9-dfbec004e11a",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/kai/activity/3412cbb9-30c7-45bb-b313-1db63064f845",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/activity/01KK00ER169DJTR8XTJFVZ6MYA",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "published": "2021-11-16T09:28:44Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:relay.example,2024:collection/5098"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2023-07-10T03:02:43Z",
+  "tag": [
+    "did:plc:o3X7xxZKaRW6xRO8MECSl",
+    {
+      "type": "Note",
+      "id": "did:web:gateway.example:users:nova",
+      "name": "#harvest"
+    }
+  ],
+  "target": [
+    "https://microblog.example/user/sam/activity/8fb3d6d4-a035-4fd1-8691-a49ed679e874",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/lin/activity/1b4daa18-dff3-4e98-b043-1bbbdbae326c",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://photos.example/objects/dc815849-2f7c-4bf5-a134-4167a8d4a4ca"
+  },
+  "updated": "2024-01-20T09:33:53Z",
+  "url": [
+    "https://photos.example/user/nova/activity/5098",
+    "tag:calendar.example,2025:activity/5098",
+    "https://photos.example/activity/5098"
+  ],
+  "undoActivity": "https://gateway.example/undo/niXxVm5SQ70YpbhkDfluS"
+}

@@ -1,0 +1,118 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/socialweb/thread/1.0.1",
+    "https://purl.archive.org/miscellany"
+  ],
+  "id": "https://relay.example/user/sam/image/333",
+  "type": [
+    "Image",
+    "Document"
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/888",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/1293",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zkA5Pznurvu8vA5KArz6gq",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c21773ad-0e57-4427-8f02-e18ec736c342"
+    }
+  ],
+  "bto": [
+    "urn:uuid:b9ff4c81-ed32-4526-91d9-d58014575c9e",
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/actor/OZrbe2vGvsB2kiR9Bn6Za",
+      "name": "Lin Balogun",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:12aa8f14-ada1-4d23-a63a-e8fdc83e734d",
+      "mediaType": "text/html"
+    }
+  ],
+  "cc": "as:Public",
+  "contentMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "context": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:69a4d221-78ea-4f71-bb58-2b5149c3108f"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/dev/image/333"
+    }
+  ],
+  "duration": "PT4H40M55S",
+  "endTime": "2026-02-03T03:22:09Z",
+  "icon": [
+    "https://calendar.example/media/1h0knSwEhJffjA1RvwtEY.jpg",
+    "https://microblog.example/media/IOpEvJaxKZ_bI2moyPKGt.jpg",
+    "https://aggregator.example/media/2wjaeqElCHMeNyGA_Jo0S.jpg",
+    "https://gateway.example/media/EmSMiBP0fUNEvQp8N9R6R.jpg"
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/xxJfoFYwH7YmnkgGJdx8N.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/Y6HK8vxuW6C0cFMeVgCa-.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": [
+    "tag:relay.example,2026:place/333",
+    {
+      "type": "Place",
+      "name": "Sam's bench",
+      "latitude": -59.1272,
+      "longitude": 134.0075,
+      "radius": 67.42,
+      "units": "miles"
+    }
+  ],
+  "name": "Seedlings harden off in the cold frame until June.",
+  "preview": {
+    "type": "Link",
+    "href": "https://social.example/user/nova/image/333",
+    "mediaType": "application/ld+json"
+  },
+  "published": "2019-03-22T00:15:23Z",
+  "replies": "https://relay.example/collection/01MYAFZG34RRKJN0TW7MRV6S65",
+  "to": [
+    "https://gateway.example/user/lin/actor/5f4743c6-719c-41b2-a0d2-731363488162",
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/user/rio/actor/2959",
+      "name": "Xu Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/3052"
+    }
+  ],
+  "updated": "2020-10-28T00:48:32Z",
+  "url": "https://social.example/objects/b1459e9a-0aa8-4a78-a9ef-6f98470cc4b3",
+  "thread": "https://aggregator.example/threads/5Na6dGwP6smR9UC_Av9wW",
+  "sensitive": false
+}

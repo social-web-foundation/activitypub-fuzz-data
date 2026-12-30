@@ -1,0 +1,117 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AddAction": "https://schema.org/AddAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/add/1563",
+  "type": [
+    "Add",
+    "AddAction"
+  ],
+  "actor": [
+    "https://relay.example/objects/bf57cf88-e2b9-4b92-ae26-168315fc37f9",
+    {
+      "type": "Application",
+      "id": "https://photos.example/actor/01P9ZYSJ6NRDR7ZBHJVQ3GN7S2",
+      "name": "Mika Okafor",
+      "inbox": "https://chat.example/user/nova/inbox"
+    }
+  ],
+  "altitude": -77.5697,
+  "attributedTo": "tag:aggregator.example,2024:actor/1646",
+  "bto": [
+    "urn:uuid:15b52c24-ce14-489e-ba7b-93cdfff2de8e",
+    {
+      "type": "Person",
+      "id": "urn:uuid:7b772161-848a-4132-abf5-227194e3fc5b",
+      "name": "Quinn Okafor",
+      "inbox": "https://gateway.example/user/dev/inbox"
+    }
+  ],
+  "cc": {
+    "type": "Application",
+    "id": "https://chat.example/user/dev/actor/6121",
+    "name": "Nova Okafor",
+    "preferredUsername": "lin"
+  },
+  "contentMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "en": "The collective votes on new plots every equinox. (en)"
+  },
+  "duration": "PT11H30M10S",
+  "endTime": "2024-10-14T21:17:36Z",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/user/quinn/note/37b755c4-51bb-4ce7-a74f-08487aa9ebe6"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:add/1563",
+      "rel": "canonical"
+    }
+  ],
+  "image": "https://relay.example/media/D7Y8KL1OPq2-rC0Im8R8N.jpg",
+  "mediaType": "text/plain",
+  "origin": {
+    "type": "Document",
+    "id": "did:plc:2YDgSvKZsRUZ270XZwBU0",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "published": "2020-11-02T10:53:51Z",
+  "result": [
+    "https://relay.example/user/nova/add/1563",
+    "did:plc:uySDFYJgRZOhVxhkLE54V",
+    "https://social.example/user/ana/add/1563"
+  ],
+  "startTime": "2026-11-25T09:13:36Z",
+  "summaryMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "tag": "https://relay.example/hashtag/XGDS4tPZdDyVkj9fcj9M8",
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/add/1563",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/nova/add/1563",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2021-03-09T08:34:55Z",
+  "url": {
+    "type": "Link",
+    "href": "https://photos.example/objects/1f88df4d-48a2-45cf-9ddd-a1e94b7a64f6",
+    "attributedTo": [
+      "https://social.example/user/lin/actor/1532",
+      {
+        "type": "Group",
+        "id": "urn:uuid:4cb26aa6-044e-4fcd-846a-e8a9b6a8f02a",
+        "name": "Lin Dlamini",
+        "preferredUsername": "mika",
+        "inbox": "https://gateway.example/user/nova/inbox"
+      },
+      {
+        "type": "Link",
+        "href": "https://aggregator.example/user/xu/actor/685",
+        "rel": "webmention"
+      }
+    ],
+    "mediaType": "image/png",
+    "rel": "https://chat.example/user/mika/link/1563"
+  },
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

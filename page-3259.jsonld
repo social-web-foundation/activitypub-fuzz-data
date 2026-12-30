@@ -1,0 +1,150 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/171b",
+    "https://gotosocial.org/ns",
+    {
+      "gts": "https://gotosocial.org/ns#",
+      "gts:canReply": {
+        "@id": "https://gotosocial.org/ns#canReply",
+        "@type": "@id"
+      },
+      "fep171b": "https://w3id.org/fep/171b/",
+      "fep171b:canReply": {
+        "@id": "https://w3id.org/fep/171b/canReply",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:fa48c4b1-f61a-4a80-ad50-956ab203ea78",
+  "type": [
+    "Page",
+    "Document"
+  ],
+  "altitude": 56.3603,
+  "attachment": [
+    "https://calendar.example/user/ana/page/11c00bda-cb8e-40b8-945a-6f726fae295d",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/page/l2YGf8aZ9RdbasiqegH4E",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "attributedTo": [
+    "https://calendar.example/actor/9115",
+    {
+      "type": "Person",
+      "id": "tag:microblog.example,2025:actor/2042",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "ana",
+      "inbox": "https://calendar.example/user/xu/inbox"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/objects/c8c66f28-002e-4fd9-868e-b7f16d9450c0",
+      "name": "Kai Okafor",
+      "preferredUsername": "mika",
+      "inbox": "https://relay.example/user/nova/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "did:plc:DjERYEuCdLb63CIPXCamV",
+      "name": "Ana Okafor"
+    }
+  ],
+  "contentMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "context": {
+    "type": "Link",
+    "href": "urn:uuid:cf61225b-1915-49b6-ba31-5059cbda178e"
+  },
+  "duration": "PT1H45M24S",
+  "endTime": "2025-02-18T08:17:49Z",
+  "generator": [
+    "https://social.example/page/nIyosplGiFGlVyLMLBxvp",
+    "https://calendar.example/page/l8fKjuxhdfL6MXA94VfAa"
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/AA17nM1fH8DvPhgnTtjH9.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/LZB7SUMLMnmnv_eRelCQP.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    "https://calendar.example/media/ndBajQs8VLnMKCwKjW4sY.jpg",
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/5pYu0pvoYG1d_H-XJwEb4.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    "https://photos.example/user/sam/page/3259",
+    {
+      "type": "Article",
+      "id": "https://files.example/user/mika/note/9b18f6ee-70b7-431f-8e0f-e270fbb38664",
+      "name": "polytunnel",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/lin/note/9781"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/page/3259",
+      "rel": "enclosure"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "tag:microblog.example,2024:collection/3259"
+  },
+  "startTime": "2024-03-25T05:49:22Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": {
+    "type": "Mention",
+    "href": "https://chat.example/actor/lWmtzNrWSzXXfAsusrxUA",
+    "name": "Sam Okafor",
+    "attributedTo": {
+      "type": "Link",
+      "href": "https://microblog.example/actor/4646",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    },
+    "height": 9450,
+    "hreflang": "mi",
+    "preview": {
+      "type": "Document",
+      "id": "https://aggregator.example/note/4619",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  },
+  "contextHistory": "https://aggregator.example/conversations/PPI29a0RN72KnpA7AsBfR",
+  "interactionPolicy": {
+    "canLike": {
+      "automaticApproval": "as:Public"
+    },
+    "gts:canReply": {
+      "automaticApproval": "https://files.example/followers/Ivrv-CgY3xldmFdbj3KdF",
+      "manualApproval": "as:Public"
+    }
+  },
+  "fep171b:canReply": [
+    "https://chat.example/followers/f89xrSW5kZqbXuegF-S1b",
+    "https://gateway.example/actors/kIVM3qJvHF2crOKwwbdrK"
+  ]
+}

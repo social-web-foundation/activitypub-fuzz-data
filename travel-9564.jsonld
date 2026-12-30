@@ -1,0 +1,138 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "TravelAction": "https://schema.org/TravelAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Travel",
+    "TravelAction"
+  ],
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/actor/7216",
+      "name": "Dev Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/8648",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "attachment": {
+    "type": "Document",
+    "id": "did:key:zAMybFBYsALwRQTzMNt4xI",
+    "name": "perennials",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "bcc": "as:Public",
+  "bto": [
+    "https://objectstorage.example/actor/TB72qr8JJXT0oM_jvbCS-",
+    "https://calendar.example/user/dev/actor/fcc09f04-0586-42a8-8ea7-b8024f8124c0"
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/travel/01JVBWV85CC1FW0PWXCTYAMAG5",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:travel/9564",
+      "rel": "preview"
+    }
+  ],
+  "duration": "PT1H13M54S",
+  "generator": [
+    "https://gateway.example/user/xu/travel/9564",
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:nova"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/UJreTMWLMf8JkQakthYBS.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/9LeMibyvQ3DTQs3wYeEr6.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "did:key:z5VFV7b0shsHBo6OjqPMk4",
+    "name": "gardening"
+  },
+  "location": [
+    "did:plc:ARuM57RJgbXLlKQsLZYah",
+    {
+      "type": "Place",
+      "name": "Quinn's allotment",
+      "latitude": 33.351,
+      "longitude": 119.9497,
+      "radius": 86.64,
+      "units": "feet"
+    }
+  ],
+  "mediaType": "image/png",
+  "nameMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "origin": [
+    {
+      "type": "Page",
+      "id": "did:web:photos.example:users:xu",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:travel/9564",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "published": "2019-10-09T02:14:32Z",
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2019-02-25T22:49:12Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://relay.example/user/quinn/actor/5610debc-56a1-43f5-a025-2083335477f8",
+      "name": "Kai Balogun",
+      "attributedTo": {
+        "type": "Application",
+        "id": "https://relay.example/actor/01GZAWZ0X3J1X42ZNX7TFK8GHJ",
+        "name": "Nova Mbeki",
+        "preferredUsername": "quinn",
+        "inbox": "https://relay.example/user/quinn/inbox"
+      },
+      "height": 7936,
+      "hreflang": "ga",
+      "preview": "https://files.example/user/kai/mention/d3579751-0495-4d19-8487-0d0bd4d34bc9",
+      "rel": "https://chat.example/mention/01K48M8468KRRQT56GFC9Q6CHN"
+    },
+    {
+      "type": "Note",
+      "id": "did:web:photos.example:users:lin",
+      "name": "#apiary"
+    }
+  ],
+  "updated": "2023-08-01T20:48:55Z",
+  "url": "https://objectstorage.example/travel/VVLbJe-V8wjdg_9eDfUGP",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

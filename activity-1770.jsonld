@@ -1,0 +1,185 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/user/lin/activity/4ed1dcd8-8da2-4fb8-81c6-f41a856a9dcc",
+  "type": [
+    "Activity",
+    "Action"
+  ],
+  "actor": [
+    "did:plc:YLdaqnnBTCQujzLFlagNY",
+    {
+      "type": "Service",
+      "id": "tag:relay.example,2026:actor/2414",
+      "name": "Xu Balogun",
+      "preferredUsername": "dev",
+      "inbox": "https://files.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01GJVBMSD6814614D4BGC859NC"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/actor/3655",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:7cd3da43-3cdd-401e-9d5c-b93cac582875",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "bcc": [
+    "https://relay.example/user/kai/actor/3551",
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/01PAAF39Q1010VHGVXQKC37QVW",
+      "name": "Nova Okafor",
+      "inbox": "https://relay.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:13bf4fd9-f1c5-408b-8fff-c229a1e69acd",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/kai/actor/f5ec3c42-55f2-433f-9597-3391c1bb61ca"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/ff4fd63b-9a08-4dcf-b3db-e31753da4387",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/63n0pb44hNcB-EgdDclTN",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "context": "https://calendar.example/activity/Kx-Di06Ugbcopxessrpen",
+  "duration": "PT11H28M23S",
+  "endTime": "2020-01-03T15:55:42Z",
+  "generator": [
+    "https://objectstorage.example/objects/eb8682fe-0218-4398-990b-9951bbdc2401",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/sam/activity/693c9e8a-44e3-423b-b347-975a99cc6676"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/BNFiG9D20vF7AFMppqQEr.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/2Wjh9gbiYYxao_J26aB-n.jpg"
+    }
+  ],
+  "image": "https://photos.example/media/7uaIL-tBA1i0KDnM-Styr.jpg",
+  "instrument": {
+    "type": "Link",
+    "href": "urn:uuid:000fd504-826e-4fca-910c-268baa78ee0d",
+    "rel": "enclosure"
+  },
+  "mediaType": "video/mp4",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/activity/d77163d1-7aca-499b-85a4-2a691be791d2",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/quinn/activity/fb537491-7aa7-42d8-b44a-9b9ce26cc9dd",
+      "mediaType": "text/html"
+    }
+  ],
+  "origin": [
+    "tag:relay.example,2025:activity/1770",
+    "https://objectstorage.example/objects/19da16d2-8515-4312-a8e3-1b7ab65ba73b"
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:73cc1a57-9cac-4e64-b760-750dfabd9020",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/5d202cbd-9ad5-4e48-bf90-db7e69b960d7",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/rio/activity/1770",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/activity/1770",
+      "rel": "webmention"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:2a1b66bc-58c6-4d43-b774-2e85e3bc92ab"
+  },
+  "result": "https://calendar.example/objects/fddc8c03-a15d-4809-8797-b80d7b5abce7",
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2021-04-05T04:38:56Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://files.example/user/xu/hashtag/8edae2ab-6ccb-4dd4-a302-9c89ceca9705",
+      "name": "#harvest"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/hashtag/01GJBBWPDTQHDBX521YYEWRDPC",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "target": [
+    "https://gateway.example/user/sam/activity/1770",
+    {
+      "type": "Article",
+      "id": "did:key:z8r5SeGheaY421w3sBOeaV",
+      "name": "perennials"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://aggregator.example/actor/01N7KWM1GE8MG62P391QGBRM3R",
+    "mediaType": "text/plain"
+  },
+  "updated": "2021-07-12T17:42:16Z",
+  "url": [
+    "https://calendar.example/activity/1aRtl3uTAQ_EGKHVYj40f",
+    "https://objectstorage.example/user/kai/activity/cf9b447f-7b1b-4c65-954f-0ddb84ace067",
+    "did:key:zcFl7EWCPtEqQZDkdnrl6a",
+    "https://calendar.example/user/kai/activity/1770"
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

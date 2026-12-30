@@ -1,0 +1,136 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://microblog.example/objects/c02bb953-2f82-462c-9ec7-6bfe62386b60",
+  "type": "Offer",
+  "actor": [
+    "https://aggregator.example/user/dev/actor/39255106-bc60-44a6-a77e-48f7f878166c",
+    {
+      "type": "Service",
+      "id": "did:web:objectstorage.example:users:mika",
+      "name": "Ana Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:118e7ac1-4ca9-4c0a-8695-89cd7dbcaf0c",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/user/kai/actor/dd4bc4f9-53c7-46d4-a2dd-c81fe8239a57",
+      "name": "Mika Okonkwo",
+      "inbox": "https://photos.example/user/kai/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "did:key:z91Lyfus1AuMITp26cMptf",
+      "name": "Nova Balogun",
+      "preferredUsername": "rio"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://chat.example/user/lin/actor/2068",
+    "mediaType": "video/mp4",
+    "rel": "enclosure"
+  },
+  "cc": [
+    "https://aggregator.example/actor/01N9CTWGADEQR28182QCSW13QZ",
+    "urn:uuid:6f8a217c-0299-4df6-bb3a-1b22a5dff432",
+    "did:plc:NDEV7f9rj78CqO5CQ4cHc"
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    "https://aggregator.example/offer/01KVF2MVSBCBQDC2W1FDWDGMES",
+    "https://objectstorage.example/user/mika/offer/34607565-1569-4ebd-a8f4-2b730b88f23c"
+  ],
+  "endTime": "2024-11-02T20:29:17Z",
+  "generator": "https://microblog.example/offer/BIs8UTK4of1aebgz3Fn_8",
+  "icon": [
+    "https://photos.example/media/8GYzIoHy8cZuPBMqArBWy.jpg",
+    "https://relay.example/media/EghAZ_pKjwfMBlQloqjpi.jpg",
+    "https://social.example/media/XKGHzdx1u08T03rwr_lwj.jpg",
+    "https://microblog.example/media/5Fggd7E8vq8nhwzbI3so5.jpg"
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://calendar.example/media/d8rb8rdrCdrHIuPDETJEK.jpg"
+  },
+  "instrument": [
+    "tag:files.example,2025:offer/9911",
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/drDRxxpbkca_Sa_uBrM3h",
+      "name": "compost"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": [
+    "https://files.example/objects/112b1b8f-b1ed-49be-a1d5-eec038f9c7fd",
+    {
+      "type": "Document",
+      "id": "did:plc:6vQuElXbhIxKsDXdo8s0j"
+    }
+  ],
+  "origin": "https://files.example/user/xu/offer/9911",
+  "replies": "https://files.example/user/xu/collection/ef47405c-4e2e-44b5-a640-bb141c4f9530",
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/quinn/note/d4800ae7-4154-4f1c-8c1f-2f07806ba7e7",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/offer/01MNBPYEH23S6RXA4KC4CVZT9B",
+      "rel": "webmention"
+    }
+  ],
+  "startTime": "2024-01-26T23:31:02Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "target": [
+    {
+      "type": "Page",
+      "id": "https://microblog.example/user/ana/note/6617",
+      "name": "apiary",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:a764ec45-a2ab-4243-9f31-80c1ad9f1868",
+      "name": "apiary"
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/user/kai/note/8111",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/lin/actor/4b2094e0-cfe6-4137-87bb-4eddec791029",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2025:actor/7612",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:actor/677",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "updated": "2025-07-13T00:25:25Z",
+  "undoActivity": "https://gateway.example/undo/1r0aGBjlhnxisLwP6FNM8"
+}

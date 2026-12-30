@@ -1,0 +1,185 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "UpdateAction": "https://schema.org/UpdateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/update/8162",
+  "type": [
+    "Update",
+    "UpdateAction"
+  ],
+  "actor": [
+    "https://social.example/user/quinn/actor/59b744b3-8dcf-44f3-88ea-d91ada5898c6",
+    {
+      "type": "Person",
+      "id": "https://files.example/actor/7340",
+      "name": "Dev Okafor"
+    }
+  ],
+  "altitude": -79.3685,
+  "audience": [
+    {
+      "type": "Service",
+      "id": "tag:aggregator.example,2026:actor/4409",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/user/lin/actor/5036",
+      "name": "Mika Okonkwo",
+      "inbox": "https://aggregator.example/user/xu/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/actor/7015",
+      "name": "Rio Dlamini",
+      "preferredUsername": "xu"
+    }
+  ],
+  "bto": {
+    "type": "Organization",
+    "id": "urn:uuid:f2f2344a-e7fb-4fd8-9fbc-8d697e2cc495",
+    "name": "Mika Okonkwo",
+    "preferredUsername": "quinn",
+    "inbox": "https://aggregator.example/user/sam/inbox"
+  },
+  "cc": {
+    "type": "Person",
+    "id": "urn:uuid:6f695de2-0504-4fe9-b610-8e6373d2bf2a",
+    "name": "Rio Mbeki"
+  },
+  "context": [
+    {
+      "type": "Page",
+      "id": "did:plc:9MwusndXGpJHqxBNKVtYI",
+      "name": "harvest",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:FUwQQdFcLlr8ads6HWT6u",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "duration": "PT6H19M28S",
+  "icon": [
+    "https://objectstorage.example/media/GOJCvXQs4VrfK12LxFkop.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/9yr3QYsa8xYmdqUS3nP8V.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/oGtvqVllIBc2c81HLZb1q.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "did:key:zA5VFM0TiKoxCACIpOk3EK",
+    {
+      "type": "Link",
+      "href": "did:plc:KHrYqsNbo4TDXJioftmIS",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "instrument": [
+    "urn:uuid:3eda62ba-6ef3-4f4e-ac64-1cd132482380",
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01J5WTTM0B5CMQ027H5Q0N7QMP"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/sam/update/39755ad0-bc30-41b8-8e29-7ad734e705b8",
+      "rel": "alternate"
+    }
+  ],
+  "location": [
+    "https://objectstorage.example/objects/3bd10cce-94a4-4f78-9246-e6e09ff8de67",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/place/8162"
+    }
+  ],
+  "mediaType": "text/plain",
+  "object": [
+    "did:key:zkzaTEl9A32qBIHbClXARc",
+    {
+      "type": "Note",
+      "id": "urn:uuid:d28b5896-d087-455b-8371-e29fd1bab83a"
+    }
+  ],
+  "published": "2021-06-28T07:39:24Z",
+  "replies": "https://relay.example/user/dev/collection/8162",
+  "result": [
+    "https://gateway.example/user/quinn/update/8162",
+    {
+      "type": "Article",
+      "id": "urn:uuid:028ff9c9-2a5c-4ba7-9403-f3cad10d5dba"
+    }
+  ],
+  "startTime": "2026-01-27T18:36:52Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/rio/hashtag/83bcdb7e-7ca1-414a-b9c7-0c56f0d68a70",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/hashtag/01P40A4RR00D2Y84WEETGX57KP",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e11cb7dd-5260-467e-99ec-fb4e381f0d4b",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "target": [
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/9elZzVog4aRpuMQ1q0tfF"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2026:update/8162",
+      "rel": "canonical"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://aggregator.example/actor/8171",
+    "mediaType": "text/plain"
+  },
+  "updated": "2021-03-07T09:56:45Z",
+  "url": {
+    "type": "Link",
+    "href": "tag:social.example,2025:update/8162",
+    "attributedTo": {
+      "type": "Person",
+      "id": "https://photos.example/actor/kcVWAQAuItCguiWMaKeu-",
+      "name": "Rio Balogun",
+      "preferredUsername": "quinn"
+    },
+    "height": 9210,
+    "hreflang": "fr",
+    "mediaType": "image/png",
+    "preview": {
+      "type": "Page",
+      "id": "https://photos.example/note/6175",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    "width": 5964
+  },
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

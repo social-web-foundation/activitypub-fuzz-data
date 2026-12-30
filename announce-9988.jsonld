@@ -1,0 +1,141 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://files.example/objects/56eac3ac-4230-48ca-9721-5347d575496b",
+  "type": [
+    "Announce",
+    "Activity"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "tag:aggregator.example,2026:actor/5056"
+  },
+  "attachment": [
+    "https://chat.example/objects/68535703-9c5c-4fb9-b4b1-97f6be6493fd",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/nova/announce/d406852f-3498-4fac-8bc0-f3cd1632f122",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "audience": {
+    "type": "Person",
+    "id": "https://calendar.example/user/xu/actor/4748",
+    "name": "Quinn Mbeki"
+  },
+  "bcc": [
+    "https://microblog.example/user/quinn/actor/66e3475a-6aa2-4596-bd36-38067bd2f5b9",
+    "did:key:zIQw9nm2c2M48zy9iarJmb"
+  ],
+  "cc": [
+    "tag:objectstorage.example,2025:actor/3167",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/user/quinn/actor/8040",
+      "name": "Rio Okafor"
+    }
+  ],
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "endTime": "2022-02-09T14:25:49Z",
+  "generator": {
+    "type": "Link",
+    "href": "urn:uuid:0ebfb938-5e45-4104-a395-f0a5f2754e2d",
+    "mediaType": "image/png",
+    "rel": "webmention"
+  },
+  "image": [
+    "https://calendar.example/media/mmMv6VVPebPMa4xt4YfZt.jpg",
+    {
+      "type": "Link",
+      "href": "https://social.example/media/_vuUlrxpAgC3g0TEikL2_.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://gateway.example/user/lin/announce/9988",
+    "mediaType": "image/jpeg"
+  },
+  "instrument": "https://gateway.example/announce/01EYZBXT4T9W5G7JDXDWWSH7PK",
+  "location": [
+    "https://photos.example/objects/01b62b6f-deb1-420c-917b-6cffd485d7dd",
+    {
+      "type": "Link",
+      "href": "urn:uuid:3cb9c3f0-c1eb-4e78-89be-91b1a15018b9",
+      "rel": "preview"
+    }
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "https://calendar.example/user/rio/announce/9988",
+    "mediaType": "text/plain"
+  },
+  "preview": [
+    "https://photos.example/announce/01J3JQRSCASNSAH0XCPZBFT2EN",
+    {
+      "type": "Link",
+      "href": "did:web:social.example:users:dev"
+    }
+  ],
+  "published": "2026-12-02T01:09:49Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://files.example/objects/b3336c95-8509-44da-93e5-959eb5930a77"
+  },
+  "result": "did:plc:lPECbhbUZac1eZNnSfeQv",
+  "startTime": "2020-05-05T12:05:56Z",
+  "summaryMap": {
+    "ga": "Seedlings harden off in the cold frame until June. (ga)",
+    "de": "Seedlings harden off in the cold frame until June. (de)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/user/dev/actor/608bda4e-9fe6-4e0f-93bf-59a959a58968",
+      "name": "Lin Dlamini",
+      "hreflang": "fr",
+      "rel": "https://calendar.example/mention/9988",
+      "width": 7894
+    },
+    {
+      "type": "Mention",
+      "href": "urn:uuid:a61a6522-3190-428a-a4c8-1e572240a688",
+      "name": "Kai Okafor",
+      "hreflang": "en",
+      "mediaType": "image/jpeg",
+      "preview": {
+        "type": "Document",
+        "id": "https://social.example/note/1303",
+        "content": "The collective votes on new plots every equinox."
+      },
+      "rel": "https://gateway.example/objects/be6fbefc-e4dc-41a2-98a5-19b220eb1ed5"
+    },
+    {
+      "type": "Mention",
+      "href": "urn:uuid:2cfb64e3-afed-43db-9f66-6f3ae6a417b4",
+      "name": "Kai Mbeki",
+      "height": 6207,
+      "hreflang": "en",
+      "preview": {
+        "type": "Link",
+        "href": "https://calendar.example/user/nova/mention/9988"
+      },
+      "width": 807
+    }
+  ],
+  "target": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/lin/note/9094"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:8597868b-559f-4fb8-aae5-6e6f1016281e",
+      "rel": "preview"
+    }
+  ],
+  "to": [
+    "tag:objectstorage.example,2025:actor/5561",
+    "https://objectstorage.example/user/dev/actor/9519",
+    "tag:gateway.example,2025:actor/1159"
+  ],
+  "updated": "2022-11-20T09:05:39Z"
+}

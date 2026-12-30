@@ -1,0 +1,226 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "InviteAction": "https://schema.org/InviteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/objects/5c800857-cbe2-4781-9f49-bcec3352949f",
+  "type": [
+    "Invite",
+    "Offer",
+    "InviteAction"
+  ],
+  "actor": [
+    "https://files.example/actor/8733",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/3otUdoBkbXC0TAa4pKBQ8",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "altitude": 26.2418,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/nova/invite/585c7fea-578d-4866-b0fe-cf19ab3b2482",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "attributedTo": [
+    "https://objectstorage.example/actor/01N9R3JSNB2H2J5EQQXFB5PE38",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/objects/a132fdcf-c772-487f-9d0a-8d8806f1e9fd",
+      "name": "Ana Okonkwo",
+      "inbox": "https://aggregator.example/user/dev/inbox"
+    }
+  ],
+  "audience": [
+    "https://files.example/actor/XuwL-NE4ilZEfU-7I1vJL",
+    {
+      "type": "Person",
+      "id": "https://relay.example/user/dev/actor/2075",
+      "name": "Xu Okafor",
+      "inbox": "https://relay.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/9371",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "bcc": [
+    "https://calendar.example/objects/ec0706dc-a52b-49c6-ac40-8e679012482e",
+    {
+      "type": "Person",
+      "id": "urn:uuid:115ccd40-03f1-4fa2-8d08-5c1430cf061e",
+      "name": "Lin Dlamini",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/rio/actor/a7196edf-8499-486b-80cc-633ddb23d66e",
+      "rel": "webmention"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "did:key:zEiji4XJlqXVarqtxQ4DMn",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01HAERSPRSYD74SD3G8A82A9K9",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2026:actor/3367"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zOIE7Ito5wKLpYfOJUUhc6",
+      "rel": "webmention"
+    }
+  ],
+  "contentMap": {
+    "fr": "Seedlings harden off in the cold frame until June. (fr)",
+    "de": "Seedlings harden off in the cold frame until June. (de)"
+  },
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://chat.example/objects/0c1c2a22-b599-42f0-bffe-c4051f2934f1",
+      "name": "orchard"
+    },
+    {
+      "type": "Document",
+      "id": "https://files.example/note/01K8VF3QTQJWBS09QXR1JVAEBA",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "tag:relay.example,2026:note/5821"
+    }
+  ],
+  "endTime": "2019-08-27T01:20:04Z",
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://social.example/media/ri4uAlp9IRpSb8uChBtWP.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/6ST0Z0ym_rdbg5brlgSCU.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/ujw59BVh3PmvQaWFPJwH6.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/_T-Iwu89m2q55osIJxAgy.jpg"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "tag:relay.example,2024:invite/6575",
+    "mediaType": "application/ld+json"
+  },
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "object": [
+    "https://gateway.example/invite/VwN1N0SUV8Ht8fSbu72LJ",
+    "urn:uuid:e43b5dc7-2877-401c-86c0-9d5dcefe6e02",
+    "tag:calendar.example,2024:invite/6575",
+    "https://relay.example/user/rio/invite/49960de7-4966-4e10-a74e-36b04a9e767a"
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "https://calendar.example/user/xu/invite/6575"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/objects/537b5e01-9c84-43ab-9ae5-4039908cd007"
+  },
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/01G1F9VS6KNDD9ZKV0108MD8SR"
+    },
+    {
+      "type": "Document",
+      "id": "tag:relay.example,2024:note/8046"
+    },
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/OU1gaUbEdAOb-XAk1iv9K",
+      "name": "seedlings"
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/765",
+      "name": "vermiculture",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "to": [
+    {
+      "type": "Application",
+      "id": "urn:uuid:2ef6c141-12e3-42dd-864f-987c5dcdae9e",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/rio/actor/2360",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "updated": "2020-01-06T16:28:27Z",
+  "url": {
+    "type": "Link",
+    "href": "https://files.example/invite/mAGFNngYUxBWZOO-iBfZi",
+    "height": 3545,
+    "hreflang": "en",
+    "mediaType": "text/plain",
+    "name": "Compost turning day falls on the first Saturday of May.",
+    "preview": [
+      {
+        "type": "Note",
+        "id": "did:web:files.example:users:rio",
+        "name": "vermiculture"
+      },
+      {
+        "type": "Article",
+        "id": "https://microblog.example/user/sam/note/9efe1d53-597e-4a03-b0ed-529229f48a96",
+        "name": "vermiculture"
+      },
+      {
+        "type": "Note",
+        "id": "https://microblog.example/note/01PEZV99S4F8KS60EQA9B4C7WT"
+      }
+    ],
+    "rel": "https://chat.example/user/lin/link/fcdf117d-93d8-4fb7-87f7-b0bef51695fa"
+  },
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

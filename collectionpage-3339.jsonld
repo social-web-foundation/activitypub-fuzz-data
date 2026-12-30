@@ -1,0 +1,219 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://microblog.example/collectionpage/3339",
+  "type": [
+    "CollectionPage",
+    "Collection"
+  ],
+  "items": [
+    {
+      "type": "Note",
+      "id": "https://social.example/note/01Q34X5THV8ZHT6WZDX2QBQY8R"
+    },
+    {
+      "type": "Article",
+      "id": "https://files.example/note/4232",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "totalItems": 2,
+  "partOf": {
+    "type": "Link",
+    "href": "urn:uuid:fa5cfad0-ffdc-48a7-b360-913881cc2b96",
+    "mediaType": "text/html"
+  },
+  "attachment": {
+    "type": "Note",
+    "id": "https://photos.example/user/sam/note/04b95300-7ad1-4be7-9d8f-243a1e3ada76",
+    "name": "seedlings",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:35c402d6-7edd-4844-8188-219699444c67",
+      "name": "Xu Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/4280",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "audience": [
+    "https://files.example/actor/5FKhs2maTzUYcMlYDCkpd",
+    {
+      "type": "Service",
+      "id": "https://chat.example/objects/ca4af667-17ea-4739-8706-56d110ae8cfe",
+      "name": "Xu Okafor"
+    }
+  ],
+  "bcc": [
+    "https://photos.example/actor/01H38PDXMJR4Y1XCBNZHYP57VJ",
+    "tag:objectstorage.example,2026:actor/7535",
+    "https://aggregator.example/actor/01N0KYX9TV2DWFVRKGXSQXMN1V"
+  ],
+  "bto": [
+    "https://calendar.example/actor/01FWS07TXYRJZYGTF78WG4C2ED",
+    "did:web:social.example:users:quinn",
+    "https://objectstorage.example/objects/e6e318fd-fb71-4669-b521-4291e26746da"
+  ],
+  "cc": [
+    "https://photos.example/user/kai/actor/6719",
+    {
+      "type": "Person",
+      "id": "https://microblog.example/actor/01MAH0JK5XFMFP5DG0C81WN7BS",
+      "name": "Sam Dlamini",
+      "preferredUsername": "lin",
+      "inbox": "https://aggregator.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:microblog.example:users:quinn",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/01HDJEME6JTGJHKDCQE0RJNX0D",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "https://microblog.example/user/rio/note/3926",
+      "name": "perennials"
+    },
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/ETXLSNyGge3tJ2LDruM5g",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "duration": "PT7H5M59S",
+  "endTime": "2019-06-08T22:55:35Z",
+  "first": "https://aggregator.example/page/Tv21ic6i6AAL7WIbfV1w2",
+  "generator": [
+    "https://aggregator.example/collectionpage/uFnH_6-otOQST8xmUBm6n",
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/fa197abd-2cba-4254-8956-bc85b864973b",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "icon": [
+    "https://objectstorage.example/media/xOwScHVqdnuXk1oZbRK5a.jpg",
+    "https://objectstorage.example/media/AgfBAgUFX6V4dwNoR72Uh.jpg",
+    "https://microblog.example/media/JZT85xFB5ctRDwq9OP_RG.jpg",
+    "https://social.example/media/2jYw2hQKJWDyrNJ1WB5Tq.jpg"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "https://chat.example/user/sam/note/8264",
+      "name": "seedlings",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/b0322c2e-0705-48cb-9f1d-0fed95488e05",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "location": [
+    "https://photos.example/place/3339",
+    {
+      "type": "Place",
+      "name": "Mika's bench",
+      "latitude": 67.9664,
+      "longitude": 46.1614,
+      "radius": 484.71,
+      "units": "inches"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:kai",
+      "rel": "webmention"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "next": {
+    "type": "CollectionPage",
+    "id": "https://aggregator.example/user/kai/page/3339",
+    "partOf": "tag:relay.example,2024:collection/3339"
+  },
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-05-02T12:26:55Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/objects/c14d1b8e-5a6c-4fe7-9e36-685376398a6a",
+      "name": "Sam Mbeki",
+      "attributedTo": [
+        {
+          "type": "Group",
+          "id": "tag:files.example,2026:actor/3891",
+          "name": "Ana Dlamini",
+          "inbox": "https://files.example/user/rio/inbox"
+        },
+        {
+          "type": "Service",
+          "id": "https://chat.example/actor/2736",
+          "name": "Mika Okafor",
+          "inbox": "https://relay.example/user/nova/inbox"
+        },
+        {
+          "type": "Group",
+          "id": "tag:aggregator.example,2026:actor/219",
+          "name": "Xu Mbeki",
+          "inbox": "https://relay.example/user/kai/inbox"
+        },
+        {
+          "type": "Person",
+          "id": "https://relay.example/objects/de7515a8-dd6f-4bc8-abab-7cff41d29878",
+          "name": "Mika Okonkwo",
+          "preferredUsername": "kai",
+          "inbox": "https://files.example/user/dev/inbox"
+        }
+      ],
+      "preview": [
+        "https://microblog.example/mention/01KBQDK29G91SZBH4G352MDKCP",
+        {
+          "type": "Note",
+          "id": "https://photos.example/user/nova/note/20512319-2699-4e5c-aefd-dc802ac65fdd"
+        }
+      ]
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/hashtag/3339",
+      "name": "#gardening"
+    }
+  ],
+  "to": [
+    "urn:uuid:1246cce6-5656-4b16-87e3-69e8496dddbf",
+    {
+      "type": "Person",
+      "id": "did:plc:S071HD2Cv5EbmaD0V2q5n",
+      "name": "Dev Dlamini"
+    }
+  ],
+  "updated": "2024-09-04T16:09:13Z",
+  "url": [
+    "did:web:photos.example:users:nova",
+    "https://social.example/user/mika/collectionpage/3339",
+    "tag:files.example,2025:collectionpage/3339"
+  ],
+  "networkTime": 7116372420455975799
+}

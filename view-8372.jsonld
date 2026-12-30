@@ -1,0 +1,224 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ViewAction": "https://schema.org/ViewAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "did:web:photos.example:users:sam",
+  "type": [
+    "View",
+    "ViewAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "did:web:objectstorage.example:users:quinn",
+    "mediaType": "audio/mpeg"
+  },
+  "attachment": {
+    "type": "Document",
+    "id": "https://chat.example/objects/f3b93d6e-10c5-4a68-95ae-91f9caa93288",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:actor/4261",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:e0dxxLgJfWykURtwR9THJ",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/4486",
+      "mediaType": "image/png"
+    }
+  ],
+  "audience": [
+    "did:web:social.example:users:lin",
+    "https://relay.example/objects/18416459-13bc-421a-9768-5eeb4d861d79",
+    "https://aggregator.example/actor/01M57ASKTHVZ7Q966RPX62H5TF"
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/01PQHYNAA6WFF8ZWKVH6VZMNV1",
+      "name": "Kai Balogun",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/-xn33A5OUVttIRXgx7nvV",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Group",
+      "id": "https://photos.example/actor/9514",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Application",
+      "id": "urn:uuid:16479327-21df-4c7e-a85f-cac909d8591e",
+      "name": "Dev Dlamini",
+      "preferredUsername": "rio",
+      "inbox": "https://objectstorage.example/user/rio/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://chat.example/user/mika/actor/8177",
+      "name": "Dev Dlamini",
+      "inbox": "https://microblog.example/user/nova/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "tag:gateway.example,2024:actor/9179",
+      "name": "Xu Okafor"
+    }
+  ],
+  "context": [
+    {
+      "type": "Article",
+      "id": "did:key:zsB8FOEvxPwovhCVP54gb0",
+      "name": "apiary"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/view/78Gy9Fn6hObVXRpDqYxW5"
+    }
+  ],
+  "duration": "PT2H43M5S",
+  "endTime": "2020-07-24T23:37:34Z",
+  "generator": [
+    "urn:uuid:852e54ba-0f63-4f85-9366-55eb1ea09669",
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/TDDrqskekmrpMQphyiOnp",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "icon": "https://aggregator.example/media/Oroe8MRz9tPfYdQ-C-eDC.jpg",
+  "image": {
+    "type": "Image",
+    "url": "https://files.example/media/__xv9slYMfnPm8mWti_eT.jpg",
+    "mediaType": "image/png"
+  },
+  "instrument": [
+    "https://photos.example/view/01EJ7GXH1HB8QD2V5FMXYWYM22",
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/Mo0TzNeBeiNk_MRsd8q9z"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/view/8372",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": [
+    "https://chat.example/place/X1oNokCr_SYcynn5FkSe9",
+    {
+      "type": "Place",
+      "name": "Quinn's greenhouse",
+      "latitude": -59.0209,
+      "longitude": -52.0085
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/place/01PWNWGQBN6EQYRTZVBM2ZKBX7",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "mediaType": "text/html",
+  "object": "https://calendar.example/view/m6yql31K6WjVpekWHfPL9",
+  "origin": [
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:rio",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zwsDuOPlsl5AcT2I63Ft3K"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/rio/view/65caba86-63b5-403d-a613-c4f16e16113f",
+      "mediaType": "text/html"
+    }
+  ],
+  "preview": [
+    "https://gateway.example/view/8372",
+    {
+      "type": "Note",
+      "id": "urn:uuid:d0b75bea-bba0-46f4-ae68-903efe8e7c60",
+      "name": "perennials",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2025:view/8372"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "tag:relay.example,2025:collection/8372"
+  },
+  "result": [
+    "https://aggregator.example/view/inw80WDRThArgJyRKicgO",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/quinn/view/8372"
+    }
+  ],
+  "startTime": "2020-07-13T16:36:41Z",
+  "summaryMap": {
+    "en": "Compost turning day falls on the first Saturday of May. (en)",
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+  },
+  "to": {
+    "type": "Link",
+    "href": "tag:microblog.example,2026:actor/8100",
+    "mediaType": "video/mp4",
+    "rel": "enclosure"
+  },
+  "updated": "2024-05-22T23:28:11Z",
+  "url": {
+    "type": "Link",
+    "href": "https://files.example/view/8372",
+    "attributedTo": [
+      {
+        "type": "Link",
+        "href": "https://photos.example/user/lin/actor/190681a0-1a85-4b6d-a0b9-7e5cfb3e6270"
+      },
+      {
+        "type": "Link",
+        "href": "https://calendar.example/actor/lFf3SDyi1j3y8JKJ4LJZj",
+        "mediaType": "application/ld+json"
+      }
+    ],
+    "height": 3361,
+    "name": "Seedlings harden off in the cold frame until June.",
+    "preview": [
+      "https://files.example/user/sam/link/8372",
+      {
+        "type": "Note",
+        "id": "https://gateway.example/objects/bf257d6b-0fe4-4c4c-8fa4-3a83c5b2d512",
+        "content": "The collective votes on new plots every equinox."
+      }
+    ]
+  },
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

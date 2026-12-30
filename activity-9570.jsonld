@@ -1,0 +1,169 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/user/nova/activity/9570",
+  "type": [
+    "Activity",
+    "Action"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "did:plc:3vXh5qdq96dE7ALhsMLcC",
+    "mediaType": "text/plain"
+  },
+  "altitude": 57.6706,
+  "attachment": [
+    "did:key:zgGWOZ5750obKar8FnW7fH",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/5c8f9fb0-40a5-435a-ac9f-ecdba615162b",
+      "mediaType": "text/html"
+    }
+  ],
+  "attributedTo": [
+    "https://calendar.example/actor/01M97ZD19CXP4BMKS06VXMC3BJ",
+    {
+      "type": "Person",
+      "id": "https://relay.example/actor/01P19473GMSPJTBX8H6AYP9VPD",
+      "name": "Xu Dlamini",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/JD-AMxWZbgGN3PwTgRJ2v"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:f78d4685-4b45-4d13-a323-0cd699c4f65a",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2024:actor/5843",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/El7AALtgPJE314TYWcV9f",
+      "mediaType": "image/png",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/0aac3d25-2717-457e-ae73-0f93853db7df",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/01HQJ5TQ800AJ8W4774HB09F58",
+      "name": "Nova Mbeki",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/2e8d3837-89de-4928-a17d-da748621346d",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "duration": "PT3H52M21S",
+  "endTime": "2020-08-10T08:20:00Z",
+  "icon": [
+    "https://chat.example/media/GolXiklH6Tp7zx31zVC8x.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/Cx4pogPSHKZOpJiErzXTX.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "did:web:aggregator.example:users:kai",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/2258",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "instrument": [
+    "https://social.example/activity/9570",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/mika/note/d90593cc-3a92-4f89-bf81-2ac590d389e4",
+      "name": "polytunnel"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Quinn's greenhouse",
+    "latitude": 29.7176,
+    "longitude": 160.0705,
+    "radius": 310.65,
+    "units": "cm"
+  },
+  "mediaType": "video/mp4",
+  "object": {
+    "type": "Link",
+    "href": "https://objectstorage.example/activity/9570",
+    "rel": "webmention"
+  },
+  "origin": [
+    "urn:uuid:64f4ae92-f01a-4da2-8070-c9672b2ed093",
+    "urn:uuid:ac4b43f6-72a4-49e9-8f6a-a8b5248a30cb",
+    "tag:chat.example,2025:activity/9570"
+  ],
+  "preview": "did:plc:YXsvhaScoa9iI3C3bS16X",
+  "published": "2021-09-05T18:57:15Z",
+  "replies": "https://relay.example/collection/9570",
+  "result": [
+    "https://social.example/objects/61ba469b-bb03-4172-a994-ff6cfbc1c76f",
+    {
+      "type": "Article",
+      "id": "https://social.example/user/mika/note/6491",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/activity/9570",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-11-14T09:40:13Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/hashtag/9570",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/quinn/hashtag/cdd72325-c7ef-49b8-b083-acf6b78208cf",
+      "mediaType": "image/png"
+    }
+  ],
+  "target": [
+    "https://files.example/activity/01MGSBBC8HZSWFZYG3SXX5BSEC",
+    "did:key:zFoHCqdj86pqEhYrbx2TAK",
+    "urn:uuid:08fb65a9-f00f-479f-876f-46932a8ac4b0"
+  ],
+  "updated": "2023-04-09T20:33:07Z",
+  "url": "https://microblog.example/activity/01K2B4CX9ZZ0XKJV0831TT13CZ",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

@@ -1,0 +1,189 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ReadAction": "https://schema.org/ReadAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/objects/43c6e7fa-0aab-40e9-9ade-1445de522f22",
+  "type": [
+    "Read",
+    "ReadAction"
+  ],
+  "actor": [
+    "https://aggregator.example/user/mika/actor/1cec23c5-9111-4279-950f-92986b27b429",
+    {
+      "type": "Group",
+      "id": "https://gateway.example/user/kai/actor/7888",
+      "name": "Kai Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/kai/actor/199"
+    }
+  ],
+  "attachment": "https://aggregator.example/read/01G6C4PHWFEE0BGSHNAH3AFD6S",
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01KHXEWGBY2T77KG2VX7VE5Z5Y"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/aa6cf98c-87b4-49c8-88c6-499dd2a679af",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    "https://calendar.example/user/rio/actor/eecb66c1-2eec-405e-b292-d29cbc120435",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/user/lin/actor/a6713312-439d-411a-9bb2-1a7ff892f2e3",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "nova"
+    }
+  ],
+  "bcc": {
+    "type": "Application",
+    "id": "https://relay.example/objects/42d8e73d-37b8-4397-bbba-36f52d7abf4e",
+    "name": "Lin Mbeki",
+    "inbox": "https://gateway.example/user/quinn/inbox"
+  },
+  "bto": {
+    "type": "Link",
+    "href": "did:key:zvmkqC6tLrACPJZDV3H8mn"
+  },
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/fcc43ad5-d3a9-41f6-9c82-ae8078b2150c",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/sam/actor/9988",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": "https://microblog.example/read/01MNS80KJBTTW93FYKC3FSXQEE",
+  "duration": "PT6H17M6S",
+  "endTime": "2026-03-04T15:01:04Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "did:plc:ZMnFDm5JvJ7Bp4ArqQQTp",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2024:read/8152"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:cxv5kGspvNycFoeb8L7qy",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://social.example/media/veam3M78g86aJgEmBN3ef.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "instrument": [
+    "https://objectstorage.example/user/kai/read/258647a8-5281-445a-8b02-4ccf79af21b3",
+    "https://chat.example/objects/62c4443c-391d-414a-b7ab-12f37f620bd7",
+    "https://social.example/read/8152"
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Lin's allotment",
+      "latitude": -2.8891,
+      "longitude": -49.7338
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/d8bfd9d9-4cb6-4b59-a361-f1b9db5ce6aa",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": {
+    "type": "Link",
+    "href": "https://objectstorage.example/read/01GTKV9B8THN5JTZY3VXG9BZMV",
+    "mediaType": "video/mp4"
+  },
+  "preview": "https://objectstorage.example/user/lin/read/0631162f-4148-4388-8436-99122d2cb484",
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/collection/8152"
+  },
+  "result": {
+    "type": "Article",
+    "id": "urn:uuid:e3e80e54-4e91-4f0f-8ffa-29f2e5fa4674",
+    "name": "perennials"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2025-12-24T00:11:27Z",
+  "summaryMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "target": [
+    "https://chat.example/read/8152",
+    "did:plc:jRgSIj17aoYPb7hgjUBfC"
+  ],
+  "updated": "2021-09-20T22:33:02Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/read/or8nt3q4Azajcwr2YlG1N",
+      "hreflang": "ga",
+      "mediaType": "image/png",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://photos.example/user/quinn/link/8152",
+          "mediaType": "application/ld+json"
+        },
+        {
+          "type": "Link",
+          "href": "did:key:zTHnK0Agbk0IRqRsfsRv2r",
+          "mediaType": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:TlN26m1irO2VvbtPDOMTj",
+      "attributedTo": [
+        {
+          "type": "Application",
+          "id": "tag:relay.example,2024:actor/7662",
+          "name": "Ana Mbeki",
+          "inbox": "https://chat.example/user/lin/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "https://calendar.example/actor/01JNJVZ6K8EJTGGY4V5WV3TNN0",
+          "rel": "enclosure"
+        }
+      ],
+      "height": 1459,
+      "mediaType": "audio/mpeg",
+      "rel": "tag:chat.example,2024:link/8152",
+      "width": 2566
+    }
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

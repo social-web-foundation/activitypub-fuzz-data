@@ -1,0 +1,223 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AcceptAction": "https://schema.org/AcceptAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/accept/3LRQh7r03Gl9TDL969rtx",
+  "type": [
+    "Accept",
+    "AcceptAction"
+  ],
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://relay.example/user/ana/actor/91f580a8-91e2-4e9e-9c94-bc99fb9ffb84",
+      "name": "Ana Okonkwo",
+      "inbox": "https://social.example/user/mika/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/2Uj3gLO6gEMTe__qhpHRM",
+      "name": "Nova Dlamini",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/I3IwwBfOKzBWtsPmNQOw8",
+      "name": "Kai Dlamini",
+      "preferredUsername": "mika"
+    }
+  ],
+  "altitude": 22.0978,
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/WrapQvoXV67WKXz1hJ1IA",
+      "name": "Lin Balogun",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/jgEn_fOnHW4ANZvhOHJ0K",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01JACMYSB88V8AQDNK83XXVM7D",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:xu",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": {
+    "type": "Link",
+    "href": "https://files.example/accept/1561"
+  },
+  "duration": "PT3H58M50S",
+  "endTime": "2019-11-07T10:22:09Z",
+  "icon": {
+    "type": "Image",
+    "url": "https://microblog.example/media/1_X7MiWaPMvo5OEmkPa6S.jpg",
+    "mediaType": "image/png"
+  },
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/qONUVwDTSw7jjwu1IuEWP.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/rPFfJ074oV2tXMUWE5vEK.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "did:web:files.example:users:lin",
+    "mediaType": "text/html"
+  },
+  "instrument": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:79bab54c-21d4-4130-a031-cf62fcb2844d"
+    },
+    {
+      "type": "Document",
+      "id": "https://files.example/user/lin/note/9510"
+    }
+  ],
+  "name": "Seedlings harden off in the cold frame until June.",
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/01NT4GQ5D2YPYSK78PFK361YK7",
+      "name": "polytunnel",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Note",
+      "id": "https://social.example/note/J4XWjNZmJqJ_8N-zPGvKe",
+      "name": "vermiculture",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/01F4FW0CT30MMR6VPJB5BK5W0D"
+    }
+  ],
+  "published": "2023-03-03T13:33:42Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/user/nova/collection/1561"
+  },
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2025-07-26T03:35:28Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://files.example/user/nova/actor/7073",
+      "name": "Dev Okonkwo",
+      "attributedTo": "https://chat.example/user/xu/actor/6633feef-b4eb-497f-9f79-d5d339b2550c",
+      "height": 6390,
+      "preview": {
+        "type": "Link",
+        "href": "https://microblog.example/mention/1561",
+        "mediaType": "image/png"
+      },
+      "rel": "https://objectstorage.example/mention/01HS87FZ7XQ3WMAAAHJ9GP23BM",
+      "width": 4568
+    },
+    {
+      "type": "Mention",
+      "href": "urn:uuid:6cc36e9e-4cda-407a-9e02-4f8d3e3677de",
+      "name": "Ana Mbeki",
+      "attributedTo": {
+        "type": "Service",
+        "id": "https://objectstorage.example/user/mika/actor/6348f6a5-25ff-4395-8943-1674071f063e",
+        "name": "Ana Dlamini",
+        "preferredUsername": "lin",
+        "inbox": "https://social.example/user/dev/inbox"
+      },
+      "height": 8110,
+      "hreflang": "fr",
+      "mediaType": "video/mp4",
+      "rel": "urn:uuid:4ede3051-5fe9-4787-8791-d06932c60f9e"
+    },
+    {
+      "type": "Mention",
+      "href": "https://photos.example/actor/dTys4Dxk9qasi7FyUAX8Y",
+      "name": "Mika Okonkwo",
+      "attributedTo": {
+        "type": "Link",
+        "href": "did:web:files.example:users:kai",
+        "rel": "preview"
+      },
+      "height": 734,
+      "mediaType": "video/mp4",
+      "rel": "https://photos.example/user/xu/mention/1561"
+    }
+  ],
+  "updated": "2020-08-18T13:33:21Z",
+  "url": [
+    "urn:uuid:efa4c694-4e26-429c-bb66-7b0e49689567",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/4f5025d7-d4eb-4f88-b462-7dfc3a45e9b2",
+      "attributedTo": [
+        {
+          "type": "Person",
+          "id": "https://social.example/user/sam/actor/9492",
+          "name": "Lin Balogun",
+          "preferredUsername": "nova"
+        },
+        {
+          "type": "Link",
+          "href": "https://aggregator.example/user/kai/actor/7191",
+          "rel": "canonical"
+        }
+      ],
+      "height": 8979,
+      "hreflang": "de",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "did:plc:Ffm2QbgYAwoUHPw08sx5w",
+          "mediaType": "text/html"
+        },
+        {
+          "type": "Link",
+          "href": "tag:chat.example,2026:link/1561"
+        },
+        {
+          "type": "Link",
+          "href": "https://files.example/objects/fb9b4eda-f40b-48f6-889d-d501c1f2592a",
+          "rel": "canonical"
+        },
+        {
+          "type": "Link",
+          "href": "https://files.example/link/01K9RYQ2G475WYEEXC02CKPM83",
+          "mediaType": "image/jpeg"
+        }
+      ],
+      "width": 1557
+    }
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

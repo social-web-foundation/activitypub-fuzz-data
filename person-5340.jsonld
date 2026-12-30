@@ -1,0 +1,178 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/c0a8"
+  ],
+  "id": "https://aggregator.example/user/ana/person/5340",
+  "type": "Person",
+  "attachment": [
+    "did:plc:pSoYFJCWT8V8ZzwIVuZTc",
+    "did:key:zV9vT5GXBOYMWcjxAQM3ys",
+    "https://chat.example/person/ghDDGBMuPIaOtm512mVMZ",
+    "https://objectstorage.example/person/01NV6G7EHYV6NSYHZZDBGEJQQ6"
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/4567"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/dev/actor/80d069b8-6c68-4c67-a6bc-40452a0f6e33",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/4zV4TSWB62AqjM_OURNGO",
+      "mediaType": "text/plain"
+    }
+  ],
+  "audience": [
+    "https://social.example/actor/01NFAHVXYB6WMH4SYT7WAV56S9",
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/user/xu/actor/7440",
+      "name": "Quinn Dlamini",
+      "inbox": "https://chat.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2025:actor/4565"
+    }
+  ],
+  "cc": {
+    "type": "Group",
+    "id": "https://calendar.example/user/lin/actor/deff34cc-2636-47c7-b5e1-dd47b9cd80f1",
+    "name": "Mika Balogun",
+    "preferredUsername": "quinn"
+  },
+  "contentMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "context": [
+    {
+      "type": "Page",
+      "id": "https://relay.example/objects/3ef76e16-3b95-44a0-893c-5845779fd3f9",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://files.example/user/xu/note/36a38ac2-d8cd-4040-b6ee-966803c73db8",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "followers": "https://aggregator.example/person/01FZS89RF6Y9JQSHCJH7NKVN44",
+  "image": [
+    "https://aggregator.example/media/5n1XXi8vHB9GYq4BinLqS.jpg",
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/T_c_DESqJe8wJY_IA_ANp.jpg"
+    }
+  ],
+  "liked": "https://files.example/person/01K7K7JPNGQ474P1TN4J5KHPWR",
+  "location": [
+    "https://calendar.example/objects/e908c185-1dc8-4cb1-a160-5f75bc43c606",
+    {
+      "type": "Place",
+      "name": "Lin's greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:2cbd5039-2f6e-4795-9533-d25dff59a186"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "outbox": "https://photos.example/objects/148a3d1d-c74f-4bbc-8709-e738e8d307b0",
+  "preferredUsername": "mika",
+  "preview": [
+    "https://gateway.example/person/CbzSltVvgl535IkOCEdy0",
+    "https://calendar.example/objects/ee864dbb-2c24-47a6-80f6-c44fbca1c8fb",
+    "https://relay.example/person/vkPIwn00XQn71LkTbrSWY",
+    "https://objectstorage.example/user/quinn/person/a58af485-c4d0-47c4-a54f-b93c7e451e56"
+  ],
+  "published": "2023-06-16T04:40:41Z",
+  "shares": "urn:uuid:c543d948-8a83-4ff1-a2c1-6fe6d367cc03",
+  "startTime": "2021-08-15T19:29:32Z",
+  "streams": "https://photos.example/user/dev/person/e16a78be-91ce-4af9-b045-67c9af1808c1",
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://files.example/actor/SEYvucx6k9Qsp4YOKLbGL",
+      "name": "Quinn Okonkwo",
+      "hreflang": "fr",
+      "mediaType": "text/html",
+      "preview": [
+        "https://social.example/mention/01G1D5W6WFG2F0N80B461G31TG",
+        {
+          "type": "Page",
+          "id": "tag:gateway.example,2026:note/5583",
+          "name": "orchard"
+        }
+      ],
+      "rel": "https://files.example/mention/RlcBu8WDroxvST9WI1O12"
+    },
+    {
+      "type": "Mention",
+      "href": "https://social.example/actor/01EZXHWYW4B09W7EHVDT39GEWK",
+      "name": "Dev Balogun",
+      "attributedTo": {
+        "type": "Person",
+        "id": "https://social.example/actor/01M2GPF8ZV4TFK8BX9FVKK70HX",
+        "name": "Mika Okonkwo"
+      },
+      "mediaType": "text/plain",
+      "preview": [
+        "tag:relay.example,2024:mention/5340",
+        {
+          "type": "Link",
+          "href": "https://microblog.example/mention/01G159BY5V71D73PSB9286FJ7R",
+          "mediaType": "text/html"
+        }
+      ]
+    },
+    {
+      "type": "Mention",
+      "href": "https://social.example/actor/7uTmGGYygchXtopLQbrxy",
+      "name": "Ana Balogun",
+      "height": 5009,
+      "mediaType": "video/mp4"
+    }
+  ],
+  "to": "https://aggregator.example/actor/ng0cGIE6RJzQoYllYPXsg",
+  "updated": "2023-06-20T12:51:20Z",
+  "url": {
+    "type": "Link",
+    "href": "urn:uuid:089532a3-2f61-4eb0-95ee-e8bf078c6a9e",
+    "attributedTo": [
+      "https://files.example/actor/3186",
+      "https://relay.example/actor/6874",
+      "urn:uuid:56443fbd-2907-46f6-a774-22b7a4e45125",
+      "did:plc:4cJuli4hfxioifu6udNvG"
+    ],
+    "mediaType": "audio/mpeg",
+    "preview": {
+      "type": "Article",
+      "id": "https://gateway.example/objects/41db27b3-9fb8-444a-b915-edb233147505"
+    },
+    "width": 9106
+  },
+  "vcard:hasFN": "Sam Okonkwo",
+  "vcard:hasEmail": "mailto:xu@photos.example",
+  "vcard:hasTelephone": {
+    "type": [
+      "vcard:Fax",
+      "vcard:Work"
+    ],
+    "vcard:hasValue": "tel:+1-555-0106"
+  },
+  "vcard:hasURL": "https://photos.example/users/xu",
+  "vcard:hasOrganizationName": "Aggregator Example Inc.",
+  "endpoints": {
+    "governableEvents": "https://aggregator.example/events/UYxaNnCT083k9qp_hUi-z"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://relay.example/user/xu/block/9109",
+  "type": "Block",
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "https://files.example/user/nova/actor/3256",
+      "name": "Kai Okafor",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/01MJ5TF7782YAFQ66E0S339EV7",
+      "name": "Ana Okafor",
+      "inbox": "https://aggregator.example/user/nova/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/user/nova/actor/2832",
+      "name": "Quinn Okonkwo",
+      "preferredUsername": "dev"
+    }
+  ],
+  "audience": {
+    "type": "Organization",
+    "id": "https://chat.example/actor/u_Ve6Fo0zGZf3uPOYD2h-",
+    "name": "Ana Balogun",
+    "inbox": "https://social.example/user/dev/inbox"
+  },
+  "bcc": [
+    "https://gateway.example/actor/kXOQQqvhzCx_cUSssEIc5",
+    {
+      "type": "Link",
+      "href": "did:key:zOOFltjmfoqiJ0wY6Ae7Z5",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/rio/actor/6169",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/S7PrLKwexMbkeE4s772CG",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Group",
+      "id": "tag:objectstorage.example,2026:actor/8199",
+      "name": "Dev Balogun",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2025:actor/9058"
+    }
+  ],
+  "context": {
+    "type": "Link",
+    "href": "https://social.example/block/01NXZ7MCD9VG0X6TDZ446B60TQ",
+    "mediaType": "audio/mpeg",
+    "rel": "enclosure"
+  },
+  "duration": "PT8H24M12S",
+  "icon": [
+    "https://social.example/media/x0ikNdQkH_gjAqApV02G9.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/qXE0I-5eiYXttN0kLCBbV.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Page",
+    "id": "https://microblog.example/note/2202",
+    "name": "vermiculture"
+  },
+  "instrument": [
+    "https://microblog.example/block/9109",
+    {
+      "type": "Link",
+      "href": "urn:uuid:ac9e5cc2-461c-4ab2-bdf9-244e0356bc23",
+      "rel": "enclosure"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "tag:microblog.example,2026:place/9109",
+    "mediaType": "text/plain"
+  },
+  "mediaType": "application/ld+json",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "origin": {
+    "type": "Article",
+    "id": "https://calendar.example/note/01M7DBTYKNK4ZMCJJD9XPF83TB",
+    "name": "perennials"
+  },
+  "published": "2023-05-11T19:19:21Z",
+  "replies": "https://microblog.example/objects/a4b7e985-4ea5-479d-9211-9d51830755c0",
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2023-06-09T02:28:00Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "target": [
+    "urn:uuid:49eabb80-1064-4582-a715-d8acc4e0c0f6",
+    {
+      "type": "Page",
+      "id": "https://social.example/note/7565",
+      "name": "compost",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/block/K0BlXKa0_Xy3_NHQo_PU8",
+      "mediaType": "image/png"
+    }
+  ],
+  "to": [
+    "https://relay.example/user/mika/actor/4474",
+    {
+      "type": "Group",
+      "id": "https://photos.example/actor/01FVFDNMQQYQ66VYEQWEY6HWW1",
+      "name": "Ana Balogun"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "url": {
+    "type": "Link",
+    "href": "https://gateway.example/block/01MX32KGZMPGWPVNJ9YWGVFNYM",
+    "mediaType": "text/plain",
+    "nameMap": {
+      "ga": "A rooftop garden feeds the office through the winter. (ga)",
+      "en": "A rooftop garden feeds the office through the winter. (en)"
+    },
+    "width": 2936
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://objectstorage.example/objects/dc7f46e6-524b-415b-913a-2f62b7e2ee19",
+  "type": "Event",
+  "altitude": -63.7861,
+  "attachment": {
+    "type": "Note",
+    "id": "tag:chat.example,2024:note/4052"
+  },
+  "attributedTo": [
+    "https://microblog.example/actor/3wtfAY6pks4ec-4tXbc7a",
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/RzU8UnAN5puQL0fETPE3h",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "audience": [
+    "did:web:photos.example:users:sam",
+    {
+      "type": "Service",
+      "id": "https://photos.example/objects/8ff82267-deec-414c-b25b-3500dc8dcfe0",
+      "name": "Mika Mbeki"
+    }
+  ],
+  "bcc": [
+    "tag:chat.example,2024:actor/3027",
+    {
+      "type": "Organization",
+      "id": "tag:aggregator.example,2026:actor/5963",
+      "name": "Lin Balogun",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/39b2a012-050e-49a9-b470-60e2b863fdbf"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://photos.example/actor/01PYKRWSMJGB6GCPY0CMNSFVHW",
+    "mediaType": "video/mp4",
+    "rel": "alternate"
+  },
+  "cc": [
+    "https://relay.example/objects/b36a8d5b-ae14-4391-8111-336c782f3697",
+    {
+      "type": "Person",
+      "id": "https://files.example/user/ana/actor/04ada081-37a8-4b30-8533-100a761ba1c7",
+      "name": "Rio Okafor",
+      "preferredUsername": "nova",
+      "inbox": "https://microblog.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/beef59eb-691f-4dd2-b6f4-867933d478b6"
+    }
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": [
+    "https://microblog.example/event/5996",
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/2237",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "endTime": "2021-12-03T07:20:08Z",
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/z6n6_vQOcAlw8d8ma913a.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/gv6IX3S2Z09KQbRN5JMcz.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/tRk7pDOf1OL3fP4bkeqGi.jpg"
+    }
+  ],
+  "image": [
+    "https://objectstorage.example/media/BVLrNJucVrAKmF3B_tn1w.jpg",
+    "https://photos.example/media/A1IEBDZuJKMAcV1RATnZx.jpg",
+    "https://files.example/media/tvG3f98s5-Y58BzvoBcUx.jpg"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://social.example/user/xu/event/546490cf-7d7d-454c-9cec-d08ba72e15a4",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/d4080f6a-6107-443e-ba50-28d3daf46d33",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/event/cB-r7iZipLkCcYouBJERo",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/event/01Q1H01MJ1Z48DV6CAC6X0B50F",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Mika's garden"
+    },
+    {
+      "type": "Place",
+      "name": "Kai's allotment",
+      "latitude": 36.2444,
+      "longitude": 16.5155,
+      "radius": 41.04,
+      "units": "cm"
+    }
+  ],
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "preview": [
+    "did:key:zKzAGnGqWE89VvU7tNCzMW",
+    {
+      "type": "Note",
+      "id": "did:key:zJSPd2k28hHbLsxvUUeXEt",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "published": "2021-09-05T12:29:22Z",
+  "replies": "tag:chat.example,2026:collection/5996",
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2021-07-23T01:04:53Z",
+  "to": [
+    "urn:uuid:5477e0f7-2fc6-4a6d-a760-5c8188110c0b",
+    {
+      "type": "Service",
+      "id": "https://social.example/objects/40975cfd-528d-4b80-8e55-0d5679531e86",
+      "name": "Kai Mbeki",
+      "inbox": "https://gateway.example/user/rio/inbox"
+    }
+  ],
+  "url": "tag:microblog.example,2026:event/5996",
+  "networkTime": 6028402592188421974
+}

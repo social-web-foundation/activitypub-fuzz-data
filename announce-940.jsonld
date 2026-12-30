@@ -1,0 +1,155 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/a427",
+    {
+      "source": "as:source",
+      "target": {
+        "@id": "as:target",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:files.example,2026:announce/940",
+  "type": [
+    "Announce",
+    "Activity"
+  ],
+  "actor": [
+    "https://chat.example/user/nova/actor/eb1a6c75-f621-45d2-bd24-53c24c79d18c",
+    "https://calendar.example/user/ana/actor/ca9a187e-ef31-41b9-ade2-02a4b7cf672e"
+  ],
+  "attachment": {
+    "type": "Article",
+    "id": "https://calendar.example/objects/e3add29e-07c5-4fee-bac8-08a58d010945",
+    "name": "harvest",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "audience": [
+    "https://microblog.example/user/kai/actor/146962ae-3cdf-4063-b033-0ecd2155eb5d",
+    {
+      "type": "Service",
+      "id": "https://relay.example/objects/3273c36c-e3d6-45fa-be23-81ea8bd2fc74",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "ana",
+      "inbox": "https://relay.example/user/kai/inbox"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/HOx48Vb-g6Mgfl2Fhn-PL",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/1c051c6c-2030-4a3f-a53a-4d48549dd3fd",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:actor/6363"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "https://photos.example/user/nova/actor/5814",
+      "name": "Rio Mbeki",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Service",
+      "id": "https://photos.example/actor/1645",
+      "name": "Ana Mbeki"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/01JJDSB5J6WDB77961SHCZ5Y60",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "dev"
+    }
+  ],
+  "contentMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "duration": "PT9H51M19S",
+  "icon": {
+    "type": "Image",
+    "url": "https://objectstorage.example/media/JwHTNGVRTiSXYdf5Qe-eq.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": "https://chat.example/user/xu/announce/2ec8f6d9-4b92-43c5-be14-9f83393ed016",
+  "instrument": {
+    "type": "Link",
+    "href": "tag:objectstorage.example,2026:announce/940",
+    "mediaType": "text/html"
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Kai's greenhouse"
+    },
+    {
+      "type": "Place",
+      "name": "Dev's greenhouse",
+      "latitude": 0.0376,
+      "longitude": -179.4826
+    },
+    {
+      "type": "Place",
+      "name": "Dev's greenhouse",
+      "radius": 323.56,
+      "units": "feet"
+    },
+    {
+      "type": "Place",
+      "name": "Quinn's bench"
+    }
+  ],
+  "object": {
+    "type": "ServerMove",
+    "actor": "https://origin.example/actor",
+    "object": "https://origin.example/.well-known/server-migration/1"
+  },
+  "preview": [
+    "https://chat.example/user/lin/announce/940",
+    "https://social.example/announce/01KRBPSZ0XDP3W5P2Q7ABQ5533",
+    "https://social.example/announce/01KYM5HEJ848JC71QKNQE22HTS",
+    "https://objectstorage.example/announce/01H2BRHH023Y7506NRVFMG01KY"
+  ],
+  "published": "2026-12-23T05:03:09Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/user/mika/collection/940"
+  },
+  "result": "https://social.example/announce/sYyhHGOBBFeoKiRZNK--D",
+  "startTime": "2019-12-19T11:01:06Z",
+  "tag": [
+    "did:key:zQu0hlgAlzK2M22NFvLAvK",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/user/xu/hashtag/60a0bad8-b89d-4c54-80b0-e521c96f55cc",
+      "name": "#harvest"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/kai/hashtag/4a98b592-bb90-4a4c-a7dd-715b28524f05",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "target": [
+    "https://chat.example/announce/nVOicQLez0P-IQ3Z9Xj3E",
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/lin/note/a5986c52-28c5-40d3-b04e-65b5f2bc6aa7",
+      "name": "harvest",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "to": "https://chat.example/user/mika/actor/341",
+  "updated": "2021-08-02T13:12:03Z",
+  "url": "https://calendar.example/announce/bVeyDkcnl3VV5dzaKvd5K"
+}

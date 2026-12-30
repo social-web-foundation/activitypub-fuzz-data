@@ -1,0 +1,137 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://files.example/objects/25478d27-80a4-4013-9040-975d59d1868d",
+  "type": "Relationship",
+  "subject": {
+    "type": "Organization",
+    "id": "https://files.example/user/nova/actor/1574",
+    "name": "Mika Balogun",
+    "inbox": "https://aggregator.example/user/lin/inbox"
+  },
+  "relationship": "http://purl.org/vocab/relationship/acquaintanceOf",
+  "object": {
+    "type": "Link",
+    "href": "https://gateway.example/actor/VM4qPGWy9mBhl3L4uZNTx"
+  },
+  "altitude": -27.6592,
+  "attachment": {
+    "type": "Document",
+    "id": "https://relay.example/user/mika/note/1484",
+    "name": "harvest"
+  },
+  "audience": {
+    "type": "Link",
+    "href": "https://gateway.example/actor/01F8K8Y0VNQYX9MD167883H24Y",
+    "rel": "alternate"
+  },
+  "bto": [
+    "urn:uuid:6a2c30a3-375b-408e-a0c9-9bd9d7dac100",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01MZRQ4XP9N1ATSZ0C4JW2DN68"
+    }
+  ],
+  "context": "https://gateway.example/user/lin/relationship/5866",
+  "endTime": "2021-11-15T18:40:39Z",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/doTXoYUPonySBDdIFxkOw"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/relationship/01H583ZFK044SFE3ZKPKDTXWX8",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/I7GibLmPbOF1NLHuRwVW-.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/y5nanjAhksm-WAnutPIfw.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/_-CdeGU6MNkdqBW3WMhTB.jpg"
+    }
+  ],
+  "image": [
+    "https://gateway.example/media/W_9WxsJyMyEKg0GSunHqo.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/Pcn6EPH2k8iazz0kGEh8I.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/Wr85ydN2IRcpRu-dy78Hm.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/sam/note/2201",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:TElF8qmGJL2gHk5Aw77hT",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "published": "2023-11-07T13:19:52Z",
+  "replies": "https://aggregator.example/collection/01H5NVW079FEYWDR92HSXT6NSC",
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2023-04-19T03:29:02Z",
+  "summaryMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/hashtag/5866",
+      "name": "#perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/nova/hashtag/5866",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "to": "as:Public",
+  "url": {
+    "type": "Link",
+    "href": "https://microblog.example/relationship/5866",
+    "attributedTo": [
+      {
+        "type": "Link",
+        "href": "tag:files.example,2026:actor/4915",
+        "mediaType": "application/ld+json"
+      },
+      {
+        "type": "Link",
+        "href": "did:web:objectstorage.example:users:sam"
+      },
+      {
+        "type": "Link",
+        "href": "https://objectstorage.example/user/kai/actor/1200",
+        "mediaType": "video/mp4",
+        "rel": "enclosure"
+      }
+    ],
+    "height": 5113,
+    "mediaType": "text/html"
+  },
+  "networkTime": 12936604970813899498
+}

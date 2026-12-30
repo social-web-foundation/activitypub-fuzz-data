@@ -1,0 +1,207 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DislikeAction": "https://schema.org/DislikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/objects/1ee6d7d2-8d5d-4ee9-b3c9-2fb217f51094",
+  "type": [
+    "Dislike",
+    "DislikeAction"
+  ],
+  "actor": {
+    "type": "Application",
+    "id": "urn:uuid:d8e92c9c-6aa5-4691-9ac0-1de2f50f0cd1",
+    "name": "Mika Okonkwo",
+    "preferredUsername": "ana"
+  },
+  "altitude": -29.2979,
+  "attachment": [
+    "https://social.example/dislike/3758",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/dislike/zwpzxck5FuTnsq5E106O-",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": [
+    "urn:uuid:cfce1ab4-045d-406f-97f9-57a766e2c6d6",
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/objects/efab4541-8bbf-4e56-9e3f-ff2e45a7b0e5",
+      "name": "Nova Okafor"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "tag:files.example,2024:actor/5990",
+      "name": "Xu Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:actor/4085"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "tag:relay.example,2026:actor/2784",
+      "name": "Ana Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:8fe63be6-6f10-408e-bed4-31b4e78e6357",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bto": [
+    "https://microblog.example/objects/bfd28790-a74d-4b67-96dd-fc2ecf60136f",
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/actor/01M0WMSJSE5PHRENYVX6JZ8S5S",
+      "name": "Sam Dlamini",
+      "preferredUsername": "mika",
+      "inbox": "https://gateway.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/3536"
+    }
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2025:dislike/3758",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/dislike/E-G1PK7dgh5xjASz2_4VQ",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:4ec7ca70-f39b-44b2-bfaa-aa515ef661fe",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "duration": "PT3H49M55S",
+  "endTime": "2025-07-04T01:31:52Z",
+  "generator": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:8ff2918e-9bb0-47ad-9608-656f4f388058"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/b231989a-99e8-4ceb-a791-e7365b4be159",
+      "mediaType": "text/plain"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/kUN5zp3ag0-rfJksHoIG3.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/aoDSIzesyWYUlQmJaz8Vg.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/UI7dO8VRgNWfwrohmvfwZ.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/C5-05ieRjHR7joC36Yiq2.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    "https://calendar.example/media/jqyGHSHUv5fnkVsyNBm5p.jpg",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/HNylVhHF1QXDk5s7JQN0C.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "did:web:aggregator.example:users:ana"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:744af2bb-e137-4699-b892-d49feee45b88",
+      "name": "polytunnel"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "The collective votes on new plots every equinox.",
+  "origin": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/5550",
+      "name": "polytunnel",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:dislike/3758",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "preview": [
+    "tag:social.example,2025:dislike/3758",
+    {
+      "type": "Article",
+      "id": "tag:files.example,2024:note/4933",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/dislike/ece71982-b1f8-4f8b-aa56-98b6b0432b49",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "published": "2020-12-15T14:48:05Z",
+  "startTime": "2020-03-05T11:01:13Z",
+  "tag": {
+    "type": "Link",
+    "href": "tag:microblog.example,2026:hashtag/3758",
+    "mediaType": "image/png"
+  },
+  "target": {
+    "type": "Page",
+    "id": "https://files.example/user/xu/note/72b44029-9c99-4e9f-9563-582f18ffffcf",
+    "name": "orchard",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "to": [
+    {
+      "type": "Organization",
+      "id": "tag:chat.example,2024:actor/8896",
+      "name": "Rio Balogun",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/quinn/actor/6743",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "updated": "2022-11-26T02:48:35Z",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

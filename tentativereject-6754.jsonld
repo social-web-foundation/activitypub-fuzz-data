@@ -1,0 +1,141 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:3c0d5821-b8e4-4384-b8c5-51b841a363e5",
+  "type": [
+    "TentativeReject",
+    "Action"
+  ],
+  "altitude": -10.0811,
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://files.example/objects/ba8599ab-ca57-4db0-b1d7-1edf0669f80e",
+      "name": "Ana Okonkwo"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/actor/9085",
+      "name": "Kai Dlamini",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/01JZ7R25F6VWA7PBS2XWHTXH7B",
+      "name": "Rio Mbeki",
+      "preferredUsername": "ana",
+      "inbox": "https://files.example/user/xu/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "did:plc:PEA0T0Y1JuOYsk2bgvjsX",
+      "name": "Dev Mbeki",
+      "preferredUsername": "sam"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Group",
+      "id": "urn:uuid:f50ecf34-ac31-4442-9e40-df25777ddcd5",
+      "name": "Lin Balogun",
+      "inbox": "https://relay.example/user/xu/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/A4g8k0OR_1smrNykX4Az1",
+      "name": "Mika Okafor",
+      "preferredUsername": "kai",
+      "inbox": "https://calendar.example/user/rio/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://files.example/user/sam/actor/6199",
+      "name": "Kai Dlamini"
+    },
+    {
+      "type": "Person",
+      "id": "https://social.example/objects/dc958d54-8369-4ebb-a1bf-3b5e77ae2bec",
+      "name": "Ana Balogun"
+    }
+  ],
+  "bcc": {
+    "type": "Service",
+    "id": "https://microblog.example/user/xu/actor/3713",
+    "name": "Quinn Dlamini",
+    "preferredUsername": "nova"
+  },
+  "bto": [
+    "urn:uuid:adcbddac-3ded-46e9-bd20-f307422e92d7",
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:ana",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "contentMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "endTime": "2025-07-12T01:10:33Z",
+  "icon": {
+    "type": "Link",
+    "href": "https://objectstorage.example/media/h5P0kc-8gc9BzyqvOhpd-.jpg"
+  },
+  "inReplyTo": [
+    "https://chat.example/user/rio/tentativereject/6754",
+    "https://gateway.example/tentativereject/RG-Y3dq2Ymb98KWsj4wjs"
+  ],
+  "instrument": [
+    "https://gateway.example/user/dev/tentativereject/c3d76c09-f678-4cfe-ade9-f73bf451cd57",
+    "urn:uuid:31f3121d-8c4d-468f-a623-d2db96fac204",
+    "did:plc:vFBc0CrW5F9dTQ3Bg10xk"
+  ],
+  "mediaType": "image/png",
+  "nameMap": {
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "origin": {
+    "type": "Document",
+    "id": "https://calendar.example/objects/2b3faec4-195b-4200-80d0-c4a4753c6c91"
+  },
+  "preview": [
+    "https://photos.example/user/lin/tentativereject/6754",
+    "tag:gateway.example,2026:tentativereject/6754"
+  ],
+  "published": "2025-03-16T15:52:05Z",
+  "replies": "https://relay.example/collection/01GEVCQ86MJT7VTAWVPS7NPDCB",
+  "startTime": "2025-02-20T13:32:57Z",
+  "target": {
+    "type": "Link",
+    "href": "did:key:zD2u4B5OmPak1TjIbhGk84"
+  },
+  "to": [
+    "did:key:zAEGMDKLDRmA6YZLtDihjR",
+    "https://gateway.example/objects/d3560f17-73dc-46c4-b833-fb9cb797bc5b",
+    "https://relay.example/user/ana/actor/1985"
+  ],
+  "updated": "2024-07-25T11:47:39Z",
+  "url": {
+    "type": "Link",
+    "href": "https://chat.example/tentativereject/IycT2iUdPdozVlbwfLzvo",
+    "height": 703,
+    "hreflang": "fr",
+    "name": "The collective votes on new plots every equinox.",
+    "preview": {
+      "type": "Document",
+      "id": "tag:relay.example,2025:note/5493",
+      "name": "greenhouse"
+    }
+  },
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

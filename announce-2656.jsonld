@@ -1,0 +1,175 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ShareAction": "https://schema.org/ShareAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/user/dev/announce/ee6756cc-b5a2-45b7-9bba-a5a29c763b9c",
+  "type": [
+    "Announce",
+    "ShareAction"
+  ],
+  "altitude": -1.7027,
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/62ccf43c-0f8f-4ba7-b7f0-c57ee416d8f5",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/2577",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://gateway.example/user/xu/actor/22977e44-bc96-4e21-b3fe-096c2ab85d41",
+      "name": "Nova Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/Pqh3TzH9AVM92wrek1dOi",
+      "rel": "preview"
+    }
+  ],
+  "bto": {
+    "type": "Group",
+    "id": "https://chat.example/user/quinn/actor/6b82b665-f688-4511-8d5f-b68c15c06015",
+    "name": "Dev Okonkwo",
+    "preferredUsername": "quinn",
+    "inbox": "https://files.example/user/kai/inbox"
+  },
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/934baebc-6931-405b-852e-18f5b1cbe8e5",
+      "mediaType": "image/png",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/lin/actor/1b6f02ad-219b-4190-9a8c-f34acf85c012",
+      "mediaType": "text/html"
+    }
+  ],
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/announce/2656"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/d82c4630-b567-44df-b012-87e804a3bb21",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/232468c7-4ed2-4b8c-9c44-562424ac4648"
+    }
+  ],
+  "icon": "https://microblog.example/media/mE1fO5ZS0es0Nvq8QwO3M.jpg",
+  "image": "https://relay.example/media/Ad_q6PTRf__ipDyTfyxaM.jpg",
+  "inReplyTo": [
+    "https://social.example/announce/2656",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/01MN8GNPA9C90E4RAAMY5BTM88",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Quinn's bench",
+      "radius": 247.43,
+      "units": "inches"
+    },
+    {
+      "type": "Place",
+      "name": "Ana's greenhouse",
+      "latitude": 21.7996,
+      "longitude": -52.9887
+    },
+    {
+      "type": "Place",
+      "name": "Quinn's greenhouse",
+      "latitude": -35.6948,
+      "longitude": 76.1359
+    }
+  ],
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": {
+    "type": "Document",
+    "id": "https://relay.example/note/683",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "origin": [
+    {
+      "type": "Note",
+      "id": "https://social.example/note/3042"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2025:announce/2656",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "preview": [
+    "did:plc:OZb2U5Hxt51pdgigq9DGJ",
+    {
+      "type": "Page",
+      "id": "https://files.example/note/uACprmNyIKJi35xNjbOlk",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2024:announce/2656",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "published": "2024-11-08T05:31:13Z",
+  "result": [
+    "https://aggregator.example/announce/2656",
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/1035",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:5ff95e1f-a9ae-4596-a167-483ba58ef0c3",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "startTime": "2024-08-04T22:55:21Z",
+  "target": [
+    "https://relay.example/user/rio/announce/8244f913-7e53-4d60-8a0a-f56d53012a20",
+    {
+      "type": "Page",
+      "id": "did:plc:opdCS6nvAECF59ujX5WK0",
+      "name": "perennials",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/announce/2656",
+      "mediaType": "image/png"
+    }
+  ],
+  "url": [
+    "tag:photos.example,2025:announce/2656",
+    "https://relay.example/user/quinn/announce/426b4654-3ec7-47bc-b606-388c3e88f79b",
+    "https://gateway.example/user/rio/announce/5006af97-507e-4203-aec5-8d06a2fa00b1",
+    "https://microblog.example/objects/58273eb8-9162-486f-bf5e-be0e5ee057c5"
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

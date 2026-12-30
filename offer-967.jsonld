@@ -1,0 +1,167 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/offer/01P51ZSPXC6PP71B1RCX9RC8VQ",
+  "type": [
+    "Offer",
+    "Action"
+  ],
+  "actor": {
+    "type": "Organization",
+    "id": "https://aggregator.example/actor/1889",
+    "name": "Sam Dlamini",
+    "preferredUsername": "nova",
+    "inbox": "https://photos.example/user/nova/inbox"
+  },
+  "attachment": {
+    "type": "Link",
+    "href": "did:key:zBWzDhVDRTAfpRz5BE8idH",
+    "rel": "preview"
+  },
+  "attributedTo": {
+    "type": "Service",
+    "id": "https://chat.example/user/sam/actor/9016",
+    "name": "Kai Dlamini",
+    "preferredUsername": "rio"
+  },
+  "audience": [
+    "https://files.example/actor/f9V7entOT-9nvqMXQk7Hg",
+    {
+      "type": "Organization",
+      "id": "tag:objectstorage.example,2025:actor/7629",
+      "name": "Quinn Okafor",
+      "preferredUsername": "mika",
+      "inbox": "https://aggregator.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/7830",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://files.example/actor/4383",
+    "mediaType": "text/html"
+  },
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/da014947-10c7-4068-a17d-8127088dab14",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/38dbd9e9-2542-44ec-8366-c5eeecba17ac",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:actor/6909",
+      "rel": "canonical"
+    }
+  ],
+  "context": {
+    "type": "Article",
+    "id": "https://microblog.example/note/YJWBNCy-e5l3Vz4T08T12",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "duration": "PT9H55M19S",
+  "generator": [
+    "https://gateway.example/offer/ihRb0Qv41LbGmaXnBC4c5",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/offer/967",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "icon": "https://calendar.example/media/Yqbgbh23IKOvPwIDlLDel.jpg",
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://files.example/media/_w78FKv6FCUC4lTi-XfpI.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/ShXuqSVJpt_1CX4NEa3Jz.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/e9fbBZhZkVFDPAJkbZBso.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/ZWmnxk8pPoORvaYYVtqD9.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Page",
+    "id": "did:plc:wsGgNCGQ9qcSVEoaLJg3J",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "instrument": [
+    {
+      "type": "Article",
+      "id": "tag:files.example,2024:note/1818",
+      "name": "greenhouse",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/nova/note/6958",
+      "name": "perennials",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "location": [
+    "urn:uuid:f435f582-4280-4a3b-9154-2735b7b83d96",
+    {
+      "type": "Place",
+      "name": "Mika's greenhouse",
+      "latitude": -14.2434,
+      "longitude": -70.2149
+    }
+  ],
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": [
+    {
+      "type": "Document",
+      "id": "did:plc:8CbKeeNiCJlLXCFetE31f",
+      "name": "apiary",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:bece7b22-50f8-4a59-8731-8159768e240e",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "published": "2023-08-28T06:44:58Z",
+  "result": {
+    "type": "Article",
+    "id": "https://social.example/note/5954",
+    "name": "orchard"
+  },
+  "startTime": "2026-06-05T20:51:06Z",
+  "target": [
+    "https://chat.example/offer/967",
+    {
+      "type": "Note",
+      "id": "tag:microblog.example,2025:note/5055",
+      "name": "seedlings"
+    }
+  ],
+  "updated": "2025-07-05T22:08:15Z",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

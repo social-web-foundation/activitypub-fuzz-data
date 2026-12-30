@@ -1,0 +1,162 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DislikeAction": "https://schema.org/DislikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/objects/42f84c9e-09c4-4485-899c-f77ffbdc2eb0",
+  "type": [
+    "Dislike",
+    "DislikeAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://files.example/user/nova/actor/c049a52a-33fd-4f58-afcf-ec82f17e9ca5",
+    "mediaType": "image/png"
+  },
+  "altitude": -19.9647,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/9844",
+      "name": "polytunnel",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/p7kIjL8o67YXCLPD4jIow"
+    }
+  ],
+  "attributedTo": [
+    "https://gateway.example/objects/bfca72de-dd89-41e8-ae4c-334f565b0419",
+    {
+      "type": "Link",
+      "href": "urn:uuid:8eff4cfe-b9cf-4c19-982e-f340c21c7304"
+    }
+  ],
+  "audience": [
+    "https://files.example/actor/oSN03-f5yBUcQ1YrxYWOP",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/6517",
+      "mediaType": "text/html"
+    }
+  ],
+  "bto": [
+    "tag:objectstorage.example,2024:actor/8940",
+    "https://social.example/user/xu/actor/e464ea64-1aba-4678-869a-8cc19bfa3b60",
+    "did:plc:ZYnCir4fCt9VsVuZCadzj",
+    "https://gateway.example/user/rio/actor/9568"
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/QJhV7xv6XjL6b8kY-kQPI"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01FK4J0KC4ZB4W89YGY6VSG0QD"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/ef45acee-cfb3-4de2-b5d6-83678a01b9e8",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "context": [
+    "https://calendar.example/dislike/638",
+    "urn:uuid:bcd0f675-fd80-4611-8ccf-9a655ac0ce71",
+    "did:key:zlBEUPZDhVNxm5G7BThpSO"
+  ],
+  "duration": "PT2H12M54S",
+  "endTime": "2019-10-12T15:00:28Z",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/8J_O_Y0SlvqMuTlzPNFKo.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/jutmOGenaGv7937wbtlQu.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "urn:uuid:7a913f5c-41ac-4342-8c1d-e4eadaa40ee9",
+    "https://chat.example/dislike/01KBQAP6P671YNAW324CRBCN3M"
+  ],
+  "instrument": [
+    "tag:relay.example,2024:dislike/638",
+    {
+      "type": "Note",
+      "id": "https://social.example/user/sam/note/1508",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2024:dislike/638",
+      "mediaType": "text/plain"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/da5275a7-d8ae-46d5-812f-df813d77d7d4",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Note",
+      "id": "tag:aggregator.example,2025:note/5815",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "preview": "https://objectstorage.example/dislike/01JZFA1A5JWXQC2YRC7B15R5WQ",
+  "published": "2019-06-25T03:08:10Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/collection/638"
+  },
+  "result": [
+    {
+      "type": "Page",
+      "id": "https://files.example/objects/58db61a6-4ecf-4e60-84c6-69996539a2e7"
+    },
+    {
+      "type": "Article",
+      "id": "did:web:files.example:users:quinn",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2025-10-26T17:17:25Z",
+  "summaryMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+  },
+  "tag": {
+    "type": "Link",
+    "href": "https://microblog.example/user/quinn/hashtag/a56fcd07-933a-4c70-acc8-f27deb948de1",
+    "mediaType": "application/ld+json",
+    "rel": "canonical"
+  },
+  "target": {
+    "type": "Article",
+    "id": "tag:microblog.example,2024:note/1383",
+    "name": "polytunnel",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "updated": "2024-08-06T16:56:32Z",
+  "url": "https://aggregator.example/dislike/01FKKTKXCEN7A38MHE5QHSR8KE",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

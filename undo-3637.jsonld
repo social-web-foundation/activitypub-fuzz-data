@@ -1,0 +1,131 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://aggregator.example/user/mika/undo/3637",
+  "type": "Undo",
+  "actor": [
+    "https://photos.example/user/xu/actor/655e865e-1962-4493-bc22-6efcfe49d67a",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/61b28996-4415-4fb4-9031-7bfa9eea213b",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "altitude": 28.5839,
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://gateway.example/objects/309e8da6-a64c-4d3f-a08f-76833164a7fd",
+    "name": "Lin Okafor",
+    "preferredUsername": "sam"
+  },
+  "audience": [
+    "https://aggregator.example/actor/01MZ7T6HXDS0XWZEV0TFR3F26B",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01J0DCKVCHKGTAGAQ8W5MX4AX0"
+    }
+  ],
+  "bto": {
+    "type": "Service",
+    "id": "https://gateway.example/actor/01J5SK8CB8RCBPCA90RVCKWFRY",
+    "name": "Xu Okafor",
+    "inbox": "https://aggregator.example/user/mika/inbox"
+  },
+  "cc": [
+    "https://objectstorage.example/user/lin/actor/30251f94-a1cc-4213-90f2-3990263236bd",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:d6a0d442-9f7e-4c86-aa2c-de53a8dd5253",
+      "name": "Kai Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:de331652-e55b-4206-971a-acab94709c6b"
+    }
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": [
+    "did:plc:4ehbjgs4A7OugBEUFhaww",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/user/dev/note/8639"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/undo/3637"
+    }
+  ],
+  "duration": "PT1H41M8S",
+  "generator": [
+    "https://microblog.example/objects/5022e6e3-2def-45c9-8473-4c35cca63c7a",
+    "https://photos.example/undo/01N1R4P691QVM1PZAHH5Z2FD97"
+  ],
+  "image": [
+    "https://gateway.example/media/FBNC-h-nRzPkPsI52B4WA.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/Bst7tXsNwxVDh-eiuCJ2a.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/tco0yoa_dvabzS3iH97PK.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://relay.example/undo/3637",
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2025:undo/3637",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "instrument": [
+    "https://calendar.example/user/quinn/undo/e4798bb1-6d7c-41f8-bece-b697d9a5ae35",
+    {
+      "type": "Article",
+      "id": "urn:uuid:2cecf784-59d6-4941-b81d-52864895aa6c"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/quinn/undo/3637",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "location": [
+    "https://chat.example/user/dev/place/3637",
+    {
+      "type": "Place",
+      "name": "Nova's greenhouse",
+      "latitude": -22.8352,
+      "longitude": 115.5595,
+      "radius": 146.35,
+      "units": "inches"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/collection/Sv_1-OP3Y3dTFFSNBEWj2"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2023-04-10T03:18:34Z",
+  "target": [
+    "urn:uuid:7c3be166-ead6-4c52-93fa-01ca702b3f71",
+    {
+      "type": "Article",
+      "id": "tag:social.example,2025:note/2944",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "url": "https://chat.example/objects/a31004db-10a6-4e2f-be81-97ab3b4f41b8",
+  "to": "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+}

@@ -1,0 +1,189 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://files.example/offer/01GVCNTAWPAZX0H5V41CSHZMDZ",
+  "type": [
+    "Offer",
+    "Action"
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/01F3EZPYKM7XK477A720Y2BC0Y",
+      "name": "Kai Balogun"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/objects/9e6e972c-912c-4456-ab8a-54c02c2b54ef",
+      "name": "Dev Okonkwo",
+      "inbox": "https://files.example/user/nova/inbox"
+    }
+  ],
+  "bcc": "as:Public",
+  "bto": [
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/01KSV26DM6CFVHWWMFWGPF6JJ3",
+      "name": "Nova Mbeki",
+      "preferredUsername": "mika",
+      "inbox": "https://gateway.example/user/mika/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://microblog.example/user/kai/actor/860c04e9-2c81-4af8-8a0b-171da506f11e",
+      "name": "Dev Mbeki",
+      "preferredUsername": "mika",
+      "inbox": "https://social.example/user/kai/inbox"
+    }
+  ],
+  "cc": {
+    "type": "Organization",
+    "id": "https://relay.example/actor/01M65MTVD1KN2ZD5WY24P63TV2",
+    "name": "Mika Okafor",
+    "inbox": "https://relay.example/user/quinn/inbox"
+  },
+  "contentMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+  },
+  "duration": "PT1H25M34S",
+  "endTime": "2024-12-13T23:39:57Z",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/d07byoqSQ0BxlgU6FJmeP.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/AJ8jaBMgJjvnnAzZyuGvK.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/FruU9Keyx7yzE10ZW6peH.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/X0IBaplCmyHyspHR9JBdn.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/z4wCGOGV7JYailSuLuOqT.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/r_DW0EUD7JinpoXuXOj1J.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/_YJ9bmeGyM_UvWiW0x-6c.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    "https://photos.example/objects/849026e6-7393-4e88-914a-f52db603713f",
+    {
+      "type": "Note",
+      "id": "urn:uuid:a85bfb24-8b1a-45a0-9f26-9245ab68684c",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/offer/9703",
+      "mediaType": "text/html"
+    }
+  ],
+  "instrument": [
+    "did:web:microblog.example:users:quinn",
+    "https://aggregator.example/user/rio/offer/9703",
+    "https://gateway.example/objects/6b2dcaf8-8301-42b6-96f4-c9b6d9351759",
+    "did:key:zExwl9NA7ZpbQCNGjuFq9X"
+  ],
+  "mediaType": "image/png",
+  "object": [
+    "https://objectstorage.example/offer/9703",
+    "did:key:zi5oh7BuACD75B6CRWEayF",
+    "https://relay.example/offer/01EMGMQC8VXVGB2438A3YEPG8X"
+  ],
+  "preview": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:cf0bf25a-4e91-4aa1-8383-eecfd3d6927e",
+      "name": "orchard"
+    },
+    {
+      "type": "Note",
+      "id": "https://microblog.example/user/sam/note/cfe60e3e-1d5b-4bef-b3d0-1a9390b8ebfd"
+    }
+  ],
+  "published": "2020-09-01T12:30:25Z",
+  "result": [
+    "https://calendar.example/offer/01JBJV361NDYVKB7Z8A05T5TCT",
+    {
+      "type": "Link",
+      "href": "urn:uuid:05fc8f86-fdd1-4f91-a668-5ebb93d7a5bb",
+      "mediaType": "text/plain"
+    }
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "summaryMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/hashtag/yMJp7X2ATY3MjfIbFA2Ps",
+      "name": "#gardening"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/quinn/hashtag/30c2bda2-b900-4525-81c4-e5b45ff6addc",
+      "name": "#compost"
+    },
+    {
+      "type": "Note",
+      "id": "https://microblog.example/user/ana/hashtag/9703",
+      "name": "#vermiculture"
+    },
+    {
+      "type": "Note",
+      "id": "tag:files.example,2024:hashtag/9703",
+      "name": "#vermiculture"
+    }
+  ],
+  "target": [
+    {
+      "type": "Note",
+      "id": "tag:objectstorage.example,2026:note/7020",
+      "name": "vermiculture",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/offer/01H5DTTN1NC00GZH7YYKYKDQQE",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "to": "https://calendar.example/actor/HBcDqRwKmN4PqEQm-jn9B",
+  "updated": "2021-10-07T16:06:56Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

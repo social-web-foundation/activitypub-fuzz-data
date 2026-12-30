@@ -1,0 +1,149 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ViewAction": "https://schema.org/ViewAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "did:web:objectstorage.example:users:rio",
+  "type": [
+    "View",
+    "ViewAction"
+  ],
+  "actor": [
+    "https://files.example/objects/00b92006-df47-4713-9e78-3df038d40a70",
+    "https://gateway.example/objects/213d8ff0-b8d1-4bbc-922e-8ce35eec4552",
+    "https://files.example/actor/TrMPlsK5MkL85JaXn9SRJ",
+    "tag:gateway.example,2024:actor/7124"
+  ],
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:80e7c479-eecc-42fb-87c5-535d6f4bf8cb",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/kai/view/572",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "attributedTo": [
+    "https://microblog.example/user/kai/actor/dd99f49a-de88-43c8-835d-3aff3839a02b",
+    {
+      "type": "Service",
+      "id": "https://photos.example/user/sam/actor/6857",
+      "name": "Mika Okafor"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:b359a3b7-6f6b-4f9c-852e-c332eeb96ec3",
+      "name": "Nova Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/actor/8853",
+      "mediaType": "image/png"
+    }
+  ],
+  "bcc": "did:plc:PrKclJb8xXnzV2I6dCTZC",
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/3090",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01H00MY75TFMWSBQR9Z3011R4W",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "duration": "PT8H14M21S",
+  "endTime": "2024-10-22T18:38:15Z",
+  "generator": [
+    "https://objectstorage.example/view/NVDKBgIUHMpt1jiDPxS4c",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/mika/view/572",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://microblog.example/media/W1omctpwW2W00O4iyd-BN.jpg"
+  },
+  "inReplyTo": {
+    "type": "Link",
+    "href": "did:key:zgtTUk4P6240clMWnvB9xc",
+    "mediaType": "image/png"
+  },
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "origin": {
+    "type": "Document",
+    "id": "https://objectstorage.example/note/01NZKR4GBNQS60879WVJXGTKAD",
+    "name": "greenhouse",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "published": "2020-11-02T08:39:12Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:calendar.example,2024:collection/572"
+  },
+  "result": [
+    "https://calendar.example/user/sam/view/8b8408dd-f01a-48aa-ba82-9fae6b8b3588",
+    {
+      "type": "Link",
+      "href": "https://files.example/view/SycTWg6oAY39UkQClS5mx",
+      "rel": "enclosure"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-08-28T10:24:50Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/hashtag/cLsAyzBCNQVeTLLBGuvz5",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:relay.example:users:sam",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/hashtag/5bd29e36-7de5-4f8a-bbf7-1e9ed23c7c0f",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2024:hashtag/572",
+      "mediaType": "text/plain"
+    }
+  ],
+  "target": [
+    "https://files.example/objects/b935db6f-6745-4a7b-b896-939971f032e6",
+    "https://files.example/objects/449a86ed-83cd-49d9-a6bc-e9635d643b75",
+    "urn:uuid:1ef066ad-2390-4473-8546-54beabd5aba5",
+    "https://files.example/view/70wogxIVsWPepKkF1814C"
+  ],
+  "updated": "2019-11-24T03:02:03Z",
+  "url": "urn:uuid:fef97c5a-e2c9-4dee-9df8-d42213d5c1b4",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

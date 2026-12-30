@@ -1,0 +1,148 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/fe34"
+  ],
+  "id": "did:web:aggregator.example:users:mika",
+  "type": "Document",
+  "attachment": [
+    "https://relay.example/document/OI4ofLOdkxHlfEPWhMJ99",
+    {
+      "type": "Document",
+      "id": "https://photos.example/user/rio/note/e4cf6bb6-d3f5-407a-b29b-7f5c0bfc53f9"
+    }
+  ],
+  "attributedTo": [
+    "urn:uuid:9c0f60ea-8f33-4692-9a3a-3a9e0841fe0a",
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/01PNPGF918F776Z3HPPAWH7BRP",
+      "name": "Lin Mbeki",
+      "preferredUsername": "sam"
+    }
+  ],
+  "audience": [
+    "urn:uuid:7f57ee9c-2484-4aa4-8153-d424a1b3e605",
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/actor/S2GruA01t0XHvNjU7MNnk",
+      "name": "Rio Balogun",
+      "preferredUsername": "lin"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://files.example/actor/8689",
+    "mediaType": "image/jpeg"
+  },
+  "bto": {
+    "type": "Link",
+    "href": "https://photos.example/user/ana/actor/3599",
+    "rel": "preview"
+  },
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": {
+    "type": "Link",
+    "href": "https://microblog.example/user/quinn/document/3083"
+  },
+  "icon": [
+    "https://aggregator.example/media/cB1DtVjqbdJkcvCMwm7zJ.jpg",
+    "https://files.example/media/j5qS1le2IzIyjDMKN7XMz.jpg",
+    "https://photos.example/media/OpKreZKZObGmpciTd_o9V.jpg"
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/wnhJhiwZ94o1SvaTIjAsd.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/2W9OCW3BrZA7jAHGlYt5h.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/document/7b04c9c7-1d70-4d2e-9e83-5352854f0c65"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/quinn/document/3083",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "location": "urn:uuid:237134ce-b749-4ed0-9c6e-b5d086e7f919",
+  "nameMap": {
+    "de": "Seedlings harden off in the cold frame until June. (de)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "preview": [
+    "did:key:zXECaL29RqHZ8mJuwgYUsN",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/document/3083",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "tag:gateway.example,2026:collection/3083"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-06-19T16:15:42Z",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/hashtag/01EVTB2B761RHFQHMPH49M6GJ5",
+      "name": "#polytunnel"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:8f31c50f-27c6-403b-a1bd-e5e01903c3f6",
+      "name": "#gardening"
+    },
+    {
+      "type": "Note",
+      "id": "tag:files.example,2026:hashtag/3083",
+      "name": "#greenhouse"
+    }
+  ],
+  "to": [
+    "https://aggregator.example/actor/7779",
+    {
+      "type": "Person",
+      "id": "https://relay.example/actor/RcgF5Pz4mAu5-QDZI_H6S",
+      "name": "Ana Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2026:actor/7755",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "url": {
+    "type": "Link",
+    "href": "https://files.example/document/3083",
+    "hreflang": "ga",
+    "preview": [
+      {
+        "type": "Note",
+        "id": "https://photos.example/user/kai/note/2856",
+        "name": "perennials"
+      },
+      {
+        "type": "Link",
+        "href": "https://photos.example/link/Hag_eL4pMDXV5tmb97wn3",
+        "mediaType": "application/ld+json"
+      }
+    ],
+    "width": 8705
+  },
+  "partialObject": false
+}

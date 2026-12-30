@@ -1,0 +1,151 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "type": [
+    "Delete",
+    "Activity"
+  ],
+  "actor": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/user/kai/actor/20e80099-f533-4ce0-9f76-3f15af6ec2f5",
+      "name": "Rio Mbeki",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/a9890983-f505-4e0f-b121-896be65c3c7c",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "altitude": 39.9543,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/UjiMCAidcz291t79TQ8IS",
+      "name": "compost"
+    },
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01JR03CREAEB0HEWMDRMTQZANZ"
+    },
+    {
+      "type": "Document",
+      "id": "https://gateway.example/user/dev/note/3920",
+      "name": "seedlings",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "attributedTo": [
+    "did:key:zWmzrLIXkraQAA0cXdfuUz",
+    "https://calendar.example/user/nova/actor/33b0cdf7-8d42-41b8-9bd0-4da43558692e",
+    "https://calendar.example/objects/7b383490-7ba1-4b28-8b5d-c2bc66447489",
+    "https://microblog.example/actor/01EJP4R09GXYCPNN57HPX0PXAH"
+  ],
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/2136",
+      "name": "Ana Dlamini",
+      "preferredUsername": "kai",
+      "inbox": "https://chat.example/user/kai/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/1Msb6TZN3RnRcq9qGxhjT",
+      "name": "Xu Balogun",
+      "inbox": "https://microblog.example/user/nova/inbox"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "urn:uuid:e6207e8e-fb1f-4add-b26a-7cd498775469",
+      "name": "Quinn Mbeki",
+      "inbox": "https://microblog.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/quinn/actor/2554",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "contentMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "context": [
+    "urn:uuid:4df9d7d0-48a1-4b14-b38b-77db2500a3c3",
+    {
+      "type": "Link",
+      "href": "urn:uuid:7f521245-044e-4f1d-803a-7c9875ee4383",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "endTime": "2022-08-28T22:02:25Z",
+  "generator": [
+    "https://relay.example/delete/Gj46iLvQwL1CbzK5TJx2D",
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/8629",
+      "name": "perennials",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "did:web:microblog.example:users:sam",
+      "mediaType": "text/html"
+    }
+  ],
+  "image": "https://objectstorage.example/media/LmjOhMVFoMGRw93S_J96P.jpg",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://social.example/delete/rX4zwzz0wfDzUQbvMZK9_",
+    "mediaType": "text/html",
+    "rel": "canonical"
+  },
+  "instrument": {
+    "type": "Article",
+    "id": "https://aggregator.example/note/01FNPXZDJK0YY4AHCYA9A9MG7Q",
+    "name": "apiary",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "location": [
+    "https://social.example/place/9841",
+    "did:key:zYO0RrutD9EmFQuQH1m9Xi",
+    "https://gateway.example/user/kai/place/d1893bcf-84bb-4678-844d-fa64e97422b1"
+  ],
+  "preview": [
+    "https://chat.example/delete/01N0DCS682CKGKPWBM66N2ZQMY",
+    {
+      "type": "Link",
+      "href": "urn:uuid:25de49be-1df0-41f5-88f1-3a32c72d2bd3",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "published": "2021-03-04T15:55:17Z",
+  "replies": "https://social.example/objects/a5dd3f40-2d9b-4bde-b906-6d941ee31745",
+  "result": "https://objectstorage.example/delete/9841",
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "tag": "urn:uuid:9fed6488-16f4-4040-99cf-b0a143c4bfe2",
+  "target": [
+    "urn:uuid:3cf1045b-7566-470d-b0ce-4d984070376d",
+    "https://social.example/delete/9841"
+  ],
+  "to": [
+    "https://files.example/actor/7396",
+    {
+      "type": "Group",
+      "id": "tag:calendar.example,2025:actor/6931",
+      "name": "Ana Dlamini"
+    }
+  ],
+  "updated": "2020-08-26T05:45:26Z",
+  "networkTime": 16268078609987467325
+}

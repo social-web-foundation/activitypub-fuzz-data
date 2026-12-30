@@ -1,0 +1,231 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "JoinAction": "https://schema.org/JoinAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "did:web:chat.example:users:rio",
+  "type": [
+    "Join",
+    "JoinAction"
+  ],
+  "actor": "urn:uuid:544acdf8-636c-45c3-8094-0b4762332f39",
+  "altitude": 86.6853,
+  "attributedTo": [
+    "tag:microblog.example,2024:actor/3500",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/9138"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "did:plc:vzMUapjB37KINHgC18f5C",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:actor/9558",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": [
+    "tag:gateway.example,2026:actor/6567",
+    {
+      "type": "Group",
+      "id": "https://files.example/actor/6324",
+      "name": "Nova Okonkwo",
+      "inbox": "https://aggregator.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/zF4PIHV7jd2cXrZEYz14v",
+      "mediaType": "text/html"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01HZ0T19S819YSKX4CEYXWBG96",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2026:actor/1009",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zOuIUJVcW3LfHa6HrbVr0C",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2025:actor/9848",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/5792",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/join/Bs34xOUyvjUDYm_mgRtDW",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "endTime": "2019-09-10T12:37:02Z",
+  "generator": {
+    "type": "Note",
+    "id": "https://aggregator.example/user/dev/note/68ba28c2-d734-4cdd-954f-f36c5c96cd66",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "icon": [
+    "https://gateway.example/media/nQ3cmZhJ0IAp5jY8lOCKJ.jpg",
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/BTip7G2z8JtT8HotcXzkE.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/gBIJznlONt7P3I1EhPVmL.jpg"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://calendar.example/media/xU14WWC9VDe8lt_1VhNtx.jpg"
+  },
+  "inReplyTo": [
+    "urn:uuid:eefbb37a-c9b8-4c04-a7c3-f4e34d1347c0",
+    {
+      "type": "Article",
+      "id": "tag:objectstorage.example,2026:note/2882"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/join/5276"
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/xu/place/f4ebec84-71c1-4a32-a1a2-29708549959e"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/place/tA1VyEeIGoUKFd5dK2CBN",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/place/21ENkSt9-itrwJW0LShIJ",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "nameMap": {
+    "de": "Seedlings harden off in the cold frame until June. (de)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "preview": [
+    {
+      "type": "Document",
+      "id": "tag:gateway.example,2026:note/3511"
+    },
+    {
+      "type": "Article",
+      "id": "https://chat.example/user/xu/note/9f00ab9c-9fa3-4b88-b977-df60f44315fb",
+      "name": "harvest",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/1ylNluszjxRdmvxbybTWN",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "published": "2023-02-09T00:21:26Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:plc:a2xduHgrPFqi2EWYmPCUU"
+  },
+  "result": [
+    {
+      "type": "Document",
+      "id": "tag:microblog.example,2025:note/1757",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/4736",
+      "name": "harvest",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/204",
+      "name": "polytunnel",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/5613",
+      "name": "seedlings",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "startTime": "2019-10-05T18:14:44Z",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://files.example/objects/544e2dc5-0230-46d2-82c0-7dd529184c2d",
+      "name": "#compost"
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:ZEeXLEXOeSZsgabJ3Gaew",
+      "name": "#vermiculture"
+    }
+  ],
+  "target": [
+    "https://social.example/user/kai/join/7bf71d89-af60-487e-bd04-e51e5be1039b",
+    "https://photos.example/join/X4Vqo1OObSSfuAPXBq8r4",
+    "did:plc:zBtQ2bIFjwTbY0IDQ1baZ",
+    "https://objectstorage.example/objects/6e392b9d-223f-4f21-b05a-3134d8e85056"
+  ],
+  "to": [
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/user/rio/actor/36b9a247-ada5-4ff4-ae82-9e41c38aa5f5",
+      "name": "Rio Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/xu/actor/900",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "updated": "2022-10-24T00:15:25Z",
+  "url": [
+    "did:web:relay.example:users:rio",
+    "did:key:zlJk5ORYXJ4boJhAWoPl3F",
+    "urn:uuid:0f691bf7-266c-4a8b-803a-4117bb491eea",
+    "https://relay.example/join/5276"
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

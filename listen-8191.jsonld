@@ -1,0 +1,146 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ListenAction": "https://schema.org/ListenAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/user/mika/listen/6d20dc75-8e1a-4edc-b89d-cb03238b70b5",
+  "type": [
+    "Listen",
+    "Activity",
+    "ListenAction"
+  ],
+  "altitude": 24.561,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "did:web:gateway.example:users:dev",
+      "name": "compost",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/01ME225NPMMX8KS9A4BDPDVP8Z",
+      "name": "seedlings"
+    },
+    {
+      "type": "Note",
+      "id": "did:key:z2QDpktZl2ZBM4HilGHdas",
+      "name": "vermiculture",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "tag:gateway.example,2025:note/9355",
+      "name": "apiary"
+    }
+  ],
+  "attributedTo": [
+    "https://chat.example/actor/6441",
+    {
+      "type": "Person",
+      "id": "https://relay.example/user/kai/actor/5072",
+      "name": "Lin Dlamini",
+      "preferredUsername": "xu",
+      "inbox": "https://photos.example/user/nova/inbox"
+    }
+  ],
+  "bcc": [
+    "did:web:files.example:users:mika",
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2024:actor/9927",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://social.example/actor/ALN2tJ4q9Do2syM8hSJ8e"
+  },
+  "cc": "as:Public",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://social.example/listen/01M6BMA0CHR45Z2EQRC1T43QYZ",
+    "tag:photos.example,2024:listen/8191"
+  ],
+  "duration": "PT9H30M50S",
+  "endTime": "2025-03-19T04:54:49Z",
+  "generator": "https://calendar.example/listen/8191",
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/VEDkD6Zjk4XYBffgdFNda.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/RBd7YqnZ_3x9vKUinsQ9L.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/Yxo5UU6BbFWkLYNkYnm2M.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/MJ5GzbdO6noFd1paT3NWy.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://relay.example/listen/01GPGV02MA204SG564C41Q0HPJ",
+    {
+      "type": "Page",
+      "id": "https://chat.example/user/dev/note/73fde3bc-ca7b-43d4-84fc-611ca81d4c1f",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/ef4a9c0a-8a19-46ee-9b41-ef0ed29fce23",
+      "rel": "canonical"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "The collective votes on new plots every equinox.",
+  "object": "https://microblog.example/objects/f26e2b03-942f-4a26-8e22-b07317fd743e",
+  "preview": [
+    "https://social.example/listen/SyMBI-Dj1pB-C3Zs5drqc",
+    {
+      "type": "Article",
+      "id": "https://social.example/objects/8d83ee2b-7899-4425-9705-c1ef3e65f955",
+      "name": "greenhouse",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/listen/in9TogB4L8iyUMHkH3mgY",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "published": "2026-12-10T23:44:24Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://files.example/collection/01KEQ3H8XNC2TNAEQ6FE2P149K"
+  },
+  "result": [
+    "https://relay.example/listen/01HSJRM4T1XEAMFP554W0VH52Y",
+    "https://files.example/listen/01JM6VK5MH92RQ3C8D2HDJMJMT",
+    "https://aggregator.example/objects/9ef20220-0307-462a-a7ed-ddfe28d9f543"
+  ],
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "target": "https://chat.example/listen/8191",
+  "to": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/1949",
+    "mediaType": "text/html"
+  },
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

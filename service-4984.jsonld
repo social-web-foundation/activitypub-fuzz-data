@@ -1,0 +1,105 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany",
+    "https://w3id.org/fep/7628",
+    {
+      "as": "https://www.w3.org/ns/activitystreams#",
+      "as:movedTo": {
+        "@id": "https://www.w3.org/ns/activitystreams#movedTo",
+        "@type": "@id"
+      },
+      "fep7628": "https://w3id.org/fep/7628#",
+      "fep7628:movedTo": {
+        "@id": "https://w3id.org/fep/7628#movedTo",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/user/quinn/service/ade112eb-bce4-43e1-b705-df7ccda49074",
+  "type": "Service",
+  "altitude": 75.5769,
+  "attachment": {
+    "type": "Page",
+    "id": "did:key:zB5pJuE2mRoyIpZkwBueLi",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "audience": [
+    "https://microblog.example/user/nova/actor/913e8f27-0cdd-4a0b-b543-430c4ce872f8",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/01K564JP0E9EV66QAV766H5DG3",
+      "mediaType": "image/png"
+    }
+  ],
+  "bcc": {
+    "type": "Application",
+    "id": "https://aggregator.example/actor/3972",
+    "name": "Rio Balogun",
+    "preferredUsername": "quinn",
+    "inbox": "https://microblog.example/user/lin/inbox"
+  },
+  "context": [
+    "https://relay.example/service/NLLLuFInNDgPZON5Q3Am7",
+    {
+      "type": "Article",
+      "id": "tag:aggregator.example,2026:note/4585"
+    }
+  ],
+  "duration": "PT1H40M48S",
+  "following": "did:key:zbZzljB3hSOrmARLpgoSBP",
+  "generator": [
+    "https://calendar.example/service/01NK2KNPZ9CYKX91W6F1M6GH38",
+    "https://objectstorage.example/user/nova/service/355935c0-31d2-44fe-93cd-923d894193eb",
+    "https://objectstorage.example/objects/1a51e141-536c-4852-9029-e994994e228f",
+    "tag:objectstorage.example,2024:service/4984"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/quinn/service/4984",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:service/4984",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/rio/service/4984",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/service/mjEaPnxq9_x-zDNySdtqQ",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "inbox": "https://calendar.example/user/xu/service/943f42fe-06a6-4a55-94bb-4f8025f2b474",
+  "liked": "https://relay.example/service/4984",
+  "likes": "https://aggregator.example/service/01FD93KN37GRVECXNBTT7VFSQ5",
+  "mediaType": "text/html",
+  "outbox": "did:plc:Ly0p9PMk55wi5YAmALrUo",
+  "preview": "https://microblog.example/user/sam/service/63bdcf63-2919-4ca4-83b1-f7bccc5c6af4",
+  "published": "2025-04-11T17:58:40Z",
+  "replies": "https://files.example/user/kai/collection/4984",
+  "shares": "https://files.example/user/ana/service/28a2eec3-64d3-403e-a063-91d76da3055f",
+  "startTime": "2023-07-20T17:53:54Z",
+  "streams": "https://calendar.example/service/ttYdYubLCafCeQvw63pnu",
+  "to": "https://microblog.example/actor/01GJTJ8P5HWQX6C62J8803CP0C",
+  "url": [
+    "tag:chat.example,2024:service/4984",
+    {
+      "type": "Link",
+      "href": "did:key:zouwTCjxU5NjoBivR21SZc",
+      "height": 1028,
+      "hreflang": "en",
+      "mediaType": "text/html"
+    }
+  ],
+  "manuallyApprovesFollowers": false,
+  "as:movedTo": "https://aggregator.example/actors/GhgKp5BkaVF7rkkwpO4qh",
+  "fep7628:movedTo": "https://aggregator.example/actors/GhgKp5BkaVF7rkkwpO4qh"
+}

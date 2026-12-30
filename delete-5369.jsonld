@@ -1,0 +1,225 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DeleteAction": "https://schema.org/DeleteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/objects/cb16f704-c781-433e-a24f-67de28c9358f",
+  "type": [
+    "Delete",
+    "Activity",
+    "DeleteAction"
+  ],
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "tag:files.example,2026:actor/2265",
+      "name": "Lin Mbeki",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/user/sam/actor/7396",
+      "name": "Nova Mbeki"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/qEQ0jyjCKXHgpwGHTdha3",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/6052c80e-8dd3-4105-82ff-88887e8097c9",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "did:plc:ZLfJMKZAF84bhx5xjnaW9",
+      "name": "Rio Okafor",
+      "preferredUsername": "quinn",
+      "inbox": "https://files.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/dev/actor/9380"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Group",
+      "id": "https://social.example/user/mika/actor/5e72bb1e-3b49-4736-a60f-e0a228a45427",
+      "name": "Mika Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2024:actor/7210",
+      "mediaType": "text/plain"
+    }
+  ],
+  "cc": [
+    "did:key:z8uUvEbGDnImR4lF1fYZcA",
+    "https://relay.example/objects/1ef0d632-d998-495e-8940-2070aa3537aa",
+    "https://gateway.example/actor/RLuWEYuHS7SJpBRK40szV",
+    "https://social.example/objects/251984be-9869-4abf-8f24-9874650e6c26"
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    "https://objectstorage.example/delete/01FBZRBYB8HD9CSFQV278W784C",
+    "https://objectstorage.example/delete/5369",
+    "https://chat.example/user/ana/delete/5369",
+    "did:plc:aukpS3eUrwrjQW6a9f290"
+  ],
+  "duration": "PT5H27M4S",
+  "endTime": "2024-10-13T20:46:16Z",
+  "generator": [
+    "tag:photos.example,2026:delete/5369",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/nova/note/5732",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/delete/01N0SSTS8WB1NZM2WG422T810R",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "icon": "https://calendar.example/media/ZuUIBSKruYQSxRMEW0t5n.jpg",
+  "image": {
+    "type": "Image",
+    "url": "https://aggregator.example/media/QJLjnyd9BXfRx4gwWsG0-.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://social.example/delete/iYPtP_x4drc2XKMiElOuj",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/quinn/delete/3045fa07-b96b-4642-bcfc-cc187d869f5d",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": [
+    "did:key:zxwBRaiZ6ycGbdASea5v0U",
+    {
+      "type": "Page",
+      "id": "https://microblog.example/objects/4f3bb337-081a-427a-aa18-4a4960753c9c"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:rio",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Lin's allotment"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/dev/place/a2b031da-3f61-4605-baf6-0b1e592cc457"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": {
+    "type": "Link",
+    "href": "https://photos.example/delete/01EXB3YZH11F126HA9XSXP51M3",
+    "mediaType": "image/jpeg"
+  },
+  "origin": {
+    "type": "Page",
+    "id": "https://calendar.example/user/lin/note/82448d24-6f72-4396-a41e-13486c3ac1d3",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/delete/Ht9bxDpNDh80Yya_HZiSC",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/delete/01H6KDWGVB3R8VGWCP4SBFN53J",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/delete/momsYuYd1-FxdtYtIs_Ht",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/delete/01MEG1ZWH91Y94REMBT8TT0Q7T",
+      "rel": "canonical"
+    }
+  ],
+  "published": "2024-02-06T05:30:53Z",
+  "replies": "https://relay.example/collection/RTTFhSS6Jc0pMRWpKCfCO",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2023-05-25T16:56:24Z",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "did:key:zHeQ2BHkCOnvile4GswK6g",
+      "name": "#harvest"
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/5c5e18b9-b33b-4799-b776-8be77e6626bb",
+      "name": "#perennials"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/rio/hashtag/c5bd9498-35fd-4fb6-88ad-c6c05f485ff6",
+      "name": "#gardening"
+    }
+  ],
+  "updated": "2020-05-14T16:58:04Z",
+  "url": [
+    "https://calendar.example/delete/Wo9PgvPmYYS69IClVEwEL",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/b162d381-0f8a-4430-810b-914b31febd1d",
+      "attributedTo": [
+        "https://files.example/actor/N-9fxFGeeyWO-L6gmaY4X",
+        "https://photos.example/actor/9914"
+      ],
+      "height": 8415,
+      "nameMap": {
+        "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+        "mi": "Rainwater barrels line the north fence by the tool shed. (mi)"
+      },
+      "preview": [
+        {
+          "type": "Page",
+          "id": "https://chat.example/note/9292",
+          "content": "Compost turning day falls on the first Saturday of May."
+        },
+        {
+          "type": "Link",
+          "href": "https://relay.example/objects/8b3aaafe-18bb-456c-8339-1676a4dfd73e",
+          "mediaType": "audio/mpeg",
+          "rel": "enclosure"
+        }
+      ],
+      "rel": "did:plc:UVEclBKcPkBbO3FbhOOoW"
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

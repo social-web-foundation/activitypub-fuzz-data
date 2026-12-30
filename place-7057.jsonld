@@ -1,0 +1,135 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "schema": "https://schema.org/",
+      "geo": "https://schema.org/geo",
+      "GeoCoordinates": "https://schema.org/GeoCoordinates"
+    }
+  ],
+  "id": "https://social.example/place/01KRZE5ZP938DDBQG61PHCF3G1",
+  "type": [
+    "Place",
+    "schema:Place"
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01G8PQ4TEMSJ9R4G62Q5R0P3FD"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/40c9b5f7-4c6f-43c0-9ff7-6e950dfffee0",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bcc": "as:Public",
+  "bto": [
+    {
+      "type": "Group",
+      "id": "tag:aggregator.example,2024:actor/6322",
+      "name": "Nova Balogun",
+      "inbox": "https://files.example/user/mika/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://chat.example/user/sam/actor/9772",
+      "name": "Nova Mbeki",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Person",
+      "id": "https://relay.example/user/sam/actor/1919",
+      "name": "Ana Mbeki",
+      "preferredUsername": "xu",
+      "inbox": "https://photos.example/user/dev/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://chat.example/actor/5673",
+      "name": "Sam Okonkwo",
+      "inbox": "https://social.example/user/nova/inbox"
+    }
+  ],
+  "cc": "https://calendar.example/actor/jdImZKZ-NRlU69gbi2WGE",
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "duration": "PT10H53M26S",
+  "generator": [
+    "https://chat.example/place/01NACE4Q7DNGCXG8V833S045JN",
+    "https://files.example/user/lin/place/7057",
+    "did:key:zVfIxPst796nkahUnS7KWq",
+    "https://calendar.example/place/zAAO_3hBjsUMmfFh9gT2F"
+  ],
+  "image": [
+    "https://relay.example/media/0o1BE5zsG0Xlte1PWv-kv.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/mRjj7Br0Ir2rADhvLK7jS.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/2A7sgrPGFNnTJ_wKJZrKX.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://photos.example/place/01J9YQ70A3ZR5ESB7AKF95E7X2",
+    {
+      "type": "Page",
+      "id": "https://social.example/note/2805",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2025:place/7057",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "latitude": -46.2,
+  "mediaType": "text/plain",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "preview": [
+    "https://aggregator.example/user/sam/place/796619d9-2d08-4e0d-b24f-543ccfefa8f2",
+    {
+      "type": "Link",
+      "href": "https://chat.example/place/qQpgzC1qzrUoih59xU-qr",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "radius": 113.27,
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:4aa60758-29b3-4a14-8984-2e97251b7286"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2019-03-10T09:34:21Z",
+  "summaryMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "en": "The collective votes on new plots every equinox. (en)"
+  },
+  "to": {
+    "type": "Link",
+    "href": "https://gateway.example/user/ana/actor/812bcd1b-9492-4ddb-ab7c-5836d41492d2"
+  },
+  "updated": "2026-07-06T22:06:07Z",
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "4272 Larch Ave",
+    "vcard:locality": "Milford",
+    "vcard:region": "NY",
+    "vcard:country-name": "United States",
+    "vcard:postal-code": "78083"
+  },
+  "geo": {
+    "type": "GeoCoordinates",
+    "schema:latitude": -46.2,
+    "schema:longitude": -62.3276
+  }
+}

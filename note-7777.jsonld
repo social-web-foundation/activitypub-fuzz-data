@@ -1,0 +1,113 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/336f"
+  ],
+  "id": "tag:gateway.example,2026:note/7777",
+  "type": "Note",
+  "altitude": 80.6938,
+  "attachment": [
+    "tag:microblog.example,2024:note/7777",
+    {
+      "type": "Note",
+      "id": "tag:files.example,2026:note/6576",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/note/7777",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "attributedTo": [
+    "https://calendar.example/actor/973",
+    {
+      "type": "Person",
+      "id": "urn:uuid:893b9d94-2221-4621-b781-92617881ba16",
+      "name": "Ana Okafor",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/ccdd7964-9ae8-470a-bb40-331465b526fe",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/01HHEBA5P2MEYC1NS0FVCH5XFX",
+      "name": "Sam Dlamini",
+      "inbox": "https://relay.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01P0N6N95EKJ06GJZTTHEZSK3Z",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "cc": {
+    "type": "Person",
+    "id": "https://files.example/actor/7332",
+    "name": "Nova Dlamini",
+    "preferredUsername": "quinn",
+    "inbox": "https://calendar.example/user/quinn/inbox"
+  },
+  "context": [
+    "https://gateway.example/note/7777",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/mika/note/61bf8908-62ae-4a7b-a6e7-13b8dfb723bf"
+    }
+  ],
+  "duration": "PT9H40M33S",
+  "endTime": "2026-07-11T21:49:32Z",
+  "image": [
+    "https://objectstorage.example/media/8XSv6KFNA2eXwf4ASwFYE.jpg",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/ffHDtlncLQtfrmVNN7ndv.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "urn:uuid:373e715c-2e4b-4d6f-b467-63d9336b7e79",
+    {
+      "type": "Page",
+      "id": "https://social.example/user/kai/note/794",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/dev/note/950f41a1-181b-4e0e-8abd-17bf0bb2f6fc"
+    }
+  ],
+  "location": [
+    "https://chat.example/place/iXuyDOxKpRnB504DDqaC3",
+    "https://photos.example/user/mika/place/7777",
+    "https://files.example/objects/08b0500a-4ccc-4266-ac39-8d39db8a64af"
+  ],
+  "mediaType": "image/png",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "preview": {
+    "type": "Link",
+    "href": "https://calendar.example/note/zGAft0FF-DhoKOZYErweM",
+    "mediaType": "audio/mpeg",
+    "rel": "enclosure"
+  },
+  "published": "2023-08-14T22:06:54Z",
+  "replies": "https://chat.example/collection/7777",
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-02-23T17:10:25Z",
+  "updated": "2023-03-04T07:28:09Z",
+  "coauthors": [
+    {
+      "id": "https://aggregator.example/authorizations/cAgKax0FjculCB8qbKNpB"
+    }
+  ]
+}

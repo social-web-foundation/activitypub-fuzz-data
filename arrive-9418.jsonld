@@ -1,0 +1,247 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ArriveAction": "https://schema.org/ArriveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/objects/5eeace52-1bf2-4d93-928c-8df17e9c70ce",
+  "type": [
+    "Arrive",
+    "ArriveAction"
+  ],
+  "actor": [
+    {
+      "type": "Person",
+      "id": "https://files.example/objects/67d19da0-51b6-49a1-9be3-005189a46e85",
+      "name": "Mika Dlamini"
+    },
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/7609",
+      "name": "Lin Mbeki"
+    }
+  ],
+  "attachment": {
+    "type": "Link",
+    "href": "https://calendar.example/arrive/01K138XMCCJFCM2H8QXQWKFMJD",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "attributedTo": [
+    "https://social.example/user/dev/actor/7823",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/01FA4AE79W5JYR774YQ1KF57DP",
+      "name": "Sam Mbeki",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/actor/316ea0f5-e9e6-4551-bb94-889250fd5660",
+      "rel": "preview"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:7b9d2821-37d6-4180-9dc5-9bca2a4ab9eb",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/dqlPF1rQ2ncI6MgQ2xo_G",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/8946",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:50ceebaa-348d-49e9-a222-0ffe1b1317b6",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/user/lin/actor/693701d5-9cc5-4d0f-9634-0334a9eb4bce",
+      "name": "Dev Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01NZFHT9BF0HFTQCVT70GFXCXC"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01MS3M926164XZD8C3JRZ58R2K",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/lin/actor/6411",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:nova",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "contentMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "context": [
+    "https://objectstorage.example/objects/475516d8-daed-461a-81e4-cb582a2e1304",
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:nova",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "duration": "PT1H37M19S",
+  "endTime": "2024-08-03T19:43:13Z",
+  "generator": [
+    "did:key:z0PnAuaPdj9QGBuC39JbGw",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/xu/note/934",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/arrive/9418",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:z2AanWwn50SGxdW7HBRbjH",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/arrive/ygHNU5XbG0eqPCSkH-Nn1",
+      "mediaType": "text/plain"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Ana's bench",
+      "latitude": -0.5983,
+      "longitude": -21.2974,
+      "radius": 98.09,
+      "units": "m"
+    },
+    {
+      "type": "Place",
+      "name": "Quinn's bench",
+      "latitude": -36.7017,
+      "longitude": 30.3343
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "preview": [
+    "https://relay.example/user/xu/arrive/9418",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/cb10cca3-b5e3-4b8b-a4ee-df45bb485479",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "published": "2026-09-07T20:10:17Z",
+  "replies": "https://relay.example/collection/01K0R34JYFM4BV567RQNNJMDXC",
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2022-11-12T15:12:21Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/actor/3352",
+      "name": "Dev Okonkwo",
+      "width": 9897
+    },
+    {
+      "type": "Mention",
+      "href": "https://files.example/actor/7733",
+      "name": "Lin Okafor",
+      "hreflang": "de",
+      "mediaType": "video/mp4",
+      "rel": "https://social.example/objects/53c71a55-1796-43ea-94ca-b058641bbb4e"
+    },
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/user/mika/actor/6535",
+      "name": "Rio Okafor",
+      "hreflang": "mi",
+      "mediaType": "application/ld+json",
+      "rel": "https://microblog.example/mention/0HPIx5pmzF2DgsiraSuvA",
+      "width": 450
+    },
+    {
+      "type": "Mention",
+      "href": "https://photos.example/actor/01NBJJXKSP0DPKP19BXCNHXV9N",
+      "name": "Rio Dlamini",
+      "attributedTo": [
+        "https://relay.example/user/quinn/actor/9722",
+        {
+          "type": "Organization",
+          "id": "urn:uuid:f9ea1919-643c-4f91-8d36-e44b6262d8f4",
+          "name": "Mika Balogun"
+        },
+        {
+          "type": "Link",
+          "href": "https://microblog.example/user/ana/actor/9614",
+          "mediaType": "image/jpeg",
+          "rel": "alternate"
+        }
+      ],
+      "height": 9237,
+      "preview": {
+        "type": "Link",
+        "href": "https://photos.example/mention/9418",
+        "mediaType": "image/png"
+      },
+      "width": 5896
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/kai/arrive/9418",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/arrive/eBZRYLx0yUnFsJzaEnXYf",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://social.example/actor/-WmCFwxmyChonnXGkEBxZ",
+    "mediaType": "text/plain"
+  },
+  "updated": "2021-08-12T12:57:23Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

@@ -1,0 +1,191 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AcceptAction": "https://schema.org/AcceptAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/accept/625",
+  "type": [
+    "Accept",
+    "AcceptAction"
+  ],
+  "altitude": 1.6997,
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "did:plc:9rb0MDZkfrTUYJfbPTYTg",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "https://files.example/objects/59959b6f-ffbb-4368-a15a-922382a07103"
+    },
+    {
+      "type": "Page",
+      "id": "tag:aggregator.example,2024:note/3532",
+      "name": "polytunnel"
+    }
+  ],
+  "attributedTo": [
+    "https://aggregator.example/user/mika/actor/2715",
+    {
+      "type": "Application",
+      "id": "https://chat.example/user/rio/actor/fffb978d-3fa1-46ea-9bee-fdf693a6fdd3",
+      "name": "Kai Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/ana/actor/7931",
+      "mediaType": "image/png"
+    }
+  ],
+  "audience": [
+    "urn:uuid:8718bc18-25ae-4aa1-a89e-e1fd5dcbafc4",
+    {
+      "type": "Organization",
+      "id": "tag:files.example,2025:actor/19",
+      "name": "Lin Okonkwo"
+    }
+  ],
+  "bcc": [
+    "did:key:zsA4oJp0njTR8CK8VR8Mb9",
+    "https://gateway.example/actor/286",
+    "https://aggregator.example/objects/ccfc07a7-c9c7-4b6d-a1a7-aec463947110"
+  ],
+  "bto": [
+    "https://calendar.example/objects/cf88203b-f123-4e97-9433-9271b34164b4",
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/01F33A764A65S2EWHE168S10DT",
+      "name": "Xu Okonkwo",
+      "inbox": "https://chat.example/user/xu/inbox"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:783636ef-896c-430e-bfd6-710ce7748fbc",
+      "name": "Dev Dlamini"
+    },
+    {
+      "type": "Application",
+      "id": "https://microblog.example/user/kai/actor/1633",
+      "name": "Mika Mbeki",
+      "inbox": "https://microblog.example/user/mika/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://relay.example/user/dev/actor/2491",
+      "name": "Lin Balogun",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/1inPgt6uC99nV6wbpALDv",
+      "name": "Rio Balogun"
+    }
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:d0e3c3c9-1d9f-4bb9-b955-676d75cb2109"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zb3F9Va2fTk4gNSB3eSBSL",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/bafe6975-8f92-4f23-bc36-aa9a5ada2d68"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/20f92bad-b2ed-40af-beea-90e3c216d07e",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "generator": "https://calendar.example/accept/01K7T3J5P035YWQ05YAH94HR5Z",
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/8a4ca306-3054-45e5-b5f7-66012ace0651",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/accept/eiEGs2EqGwB5_P6a2Ktk-",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://files.example/user/sam/accept/625",
+    "mediaType": "audio/mpeg",
+    "rel": "webmention"
+  },
+  "mediaType": "video/mp4",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/2482",
+      "name": "polytunnel",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zvEEI2cPfcvvpVjIA2J3Ih",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "published": "2025-04-06T18:53:40Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/objects/e0b88c2d-9cf7-4f24-87de-53cf83b62fb0"
+  },
+  "result": [
+    "https://photos.example/user/mika/accept/625",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/sam/accept/625",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/ana/hashtag/625",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:hashtag/625",
+      "mediaType": "text/plain"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:kai",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/kai/accept/148c14e2-a4cc-453b-8008-ae02dc9c256e",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "updated": "2019-12-03T05:30:51Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

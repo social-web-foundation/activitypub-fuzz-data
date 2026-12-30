@@ -1,0 +1,124 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/user/ana/activity/4266",
+  "type": [
+    "Activity",
+    "Action"
+  ],
+  "actor": {
+    "type": "Group",
+    "id": "https://calendar.example/actor/221",
+    "name": "Xu Balogun",
+    "preferredUsername": "mika"
+  },
+  "altitude": 56.1745,
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/lPj8a_ACouKwrtggqsBZd"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:activity/4266",
+      "mediaType": "text/html"
+    }
+  ],
+  "audience": [
+    "https://social.example/actor/I1eCmtUnjdrE3JKzkpV3N",
+    "https://files.example/actor/01PG1HTSYBQ6BK9B1WYMWNJCV1",
+    "https://photos.example/user/sam/actor/3970",
+    "https://gateway.example/user/kai/actor/0c27cde0-7f27-4216-851d-89af66ffd4fa"
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/nova/actor/3789716c-7056-4e2a-8d50-3d047627ed18",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/sam/actor/111b2890-6212-4e79-8f14-cd11b0779429",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "context": {
+    "type": "Link",
+    "href": "https://calendar.example/user/dev/activity/4266",
+    "mediaType": "image/png",
+    "rel": "webmention"
+  },
+  "duration": "PT7H29M3S",
+  "endTime": "2026-12-12T16:11:46Z",
+  "generator": "tag:objectstorage.example,2025:activity/4266",
+  "image": {
+    "type": "Link",
+    "href": "https://social.example/media/rKvh6wLENgkOjrvVFMBjh.jpg"
+  },
+  "inReplyTo": {
+    "type": "Note",
+    "id": "https://files.example/note/-wJ3MzcWjQHvMP9VjG20D",
+    "name": "gardening",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "instrument": {
+    "type": "Link",
+    "href": "https://gateway.example/activity/01G87YCEQJ2SJMVDJ80WWG6KXX",
+    "mediaType": "text/html"
+  },
+  "location": [
+    "https://files.example/objects/034f3d62-e1a4-484a-9f1c-ca7619a038b4",
+    "tag:relay.example,2024:place/4266"
+  ],
+  "mediaType": "audio/mpeg",
+  "object": {
+    "type": "Document",
+    "id": "https://calendar.example/note/rGSeAK9fYECJBU0duxZqR"
+  },
+  "origin": [
+    "https://relay.example/objects/3a4505ca-04f5-4c9b-9664-f22fc15d0a64",
+    "https://photos.example/activity/01G44HHDZWZECX9GY1NFEJJRDQ",
+    "https://files.example/user/ana/activity/444aea76-eb96-4587-875c-531035de18ac"
+  ],
+  "preview": {
+    "type": "Note",
+    "id": "did:web:social.example:users:dev",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "tag:aggregator.example,2025:collection/4266"
+  },
+  "result": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/3308",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/lin/activity/c2509b04-9c8e-4e6d-92df-071799b5f99e",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/markdown"
+  },
+  "summaryMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "updated": "2022-04-04T14:27:29Z",
+  "url": "https://microblog.example/activity/pXpwv0tng5RnW_CgX75Sv",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

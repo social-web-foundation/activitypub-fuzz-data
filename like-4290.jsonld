@@ -1,0 +1,119 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://files.example/like/4290",
+  "type": "Like",
+  "actor": "https://microblog.example/user/sam/actor/7919",
+  "altitude": -36.0477,
+  "attachment": [
+    "https://objectstorage.example/objects/6c1f5d2a-3d1b-486f-9646-cf07d8af0409",
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:like/4290",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:bcafab8a-749d-40a9-9403-4338568e2946",
+      "name": "Sam Okonkwo",
+      "inbox": "https://files.example/user/quinn/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://social.example/actor/01PRXFCJED8VXY0M0GD9VZHDJP",
+      "name": "Lin Dlamini",
+      "preferredUsername": "mika"
+    }
+  ],
+  "audience": {
+    "type": "Organization",
+    "id": "https://relay.example/user/xu/actor/6373",
+    "name": "Nova Mbeki",
+    "inbox": "https://aggregator.example/user/ana/inbox"
+  },
+  "bcc": [
+    "https://files.example/actor/01M0RHXRBQ13DZQY8NGM3B9AHQ",
+    {
+      "type": "Application",
+      "id": "https://chat.example/user/lin/actor/926d24f4-bc1c-41d7-89d8-9d8e3ad4dbff",
+      "name": "Nova Mbeki",
+      "preferredUsername": "xu"
+    }
+  ],
+  "bto": [
+    "https://social.example/user/kai/actor/b157df02-9dff-4ec0-b36e-6f08d25e2dc3",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/rio/actor/9175",
+      "rel": "canonical"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "did:key:z9vJBmToFbLnfoWYztSMjQ",
+    "mediaType": "application/ld+json"
+  },
+  "context": [
+    "urn:uuid:1e16f766-72ef-4a04-9ff5-fcb57168710c",
+    {
+      "type": "Page",
+      "id": "did:key:zQdGBxAxRBKcg8xp7IQ9mg"
+    }
+  ],
+  "endTime": "2021-05-21T03:39:50Z",
+  "icon": {
+    "type": "Image",
+    "url": "https://chat.example/media/iLieYWTQHkqhfbj77u05_.jpg",
+    "mediaType": "image/png"
+  },
+  "image": [
+    "https://photos.example/media/6SL9rrWw9DmZA0UqKyphd.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/VdB2a0uqn3nQOvikHz_7a.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/YJdoYLoJIFHOZfMSpZhC4.jpg"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": {
+    "type": "Document",
+    "id": "https://calendar.example/note/01PHAKGNR3J8VCJ4ZY6001F4XK",
+    "name": "vermiculture",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "preview": [
+    "urn:uuid:9958c211-6c2d-42e1-b6d5-22bb798a88c5",
+    {
+      "type": "Page",
+      "id": "did:web:objectstorage.example:users:xu",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2024:like/4290",
+      "rel": "enclosure"
+    }
+  ],
+  "result": {
+    "type": "Document",
+    "id": "urn:uuid:f211ead0-788c-497e-a253-db3043d8b50f",
+    "name": "orchard"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2019-10-18T19:12:53Z",
+  "updated": "2020-02-25T00:15:01Z",
+  "to": "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+}

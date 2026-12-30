@@ -1,0 +1,175 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://chat.example/user/sam/question/cd7f3b25-1d62-4ce7-86e9-2d43f0565242",
+  "type": [
+    "Question",
+    "IntransitiveActivity"
+  ],
+  "anyOf": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/206afb34-73e9-4a64-a53c-a9cb5b50cc57",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/lin/question/87f44ad6-a61b-4976-8d91-189a727e1978",
+      "rel": "webmention"
+    }
+  ],
+  "altitude": 78.5998,
+  "attachment": "https://calendar.example/user/lin/question/1391",
+  "attributedTo": [
+    "https://files.example/actor/GA6sd9V8Lf-qMolZv_NRx",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01PD00MHXF03ZSRPEJCG0ZJK3R",
+      "rel": "alternate"
+    }
+  ],
+  "audience": {
+    "type": "Organization",
+    "id": "https://gateway.example/user/quinn/actor/6bd2ced1-e396-4818-9ebe-f2e524833ad9",
+    "name": "Nova Dlamini",
+    "inbox": "https://relay.example/user/kai/inbox"
+  },
+  "bcc": "https://chat.example/actor/1648",
+  "bto": [
+    {
+      "type": "Organization",
+      "id": "https://social.example/user/mika/actor/736e1607-4d04-4baa-ba4d-6daef4d7ab50",
+      "name": "Ana Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/fd74d15c-56bc-4b6d-847c-23a925e5f6e0",
+      "mediaType": "text/plain"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:568de006-a37e-49c2-8eb0-4a263acf5447",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:7a5h2cAS7kRYvhs3cfajR",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "duration": "PT4H35M46S",
+  "generator": "https://aggregator.example/question/1391",
+  "icon": {
+    "type": "Link",
+    "href": "https://microblog.example/media/MTgIRGI46NNU1f0cJzsyK.jpg"
+  },
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/dvUBJ_gx5y5_b2ZX50RiN.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/niAqzcSx0i7AIBwFn01a9.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/fJIRIzM8VkJVnmr-emh_i.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://files.example/objects/93c7973a-f119-4fc0-99b5-4708e0e81833",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:question/1391",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "instrument": {
+    "type": "Document",
+    "id": "tag:aggregator.example,2025:note/864",
+    "name": "seedlings"
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Sam's allotment",
+      "latitude": 37.7154,
+      "longitude": 46.5981
+    },
+    {
+      "type": "Place",
+      "name": "Dev's bench",
+      "latitude": 12.6918,
+      "longitude": 158.261
+    },
+    {
+      "type": "Place",
+      "name": "Sam's bench",
+      "latitude": 64.5904,
+      "longitude": 110.7172
+    },
+    {
+      "type": "Place",
+      "name": "Ana's garden",
+      "latitude": -21.8835,
+      "longitude": 122.6053
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "origin": {
+    "type": "Link",
+    "href": "https://files.example/question/1391",
+    "rel": "enclosure"
+  },
+  "preview": [
+    "urn:uuid:3caeeffa-7af5-4064-8609-1d9462d4eb95",
+    "https://relay.example/question/4-CGKoXcRUTkj0R4LKOLx",
+    "https://calendar.example/objects/1f048b45-b577-47e2-938c-abab4b5dd262"
+  ],
+  "published": "2019-04-21T20:38:11Z",
+  "result": [
+    "https://files.example/user/sam/question/c14cb208-493c-4656-a2a5-4594a926efbd",
+    {
+      "type": "Page",
+      "id": "did:web:objectstorage.example:users:lin",
+      "name": "polytunnel",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/nova/question/08676b12-80fd-4f65-90fc-3b554d5c8b6d",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": {
+    "type": "Link",
+    "href": "https://photos.example/user/sam/hashtag/625bf31c-6a6e-4e33-abbd-1629fd967de6",
+    "mediaType": "text/plain"
+  },
+  "to": {
+    "type": "Link",
+    "href": "tag:social.example,2026:actor/7446",
+    "mediaType": "text/plain",
+    "rel": "webmention"
+  },
+  "updated": "2019-01-14T22:12:42Z",
+  "undoActivity": "https://objectstorage.example/undo/L8EMoIyiH_f71f2p5VjKi"
+}

@@ -1,0 +1,113 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "did:key:zDjszX6vpLHvqn6oufHpGT",
+  "type": [
+    "Block",
+    "Action"
+  ],
+  "attachment": [
+    "urn:uuid:0629fe6e-7e1a-4e9b-8a37-a017d12e3328",
+    {
+      "type": "Link",
+      "href": "urn:uuid:abb59ede-e438-440a-8bc8-a5de917d584f",
+      "mediaType": "image/png"
+    }
+  ],
+  "attributedTo": [
+    "https://relay.example/actor/F_DsOxUxxLmd9tCmN1LRC",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01GET4PG73V955R38T7KR9JCK4",
+      "rel": "alternate"
+    }
+  ],
+  "bcc": [
+    "https://aggregator.example/actor/01GSSCJ8A0XZ0MBM6MFBP0GNMG",
+    {
+      "type": "Service",
+      "id": "https://files.example/user/ana/actor/384e24ac-680c-44aa-8c7e-07bbe248a76d",
+      "name": "Sam Okafor",
+      "preferredUsername": "nova",
+      "inbox": "https://photos.example/user/ana/inbox"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:12762423-2559-4805-a2de-19ece96fdfb7",
+      "name": "Xu Okonkwo",
+      "inbox": "https://social.example/user/rio/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/user/quinn/actor/7827",
+      "name": "Lin Balogun",
+      "preferredUsername": "mika",
+      "inbox": "https://microblog.example/user/nova/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "tag:files.example,2026:actor/2482",
+      "name": "Mika Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://chat.example/user/xu/inbox"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "duration": "PT11H56M9S",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/8dead777-3b19-46ae-addc-1ab2b7dde505",
+    "mediaType": "image/png"
+  },
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/place/6bZF7vhH4mUfT6qUmHay7"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/place/01Q4WT1PSCYW0H9SYTTVGJ27PF",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/place/ZFj42esq7W0_UhSnmh9nJ",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    "https://photos.example/block/2401",
+    "https://objectstorage.example/block/K-Nj5PVLXWj7pA84R_7xQ",
+    "https://calendar.example/user/sam/block/2401",
+    "https://calendar.example/user/kai/block/cb8e3e85-5a5e-49bf-943b-95c28b7402e3"
+  ],
+  "published": "2021-07-22T10:56:02Z",
+  "replies": "https://chat.example/user/sam/collection/2401",
+  "startTime": "2019-05-18T07:23:30Z",
+  "tag": {
+    "type": "Link",
+    "href": "did:key:z7AXCZcBRh09SuyQaOMY2l",
+    "mediaType": "image/jpeg",
+    "rel": "enclosure"
+  },
+  "target": {
+    "type": "Article",
+    "id": "https://photos.example/note/tC7t_MBOGyjjGJjRNAnAo",
+    "name": "vermiculture"
+  },
+  "updated": "2020-02-26T00:13:47Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

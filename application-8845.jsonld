@@ -1,0 +1,98 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/e03f"
+  ],
+  "id": "https://gateway.example/user/sam/application/8845",
+  "type": "Application",
+  "altitude": 85.5225,
+  "audience": {
+    "type": "Link",
+    "href": "tag:social.example,2025:actor/3993",
+    "mediaType": "application/ld+json"
+  },
+  "bcc": [
+    "https://photos.example/actor/01MHG5YZPSSBMH53CC9MPH6B3K",
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2024:actor/1382",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": "tag:gateway.example,2024:actor/4307",
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": [
+    "did:plc:FrMRRfMJ77VeuWGWTf4U4",
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/sam/note/6475",
+      "name": "orchard",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "did:key:z6XSXjwGYDEJuNoVUKsAXL",
+      "mediaType": "text/html"
+    }
+  ],
+  "duration": "PT7H27M49S",
+  "endTime": "2020-02-23T14:28:15Z",
+  "followers": "urn:uuid:4a997ad7-c7a3-4c5d-8899-bdeba4a8cc26",
+  "following": "urn:uuid:682b082a-49b3-48f3-afa4-4567a0a33f15",
+  "icon": [
+    "https://files.example/media/qwy7DKGSrea31VUGUxXH7.jpg",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/s7j0oO-sDKToXMGHjs7cN.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://chat.example/application/_B0zMAkM3UE8heJ5Mort-",
+    "https://calendar.example/application/8845",
+    "https://social.example/application/qmD0hVYqZIGlsA5Onjfyb",
+    "did:web:social.example:users:sam"
+  ],
+  "inbox": "https://gateway.example/application/8845",
+  "liked": "urn:uuid:ad44bef0-b048-4b74-a3ce-16836777280a",
+  "likes": "https://objectstorage.example/application/MLVoQpf1b1cOOthJxEj6v",
+  "location": [
+    "https://photos.example/place/8845",
+    {
+      "type": "Place",
+      "name": "Quinn's greenhouse"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "outbox": "https://calendar.example/application/mCRwrFBhHsolET0xQ4K8l",
+  "preferredUsername": "sam",
+  "preview": "https://gateway.example/user/kai/application/8845",
+  "published": "2024-12-12T15:53:25Z",
+  "replies": "tag:objectstorage.example,2025:collection/8845",
+  "startTime": "2023-07-08T07:16:16Z",
+  "streams": "https://aggregator.example/application/01MSHR6HB1GBJC6MVXAA6GKRP2",
+  "to": [
+    "https://files.example/user/kai/actor/9332",
+    "tag:photos.example,2024:actor/3841",
+    "https://microblog.example/user/nova/actor/5699",
+    "tag:files.example,2026:actor/3637"
+  ],
+  "updated": "2026-08-23T02:33:11Z",
+  "url": [
+    "tag:relay.example,2025:application/8845",
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:application/8845",
+      "height": 2367,
+      "hreflang": "de",
+      "mediaType": "text/plain",
+      "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>"
+    }
+  ],
+  "endpoints": {
+    "placeSearch": "https://gateway.example/nearby/search",
+    "placeCoverage": "https://gateway.example/nearby/coverage"
+  }
+}

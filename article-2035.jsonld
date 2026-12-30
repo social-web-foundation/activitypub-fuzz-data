@@ -1,0 +1,224 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/171b",
+    "https://gotosocial.org/ns",
+    {
+      "gts": "https://gotosocial.org/ns#",
+      "gts:canReply": {
+        "@id": "https://gotosocial.org/ns#canReply",
+        "@type": "@id"
+      },
+      "fep171b": "https://w3id.org/fep/171b/",
+      "fep171b:canReply": {
+        "@id": "https://w3id.org/fep/171b/canReply",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:aggregator.example,2024:article/2035",
+  "type": "Article",
+  "attachment": [
+    "https://aggregator.example/objects/7d9a5036-4315-4442-b5e9-3ebac9b4cd17",
+    "https://gateway.example/objects/e4a04c97-09b6-4096-ae3b-731f9010b124",
+    "https://gateway.example/user/kai/article/2035",
+    "https://relay.example/user/sam/article/bb1594bf-b07e-4ca9-9a9e-c5ca7cb0246e"
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://relay.example/actor/01GT3F6AABEWHXN7AN9C3MHKKC",
+    "mediaType": "image/png",
+    "rel": "enclosure"
+  },
+  "bcc": [
+    "tag:photos.example,2025:actor/8891",
+    {
+      "type": "Organization",
+      "id": "https://photos.example/objects/c996a9c2-f76c-47c7-9893-29816b60f9ff",
+      "name": "Sam Mbeki",
+      "inbox": "https://files.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/9786",
+      "mediaType": "text/html"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/user/quinn/actor/19ecb8d5-2188-446c-9f63-170bbd46587d",
+      "name": "Rio Dlamini",
+      "inbox": "https://microblog.example/user/xu/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://calendar.example/actor/3861",
+      "name": "Kai Dlamini",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/user/sam/actor/1449",
+      "name": "Quinn Okafor",
+      "inbox": "https://relay.example/user/lin/inbox"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/01KTYVV1AE5XKNYMN5REHJC9QK",
+      "name": "Xu Balogun",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zA3VbpUO4gL4UkKeTvZaXb",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "context": [
+    "urn:uuid:a18a6439-4551-4c0b-b5e8-80d3617b7cd1",
+    {
+      "type": "Article",
+      "id": "https://gateway.example/objects/ef7dfe84-6b78-4f0c-b5d6-553b47adbcb8",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "duration": "PT7H58M27S",
+  "endTime": "2026-03-22T17:01:52Z",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/Fph2xt6pwRNIROrmnLJRL.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/8Askr93E8gXPOmm8MAa2p.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/HMxpAwHwMrreQrW3MqEnv.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/3IzaYRU3VRnKE6QAuF_B0.jpg"
+    }
+  ],
+  "inReplyTo": "https://gateway.example/user/xu/article/4dac4a25-ebaf-4712-bfa4-ad9a1f8de767",
+  "mediaType": "text/plain",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": [
+    "did:web:photos.example:users:rio",
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2024:article/2035"
+    }
+  ],
+  "published": "2021-08-15T02:08:29Z",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2025-09-05T07:50:37Z",
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": {
+    "type": "Link",
+    "href": "https://social.example/user/rio/hashtag/2035",
+    "mediaType": "text/plain",
+    "rel": "enclosure"
+  },
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/5067",
+      "name": "Ana Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/8913",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "url": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:dd188f73-3044-41b4-8bdb-d1974a3bd181",
+      "attributedTo": [
+        "https://aggregator.example/actor/01KP4EMPX60TVRYC0Z2AJTHNC9",
+        "https://social.example/actor/01HZ1QMK845Y3ZM861DCD5P90J",
+        "https://photos.example/objects/077216b0-2172-46de-b3ab-f4cebc984e70",
+        "https://social.example/objects/9f1d98c5-c29a-41d5-b426-19d72e9ee829"
+      ],
+      "preview": "https://calendar.example/link/Y_QrA2XM8Ni_2SE6kFbfi",
+      "rel": "tag:files.example,2025:link/2035"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/lin/article/f8c73044-0edf-46f2-a7ce-9635ec26e4ad",
+      "height": 1355,
+      "hreflang": "ga",
+      "preview": {
+        "type": "Article",
+        "id": "https://chat.example/note/8668",
+        "name": "greenhouse"
+      }
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e666b0da-3217-413a-971a-52f0e74e75ad",
+      "attributedTo": [
+        {
+          "type": "Service",
+          "id": "urn:uuid:a68eb6b9-efc9-416c-b090-da86dccc37a9",
+          "name": "Mika Balogun",
+          "preferredUsername": "mika"
+        },
+        {
+          "type": "Application",
+          "id": "https://calendar.example/user/mika/actor/6d729d24-8070-4db9-898f-f210e701a0de",
+          "name": "Nova Balogun",
+          "preferredUsername": "nova",
+          "inbox": "https://chat.example/user/xu/inbox"
+        },
+        {
+          "type": "Organization",
+          "id": "https://microblog.example/user/mika/actor/d931110b-6b37-4bf1-bf40-2f27507bb15f",
+          "name": "Dev Okafor"
+        },
+        {
+          "type": "Person",
+          "id": "https://microblog.example/actor/01KWX0ET624SFYYZ67NF4VY82F",
+          "name": "Mika Okafor"
+        }
+      ],
+      "height": 1691,
+      "hreflang": "fr",
+      "preview": {
+        "type": "Link",
+        "href": "did:plc:dqw7UeekWamtwNXHqg9pQ"
+      },
+      "rel": "https://social.example/objects/85fe2b49-99eb-4654-b9a9-05f2eca83cc8"
+    }
+  ],
+  "contextHistory": "https://photos.example/conversations/Srot0DUHU-je2ikVj6bOC",
+  "interactionPolicy": {
+    "canLike": {
+      "automaticApproval": "as:Public"
+    },
+    "gts:canReply": {
+      "automaticApproval": "https://relay.example/followers/4hSBV0khakrDZTA7LDh1W",
+      "manualApproval": "as:Public"
+    }
+  },
+  "fep171b:canReply": [
+    "https://chat.example/followers/ymkHtWe0MKuuBb7JaY8Zw",
+    "https://calendar.example/actors/Lpaju6SVQ7Pep4Q7ms7Bp"
+  ]
+}

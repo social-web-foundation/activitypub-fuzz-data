@@ -1,0 +1,155 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "CreateAction": "https://schema.org/CreateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://files.example/create/xloExEX7y-nX7FcOQaxHe",
+  "type": [
+    "Create",
+    "Activity",
+    "CreateAction"
+  ],
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/mdzSJoRP5FIN16COBxUQi",
+      "name": "Ana Balogun",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Application",
+      "id": "https://microblog.example/actor/01G3JSNFVZJNN0HW436QC86GW1",
+      "name": "Sam Okonkwo",
+      "inbox": "https://social.example/user/quinn/inbox"
+    }
+  ],
+  "altitude": -55.1711,
+  "attachment": "https://calendar.example/user/nova/create/3652",
+  "attributedTo": {
+    "type": "Organization",
+    "id": "urn:uuid:cbba2409-763d-4a37-9940-30402db48c3a",
+    "name": "Nova Mbeki"
+  },
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "did:plc:h9BM5Vcwqpld4AaLNx5bn",
+      "name": "Ana Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/sam/actor/2a8b93ae-f2bb-47e8-9884-8b294439f332",
+      "rel": "alternate"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "tag:relay.example,2025:actor/5536",
+    "mediaType": "image/jpeg"
+  },
+  "cc": [
+    {
+      "type": "Application",
+      "id": "https://calendar.example/actor/646",
+      "name": "Ana Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:925ea315-c6bf-464b-a32a-2aec2118652e",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "duration": "PT3H30M38S",
+  "generator": [
+    "tag:objectstorage.example,2025:create/3652",
+    "https://photos.example/user/kai/create/693bfeb9-ee27-4693-8bb5-341e66a37b21"
+  ],
+  "inReplyTo": [
+    "https://chat.example/create/01GXTMYVWR6GEX7193ST0SNES2",
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/esaAjbpBDaj-JJh5CrFv2"
+    }
+  ],
+  "instrument": [
+    "tag:objectstorage.example,2025:create/3652",
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:quinn"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Mika's bench"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/place/G9UcsAyg6YlujtPe41rMn",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": "did:plc:fYdsniNyxV7QsLh5tD866",
+  "preview": [
+    "tag:microblog.example,2026:create/3652",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/lin/create/59350abc-a48e-42e8-91c0-af2f9ac3cc41",
+      "rel": "alternate"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/objects/91072266-1874-4df5-8fa2-70639b2eab9e"
+  },
+  "result": {
+    "type": "Page",
+    "id": "did:web:chat.example:users:rio",
+    "name": "gardening"
+  },
+  "startTime": "2023-07-06T12:13:50Z",
+  "summaryMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "tag": [
+    "https://photos.example/objects/1cdc8bd4-af5a-4ca6-b5a7-5175d50f462c",
+    {
+      "type": "Note",
+      "id": "urn:uuid:fb3aa505-5264-426b-9bcf-ec2d82582913",
+      "name": "#greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/hashtag/3652",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "target": [
+    "https://photos.example/create/N_HcZWXRWiXPKELAYFpTN",
+    "https://relay.example/user/nova/create/3652"
+  ],
+  "to": {
+    "type": "Application",
+    "id": "did:web:social.example:users:kai",
+    "name": "Ana Mbeki",
+    "preferredUsername": "ana"
+  },
+  "updated": "2022-05-13T09:45:40Z",
+  "url": [
+    "https://microblog.example/create/3652",
+    "https://photos.example/create/ZoYq8Ti1vibB46khUCIqD"
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

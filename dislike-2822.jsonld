@@ -1,0 +1,189 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DislikeAction": "https://schema.org/DislikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/dislike/01JSH36CSB86CZ2AG7MAT82RNM",
+  "type": [
+    "Dislike",
+    "DislikeAction"
+  ],
+  "altitude": -55.7689,
+  "attachment": {
+    "type": "Article",
+    "id": "urn:uuid:6882ed52-6ef0-4a1c-9f51-0fc1cb282703"
+  },
+  "attributedTo": "https://files.example/actor/C5pgnNzPakvY3D9DEYpeB",
+  "audience": [
+    "did:key:zRsLaNZD7cZaq485vT5xXQ",
+    {
+      "type": "Person",
+      "id": "https://relay.example/actor/01GPFX4G8AAYP88TYWH5G59XJB",
+      "name": "Ana Okonkwo",
+      "inbox": "https://photos.example/user/sam/inbox"
+    }
+  ],
+  "bto": {
+    "type": "Person",
+    "id": "tag:chat.example,2026:actor/3323",
+    "name": "Sam Dlamini",
+    "preferredUsername": "xu"
+  },
+  "cc": [
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/actor/3163",
+      "name": "Lin Balogun",
+      "preferredUsername": "rio",
+      "inbox": "https://aggregator.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:dev",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": {
+    "type": "Link",
+    "href": "tag:objectstorage.example,2026:dislike/2822",
+    "mediaType": "image/png",
+    "rel": "canonical"
+  },
+  "generator": [
+    "https://photos.example/dislike/2822",
+    {
+      "type": "Page",
+      "id": "did:web:relay.example:users:kai",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/dislike/Wcnxa-VRvakW3cSUOrxEh",
+      "mediaType": "text/plain"
+    }
+  ],
+  "inReplyTo": [
+    "https://photos.example/dislike/uBE7BeQdFBzaQGhvdUXml",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/objects/723e2c6a-f814-45cf-80cf-dc38a299953d",
+      "name": "perennials",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/70d29c48-2a90-4f25-a3c6-493cd2de7a63",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:c493e26f-a757-48ad-822a-2cd30f1cc4e3",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "did:web:social.example:users:xu",
+      "name": "compost",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:8e2eb48f-49dc-4fc1-82f4-3a94160a47bb",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/place/2822"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/xu/place/027b2755-1cfe-4d45-ba93-7bf0ff6f7aa1",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/81739da0-06cc-4544-b1aa-538aa34d1f07",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "nameMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)"
+  },
+  "object": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/aecd4a7f-0a98-4e04-8786-81dfb6f8a642",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/xu/dislike/daf654bb-cd92-4c0b-8e89-ae93b3b832e0",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "origin": [
+    "https://gateway.example/dislike/01KDP00CN7SAT8WMZY52NFQD05",
+    {
+      "type": "Note",
+      "id": "urn:uuid:68eecc5e-1013-4d7e-97d0-ee683f6b94c7",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "published": "2024-03-12T23:58:15Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/collection/SOqMrzleMJLbxCCYbxWpW"
+  },
+  "result": [
+    {
+      "type": "Note",
+      "id": "did:plc:s2fp0Pe7bbNMxKKgnvbej",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:ca8db8f2-4ce9-4b42-90d7-bed781f7b128",
+      "mediaType": "text/plain"
+    }
+  ],
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "target": [
+    "tag:photos.example,2024:dislike/2822",
+    {
+      "type": "Article",
+      "id": "did:web:files.example:users:ana"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:relay.example:users:dev",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "to": [
+    "https://relay.example/user/quinn/actor/7778",
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/user/xu/actor/5267002a-b8f5-4d64-999d-13c0141196c4",
+      "name": "Xu Balogun",
+      "preferredUsername": "nova"
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

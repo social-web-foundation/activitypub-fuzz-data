@@ -1,0 +1,251 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AcceptAction": "https://schema.org/AcceptAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Accept",
+    "Activity",
+    "AcceptAction"
+  ],
+  "actor": [
+    "https://photos.example/actor/01J6MCW68AQW7MSFXVG6AJ5EC6",
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/01NNGNTE740EZPXFPBVQ2Q18ND",
+      "name": "Xu Mbeki",
+      "preferredUsername": "xu",
+      "inbox": "https://microblog.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:actor/6487",
+      "rel": "canonical"
+    }
+  ],
+  "altitude": 20.6101,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:a752c764-25b1-44d3-8e53-b11e8c58258f"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/0667b5fc-ab12-4079-b19d-7785bebada90",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/xu/accept/c90fd615-c3ee-4fe0-b707-4afbfb393d6c",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/accept/01F452S59X1A1X8V2NFF168K2C",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attributedTo": [
+    "https://files.example/user/ana/actor/5e00c517-f89a-4389-acde-6f91501db279",
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/user/lin/actor/353ed078-9495-4de0-97a1-2f4af0b8d7c4",
+      "name": "Lin Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/8461",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "bcc": {
+    "type": "Service",
+    "id": "https://aggregator.example/actor/2282",
+    "name": "Quinn Mbeki",
+    "inbox": "https://calendar.example/user/ana/inbox"
+  },
+  "bto": [
+    {
+      "type": "Service",
+      "id": "https://microblog.example/objects/a703fc47-f695-445f-8189-19c4d2e7f016",
+      "name": "Ana Mbeki",
+      "preferredUsername": "mika",
+      "inbox": "https://photos.example/user/kai/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "urn:uuid:89b47f4b-aae8-4221-96fa-a069571758c6",
+      "name": "Ana Mbeki",
+      "preferredUsername": "mika"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "https://files.example/objects/6bcda30c-38d9-455f-a8bc-adcc3796745d",
+      "name": "Xu Balogun"
+    },
+    {
+      "type": "Application",
+      "id": "tag:relay.example,2024:actor/1310",
+      "name": "Mika Balogun",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/user/xu/actor/fbd9a398-8778-418b-ac86-20a744bf635e",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "nova"
+    }
+  ],
+  "context": {
+    "type": "Link",
+    "href": "https://calendar.example/accept/9985",
+    "mediaType": "image/jpeg"
+  },
+  "duration": "PT1H40M49S",
+  "endTime": "2022-12-06T03:08:47Z",
+  "generator": [
+    "https://chat.example/accept/v-8Uz-1eLl193R0N2jqMH",
+    {
+      "type": "Article",
+      "id": "https://relay.example/note/9596"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/accept/9985",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/_qbWq_hHqTGlJxXsuwtS_.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/FnwCafzLmU1S9AtbFq9WM.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/M8o0quDUoqUj7oWCaydqz.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/d4naF_pQ50EUKyomL0ks3.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/W82saKGIS_yoyCJQlQPnW.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/gELnAL5WH2ViVUYisqPSr.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "https://photos.example/accept/01GZ873ZG57F2W37ARRPFW3EF7",
+    {
+      "type": "Note",
+      "id": "https://social.example/user/rio/note/54",
+      "name": "harvest",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/accept/9985",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Mika's bench",
+      "latitude": -9.0409,
+      "longitude": 49.7369
+    },
+    {
+      "type": "Place",
+      "name": "Nova's allotment",
+      "latitude": -44.5278,
+      "longitude": 150.8443
+    },
+    {
+      "type": "Place",
+      "name": "Ana's garden",
+      "latitude": 24.1491,
+      "longitude": 66.3351,
+      "radius": 92.18,
+      "units": "cm"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "origin": [
+    "https://microblog.example/objects/c8c4e9bc-3161-40bb-9e9f-c2f9eef26a9e",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/iHNllT6E5AdwygyWtPsSn",
+      "name": "perennials",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/accept/01KKFQRFTZRBQGNVAV4HCVDCVE",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:e8c0aa22-01c8-43e1-8117-cc94664679d5",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/136edd9f-c4a6-4467-bbf6-3603ed4647b3",
+      "mediaType": "image/png"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:ba2b5cfe-1ac7-4365-9b7e-f26138a348bc"
+  },
+  "summaryMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "tag": [
+    "https://aggregator.example/objects/c5445740-a37f-4c98-92b5-8cc2727c4910",
+    {
+      "type": "Note",
+      "id": "urn:uuid:b7b619e2-3136-4212-83e4-275361b98a58",
+      "name": "#greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/fc6eee3f-de85-4b8c-b20e-ffc444227812",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "to": "https://chat.example/actor/Flh-1kHNs9JwItCK4Xmrt",
+  "updated": "2026-07-08T05:23:04Z",
+  "url": [
+    "https://files.example/objects/e56fc5d5-2531-4a08-b9fd-5aa89a1bb286",
+    "https://gateway.example/user/nova/accept/bfaf1620-1b4c-49d9-bd59-1b0be2487657",
+    "urn:uuid:d8f75177-8e36-4190-84f3-a6590dbabe92"
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

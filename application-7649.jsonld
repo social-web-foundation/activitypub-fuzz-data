@@ -1,0 +1,133 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "tag:microblog.example,2024:application/7649",
+  "type": "Application",
+  "altitude": -69.9019,
+  "attachment": [
+    "https://gateway.example/objects/086e6a0a-38f8-474b-8382-a1af5e92960d",
+    "https://microblog.example/application/7649",
+    "https://microblog.example/application/01ETV5W991TPVT9YVJYATEJWSR"
+  ],
+  "attributedTo": [
+    "https://microblog.example/actor/1481",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/quinn/actor/9173"
+    }
+  ],
+  "audience": [
+    "tag:objectstorage.example,2026:actor/7630",
+    "https://relay.example/user/kai/actor/fe784920-ab1c-4f86-8c9f-dfe8cbe1e030"
+  ],
+  "cc": [
+    {
+      "type": "Application",
+      "id": "https://relay.example/user/dev/actor/3069",
+      "name": "Mika Dlamini",
+      "preferredUsername": "dev",
+      "inbox": "https://gateway.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/rio/actor/987eabca-9cde-4e1b-a636-d81aff07e4a9",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT8H44M4S",
+  "following": "urn:uuid:7bf2ff71-17c0-44b8-95ff-1a7eac6bdf1c",
+  "generator": [
+    "https://calendar.example/application/Svq9whxcyyKiCKNAg7MHL",
+    "https://relay.example/user/rio/application/dc6e003c-ff35-4ce3-9fd0-10496339cb77",
+    "did:key:zKbXfLFk9rrPncKbv9PW7X",
+    "did:web:calendar.example:users:sam"
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://aggregator.example/media/9JOt-pQyRzU3Yj4ipnoPT.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:c20964b3-7928-4a5b-86c2-ebb79bf70f2d",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/80f6a9cf-eaae-47f0-8407-9429a8c134f3",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:6fd7acc7-1db8-4eef-8ff3-939976706866",
+      "mediaType": "image/png"
+    }
+  ],
+  "inbox": "https://aggregator.example/application/7649",
+  "liked": "https://microblog.example/objects/e0e1a1c5-96bf-48d4-ac6f-b2abfd2f37b3",
+  "likes": "urn:uuid:a64ec0eb-a01d-491f-b226-3070aabfd17c",
+  "location": [
+    "https://photos.example/place/7649",
+    {
+      "type": "Place",
+      "name": "Lin's bench",
+      "latitude": 39.0636,
+      "longitude": -68.635
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/place/5QeQQqd6pPd7cf_4qLk2m",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "mediaType": "text/plain",
+  "outbox": "did:web:gateway.example:users:kai",
+  "preview": {
+    "type": "Link",
+    "href": "https://photos.example/application/7649",
+    "mediaType": "image/jpeg"
+  },
+  "replies": "https://social.example/collection/7649",
+  "shares": "tag:microblog.example,2024:application/7649",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2026-11-21T23:03:32Z",
+  "summaryMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "tag:social.example,2024:hashtag/7649",
+      "name": "#seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/hashtag/7649"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/x4plmMBKNx513ImM4DNKG",
+    "mediaType": "text/html",
+    "rel": "canonical"
+  },
+  "updated": "2025-08-20T10:52:52Z",
+  "assertionMethod": [
+    {
+      "id": "tag:microblog.example,2024:application/7649#assertion-key",
+      "type": "Multikey",
+      "controller": "tag:microblog.example,2024:application/7649",
+      "publicKeyMultibase": "z6Mkp2uQYTmoBwpxsYooD766gQuT6QBPXJzjNuSvdXkcAXsq"
+    }
+  ]
+}

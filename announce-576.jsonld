@@ -1,0 +1,286 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ShareAction": "https://schema.org/ShareAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/user/dev/announce/6b6671ea-9769-44c4-87e8-6e34249eea3d",
+  "type": [
+    "Announce",
+    "ShareAction"
+  ],
+  "actor": [
+    "https://objectstorage.example/objects/45157bd1-5424-4a4f-a4c9-56483cebcd24",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:13ba1575-bf76-48db-976c-686837244a43",
+      "name": "Dev Okafor",
+      "preferredUsername": "rio"
+    }
+  ],
+  "attachment": [
+    "https://calendar.example/user/kai/announce/576",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/sam/note/9620",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/announce/BuJdTo4N56IEyECcgLA7t",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/user/nova/actor/6db23eea-87a3-4613-935e-71a3a97e1477",
+      "name": "Mika Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/sam/actor/badef9de-b585-46f0-8735-73abc4ffdc1d",
+      "mediaType": "text/html"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/VLdUSecNp1IKL1fu45jTV",
+    "mediaType": "text/plain"
+  },
+  "bcc": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/f32c78fa-0595-43df-89c9-9cdffb29271e",
+    "mediaType": "video/mp4",
+    "rel": "preview"
+  },
+  "bto": [
+    "https://chat.example/actor/2CZ6MInk41J59PnatTVXl",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/6153",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "cc": [
+    "tag:objectstorage.example,2024:actor/3073",
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/4h887PdV24SkHEfhOjFiL",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/announce/576",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/sam/announce/576",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/announce/esH8BTPCqjCv_Hb6t-LGt",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "duration": "PT8H44M49S",
+  "endTime": "2025-01-17T14:10:09Z",
+  "icon": {
+    "type": "Image",
+    "url": "https://photos.example/media/eToVzjzkwsDQMiP8whVne.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/Y_Qg5GfC7n7AHpBTXAj1p.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/ujdScayqwofzv3dJ-P2U9.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/s7-RaowYr0R9SX-w1xpcl.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://objectstorage.example/announce/576",
+    {
+      "type": "Article",
+      "id": "did:plc:cJjnrWMa8V8Kw67Dlc4lT",
+      "name": "harvest",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "instrument": [
+    "https://chat.example/objects/b594aae2-6863-4759-a1e0-9dab5dbdb5e3",
+    "https://relay.example/announce/01M84ZXSGXWFGDMGZDPXJGN3EN"
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Dev's allotment"
+    },
+    {
+      "type": "Place",
+      "name": "Kai's garden",
+      "latitude": -35.0154,
+      "longitude": -51.9482,
+      "radius": 119.42,
+      "units": "miles"
+    },
+    {
+      "type": "Place",
+      "name": "Lin's greenhouse",
+      "latitude": -28.6921,
+      "longitude": 84.1044
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "origin": [
+    "tag:aggregator.example,2024:announce/576",
+    "tag:social.example,2025:announce/576"
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/announce/01FFYQ4SHG0GK0T85R0X3SCPWX",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/745a583e-2666-43ae-a320-60366160f820",
+      "mediaType": "image/png"
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2020-12-21T20:55:20Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "tag:files.example,2024:hashtag/576",
+      "name": "#compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/hashtag/8SvbAJdxQaTh6CFzWyJGL",
+      "mediaType": "image/png"
+    }
+  ],
+  "target": [
+    "tag:objectstorage.example,2025:announce/576",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/Hb1SHu-gomZP1iDwWYD_d",
+      "name": "harvest",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "to": [
+    "tag:microblog.example,2024:actor/6283",
+    {
+      "type": "Service",
+      "id": "https://chat.example/user/dev/actor/3608",
+      "name": "Rio Okafor",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/7c3ff723-834e-4582-b5b6-a4b821c18bba",
+      "mediaType": "text/html"
+    }
+  ],
+  "updated": "2021-03-20T14:03:36Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:a6900084-48ea-4ba8-aacd-66e4ecde43bb",
+      "hreflang": "de",
+      "mediaType": "image/jpeg",
+      "rel": "https://photos.example/link/576",
+      "width": 6266
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/announce/Z6gsGT91PohBf2T4qTfB-",
+      "attributedTo": [
+        {
+          "type": "Group",
+          "id": "https://chat.example/user/dev/actor/615",
+          "name": "Dev Mbeki",
+          "preferredUsername": "ana"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:55709349-6ad1-4c54-a2c3-d77831b16722",
+          "mediaType": "image/jpeg",
+          "rel": "enclosure"
+        }
+      ],
+      "nameMap": {
+        "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+        "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+      },
+      "preview": "https://calendar.example/link/01Q4F8G9X9AMW75VP3GJ5WXD78",
+      "rel": "https://photos.example/user/sam/link/7a581114-a865-4cfb-b0b3-570f46901c3d"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/xu/announce/6a7fbafd-089a-49b5-9b32-e1a18a1bd325",
+      "attributedTo": [
+        "https://aggregator.example/user/sam/actor/1143",
+        {
+          "type": "Person",
+          "id": "https://objectstorage.example/actor/3169",
+          "name": "Nova Okafor",
+          "inbox": "https://aggregator.example/user/xu/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:56a680f3-560e-4c6b-ba4f-e9af653af0e3",
+          "mediaType": "text/html"
+        }
+      ],
+      "mediaType": "application/ld+json",
+      "preview": {
+        "type": "Article",
+        "id": "https://gateway.example/user/kai/note/8f3ea821-280a-4f41-b02d-870be591584c",
+        "name": "compost"
+      }
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:announce/576",
+      "attributedTo": "tag:gateway.example,2026:actor/4196",
+      "height": 4672,
+      "mediaType": "text/html",
+      "preview": {
+        "type": "Link",
+        "href": "https://files.example/link/576",
+        "mediaType": "image/png"
+      },
+      "rel": "tag:microblog.example,2024:link/576",
+      "width": 7093
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

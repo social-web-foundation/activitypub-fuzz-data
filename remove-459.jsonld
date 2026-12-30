@@ -1,0 +1,146 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/objects/951d9c90-1368-4d14-ac0a-5f22e86e1ee2",
+  "type": [
+    "Remove",
+    "Action"
+  ],
+  "altitude": 67.8783,
+  "attributedTo": [
+    "https://relay.example/actor/7209",
+    "https://objectstorage.example/actor/P9Ul20ILNGeNLmb47WOBd"
+  ],
+  "audience": {
+    "type": "Person",
+    "id": "https://gateway.example/user/dev/actor/3e882d9c-0c15-4937-8300-c7306dd2875e",
+    "name": "Ana Okafor",
+    "preferredUsername": "kai"
+  },
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "https://files.example/objects/c6210828-745a-4c9f-ac08-d8dd966d6a94",
+      "name": "Lin Okonkwo",
+      "inbox": "https://chat.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01KVJCDSNW6SMM6AMBE0A2J0PC",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "cc": [
+    "https://aggregator.example/user/xu/actor/9958",
+    {
+      "type": "Group",
+      "id": "tag:aggregator.example,2025:actor/6619",
+      "name": "Mika Balogun",
+      "preferredUsername": "sam",
+      "inbox": "https://microblog.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:6w8GBTb1ej9TeSETZz9Xb",
+      "mediaType": "image/png"
+    }
+  ],
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "duration": "PT6H34M29S",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://files.example/note/mloShSZnRpUsvEDyDr0LI"
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/objects/b00f2c54-cb11-4b91-99da-2b5c4393499a"
+    }
+  ],
+  "icon": [
+    "https://gateway.example/media/YXL1U1V21JPRnwtyXjSBc.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/RsjT0usi66TZcqJ42InFL.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/fkkGHhCBKodoCli_LQ8Ok.jpg"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://social.example/media/JoAFjzDAsqp06nWxDkVNy.jpg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/5382"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:cmSIzLNdVwTqBkaK0RMtR",
+      "rel": "canonical"
+    }
+  ],
+  "instrument": {
+    "type": "Document",
+    "id": "did:web:microblog.example:users:quinn",
+    "name": "orchard",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "mediaType": "text/html",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/user/sam/collection/459"
+  },
+  "result": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/drpxTsiK-bVkuNe47vk3j",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/vw5WHmMxbz5MLAgIXnuvN",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Document",
+      "id": "https://photos.example/objects/3078e37c-4385-4e2b-98ad-52359ee86069"
+    },
+    {
+      "type": "Document",
+      "id": "https://files.example/note/5566",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2024-12-02T03:06:30Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    "https://aggregator.example/user/dev/hashtag/459",
+    {
+      "type": "Note",
+      "id": "https://chat.example/objects/520e23fe-6a37-4148-98a1-cb8493863abf",
+      "name": "#gardening"
+    }
+  ],
+  "target": "did:plc:7lQXiDArE1fkHTbqBUEjM",
+  "to": "https://relay.example/actor/1598",
+  "updated": "2026-01-27T16:14:59Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

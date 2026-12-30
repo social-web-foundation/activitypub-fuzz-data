@@ -1,0 +1,200 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/fep/9091"
+  ],
+  "id": "https://microblog.example/service/01KY3S0Z04T6BV63H08SW92RMS",
+  "type": "Service",
+  "altitude": 81.9721,
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/xu/note/6959",
+      "name": "orchard",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/nova/service/4568",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "attributedTo": {
+    "type": "Person",
+    "id": "https://objectstorage.example/user/ana/actor/7901",
+    "name": "Ana Okonkwo",
+    "inbox": "https://chat.example/user/quinn/inbox"
+  },
+  "audience": [
+    "https://calendar.example/actor/P0pZRG6O7BuOK1s0IaoHr",
+    {
+      "type": "Application",
+      "id": "tag:files.example,2026:actor/5828",
+      "name": "Nova Mbeki",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/wWghDp-hjlSxXh5tqN8LH",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": "urn:uuid:bebeb85a-b0a1-4f95-acfc-4b93b0384a0c",
+  "bto": [
+    "https://aggregator.example/actor/7303",
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/actor/01HRV58N8RGQAQ6CRNPYPJ66SX",
+      "name": "Ana Mbeki",
+      "preferredUsername": "kai",
+      "inbox": "https://photos.example/user/kai/inbox"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:78aae90f-7d1b-472b-86ff-97d295c2ef28",
+      "name": "Lin Balogun",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Application",
+      "id": "urn:uuid:669480a2-8310-42db-be17-86f2dec8cd19",
+      "name": "Mika Okonkwo"
+    },
+    {
+      "type": "Service",
+      "id": "https://calendar.example/actor/LaWnxArMWbiebgOAbkjBV",
+      "name": "Quinn Okafor",
+      "preferredUsername": "sam",
+      "inbox": "https://files.example/user/ana/inbox"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/iFhCWM3rL9XECVTAgDyiP",
+      "name": "seedlings"
+    },
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/objects/03b9ab4a-58a5-4615-8fc8-1725906d6571"
+    },
+    {
+      "type": "Document",
+      "id": "https://gateway.example/objects/8da2daaf-8834-428b-9292-3da7cc1dafd4"
+    }
+  ],
+  "endTime": "2020-05-01T20:07:12Z",
+  "followers": "did:web:files.example:users:xu",
+  "following": "https://calendar.example/service/01HF2YDTQ7BYMK0GCVG3BJBAN0",
+  "generator": [
+    "https://objectstorage.example/service/sljP186jmWwDHfd0S_Hno",
+    {
+      "type": "Page",
+      "id": "tag:social.example,2025:note/3864"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/9nsbHp8LSHS3n27AiruSR.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/9PBV5lvtNpBAhutYpUKvU.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://relay.example/user/lin/service/4568",
+    {
+      "type": "Document",
+      "id": "https://social.example/user/sam/note/2870"
+    }
+  ],
+  "liked": "https://relay.example/objects/8baf027e-6d4b-4d8d-8097-2f6e3d97fec3",
+  "likes": "did:web:aggregator.example:users:sam",
+  "location": "https://social.example/place/01NG6WBN6ADMX2BQ16BMH05SW4",
+  "mediaType": "image/png",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "outbox": "https://aggregator.example/service/01FBDKFAPM8FGJB836MF3H9560",
+  "preferredUsername": "rio",
+  "preview": [
+    "https://social.example/service/4568",
+    {
+      "type": "Article",
+      "id": "did:key:zwLtbQohY9tN0xvZQPc73o"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:2371c2be-2411-4779-a086-3f7851ef18b5",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/collection/01JB5WSYYK9CAP1ZVKV5NTRAE1"
+  },
+  "shares": "https://microblog.example/service/LE-3VO82HfAHleZuxlLNb",
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "streams": "https://calendar.example/service/01KQ639540E33YZ94AZP0SXD79",
+  "summaryMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://objectstorage.example/user/mika/actor/2023",
+      "name": "Rio Balogun",
+      "attributedTo": {
+        "type": "Application",
+        "id": "https://chat.example/user/sam/actor/8803",
+        "name": "Mika Balogun"
+      },
+      "hreflang": "ga",
+      "rel": "https://relay.example/mention/01NQNTRCXHXMHA7NGRBTSGGABT"
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/hashtag/01EZFAS92Y2KYZZPEXKNETESSY",
+      "name": "#polytunnel"
+    }
+  ],
+  "to": [
+    "https://social.example/user/quinn/actor/e53d8293-41b8-48ce-bf1f-7e9b8deea072",
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/5325",
+      "mediaType": "image/png"
+    }
+  ],
+  "url": [
+    "https://photos.example/service/4568",
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:rio",
+      "hreflang": "mi",
+      "nameMap": {
+        "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+        "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+      },
+      "rel": "urn:uuid:38cec66c-9921-441e-858e-5293214ade0c",
+      "width": 7267
+    }
+  ],
+  "service": {
+    "id": "https://objectstorage.example/services/nxaBcDJGxhCKgDmKeMByZ",
+    "type": "Export",
+    "serviceEndpoint": "https://files.example/exports/wnVQ0lJ2dh_XgWPX3G8df"
+  }
+}

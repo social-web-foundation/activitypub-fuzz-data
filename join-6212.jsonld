@@ -1,0 +1,159 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "JoinAction": "https://schema.org/JoinAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/join/01KQKV18C3XPHMYG23HPQYYQP5",
+  "type": [
+    "Join",
+    "JoinAction"
+  ],
+  "altitude": 81.5296,
+  "attachment": [
+    "https://social.example/user/ana/join/6212",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/lin/join/7c28b235-8d55-4e63-8e20-7436a34ff090",
+      "rel": "preview"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/actor/45b73b65-5988-4673-b192-e04a346351c6",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/3014",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/mika/actor/103",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/2143"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "tag:objectstorage.example,2026:actor/4793",
+      "name": "Rio Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/quinn/actor/8215"
+    }
+  ],
+  "bto": [
+    "urn:uuid:ddeb8bb7-4b14-467e-a483-88a776ffb1ef",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/wU-wroNtkcuhEWGNt2byg",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT1H6M17S",
+  "endTime": "2020-12-04T15:39:36Z",
+  "inReplyTo": [
+    "tag:gateway.example,2026:join/6212",
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/quinn/note/8639a872-0d5d-4616-8d94-c41bfcf58606",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/join/IClK812CvUPYWTX35BDY4",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "instrument": [
+    "https://relay.example/objects/8a9eef08-141d-4d08-9d55-2cf8f7d1744f",
+    {
+      "type": "Note",
+      "id": "https://social.example/user/xu/note/704fa21b-0bc3-434e-88f5-9be2782a1557",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "location": [
+    "https://social.example/user/lin/place/992cb2dc-e8a6-4404-9926-5d25a15bcf93",
+    {
+      "type": "Place",
+      "name": "Lin's bench",
+      "latitude": 4.1835,
+      "longitude": -177.0412
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/objects/cd3bebf9-1d7a-4cf5-821e-3e11a589c6f1"
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:d6f25ac2-13f0-47eb-ab14-90e6c73eff86"
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/objects/8f401e33-53ff-4d42-9e56-eacb8aeac2c8",
+      "name": "apiary"
+    }
+  ],
+  "origin": [
+    "https://files.example/join/6212",
+    "https://photos.example/objects/7fb643d0-df18-4bfd-a19b-dd479b184598"
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://files.example/collection/OGIVoSZ11QBf14X4mMgFX"
+  },
+  "startTime": "2025-11-21T00:31:12Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "target": [
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/01EPG4ZJZ7DT9WZ37EABN70KHC",
+      "name": "polytunnel",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/3484"
+    },
+    {
+      "type": "Article",
+      "id": "did:key:zbGF8AwHy2hZJVJo0Anpvn",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "to": {
+    "type": "Organization",
+    "id": "https://photos.example/actor/01G8HKZM3BMACYSW7CMG48DY60",
+    "name": "Lin Balogun",
+    "preferredUsername": "mika",
+    "inbox": "https://files.example/user/kai/inbox"
+  },
+  "updated": "2021-01-05T01:22:24Z",
+  "url": [
+    "https://aggregator.example/join/01G84QQ34HYYNK6KDDB0TW908K",
+    "did:web:social.example:users:xu"
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

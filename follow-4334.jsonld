@@ -1,0 +1,150 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://objectstorage.example/follow/4334",
+  "type": "Follow",
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/actor/1298",
+      "name": "Dev Balogun"
+    },
+    {
+      "type": "Application",
+      "id": "https://relay.example/actor/4YMpDNYd6cyyiJLef0Cft",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/user/lin/actor/b906c1a4-434a-44e8-a900-e3bc4b5cd915",
+      "name": "Ana Mbeki",
+      "preferredUsername": "xu"
+    }
+  ],
+  "attributedTo": [
+    "https://aggregator.example/actor/01Q36KTQPN0NJ84CG7K903JFTZ",
+    {
+      "type": "Person",
+      "id": "urn:uuid:bfeab6f2-7efb-4e67-9e6d-57f8d7d00143",
+      "name": "Nova Dlamini",
+      "preferredUsername": "sam",
+      "inbox": "https://files.example/user/nova/inbox"
+    }
+  ],
+  "bto": [
+    "https://aggregator.example/objects/a36f9625-957f-4b20-a3aa-2316da5903eb",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/kai/actor/5050",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "cc": "tag:files.example,2024:actor/3674",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/follow/4334",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:follow/4334",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/nova/follow/15db6fb5-c163-48c2-86b0-ca3018c3b3e1",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/follow/01NNXCNJC7TKVS1FDHTBABMKW4",
+      "rel": "alternate"
+    }
+  ],
+  "duration": "PT1H33M52S",
+  "endTime": "2026-12-21T01:12:05Z",
+  "generator": [
+    "https://relay.example/follow/01MAV1CEW1XT5GCNJW0VW7XCM8",
+    "https://aggregator.example/follow/NKHockEUQeAntSZozj-vg",
+    "urn:uuid:d915a427-5d56-4008-aacc-a20f721480fb",
+    "did:web:aggregator.example:users:dev"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/sam/note/fb68d66b-7bc9-4b28-9b85-48e4528b2fed",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://calendar.example/objects/c0d88ade-c827-4e93-ad02-bdf6550cd29f",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/01J566BMFK6TCAQFNVV5KMPY6N",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/896",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "instrument": [
+    "tag:relay.example,2026:follow/4334",
+    {
+      "type": "Document",
+      "id": "https://social.example/user/kai/note/6566",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/follow/4334",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "location": [
+    "https://relay.example/place/01M4ZYGWB512ZQ5HVD52097VZN",
+    "https://aggregator.example/place/01N1RN5M64T1VME6TRTPQW61K5"
+  ],
+  "mediaType": "text/html",
+  "object": [
+    "urn:uuid:0459ed8f-b3cd-4934-a5fe-ae80d999938c",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/xu/follow/4334",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "preview": {
+    "type": "Note",
+    "id": "https://chat.example/user/lin/note/7856"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "tag:objectstorage.example,2024:collection/4334"
+  },
+  "result": [
+    {
+      "type": "Link",
+      "href": "did:plc:VGibE5LmeywXEEv3Xca1U",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/ana/follow/4334",
+      "rel": "alternate"
+    }
+  ],
+  "startTime": "2020-07-12T11:26:29Z",
+  "to": "as:Public",
+  "updated": "2025-05-04T19:34:50Z"
+}

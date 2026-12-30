@@ -1,0 +1,208 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://photos.example/objects/0eae766d-c7bd-4b67-912b-1ce74f362f44",
+  "type": [
+    "Listen",
+    "Activity"
+  ],
+  "actor": [
+    "https://microblog.example/actor/2204",
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2025:actor/2953",
+      "mediaType": "image/png"
+    }
+  ],
+  "attributedTo": "https://aggregator.example/actor/01NJFQR22P3Z4W0HB422W51EM2",
+  "audience": [
+    "urn:uuid:0f28ca84-58d0-43f4-aaea-ea77dc4fbea3",
+    {
+      "type": "Link",
+      "href": "did:plc:CW2rAf4Ydc5kFS5iv6CeT",
+      "rel": "canonical"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "https://social.example/user/nova/actor/1926c3db-f1d2-4891-bf3f-bcf4850f3a84",
+      "name": "Ana Okonkwo",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/objects/5af0abc2-2fe5-45be-a01e-3b0897debee4",
+      "name": "Kai Mbeki"
+    },
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/objects/5d1aa792-635e-4a14-8b2c-dbf5276fe2e3",
+      "name": "Mika Okafor",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "bto": [
+    "https://chat.example/actor/8435",
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/W1ntGb3Cf5FGBMR3X8uKf",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:99cc8fe1-7102-4f29-947c-a22a94d43557",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:mika",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:8lhT5p6ZBYSVF35i8BAbK",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "context": [
+    "https://social.example/objects/efff4129-5218-43bb-8312-aa82e5b79619",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/kai/note/231",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "duration": "PT10H46M37S",
+  "endTime": "2019-07-24T16:28:08Z",
+  "generator": "https://microblog.example/listen/pcnw8xIKeKgJR4eHUwME7",
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/VuXPWJfI9vUL2hea1B6sQ.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/LBAi1gRyXGvrAf5Dw9uJj.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/PO9tPPq87cZoPO6EG0Azs.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/iCAl0wfyaztEYuyU87ow0.jpg"
+    }
+  ],
+  "image": [
+    "https://objectstorage.example/media/ONnFlJgoIXDYwBpnnS8q7.jpg",
+    "https://aggregator.example/media/_mGvBH_QxYIDPMjKe5sUI.jpg"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "tag:objectstorage.example,2025:note/469",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/listen/01GPTN3S1PJGHRAD437DV6WTGD",
+      "mediaType": "text/html"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "tag:social.example,2026:listen/2471",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "mediaType": "image/png",
+  "nameMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "object": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:824d7955-4334-41f6-bf4d-5d02945219a7",
+      "name": "vermiculture",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "did:web:photos.example:users:kai",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/ana/note/50c81aaa-8262-46d3-85a5-b9a384e9ed16",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Document",
+      "id": "did:key:zkV71mZ2c6GpA0LDZkmAeB",
+      "name": "orchard",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "origin": [
+    "https://relay.example/user/mika/listen/3b75b215-1d8b-4745-a4b0-9ea4cf864d2b",
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2024:listen/2471",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "preview": [
+    "https://chat.example/listen/01GBXY62A60EJAK5VSZ3TVE1YR",
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/01HVQ1AF8ASQMTDEAP5RSGDFDD",
+      "name": "polytunnel",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/listen/2471",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "replies": "https://files.example/collection/01FDHFQ0CTD5HB8AAY8D1XTQSY",
+  "result": {
+    "type": "Link",
+    "href": "https://chat.example/user/xu/listen/5196c400-573f-4eb8-85c4-da0875a06906",
+    "mediaType": "video/mp4",
+    "rel": "enclosure"
+  },
+  "startTime": "2025-08-28T23:35:03Z",
+  "summaryMap": {
+    "ga": "Seedlings harden off in the cold frame until June. (ga)",
+    "mi": "Seedlings harden off in the cold frame until June. (mi)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://chat.example/user/dev/actor/596ac31e-6cc9-4bf3-b113-6d88d7532538",
+      "name": "Kai Okonkwo",
+      "height": 9839,
+      "hreflang": "de",
+      "mediaType": "text/html",
+      "width": 2522
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/hashtag/01NGCE446K8RSXZN938Q3GNQN8",
+      "name": "#gardening"
+    }
+  ],
+  "target": "https://aggregator.example/objects/c867c93a-8296-40c6-9c07-61cdaea9fb57",
+  "to": "as:Public",
+  "updated": "2021-07-09T12:50:37Z",
+  "url": "did:web:photos.example:users:lin",
+  "undoActivity": "https://objectstorage.example/undo/mVkc1BGnO2Oa4ru5nCDJM"
+}

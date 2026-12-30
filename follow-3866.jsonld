@@ -1,0 +1,202 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "FollowAction": "https://schema.org/FollowAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/user/kai/follow/d6a784a6-7a29-48f2-ae77-20a67cdb7ad9",
+  "type": [
+    "Follow",
+    "Activity",
+    "FollowAction"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/3099",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zA6Uomg7dN8fiCvioqhlBV",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "altitude": -24.7339,
+  "attachment": {
+    "type": "Link",
+    "href": "did:key:zjmdFQaK0NRiT6IMDMACSF",
+    "rel": "webmention"
+  },
+  "attributedTo": [
+    "urn:uuid:36ea5ae2-9138-4410-947b-c3296241db13",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/95f5d66d-5819-416d-a1bb-22ed40ecc4fe"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://photos.example/user/ana/actor/8911",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Person",
+      "id": "https://files.example/actor/01PVC8VJ8MTRS9DSV2ZDMG2Z3V",
+      "name": "Kai Balogun",
+      "inbox": "https://files.example/user/kai/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://calendar.example/actor/1895",
+      "name": "Nova Okafor",
+      "inbox": "https://microblog.example/user/rio/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://calendar.example/actor/7083",
+      "name": "Nova Okafor",
+      "inbox": "https://social.example/user/kai/inbox"
+    }
+  ],
+  "cc": [
+    "tag:photos.example,2026:actor/6316",
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/68b14995-bcf4-4df4-b122-05605a27b8a5",
+      "mediaType": "text/html"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "endTime": "2024-12-15T04:25:58Z",
+  "generator": [
+    "https://aggregator.example/follow/01FDG1BWGTY5JMHDE7T4TZ006V",
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/FbcDfrVUaeNlfq6_4CHpb"
+    }
+  ],
+  "icon": [
+    "https://social.example/media/8AGHISAS2VIZUkx15hi8D.jpg",
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/qaPiyqyv-mqyYEgaeS-1Y.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/6yLyuRqVnEfPb41S3Orjo.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/pot-nNdKd97nUbtWwoDLf.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/B7UbR_NWaAUiyiCT4Xyh9.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "urn:uuid:708a03eb-be07-436d-8e86-fa6edc4f909a",
+    "https://aggregator.example/follow/3866"
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://calendar.example/objects/93e3f371-cca6-48f6-81b2-b6e333c78f3f",
+    "mediaType": "application/ld+json"
+  },
+  "location": "https://relay.example/place/3866",
+  "mediaType": "text/html",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/sam/note/ea066e05-e9b8-4507-8717-ece123ed44a2",
+      "name": "compost"
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/6533",
+      "name": "perennials",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/xu/note/81d21c3c-d73f-48bb-9e22-8db4e2a1a719"
+    },
+    {
+      "type": "Page",
+      "id": "https://files.example/objects/70c13c74-a310-4662-96a5-a13ec2d56447"
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "urn:uuid:5b92ab4d-c9ad-4d5b-9074-c4e98b550c1d",
+    "mediaType": "video/mp4"
+  },
+  "published": "2019-06-05T23:07:18Z",
+  "replies": "https://chat.example/objects/ddebc230-b5fa-40fe-bd82-718f644435ac",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2023-05-02T20:01:17Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/actor/4191",
+      "name": "Rio Dlamini",
+      "mediaType": "application/ld+json",
+      "width": 4252
+    },
+    {
+      "type": "Note",
+      "id": "https://files.example/hashtag/3866",
+      "name": "#seedlings"
+    }
+  ],
+  "target": {
+    "type": "Link",
+    "href": "did:key:z6mGtSTFy3BZui7zfryglD",
+    "mediaType": "text/html"
+  },
+  "updated": "2020-03-26T21:43:18Z",
+  "url": [
+    "https://microblog.example/follow/Abaw1eyGd7mFpI3rg1YYx",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/lin/follow/95acae42-bafc-42ce-af60-148999e2132f",
+      "mediaType": "text/plain",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://files.example/objects/deb923ac-534e-4929-aa43-517d6d98e1d0"
+        },
+        {
+          "type": "Link",
+          "href": "https://calendar.example/link/3866",
+          "rel": "enclosure"
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/link/01KNZJM4CWSTREB68JHCY0F2D0",
+          "mediaType": "audio/mpeg",
+          "rel": "canonical"
+        }
+      ],
+      "width": 3184
+    }
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

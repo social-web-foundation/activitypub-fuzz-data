@@ -1,0 +1,120 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://gotosocial.org/ns"
+  ],
+  "id": "https://photos.example/question/fKtBBvn1xKhYWShPRj9CY",
+  "type": "Question",
+  "attachment": [
+    "https://social.example/question/6279",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/question/6279"
+    }
+  ],
+  "attributedTo": [
+    "https://aggregator.example/objects/3b0361af-66ef-44b4-ad19-ee4b28efdb90",
+    {
+      "type": "Person",
+      "id": "https://microblog.example/objects/0a346852-a248-41b6-85bd-d159845c1392",
+      "name": "Ana Okonkwo",
+      "inbox": "https://microblog.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zKrR6tsqtyfm8trrEAWTqD",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Application",
+      "id": "https://calendar.example/user/xu/actor/7820eb3c-4bf8-4b2a-9e74-6c3f709348a8",
+      "name": "Quinn Mbeki"
+    },
+    {
+      "type": "Group",
+      "id": "https://photos.example/user/quinn/actor/9205",
+      "name": "Nova Okafor"
+    }
+  ],
+  "bcc": "as:Public",
+  "bto": {
+    "type": "Application",
+    "id": "https://relay.example/actor/eZCWdj60DTeDjwUGiyuCz",
+    "name": "Dev Mbeki",
+    "preferredUsername": "dev"
+  },
+  "cc": [
+    {
+      "type": "Person",
+      "id": "did:plc:rjWbuS09emyqq0abJbDJG",
+      "name": "Sam Dlamini",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/dev/actor/ceed1c06-287d-4e2f-92be-97974266c947",
+      "mediaType": "text/plain"
+    }
+  ],
+  "context": {
+    "type": "Link",
+    "href": "https://files.example/question/01JY877GR73PSVR13DJFQ31FWE"
+  },
+  "duration": "PT1H59M54S",
+  "endTime": "2023-01-06T21:26:09Z",
+  "icon": [
+    "https://relay.example/media/8Oly1xFwHmauEddrtPHRV.jpg",
+    "https://chat.example/media/bUiGAB4qO16sivgTaHlmJ.jpg",
+    "https://relay.example/media/Hk3c3aT7b2iA2O4f3fb8R.jpg"
+  ],
+  "location": [
+    "https://relay.example/user/mika/place/6279",
+    "https://chat.example/place/6279",
+    "https://social.example/objects/1acd1c8e-60cc-49f5-aa0b-7e293a07af81"
+  ],
+  "mediaType": "video/mp4",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/objects/4d764b3b-41a1-4bff-859a-0c20906213eb"
+  },
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/8fd0c2f7-a8b3-42f4-a784-39a6d085fdbd",
+      "name": "seedlings"
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/objects/9e6bb1d5-b599-4ef3-ba75-351ce64b2568"
+    }
+  ],
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-10-17T18:21:44Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "target": {
+    "type": "Link",
+    "href": "https://objectstorage.example/question/ujeWouVrZISAfE1gRNrvM",
+    "mediaType": "audio/mpeg",
+    "rel": "canonical"
+  },
+  "updated": "2021-06-16T10:57:53Z",
+  "url": [
+    "https://social.example/question/6279",
+    "tag:files.example,2024:question/6279"
+  ],
+  "interactionPolicy": {
+    "canReply": {
+      "automaticApproval": "https://calendar.example/followers/mLYweckBI8r4XuWwBWDlS",
+      "manualApproval": "as:Public"
+    },
+    "canLike": {
+      "automaticApproval": "as:Public"
+    }
+  }
+}

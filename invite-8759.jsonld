@@ -1,0 +1,154 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "InviteAction": "https://schema.org/InviteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Invite",
+    "InviteAction"
+  ],
+  "altitude": 30.4149,
+  "attachment": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/dev/invite/8759",
+    "rel": "canonical"
+  },
+  "attributedTo": [
+    {
+      "type": "Person",
+      "id": "https://microblog.example/actor/01MAZJ12T82DMJPHCTAS7C73CS",
+      "name": "Ana Dlamini",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Group",
+      "id": "urn:uuid:8dece7e0-3309-4849-bec2-2c112a9e49eb",
+      "name": "Xu Okafor",
+      "inbox": "https://photos.example/user/nova/inbox"
+    }
+  ],
+  "audience": [
+    "https://chat.example/actor/01JG6SXZSG6R0M6XR4ZV8JDRP3",
+    {
+      "type": "Application",
+      "id": "https://photos.example/actor/01P6C1HTQR192GKNBTAAZS01DJ",
+      "name": "Nova Mbeki",
+      "preferredUsername": "kai"
+    }
+  ],
+  "bcc": [
+    "https://photos.example/user/nova/actor/62c70d90-cf59-4dd1-8627-6deceb3c8a7a",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/POWyLKCP-6UPGgOYaHcig",
+      "rel": "alternate"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Application",
+      "id": "https://gateway.example/user/mika/actor/ef16c639-bbc0-499c-875f-724007e50485",
+      "name": "Xu Dlamini",
+      "inbox": "https://files.example/user/kai/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "did:key:zikRmRkjdUwXz6TTujcrQm",
+      "name": "Mika Okafor",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "cc": [
+    "https://social.example/user/rio/actor/a119a20a-86d8-4076-8af8-5d837473322e",
+    "https://photos.example/user/sam/actor/f49d264a-eac7-4780-bfb2-834c286fb71a",
+    "https://aggregator.example/actor/542"
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    "https://objectstorage.example/invite/01PGHS0J0HPA3S3B5XVM3TGR8S",
+    {
+      "type": "Page",
+      "id": "did:key:ztEyCcGaMtitW6CDLFSBua",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/invite/01JHPVRTRZ4X1TYBKG0QWRMDXB"
+    }
+  ],
+  "duration": "PT6H59M29S",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/6jtfCS3YdAI6JeWk7xTtv.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/wUTfkaGJq3kAjejc9h1hr.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/N2QvtrXNYkX6cEmj0jyAW.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/EVYHPUmvJ0mvZjmubLyaS.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/vGOTkTNR7z3y92DgliH2y.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/rio/invite/fcc7a222-3f3e-43e2-bb75-636a853ee9cf",
+    "mediaType": "video/mp4",
+    "rel": "enclosure"
+  },
+  "mediaType": "image/jpeg",
+  "object": {
+    "type": "Note",
+    "id": "https://objectstorage.example/user/ana/note/8f3111a1-8390-4ea3-9db7-b4d4b738377f",
+    "name": "apiary"
+  },
+  "origin": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:33c19319-6ef4-4d2e-89df-f7c4f11217ae"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/invite/01GWSH19C9P7ZY4GM5NNX6GNZ1",
+      "rel": "enclosure"
+    }
+  ],
+  "preview": "https://photos.example/objects/437d8d3b-d434-48d6-8e5b-7100c6afba16",
+  "replies": "https://photos.example/collection/8759",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2025-02-19T03:23:51Z",
+  "summaryMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "en": "The collective votes on new plots every equinox. (en)"
+  },
+  "updated": "2024-07-24T13:11:17Z",
+  "url": [
+    "https://relay.example/user/kai/invite/8759",
+    "tag:chat.example,2024:invite/8759"
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

@@ -1,0 +1,164 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ReadAction": "https://schema.org/ReadAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:1c99dfb4-bd06-4c01-883e-865fcf3c5b20",
+  "type": [
+    "Read",
+    "Activity",
+    "ReadAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "tag:objectstorage.example,2026:actor/2232",
+    "mediaType": "application/ld+json",
+    "rel": "enclosure"
+  },
+  "altitude": 74.0209,
+  "attachment": [
+    "https://relay.example/read/IpBCpMOrtPB9rhzlfygkk",
+    "https://aggregator.example/read/Y8KrPpiXPsehcS5tL1XjN"
+  ],
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/01MSB0T3AB0VE0HACA4DKF0CCK",
+      "name": "Xu Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://relay.example/user/kai/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://photos.example/objects/85f4ab19-eeef-44c5-86b5-f6a711539f0a",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "lin",
+      "inbox": "https://aggregator.example/user/ana/inbox"
+    }
+  ],
+  "bcc": {
+    "type": "Service",
+    "id": "https://gateway.example/user/mika/actor/5302",
+    "name": "Rio Balogun"
+  },
+  "bto": [
+    "https://relay.example/actor/2922",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01MG1YV2TNNXC0CH31FJGD1WAK",
+      "mediaType": "image/png"
+    }
+  ],
+  "duration": "PT9H57M25S",
+  "endTime": "2019-03-14T08:14:22Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/sam/read/8464",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/read/8464",
+      "mediaType": "image/png"
+    }
+  ],
+  "icon": [
+    "https://photos.example/media/mLI3OtCiSUnQaX0xdSjeB.jpg",
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/NP6ArpCxoYWblPgNYnw71.jpg"
+    }
+  ],
+  "image": [
+    "https://calendar.example/media/9rO6kufPPJxkzkfD9h-Wh.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/v9hbJKxje3UE7gn1K-Rov.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/gccgGOZy9n5heMnakpcFO",
+      "name": "seedlings",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/read/JqeQgKDH4trlwix4tLBZb",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "location": "did:key:zh9aZcoFJBDf6ZLGQ7IVr3",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "preview": {
+    "type": "Article",
+    "id": "https://relay.example/objects/176b4588-999f-433b-9c0e-ab3553f6f647",
+    "name": "perennials"
+  },
+  "published": "2022-07-13T20:20:21Z",
+  "replies": "https://aggregator.example/collection/8464",
+  "result": "https://gateway.example/objects/0715bce0-2880-4d1b-a1b9-ba00f1093c3a",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2026-06-10T08:18:41Z",
+  "summaryMap": {
+    "mi": "A rooftop garden feeds the office through the winter. (mi)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/hashtag/8464",
+      "name": "#greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:nova",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "target": {
+    "type": "Link",
+    "href": "https://social.example/objects/082562b8-5e8c-4e12-ad83-cb0878578d77",
+    "mediaType": "text/plain",
+    "rel": "alternate"
+  },
+  "to": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:54e122bd-da34-41fa-8a3e-158cf8f520b3",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/3097",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/Nu3ZG4CuGYBKCGlWrsatu",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/0ff53a66-08b3-4c72-92bb-1ecd681465c2",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "updated": "2021-11-19T16:20:16Z",
+  "url": "urn:uuid:25e26ebc-b316-4529-88a7-35e2385b49d7",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

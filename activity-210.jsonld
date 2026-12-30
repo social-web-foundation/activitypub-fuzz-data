@@ -1,0 +1,164 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/activity/210",
+  "type": [
+    "Activity",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/actor/c5c82596-bb9a-4a13-9402-fee8639e3643",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/9144",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/dca00d22-d0c5-4f2e-bfe9-96fa286af4de",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01M873S3G4ZWJ2J5Y0E1MJM98X",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/mika/actor/2cc03e12-9e7e-4642-ac2d-6c3bd115e940",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:5efc4fa5-d6e0-4794-8c03-cca275b05990",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:actor/5193",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01F1TM5MXBB5AEJZNZDN2HCH2J",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/lCt8mE2GERiDvJrC04za9",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "bto": "https://objectstorage.example/actor/01GP9G72Z1T6ENYYG9SS2RM98G",
+  "context": [
+    "tag:relay.example,2026:activity/210",
+    "tag:aggregator.example,2024:activity/210",
+    "https://aggregator.example/objects/d591c78a-3dcd-4c9a-9b35-209e19dde654"
+  ],
+  "endTime": "2025-06-11T09:27:06Z",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/ullm4sWFAGhNKaDkpexI8",
+      "name": "perennials"
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/objects/535e545c-1b56-458c-b0a3-dae1502d08de",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "did:key:zKONHtliZSRC1iYCxrHhNd",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "icon": [
+    "https://relay.example/media/gv0ioofksMDrPlMljf73q.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/okwM_uNtybnv15zCm5JG6.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/_7SpjKYp76eeUPMgW4Ko5.jpg"
+    }
+  ],
+  "image": [
+    "https://relay.example/media/aIZddw3rUMV-grro1tcQY.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/Zn_2hNMAh8DY8e3-G6pe6.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/IJstDAYOSeH089rBMZrDk.jpg"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "urn:uuid:fbc46f0b-0c8d-4496-af43-88a5e0ffd386",
+    "mediaType": "text/html",
+    "rel": "canonical"
+  },
+  "mediaType": "image/png",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "published": "2024-12-22T08:13:36Z",
+  "result": [
+    {
+      "type": "Article",
+      "id": "did:plc:k4B6opbzDd6a8c5hTZ0MP",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/activity/gFYkTZ5o9cYM0-mes3vnW",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2022-08-24T04:51:12Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "target": [
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/2345"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/nova/activity/f5379231-7c06-42f3-aa97-fa3d37dc9de2",
+      "mediaType": "text/plain"
+    }
+  ],
+  "updated": "2019-08-11T03:26:26Z",
+  "url": "https://calendar.example/user/lin/activity/210",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

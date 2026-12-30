@@ -1,0 +1,142 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/fep/9091"
+  ],
+  "id": "tag:social.example,2024:person/5184",
+  "type": [
+    "Person",
+    "vcard:Individual"
+  ],
+  "altitude": -61.787,
+  "attributedTo": [
+    "https://calendar.example/user/rio/actor/5951",
+    {
+      "type": "Link",
+      "href": "did:key:zsNA0gzUczI2U8l4bUEPEF",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bcc": [
+    "https://relay.example/actor/4665",
+    "https://aggregator.example/actor/01K8GS8ZG7J0FFJ9WSAGXSRKK0",
+    "https://social.example/actor/01JE2YXV0RFNK5MHG72TPYNCFQ"
+  ],
+  "bto": "as:Public",
+  "cc": [
+    "tag:gateway.example,2026:actor/9710",
+    {
+      "type": "Service",
+      "id": "urn:uuid:72517e5d-f1ca-4992-bdca-b13dddad8f1c",
+      "name": "Rio Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01NRAXKEK927EYPK0QG09WYDHD",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": "https://calendar.example/user/dev/person/0c9e7f8f-c70a-4ca1-b8db-d0bac9788193",
+  "endTime": "2021-11-13T16:13:20Z",
+  "generator": [
+    "https://photos.example/user/quinn/person/5184",
+    "https://social.example/person/5184"
+  ],
+  "icon": [
+    "https://microblog.example/media/XPC1Pd52qCMSDLrM6lL6q.jpg",
+    "https://aggregator.example/media/NKRfPmErslHqRFuu4XQaB.jpg",
+    "https://calendar.example/media/PX5CVU01SeRPua7WJ7vXZ.jpg",
+    "https://social.example/media/-WpDynWfwmtomYxW4Jpos.jpg"
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://gateway.example/media/Bl6eZFp0vSvhXjBQuUR-_.jpg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/8586"
+    },
+    {
+      "type": "Article",
+      "id": "did:plc:35EqdGo6nlkgaPKS9FuFe"
+    }
+  ],
+  "inbox": "did:key:zI4245MzuSJKkKfFW6NJbv",
+  "liked": "https://calendar.example/objects/db2f4616-3718-444f-a848-d69995395b77",
+  "location": [
+    "https://relay.example/place/UiZVMriGMmR1B7YjTuJlZ",
+    {
+      "type": "Place",
+      "name": "Xu's greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/place/01MNWP2DMQEBG6BY8MZT5PQCKS",
+      "mediaType": "image/png"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "The collective votes on new plots every equinox.",
+  "outbox": "https://relay.example/person/5184",
+  "preferredUsername": "nova",
+  "published": "2024-08-04T21:06:37Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:gateway.example,2026:collection/5184"
+  },
+  "shares": "https://aggregator.example/user/dev/person/5184",
+  "streams": "https://chat.example/person/5184",
+  "to": [
+    "https://photos.example/user/dev/actor/9450",
+    "https://objectstorage.example/user/sam/actor/8808",
+    "https://microblog.example/user/quinn/actor/9dd6e40b-852b-47a8-b841-0424b2a22852"
+  ],
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/quinn/person/e07898b9-f705-4077-8228-d2c0ec97a333",
+      "hreflang": "en",
+      "rel": "https://microblog.example/objects/4648e21c-e31c-474f-93f7-dd9bb4431615"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/person/5184",
+      "hreflang": "en",
+      "preview": [
+        {
+          "type": "Article",
+          "id": "urn:uuid:59cb6a39-56d7-448a-8922-b46fec0c4dad"
+        },
+        {
+          "type": "Note",
+          "id": "https://chat.example/note/2697",
+          "content": "The collective votes on new plots every equinox."
+        }
+      ],
+      "width": 6751
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:dc0a8975-efd3-4cc9-a686-445acf50ef5d",
+      "height": 4784,
+      "mediaType": "video/mp4",
+      "rel": "https://files.example/user/nova/link/5184"
+    }
+  ],
+  "vcard:hasFN": "Sam Okafor",
+  "vcard:hasEmail": "mailto:dev@relay.example",
+  "vcard:hasTelephone": {
+    "type": "vcard:Home",
+    "vcard:hasValue": "tel:+1-555-0103"
+  },
+  "vcard:hasURL": "https://relay.example/users/dev",
+  "service": {
+    "id": "https://gateway.example/services/st3S1Vtbmo3GHJlciIRcW",
+    "type": "Export",
+    "serviceEndpoint": "https://calendar.example/exports/9-kT2lK0usxRRf7Kucets"
+  }
+}

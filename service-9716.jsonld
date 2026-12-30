@@ -1,0 +1,120 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/de8d"
+  ],
+  "id": "https://microblog.example/objects/6000b855-399a-469c-958a-8218af1f7917",
+  "type": "Service",
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/xDS790NcC6GOz1HBAu3Uh",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:service/9716",
+      "rel": "alternate"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/kai/actor/ed89964d-154f-40b2-93be-a9c7e22bae53",
+    "mediaType": "application/ld+json"
+  },
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "tag:relay.example,2026:actor/5996",
+      "name": "Nova Dlamini",
+      "preferredUsername": "nova",
+      "inbox": "https://relay.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/8934",
+      "mediaType": "image/png"
+    }
+  ],
+  "context": [
+    {
+      "type": "Article",
+      "id": "tag:microblog.example,2026:note/9308",
+      "name": "orchard",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/01FRW5TR3TSNDQRWFDRQM7QG45"
+    }
+  ],
+  "duration": "PT9H40M1S",
+  "following": "https://chat.example/service/01H339SW91V5P0C2FHMYC3HHVS",
+  "inReplyTo": "https://calendar.example/service/9716",
+  "inbox": "did:web:aggregator.example:users:xu",
+  "liked": "tag:objectstorage.example,2026:service/9716",
+  "likes": "https://chat.example/objects/5defcf1c-dea8-4c9d-9827-3d1ff668bce5",
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://social.example/user/nova/place/c24b1eea-373a-47ef-8e41-03133596169e",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/sam/place/9716",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/place/9716",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/place/0CX544Z6CyRSHbcD8qukE"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "outbox": "https://files.example/user/dev/service/79ed27cc-d0a2-46f5-bd78-ead7af421001",
+  "preferredUsername": "lin",
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/service/9716",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/service/X2auQbD4x4I01aFXm8BdA"
+    }
+  ],
+  "published": "2026-02-01T23:02:26Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:key:zABhKYgmuxsA0mXmBFd21x"
+  },
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2025-05-24T09:50:13Z",
+  "streams": "https://chat.example/user/kai/service/9716",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": "urn:uuid:79833c08-a9c4-4584-9246-94f50e5bb72c",
+  "to": [
+    "https://chat.example/user/nova/actor/9579",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/actor/9a617333-4f15-4ef1-aa58-6a5303f15551",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "updated": "2026-08-01T12:17:57Z",
+  "endpoints": {
+    "emojiCatalog": "https://chat.example/emoji/OXtmMOrvz6ZHG2S1HdTPn"
+  }
+}

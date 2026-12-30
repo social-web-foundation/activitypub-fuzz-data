@@ -1,0 +1,149 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "did:web:chat.example:users:dev",
+  "type": [
+    "Read",
+    "Activity"
+  ],
+  "actor": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:168b5052-7e67-40a0-8d51-8c25d37bc1ed",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/17318d34-d990-4fa1-8bd0-3f638ec94414",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attachment": {
+    "type": "Link",
+    "href": "urn:uuid:5c43ed5d-f8e3-42ad-8c2c-24e9a90a313f",
+    "mediaType": "application/ld+json"
+  },
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://microblog.example/actor/01FHKTYM50MX7QKHPRMHJHCC9W",
+    "mediaType": "application/ld+json"
+  },
+  "audience": [
+    "https://chat.example/user/mika/actor/2452",
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:xu",
+      "rel": "canonical"
+    }
+  ],
+  "bcc": [
+    "https://calendar.example/actor/01JZPVRQFS13CD9S7F8VSHFTDG",
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/user/rio/actor/55a70bb2-9bb1-493e-96ca-b608a2c122a0",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "kai"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/KSEzeil6BkHTOuXIsVQG1",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/7574565c-392b-4366-957f-829091b8c788",
+      "mediaType": "image/png"
+    }
+  ],
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "duration": "PT7H4M28S",
+  "endTime": "2024-12-27T10:09:47Z",
+  "icon": "https://photos.example/media/ceh_v8aQL1JebxifzB3pX.jpg",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/0cu-JnPQLjArHhY_U7Zx-.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/YzGV2sI6WQ7DHtfhVxTl7.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "instrument": {
+    "type": "Article",
+    "id": "https://microblog.example/note/2630"
+  },
+  "location": [
+    "did:key:zPc2OBAbLUVLpAzXyAexAk",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/place/9192",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "The collective votes on new plots every equinox.",
+  "object": [
+    "did:key:z50IQ1FwJH17taIayWA8mD",
+    "https://chat.example/objects/29029153-dc49-4bfd-b815-0a239f20b71b",
+    "https://photos.example/user/dev/read/9192"
+  ],
+  "replies": "tag:aggregator.example,2024:collection/9192",
+  "result": {
+    "type": "Page",
+    "id": "https://microblog.example/note/01N7TS3WBRXKFXRKSAZA8RWNQH",
+    "name": "gardening",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "startTime": "2019-10-27T22:14:58Z",
+  "target": [
+    {
+      "type": "Document",
+      "id": "tag:calendar.example,2026:note/8041",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/mika/note/644",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "tag:calendar.example,2024:note/2246",
+      "name": "orchard"
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/1443",
+      "name": "apiary",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "to": [
+    "https://objectstorage.example/user/xu/actor/4cb1016c-efd3-4990-bd21-85ba78fb3a43",
+    {
+      "type": "Group",
+      "id": "https://microblog.example/objects/61277972-f59a-41d5-a837-59e72444446d",
+      "name": "Rio Okafor",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zTIyJQxQvG7ckbMhINyJOE",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "updated": "2019-11-22T07:03:27Z",
+  "url": [
+    "https://social.example/read/9192",
+    "https://chat.example/user/rio/read/8d5ee239-3107-4c01-96e7-dd6ff54fe4af"
+  ],
+  "networkTime": 15244777795351979623
+}

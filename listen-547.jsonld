@@ -1,0 +1,125 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://social.example/listen/01J4474S4PCE8775TD8NVZR1E5",
+  "type": "Listen",
+  "attachment": [
+    "tag:social.example,2026:listen/547",
+    {
+      "type": "Page",
+      "id": "urn:uuid:18c975de-a7ec-4c82-a196-bc335ca771ef",
+      "name": "greenhouse",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/listen/01KJH1P9ZN2VT086FPDQMSJBH8"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/mCQJwGEpPIya2Gfj_rWzJ",
+      "name": "Xu Okonkwo",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:calendar.example:users:xu",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": {
+    "type": "Service",
+    "id": "tag:gateway.example,2025:actor/186",
+    "name": "Mika Okafor",
+    "inbox": "https://relay.example/user/rio/inbox"
+  },
+  "bto": "https://photos.example/actor/01EX2MVSVRER92G9S5HYYFSGBK",
+  "context": [
+    "https://relay.example/listen/01GP2C8TR80EP7XTANR4AVXCWN",
+    "urn:uuid:f6450dff-5e5b-4fdd-99f3-ee73c7c7a589",
+    "did:web:objectstorage.example:users:nova"
+  ],
+  "endTime": "2021-11-14T22:20:55Z",
+  "generator": [
+    "https://calendar.example/listen/MYcXxKDvwHwNSOjHq3YrL",
+    {
+      "type": "Article",
+      "id": "https://photos.example/user/kai/note/1d668912-5e16-49de-b90c-3a5e72ad602c"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:ana",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/uCDAIWIse1fPbjYT56wRK.jpg"
+  },
+  "inReplyTo": [
+    "https://files.example/user/kai/listen/547",
+    "did:plc:ryfWtl2jIfuM0EI8vR2Dh",
+    "urn:uuid:e5b85643-e0ea-46bb-9564-cf39e88964b5"
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://gateway.example/listen/iFnUa5RA1vmRntZ_7o8pW",
+    "rel": "preview"
+  },
+  "mediaType": "audio/mpeg",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": {
+    "type": "Link",
+    "href": "https://calendar.example/user/rio/listen/a9d8d123-ded7-43da-b1b6-7015feaa4dc6",
+    "mediaType": "image/jpeg"
+  },
+  "origin": {
+    "type": "Link",
+    "href": "https://calendar.example/listen/547",
+    "mediaType": "application/ld+json"
+  },
+  "preview": [
+    "https://gateway.example/listen/HUnPRCV4wtK1_RWBD8kH_",
+    {
+      "type": "Link",
+      "href": "urn:uuid:a8779f78-61a3-43ec-a83f-58e70ca2fbc4",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "published": "2021-03-24T15:18:40Z",
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:653877d4-ad1b-4cf6-9fa5-d8921925fbb3"
+  },
+  "result": {
+    "type": "Page",
+    "id": "tag:chat.example,2025:note/4590"
+  },
+  "summaryMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://gateway.example/objects/cb2ceb8c-46e7-4dfa-a2ab-fe03291cc8cd",
+    "name": "Kai Dlamini",
+    "rel": "https://relay.example/mention/547",
+    "width": 4944
+  },
+  "to": [
+    {
+      "type": "Link",
+      "href": "did:web:social.example:users:sam",
+      "mediaType": "text/html"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2019-08-04T09:23:05Z"
+}

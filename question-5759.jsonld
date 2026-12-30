@@ -1,0 +1,189 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "tag:microblog.example,2025:question/5759",
+  "type": [
+    "Question",
+    "IntransitiveActivity"
+  ],
+  "anyOf": [
+    "https://gateway.example/user/ana/question/30e46004-cb44-4e1f-9b03-d7ea797c4143",
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/0cjHYfppAEdpSmVwiSEEN",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "actor": [
+    {
+      "type": "Group",
+      "id": "https://microblog.example/objects/0b3c90a0-a28e-47ce-878c-81e4825eedbb",
+      "name": "Lin Okafor"
+    },
+    {
+      "type": "Group",
+      "id": "https://relay.example/objects/705f29f0-e10a-480b-944a-712aa8948f92",
+      "name": "Rio Okafor",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Application",
+      "id": "https://photos.example/actor/01FPVFTCQ8115GV42RFYS1SN0X",
+      "name": "Lin Okonkwo"
+    },
+    {
+      "type": "Organization",
+      "id": "https://photos.example/actor/0RY9QJ2_BkRDy3i_qmJ27",
+      "name": "Kai Balogun"
+    }
+  ],
+  "attachment": {
+    "type": "Note",
+    "id": "https://relay.example/note/FQSkurV-FfXQrP_OFtXZi",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://files.example/user/xu/actor/4702",
+    "rel": "enclosure"
+  },
+  "audience": "urn:uuid:88f138cf-4cb7-469e-901a-ea1ccd491d8c",
+  "bcc": {
+    "type": "Application",
+    "id": "https://objectstorage.example/actor/7969",
+    "name": "Mika Dlamini",
+    "preferredUsername": "lin"
+  },
+  "bto": [
+    {
+      "type": "Service",
+      "id": "https://chat.example/actor/XGdUJwQharWT4RRvb2DRx",
+      "name": "Sam Mbeki",
+      "preferredUsername": "dev",
+      "inbox": "https://aggregator.example/user/dev/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "did:web:gateway.example:users:sam",
+      "name": "Dev Dlamini"
+    },
+    {
+      "type": "Group",
+      "id": "tag:gateway.example,2026:actor/9866",
+      "name": "Lin Balogun",
+      "preferredUsername": "lin"
+    }
+  ],
+  "cc": {
+    "type": "Person",
+    "id": "https://calendar.example/actor/3405",
+    "name": "Rio Dlamini"
+  },
+  "endTime": "2021-02-24T16:55:42Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2024:question/5759",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:ruMjbKpm7Lb2wxFvIgpe8",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "inReplyTo": [
+    "https://aggregator.example/user/sam/question/5759",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/01NY8M3V00R70J6S3FDFJGY6SZ",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "location": [
+    "https://chat.example/user/dev/place/9062938e-a879-428b-81fe-331c418adbfd",
+    {
+      "type": "Place",
+      "name": "Nova's garden",
+      "latitude": 0.1404,
+      "longitude": -89.77
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "origin": {
+    "type": "Link",
+    "href": "https://gateway.example/question/50qs9zN6V1rRStRLE7cYP"
+  },
+  "preview": [
+    "urn:uuid:2e35f6ba-9d2b-4313-821a-852fa71de621",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/nova/question/5759",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "published": "2019-03-05T05:56:56Z",
+  "result": [
+    "https://calendar.example/user/lin/question/5759",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/xu/note/d36a9b91-9bcf-48fe-ba80-785288bdd89c",
+      "name": "orchard",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:Oq8Tg9GslGp6LJv4MzIuE",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "startTime": "2024-07-26T05:43:20Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    "https://aggregator.example/hashtag/5759",
+    {
+      "type": "Link",
+      "href": "urn:uuid:e1914252-174a-4202-b955-6361d1ab5b5b"
+    }
+  ],
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/actor/01K1K09Z8178MR049KRFYZ2CNX",
+      "name": "Nova Mbeki",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Application",
+      "id": "did:key:zBs6AB0GNUoUk15GbJpATv",
+      "name": "Kai Dlamini",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/y32B8gFRSQ8EP_472V5Ls",
+      "name": "Ana Okafor",
+      "preferredUsername": "dev",
+      "inbox": "https://files.example/user/lin/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "tag:photos.example,2025:actor/8116",
+      "name": "Nova Mbeki",
+      "preferredUsername": "sam"
+    }
+  ],
+  "url": [
+    "https://aggregator.example/question/5759",
+    "https://calendar.example/question/5759",
+    "https://relay.example/question/5759"
+  ],
+  "undoActivity": "https://microblog.example/undo/qZi9l14ZaBqjMYonY3BIz"
+}

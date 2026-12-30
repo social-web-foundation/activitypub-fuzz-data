@@ -1,0 +1,155 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ReadAction": "https://schema.org/ReadAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/read/Y6pOHZ_Z-GJXT5-tXnYOM",
+  "type": [
+    "Read",
+    "ReadAction"
+  ],
+  "actor": {
+    "type": "Organization",
+    "id": "did:plc:FNHnHv9Ir6Il9wNSnSj8Z",
+    "name": "Kai Balogun",
+    "preferredUsername": "xu"
+  },
+  "altitude": -58.1142,
+  "attachment": {
+    "type": "Page",
+    "id": "https://calendar.example/note/101",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "attributedTo": "https://social.example/objects/68c035fb-45d1-4d7a-9640-e9493065de6c",
+  "audience": [
+    "did:web:calendar.example:users:mika",
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/actor/8298",
+      "name": "Xu Okonkwo",
+      "preferredUsername": "kai"
+    }
+  ],
+  "bcc": "https://microblog.example/user/xu/actor/97bca5d6-4e2e-452e-9bbe-35dfe327cc06",
+  "cc": [
+    "https://chat.example/actor/3424",
+    "tag:chat.example,2026:actor/9756"
+  ],
+  "contentMap": {
+    "mi": "A rooftop garden feeds the office through the winter. (mi)",
+    "de": "A rooftop garden feeds the office through the winter. (de)"
+  },
+  "context": {
+    "type": "Article",
+    "id": "https://gateway.example/note/iWmM_X-ZyzLWOg9_XWbhX",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "endTime": "2020-10-01T06:34:49Z",
+  "icon": [
+    "https://objectstorage.example/media/QAoJ7sC4LUu2dMJbpNS51.jpg",
+    {
+      "type": "Image",
+      "url": "https://files.example/media/nAQVfV_RzELeyq4eyENLO.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/934NHT1fsnoHdBtG375e9.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/vQfUYJ1XKJjM1cLRm4jd9.jpg"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/kai/note/d0252a27-5235-4f9b-8c7a-b7b2f678fca5"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/kai/note/850",
+      "name": "perennials",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "https://gateway.example/user/xu/note/2304",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:00a5695e-8bc7-4946-ba9d-7fb6df6998c9",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": [
+    "https://chat.example/read/Y-wIH_dG5dTSTt_2udvUA",
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/01J154RT0YQ8GED3N83TSXWSW7",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/read/01MVCC0TZ3CGCRRX8CN2628MMQ"
+    }
+  ],
+  "origin": {
+    "type": "Article",
+    "id": "https://microblog.example/user/nova/note/1475",
+    "name": "apiary"
+  },
+  "published": "2023-10-20T07:23:02Z",
+  "replies": "https://files.example/user/lin/collection/a1a1ae92-0127-4508-a0b3-0740079ddb13",
+  "result": [
+    {
+      "type": "Article",
+      "id": "did:web:objectstorage.example:users:nova",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/55",
+      "name": "gardening",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "startTime": "2023-06-12T00:27:08Z",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:a5a34cfc-d76a-49e2-9ebe-f6520326afbc",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/hashtag/gq8Y74N9kKPW4UERZ8DRO",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "target": [
+    "https://gateway.example/read/01MKGCXQARBQP4DM4BCG4ET5V3",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/quinn/read/4f6e6247-97b1-441b-b226-5cdd8da864bb",
+      "mediaType": "text/html"
+    }
+  ],
+  "to": "did:web:social.example:users:rio",
+  "updated": "2019-05-27T20:38:42Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

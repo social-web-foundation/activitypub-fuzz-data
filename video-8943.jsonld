@@ -1,0 +1,175 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/2fa1"
+  ],
+  "id": "https://calendar.example/user/kai/video/d077b234-f0aa-4150-841b-c1f01864963d",
+  "type": [
+    "Video",
+    "Document"
+  ],
+  "attachment": [
+    "https://microblog.example/video/8943",
+    {
+      "type": "Link",
+      "href": "urn:uuid:25c22044-0eff-4d1e-8754-ab86bb5c1315",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attributedTo": [
+    "https://aggregator.example/user/kai/actor/2813",
+    {
+      "type": "Link",
+      "href": "did:key:zdXBgqBn4Pt5LkQqbTQ6Zi"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/dhV5uKc5osaUZXlYsnGwC",
+      "name": "Lin Okafor",
+      "inbox": "https://aggregator.example/user/ana/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://gateway.example/actor/0XeBN2Ep3NSr9jl_rAuXy",
+      "name": "Kai Okonkwo"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/user/mika/actor/c0f33871-55e8-4962-bac7-18229681e1f4",
+      "name": "Sam Okafor",
+      "preferredUsername": "nova",
+      "inbox": "https://photos.example/user/kai/inbox"
+    }
+  ],
+  "bcc": [
+    "urn:uuid:34066d16-f5f6-4c16-9447-56a3ce2cb8f6",
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/5KhTcicWjA3H3UT5aDjrb",
+      "name": "Quinn Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://chat.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/kai/actor/851",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "did:web:calendar.example:users:sam",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/91LShOpLfZRUQuortqqH_",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "cc": [
+    "https://calendar.example/actor/01N93WCT521MB5T4G0VG33KTN7",
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/8469",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "contentMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+  },
+  "duration": "PT11H28M48S",
+  "endTime": "2026-10-11T17:14:13Z",
+  "generator": "tag:aggregator.example,2026:video/8943",
+  "image": {
+    "type": "Link",
+    "href": "https://files.example/media/3iuPweaH79sB5SXL5Yxxz.jpg"
+  },
+  "inReplyTo": "https://photos.example/video/8943",
+  "location": "https://objectstorage.example/place/l7ChrJOCXEatCCJCBuis0",
+  "nameMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "preview": {
+    "type": "Link",
+    "href": "urn:uuid:b7c3d631-654d-405b-9097-7227d06c29ab",
+    "mediaType": "image/png",
+    "rel": "canonical"
+  },
+  "published": "2021-11-10T07:34:21Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/user/rio/collection/3101df11-11bf-4757-afc4-200d47a745c6"
+  },
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2023-09-17T12:55:24Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    "https://aggregator.example/hashtag/4OJUWeGyTxo27QoIgQmIK",
+    {
+      "type": "Note",
+      "id": "did:key:zBzAjNqLMTkmR4VqNL4ZxI",
+      "name": "#seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:XF0Kt1sgnkwWyegyVGkxV",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Category",
+      "id": "https://calendar.example/categories/composting",
+      "name": "Composting",
+      "inScheme": "https://w3id.org/fep/2fa1#Topic"
+    }
+  ],
+  "to": "urn:uuid:59c4f49c-59c7-4591-a0bf-04f75f9a6c38",
+  "url": [
+    "https://relay.example/user/rio/video/c747010e-3b27-452e-8816-469cb03d8301",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/kai/video/8943",
+      "attributedTo": [
+        {
+          "type": "Service",
+          "id": "https://objectstorage.example/user/kai/actor/1264",
+          "name": "Rio Okafor",
+          "preferredUsername": "sam"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:c64013b8-94ca-4ba0-9a1c-e8f2f7c22b17",
+          "mediaType": "image/png",
+          "rel": "canonical"
+        }
+      ],
+      "hreflang": "de",
+      "mediaType": "video/mp4",
+      "preview": [
+        "https://relay.example/link/wf3WCvVOW0hyFcdkCLZ0v",
+        {
+          "type": "Page",
+          "id": "https://relay.example/note/VFFs7M6JcaUUD1U1OCFXM"
+        },
+        {
+          "type": "Link",
+          "href": "https://calendar.example/user/mika/link/8943",
+          "mediaType": "image/png"
+        }
+      ],
+      "rel": "tag:chat.example,2025:link/8943",
+      "width": 8151
+    }
+  ]
+}

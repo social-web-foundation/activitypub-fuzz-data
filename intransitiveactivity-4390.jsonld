@@ -1,0 +1,111 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://objectstorage.example/intransitiveactivity/4390",
+  "type": "IntransitiveActivity",
+  "altitude": 42.194,
+  "attachment": [
+    "https://social.example/intransitiveactivity/01GG25QH7CC7Z40PX6M18ERZM5",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/xu/intransitiveactivity/e522e5f0-021b-4486-bdf7-a3c437133a6a"
+    }
+  ],
+  "audience": "did:key:zsNwVxiNUgC0HqlR4Yjxtr",
+  "bcc": "did:key:zayzGMycFBIP8jAApYJNNS",
+  "cc": [
+    {
+      "type": "Person",
+      "id": "https://files.example/actor/01K0GQ2D04K024B5870TG06V9E",
+      "name": "Nova Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://gateway.example/user/sam/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "tag:objectstorage.example,2025:actor/5678",
+      "name": "Xu Mbeki",
+      "inbox": "https://files.example/user/dev/inbox"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT11H36M8S",
+  "endTime": "2024-10-16T00:05:10Z",
+  "inReplyTo": [
+    "https://relay.example/user/xu/intransitiveactivity/4390",
+    "https://objectstorage.example/intransitiveactivity/j2zo9f0rzbNqrhfk9HQvc"
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Ana's greenhouse",
+      "latitude": 50.8346,
+      "longitude": 160.1336
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/place/710de6d5-c63d-498c-85cf-5737208fa86b"
+    }
+  ],
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "origin": [
+    "https://objectstorage.example/intransitiveactivity/4390",
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/01JE46S106WW1ERCD8X2ZXVJF2"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/intransitiveactivity/4390"
+    }
+  ],
+  "published": "2024-11-01T20:56:52Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/objects/6444e670-739e-4626-86df-532e2d205000"
+  },
+  "result": [
+    {
+      "type": "Page",
+      "id": "tag:files.example,2025:note/600"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/mika/intransitiveactivity/4390",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "target": {
+    "type": "Document",
+    "id": "did:plc:Twr3HzFTqAluahbwht32K",
+    "name": "greenhouse"
+  },
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/HmZDHrcwqAy7-rCmTWw4r",
+      "name": "Dev Okafor",
+      "inbox": "https://aggregator.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c9c24d7f-d7bb-4f81-9b0d-3f5509ecbed7",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2021-01-27T12:56:56Z",
+  "url": {
+    "type": "Link",
+    "href": "did:plc:j7RhcgsX9bSIbBmy91oUA",
+    "hreflang": "ga",
+    "mediaType": "audio/mpeg",
+    "rel": "https://gateway.example/objects/ef993448-bacd-4417-844b-f4b7ca8c4c45",
+    "width": 3334
+  }
+}

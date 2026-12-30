@@ -1,0 +1,152 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/user/kai/undo/49",
+  "type": [
+    "Undo",
+    "Action"
+  ],
+  "actor": "did:web:chat.example:users:quinn",
+  "altitude": 77.6027,
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/8452",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/mymbHv6HibWIXtJvn91n2",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/dev/actor/299cdc17-6d40-490f-9ea4-9df999546058",
+    "mediaType": "image/png",
+    "rel": "alternate"
+  },
+  "bcc": [
+    "https://social.example/actor/3532",
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/Y5rS6y7WR2vlfybgYBlNo",
+      "name": "Ana Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/3909",
+      "rel": "alternate"
+    }
+  ],
+  "bto": {
+    "type": "Service",
+    "id": "urn:uuid:a70f455f-36e0-42a7-a147-68edec910c01",
+    "name": "Ana Okonkwo",
+    "inbox": "https://microblog.example/user/dev/inbox"
+  },
+  "context": [
+    {
+      "type": "Article",
+      "id": "https://relay.example/user/kai/note/b259f0a7-0e2f-4932-87c8-a8ca5f19c1b8"
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:b5d32c4a-d060-4dd2-a44a-c4c5fd5be73b",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "https://social.example/user/lin/note/8235",
+      "name": "compost",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "urn:uuid:75d13c7f-c7b8-4464-b2d6-fae1e3e82873",
+      "name": "perennials",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "endTime": "2025-05-07T04:10:10Z",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/Ezg1rA9JcAxDjoK9cd1XU",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Article",
+      "id": "urn:uuid:3662e66c-5ee9-497a-aef1-0ad4683b9574",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "icon": [
+    "https://social.example/media/UEtqnwsvU5MRdXJBGTUN2.jpg",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/P7avVoNTiaL30mr0peP1z.jpg"
+    }
+  ],
+  "image": [
+    "https://gateway.example/media/_6MDcmqlX6JROqsYPvlSs.jpg",
+    "https://aggregator.example/media/SGymY1WiO6_9SdqR2Fhlm.jpg"
+  ],
+  "inReplyTo": "https://objectstorage.example/undo/01FWZA2YWEZ1DJMHBDZND2QZP1",
+  "instrument": [
+    "https://objectstorage.example/user/dev/undo/4f6d09de-363f-4553-9f7d-74b151b6940c",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/7663fc04-edad-4424-a41d-2da5c3dc3bbf",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    {
+      "type": "Article",
+      "id": "https://calendar.example/user/lin/note/2035",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/6716"
+    }
+  ],
+  "published": "2021-07-23T06:46:47Z",
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:0897ae78-b846-4262-9639-10f6bd9861f8"
+  },
+  "result": {
+    "type": "Article",
+    "id": "https://microblog.example/note/9308"
+  },
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/bbcode"
+  },
+  "summaryMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "tag": [
+    "urn:uuid:9848bd6e-1007-45d3-8234-757472f6f24d",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/kai/hashtag/6521d868-2328-4bac-81fe-01cb89d643e2",
+      "mediaType": "text/html"
+    }
+  ],
+  "updated": "2023-01-17T08:26:31Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

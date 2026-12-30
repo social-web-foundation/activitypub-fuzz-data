@@ -1,0 +1,146 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/a427",
+    {
+      "source": "as:source",
+      "target": {
+        "@id": "as:target",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/user/ana/announce/d66e46bc-4b7b-4030-84c1-9d72591d30ec",
+  "type": "Announce",
+  "actor": [
+    "https://calendar.example/actor/01NPSJ7K1RV5J1MGEQ3TMP8D0J",
+    {
+      "type": "Link",
+      "href": "did:plc:Xn28JZU7JUFEYWobaPtfz",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "attachment": {
+    "type": "Link",
+    "href": "https://gateway.example/announce/jyaGFh9iqkrveOwkC8JJ-",
+    "mediaType": "video/mp4"
+  },
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "did:key:zFsxxfTxABX2jAXkMaSsRt",
+      "name": "Dev Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/dev/actor/6427"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/user/dev/actor/5016",
+      "name": "Xu Balogun",
+      "inbox": "https://chat.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:3e2430bb-25a8-4372-a5d0-dd02309f656b",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bto": [
+    "https://relay.example/actor/nBSFFgZ3Q0DzSjjIwvIK4",
+    {
+      "type": "Organization",
+      "id": "did:key:zTXFywWopwAXAkRdRL8E7p",
+      "name": "Kai Mbeki",
+      "preferredUsername": "lin"
+    }
+  ],
+  "contentMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "duration": "PT10H44M35S",
+  "endTime": "2023-02-14T14:41:02Z",
+  "icon": [
+    "https://chat.example/media/uS0nQnnMaVxzeN-9tCLOm.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/2z9e4Li8I9W882aqdflwe.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/WLseRMzsgL8tpuONPpWDz.jpg"
+    }
+  ],
+  "image": "https://objectstorage.example/media/l3ARy-QVs3hpPyFPzmvER.jpg",
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/objects/b4dcbf26-d59b-4045-8d64-7dd2afd7e2d9"
+    },
+    {
+      "type": "Page",
+      "id": "did:key:zClCBeQsYNAObDHsTYwpcq",
+      "name": "apiary"
+    }
+  ],
+  "instrument": [
+    "did:plc:pbY6RBdz4MJeT9fNhOLFP",
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/4041",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "location": [
+    "https://photos.example/objects/b445aeef-8619-4b57-adbf-26efb4caa987",
+    {
+      "type": "Place",
+      "name": "Dev's allotment",
+      "latitude": 29.2469,
+      "longitude": -21.5245
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": {
+    "type": "ServerMove",
+    "actor": "https://origin.example/actor",
+    "object": "https://origin.example/.well-known/server-migration/1"
+  },
+  "origin": "https://photos.example/user/ana/announce/5620",
+  "published": "2026-01-16T22:48:24Z",
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:83a299b5-cfdf-493a-8a86-1bbe91d29ef7"
+  },
+  "result": "tag:chat.example,2026:announce/5620",
+  "startTime": "2024-06-17T21:19:11Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    "https://aggregator.example/user/ana/hashtag/eabf1b39-b27f-4926-9cf2-21e313add544",
+    {
+      "type": "Note",
+      "id": "tag:aggregator.example,2025:hashtag/5620",
+      "name": "#vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/mika/hashtag/5620",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "target": [
+    "https://photos.example/announce/xzkV0zo4vFPfJPs9teg0e",
+    {
+      "type": "Link",
+      "href": "did:key:zdkqAUQvzKBbPaCpEtMCuL"
+    }
+  ],
+  "to": "https://objectstorage.example/actor/01F4BGA7B4ADETKHYDGJYFSQPT",
+  "updated": "2021-01-20T21:45:49Z"
+}

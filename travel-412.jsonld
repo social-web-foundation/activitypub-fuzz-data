@@ -1,0 +1,216 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "urn:uuid:fa4ef14f-f15a-403c-bd75-cc3a56f65e87",
+  "type": "Travel",
+  "actor": [
+    {
+      "type": "Person",
+      "id": "https://social.example/objects/de388011-c8e6-45c6-842b-e5061632ae94",
+      "name": "Ana Okafor",
+      "preferredUsername": "mika",
+      "inbox": "https://gateway.example/user/mika/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/user/quinn/actor/5853",
+      "name": "Nova Balogun",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Organization",
+      "id": "did:plc:AqwWAYxyaa348QHpn4G6G",
+      "name": "Mika Mbeki",
+      "inbox": "https://photos.example/user/xu/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://calendar.example/user/nova/actor/fd1811e2-951a-48ed-b7d5-9926e0daf7f8",
+      "name": "Lin Okafor"
+    }
+  ],
+  "altitude": -50.2652,
+  "audience": [
+    "https://microblog.example/actor/7139",
+    {
+      "type": "Group",
+      "id": "https://microblog.example/objects/9aafe49e-e144-4441-b2dc-9d7588e3dd55",
+      "name": "Nova Balogun",
+      "preferredUsername": "ana"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://calendar.example/actor/mUUM5Hh3IlXGPe660Mvj9",
+    "mediaType": "video/mp4"
+  },
+  "cc": [
+    "https://calendar.example/user/dev/actor/7947",
+    {
+      "type": "Service",
+      "id": "tag:objectstorage.example,2025:actor/1220",
+      "name": "Xu Mbeki",
+      "inbox": "https://gateway.example/user/nova/inbox"
+    }
+  ],
+  "duration": "PT7H20M8S",
+  "icon": {
+    "type": "Link",
+    "href": "https://photos.example/media/sINLr0nVAIi8tdYRFeu4H.jpg"
+  },
+  "inReplyTo": [
+    "https://chat.example/user/quinn/travel/412",
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/objects/73e80d7e-8cd1-4105-af3b-ae471f9b74ae",
+      "name": "polytunnel",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Page",
+      "id": "https://files.example/user/kai/note/4950",
+      "name": "apiary"
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:1c34b0b5-bdbe-48a6-9247-85cb486af035",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/user/dev/note/2870",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:e1e2718b-a4eb-492a-b25c-4405802c5063"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Sam's bench",
+      "latitude": -9.7217,
+      "longitude": -157.9036
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:356cd902-13f8-4844-b895-813522abc556"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "origin": "https://files.example/user/sam/travel/48d230e4-3373-4e6e-8167-87fc4dd7e4aa",
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/fMRya5pb20ZL2SN8wdxYU",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/nova/travel/c4a2b01b-41e0-42b4-a3cf-b1f4a26c553a",
+      "mediaType": "text/html"
+    }
+  ],
+  "published": "2025-06-12T07:29:30Z",
+  "startTime": "2024-01-02T02:11:29Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/user/rio/actor/a9e4743d-daa5-49e2-b672-670d2bf119b3",
+      "name": "Lin Dlamini",
+      "attributedTo": [
+        "https://calendar.example/actor/T7esOvMn3QeySQ2IlUrsO",
+        {
+          "type": "Application",
+          "id": "https://gateway.example/actor/CC5psJIpKjbcvan51lTwO",
+          "name": "Rio Okafor",
+          "preferredUsername": "quinn"
+        }
+      ],
+      "hreflang": "de",
+      "rel": "https://aggregator.example/objects/f5bc97b3-6329-4327-9bc5-b73b0c3a5b95"
+    },
+    {
+      "type": "Mention",
+      "href": "https://photos.example/actor/5835",
+      "name": "Rio Dlamini",
+      "height": 1643,
+      "hreflang": "fr",
+      "preview": [
+        "https://relay.example/user/kai/mention/412",
+        {
+          "type": "Page",
+          "id": "https://relay.example/objects/7f1d10b7-bd14-459c-b0d7-4c6016036dfb"
+        },
+        {
+          "type": "Link",
+          "href": "tag:photos.example,2024:mention/412",
+          "mediaType": "text/plain"
+        }
+      ]
+    },
+    {
+      "type": "Mention",
+      "href": "tag:calendar.example,2024:actor/351",
+      "name": "Ana Okonkwo",
+      "height": 3220,
+      "hreflang": "mi",
+      "mediaType": "video/mp4",
+      "preview": "https://calendar.example/objects/e11b1938-21d7-4f77-8ba1-6996bfa686ca",
+      "width": 9010
+    },
+    {
+      "type": "Mention",
+      "href": "https://calendar.example/user/xu/actor/7282",
+      "name": "Nova Okonkwo",
+      "attributedTo": [
+        "https://aggregator.example/actor/9653",
+        {
+          "type": "Link",
+          "href": "https://social.example/objects/4e9afbce-0d28-48a6-a043-a3a74167669f",
+          "rel": "canonical"
+        }
+      ],
+      "height": 592,
+      "hreflang": "de",
+      "mediaType": "image/jpeg",
+      "preview": {
+        "type": "Document",
+        "id": "urn:uuid:2e914a83-cc51-4c26-954d-b1b7d7ae5ece",
+        "content": "Rainwater barrels line the north fence by the tool shed."
+      },
+      "rel": "https://social.example/user/quinn/mention/ff66e9a0-990a-4786-97c4-040957a2d52b"
+    }
+  ],
+  "to": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:3597269e-012e-4348-99e9-9cf1f7507a71",
+      "name": "Rio Dlamini",
+      "inbox": "https://chat.example/user/quinn/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/4678",
+      "name": "Nova Okafor",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Service",
+      "id": "tag:chat.example,2026:actor/2358",
+      "name": "Quinn Balogun"
+    }
+  ],
+  "updated": "2020-02-20T02:31:09Z",
+  "undoActivity": "https://calendar.example/undo/DBogqY5sYZNZayqq9E4v3"
+}

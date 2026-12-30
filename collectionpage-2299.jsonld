@@ -1,0 +1,202 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://gateway.example/user/nova/collectionpage/3e318fcf-618d-4f2d-8911-aa166ce89033",
+  "type": "CollectionPage",
+  "items": [
+    {
+      "type": "Page",
+      "id": "https://chat.example/user/mika/note/3108"
+    },
+    {
+      "type": "Document",
+      "id": "https://files.example/user/mika/note/2e837aa4-2f2e-484a-9ea8-2511f8f06c8d",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "did:key:zlYYExJp3qwt1K8QWgSpAw",
+      "name": "orchard",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "totalItems": 3,
+  "partOf": {
+    "type": "Collection",
+    "id": "https://relay.example/user/kai/collection/2299"
+  },
+  "attachment": "https://chat.example/collectionpage/01KF6SFCZRZD7DHZ7P7Z5EHZHY",
+  "attributedTo": [
+    "tag:gateway.example,2024:actor/169",
+    {
+      "type": "Person",
+      "id": "https://relay.example/actor/K_NuJfY3l4T8DbXlrxTG4",
+      "name": "Nova Balogun",
+      "inbox": "https://aggregator.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/9425",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/01ND99KZR11EE34X6P4NTZTQXK",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "sam",
+      "inbox": "https://microblog.example/user/mika/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/01EYNK7T41P869QCCYD01GHRYM",
+      "name": "Mika Okafor",
+      "preferredUsername": "lin"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/sam/actor/9701",
+    "mediaType": "text/plain",
+    "rel": "preview"
+  },
+  "cc": {
+    "type": "Link",
+    "href": "urn:uuid:7b8e2f5d-a274-4c8a-bc78-dda88af2ada2",
+    "mediaType": "text/html"
+  },
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/01P3WKG81VVTSJYGWP0GKRKWTB",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/Oc6M5xHajTByk1_C7THZa",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Page",
+      "id": "did:key:zhMXSneXikJHUTsVMJ1vY5",
+      "name": "perennials",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "duration": "PT4H59M34S",
+  "endTime": "2025-05-16T03:27:31Z",
+  "first": {
+    "type": "CollectionPage",
+    "id": "did:plc:sanzs4EvPOwjJ2u2nuEQZ",
+    "partOf": "https://photos.example/user/dev/collection/13192d03-4198-452e-926c-5f81b2fd38db"
+  },
+  "generator": "https://files.example/collectionpage/01PQ82ENKNJ0AKRF2T7PX45TT7",
+  "icon": [
+    "https://photos.example/media/HE7tpTiyy6dtOaYynI5Oa.jpg",
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/nMYQkS-2WoZ-HyDuPk9qR.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/tmg87qsWpMm1ubN7jHrnN.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/m2Wb6jxxrH2hypqXOCYqK.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/tZx4J9bRaoPC3KEWf4HDW.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/hIV97izbgyY3BPyibpd7Z.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "https://files.example/place/01M352F0K3FT87P34RCCZ32S5S",
+    "mediaType": "application/ld+json",
+    "rel": "alternate"
+  },
+  "mediaType": "text/plain",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "next": {
+    "type": "Link",
+    "href": "https://microblog.example/page/01KSS4M7GSH0VV93VXFWWT0JKJ",
+    "mediaType": "image/png",
+    "rel": "alternate"
+  },
+  "prev": "https://gateway.example/objects/4c6032dc-e464-42a7-a157-11b1b4f24d61",
+  "preview": [
+    "tag:gateway.example,2025:collectionpage/2299",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/1202",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/546d9cee-aa21-480f-b476-b2bc92a81deb",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "published": "2019-10-25T10:24:12Z",
+  "replies": "https://aggregator.example/user/quinn/collection/5fff4be6-284d-4589-89f7-d01aa98f2fa2",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2020-05-18T15:27:40Z",
+  "summaryMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://files.example/actor/01MCHT6JRSEX3RS67CNBPW805M",
+    "name": "Mika Okonkwo",
+    "attributedTo": {
+      "type": "Group",
+      "id": "https://social.example/actor/01MNMWY5ZS4X82ZTCXXGMD7JWD",
+      "name": "Sam Okafor"
+    },
+    "preview": [
+      {
+        "type": "Link",
+        "href": "https://relay.example/objects/328a230f-d19e-4cda-b285-87675e5d9a8f"
+      },
+      {
+        "type": "Link",
+        "href": "tag:photos.example,2025:mention/2299"
+      },
+      {
+        "type": "Link",
+        "href": "https://microblog.example/mention/cbSOwDJ249yA3lcMEmIVB",
+        "mediaType": "application/ld+json",
+        "rel": "alternate"
+      }
+    ],
+    "rel": "https://gateway.example/objects/9db7f7e4-3947-414b-ab24-c7ce2db471c3"
+  },
+  "to": "https://objectstorage.example/user/quinn/actor/1790",
+  "url": [
+    "https://gateway.example/user/ana/collectionpage/2299",
+    "https://gateway.example/user/ana/collectionpage/9f7a1d7b-46be-46af-8ef4-2442c42120f0",
+    "https://microblog.example/collectionpage/t_MnripS58wHXwtNUtOLL"
+  ],
+  "networkTime": 1379045012812252921
+}

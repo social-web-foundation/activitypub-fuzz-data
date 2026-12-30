@@ -1,0 +1,172 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AskAction": "https://schema.org/AskAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/user/mika/question/ee227034-cc05-4dc9-a5cc-7262f2e32076",
+  "type": [
+    "Question",
+    "AskAction"
+  ],
+  "actor": [
+    "https://calendar.example/actor/gRXZGn2erIAl-S7VHNr2o",
+    "https://files.example/actor/8784",
+    "urn:uuid:0a5301a7-fe3a-42d3-b7bb-9ccbc357a96e",
+    "https://gateway.example/user/ana/actor/69471c85-229a-4a7d-ad70-ce9ea14b7a6f"
+  ],
+  "altitude": 77.0686,
+  "attributedTo": "https://relay.example/actor/01GZ6D65HTD8XXNCDKDA9TS5EZ",
+  "audience": [
+    "did:plc:BHGxlmTLYHybSXecpSgla",
+    "urn:uuid:881021a8-5192-4f38-b1c4-1a5d45874a99"
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "tag:calendar.example,2025:actor/4567",
+      "name": "Rio Dlamini",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Group",
+      "id": "https://photos.example/actor/01EKDH7S2VCM4HXVJQ5NR8PFZG",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "kai",
+      "inbox": "https://calendar.example/user/dev/inbox"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/user/mika/actor/3929",
+      "name": "Nova Dlamini",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/kai/actor/2695",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "cc": {
+    "type": "Person",
+    "id": "https://calendar.example/objects/e37ff3c2-d01f-4bf8-a6d3-b8c408acba0f",
+    "name": "Ana Balogun",
+    "preferredUsername": "ana"
+  },
+  "context": {
+    "type": "Link",
+    "href": "tag:objectstorage.example,2025:question/7995"
+  },
+  "duration": "PT7H34M43S",
+  "icon": [
+    "https://photos.example/media/wBtSp2Xe7szEAe94FC9tA.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/YmdrU2IRn94vh4M_CKZLr.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/lin/question/86ecab09-e015-4c40-a1e3-542ff33db629"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:question/7995",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "instrument": [
+    "https://files.example/objects/0cf34be1-87c6-462b-8d4e-5482a5c609ef",
+    {
+      "type": "Note",
+      "id": "tag:files.example,2024:note/3754",
+      "name": "polytunnel",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "ga": "The collective votes on new plots every equinox. (ga)"
+  },
+  "origin": {
+    "type": "Note",
+    "id": "https://microblog.example/user/rio/note/2082",
+    "name": "seedlings"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "tag:photos.example,2024:collection/7995"
+  },
+  "result": [
+    "tag:calendar.example,2025:question/7995",
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/ana/note/4124b5be-dc8c-4073-83aa-9e55580b5cb1",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/question/ZbLTb4Wj7qoNX93p9Em1s",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "startTime": "2024-08-27T12:34:18Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/fb557bef-fd93-4834-babc-05a0618f7604",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:6d7c4a5f-53b7-426e-8a74-2ca92b6e8281"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/hashtag/7995"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zDhR1pLdAiL4A9fsrNhdWz",
+      "mediaType": "text/plain"
+    }
+  ],
+  "target": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/PXvDys-7fY2UfER3jDbPa",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/01HQM8279QV5FNMHBVAVT9NF42",
+      "name": "apiary",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "to": [
+    "https://photos.example/actor/AJfkXYpOxoqxfyyR_Au57",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/actor/6203",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "updated": "2023-05-18T18:28:35Z",
+  "url": "https://files.example/user/rio/question/1be79a90-74c7-4167-b80e-c7e11a8f69ca",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

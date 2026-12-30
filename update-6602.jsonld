@@ -1,0 +1,249 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "UpdateAction": "https://schema.org/UpdateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/update/Pwc4sm5sriS9wyeEjA9sH",
+  "type": [
+    "Update",
+    "UpdateAction"
+  ],
+  "actor": [
+    {
+      "type": "Application",
+      "id": "https://microblog.example/user/quinn/actor/2401",
+      "name": "Lin Dlamini",
+      "inbox": "https://gateway.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c95e0f0b-1c02-4584-b9bc-45fd73c3ecc4",
+      "mediaType": "text/plain"
+    }
+  ],
+  "altitude": 29.9887,
+  "attachment": {
+    "type": "Page",
+    "id": "https://social.example/note/b99m5lKpvXCZKg0qR-KqY"
+  },
+  "audience": [
+    "urn:uuid:8a3678ba-e7fd-4590-896a-0f9715b3d757",
+    {
+      "type": "Organization",
+      "id": "did:key:zmEDFTyRKlxNejmSnBECBM",
+      "name": "Rio Mbeki",
+      "inbox": "https://calendar.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:actor/1797",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://photos.example/actor/8959",
+    "mediaType": "audio/mpeg",
+    "rel": "webmention"
+  },
+  "cc": {
+    "type": "Organization",
+    "id": "https://gateway.example/user/kai/actor/8286",
+    "name": "Lin Okafor"
+  },
+  "context": {
+    "type": "Link",
+    "href": "https://calendar.example/user/quinn/update/6602"
+  },
+  "duration": "PT2H58M36S",
+  "endTime": "2019-05-08T19:06:23Z",
+  "generator": [
+    "urn:uuid:7398a756-b329-41a8-b0be-dd6153c58408",
+    {
+      "type": "Document",
+      "id": "https://microblog.example/objects/73219dfe-77d7-4919-a5f0-b93f6ae44052",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/update/6602",
+      "rel": "enclosure"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/Ftgsad_IWSEDWYOnl7Kef.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/4jI5YKvcJLsIhfnL71ndQ.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/ZZwoNIiKBrAFGysnUEubq.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/QG9WprpAqXErVPw_FJYTg.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "instrument": [
+    "urn:uuid:a9f32918-111f-405f-845d-606601a288df",
+    "tag:chat.example,2026:update/6602",
+    "https://aggregator.example/objects/9c5fe2ed-f74d-44ee-a1c4-cb42f5fad5d6",
+    "https://calendar.example/objects/d384e510-a74a-4e03-aac7-e050753d8b9a"
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Dev's greenhouse",
+      "latitude": 51.3582,
+      "longitude": -110.4675
+    },
+    {
+      "type": "Place",
+      "name": "Rio's greenhouse",
+      "latitude": -17.1083,
+      "longitude": 165.9872
+    }
+  ],
+  "mediaType": "text/plain",
+  "object": [
+    "https://social.example/update/6602",
+    "https://files.example/update/duxL3LgRN1bgXYfJr08He"
+  ],
+  "origin": [
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/01MP1EH7CW5Z6STX6TBA5GD7DG",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/objects/e0bee7d0-7017-45d8-ad2c-9f8bed94e226",
+      "name": "compost"
+    }
+  ],
+  "published": "2022-08-05T15:02:25Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/collection/01FPYN5AGDZZ4RAJVAK4CV679K"
+  },
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-12-03T00:06:48Z",
+  "summaryMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "tag": [
+    "https://chat.example/user/sam/hashtag/7d476158-5f02-4435-b7b6-3900dcdc74d9",
+    "urn:uuid:7f864887-bbc3-409f-b02a-8dcd95e21c0b"
+  ],
+  "target": [
+    "https://relay.example/objects/d382e958-2da6-46bd-8e98-6fc80ca90192",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/ana/note/e40031cb-0c4e-4510-8cd1-9a8a0fba93b7",
+      "name": "apiary"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/a70f4fb2-5419-42ba-b2d7-04ac11125bb7",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/lin/actor/9ceff56e-9b04-44a5-a5e9-1b8670d3b551"
+    }
+  ],
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/8debe4fa-7979-4e68-bdae-c5f7e3c8fe0c",
+      "height": 6242,
+      "hreflang": "mi",
+      "nameMap": {
+        "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+        "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+      },
+      "rel": "https://objectstorage.example/link/vafCCbqPegUHrlqRqh6Sg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/mika/update/5584faac-b0d1-47e3-aa82-82f640f2f763",
+      "height": 4543,
+      "hreflang": "ga",
+      "name": "The collective votes on new plots every equinox.",
+      "preview": "https://microblog.example/link/6602"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:b78d6e15-dd00-4b2c-b3b2-30e0d2fd3320",
+      "attributedTo": [
+        {
+          "type": "Service",
+          "id": "https://chat.example/actor/9642",
+          "name": "Xu Okonkwo",
+          "preferredUsername": "kai"
+        },
+        {
+          "type": "Person",
+          "id": "https://chat.example/actor/2814",
+          "name": "Rio Balogun",
+          "preferredUsername": "sam"
+        }
+      ],
+      "mediaType": "audio/mpeg",
+      "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+      "rel": "https://objectstorage.example/user/kai/link/3cf7824c-289f-4f29-b65a-2f334276b2a1"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:f71d80ba-4de3-442e-895d-a227cad6a8c4",
+      "attributedTo": [
+        {
+          "type": "Link",
+          "href": "https://chat.example/user/mika/actor/1243",
+          "mediaType": "image/png",
+          "rel": "enclosure"
+        },
+        {
+          "type": "Link",
+          "href": "https://calendar.example/actor/9pejyJ1yGHJtYcKjtvD9n",
+          "mediaType": "audio/mpeg"
+        },
+        {
+          "type": "Link",
+          "href": "tag:gateway.example,2026:actor/593",
+          "mediaType": "image/png",
+          "rel": "webmention"
+        },
+        {
+          "type": "Link",
+          "href": "https://objectstorage.example/objects/2cb9f332-9da3-4b6e-bc11-fd564b686ca0",
+          "rel": "alternate"
+        }
+      ],
+      "height": 6763,
+      "rel": "did:plc:9TUwh4nx3iF4dSKIb2nfB"
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

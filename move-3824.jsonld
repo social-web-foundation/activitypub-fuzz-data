@@ -1,0 +1,164 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://relay.example/user/sam/move/83f4b57f-1765-4eda-b37f-e6b5d4a7188f",
+  "type": [
+    "Move",
+    "Activity"
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/beb88e14-65e8-4214-b3f9-0b58795e7560",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:2e637d6b-de9b-40b1-ae48-a18edf524cb8",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "audience": [
+    "https://social.example/actor/74CIQs3buzsmPbalRWdT8",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:1cbf6f35-c558-4f97-a3eb-2beda2be3fc0",
+      "name": "Rio Dlamini",
+      "preferredUsername": "ana"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://chat.example/user/nova/actor/5adfc4b2-509e-4ce7-84b1-8b8a07f91cf1",
+      "name": "Lin Okafor",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Group",
+      "id": "tag:social.example,2024:actor/849",
+      "name": "Ana Dlamini",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Organization",
+      "id": "tag:calendar.example,2025:actor/1499",
+      "name": "Nova Mbeki",
+      "inbox": "https://relay.example/user/lin/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "tag:files.example,2026:actor/7809",
+      "name": "Sam Balogun",
+      "preferredUsername": "kai"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/objects/7761327b-8c2a-44a9-900e-af11e325e82b",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/4122",
+      "mediaType": "text/plain"
+    }
+  ],
+  "context": {
+    "type": "Link",
+    "href": "urn:uuid:f51b6ab5-336e-43c2-a1fb-0e24d91b0286",
+    "rel": "enclosure"
+  },
+  "duration": "PT4H34M31S",
+  "endTime": "2023-10-18T12:40:45Z",
+  "generator": [
+    "https://aggregator.example/user/sam/move/e32b7346-fa7e-4c06-9c97-f80887033427",
+    "urn:uuid:eb06de08-63c7-46f9-a376-e306a4b36f29",
+    "https://calendar.example/user/lin/move/3824",
+    "https://files.example/move/_OfIemd6V1CjHaZnGFWVS"
+  ],
+  "icon": [
+    "https://relay.example/media/HNuf8wBelKRLI0BiZiJGB.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/YdKJzku6SE-3j10NbGzWK.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://gateway.example/media/1VGVk-LHAklqsMdV49taQ.jpg"
+  },
+  "inReplyTo": [
+    "https://chat.example/move/01M3SHVC5VXW8V45CG1BGQH0BT",
+    "https://social.example/user/nova/move/3824",
+    "https://photos.example/move/01KHNP9FAKEWGEEXN3Z85WRW27"
+  ],
+  "mediaType": "image/png",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/4879",
+      "name": "apiary",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/move/3824",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "preview": {
+    "type": "Document",
+    "id": "urn:uuid:f067a269-3f65-4f61-ae54-22aad27104c2",
+    "name": "gardening",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "published": "2019-09-09T13:00:58Z",
+  "replies": "https://microblog.example/collection/9tWutUN29B1B6hfUXgpXL",
+  "result": [
+    "https://calendar.example/move/01MFT6RXEMH2P7DAGRD6279H1C",
+    {
+      "type": "Document",
+      "id": "tag:aggregator.example,2026:note/9575",
+      "name": "greenhouse"
+    }
+  ],
+  "startTime": "2023-08-07T09:07:59Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    "https://files.example/hashtag/yLVIwTSzzh4gef6a4jmQT",
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:hashtag/3824",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "target": "https://relay.example/move/3824",
+  "to": [
+    "https://objectstorage.example/objects/2f0fd0b1-f5e4-4a33-9fae-0bd9151a84d8",
+    {
+      "type": "Person",
+      "id": "did:web:photos.example:users:quinn",
+      "name": "Rio Balogun",
+      "preferredUsername": "nova",
+      "inbox": "https://social.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01GWTHA245WW5B4VN1FM0SPCVM",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "url": "https://photos.example/objects/71fc342b-1b3a-4891-a123-c138d13b0bb9"
+}

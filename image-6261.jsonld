@@ -1,0 +1,143 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/336f"
+  ],
+  "id": "https://photos.example/objects/98294be1-a893-4cfe-9e11-42168ba4aa49",
+  "type": "Image",
+  "altitude": -37.3666,
+  "attachment": [
+    "tag:relay.example,2026:image/6261",
+    {
+      "type": "Document",
+      "id": "did:web:aggregator.example:users:sam",
+      "name": "perennials",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:af37d87d-445c-478a-a410-60f7844bb6d3",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://photos.example/user/quinn/actor/22d40fed-5c3d-4c11-949a-836772bdc82e"
+  },
+  "bto": [
+    "did:web:chat.example:users:kai",
+    {
+      "type": "Person",
+      "id": "https://files.example/objects/af636929-58d2-404f-8ae0-0007b3ba7ab7",
+      "name": "Mika Dlamini",
+      "preferredUsername": "ana",
+      "inbox": "https://aggregator.example/user/ana/inbox"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Group",
+      "id": "urn:uuid:1281e3db-a4dc-40e0-995b-69ebb60e7fb6",
+      "name": "Ana Mbeki"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/user/quinn/actor/9731",
+      "name": "Sam Okafor"
+    },
+    {
+      "type": "Service",
+      "id": "did:plc:YEdUWCvuhTQota319c8AE",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "mika"
+    }
+  ],
+  "contentMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "context": [
+    "https://calendar.example/user/dev/image/387cf03a-e966-45c2-b87e-1f0653b53ed7",
+    {
+      "type": "Note",
+      "id": "did:key:zxZQ2XBwWrhaHSIeaitm2F",
+      "name": "orchard",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/image/BQYpK0A51zl-IqY7uGx5q",
+      "rel": "preview"
+    }
+  ],
+  "endTime": "2025-03-11T13:24:15Z",
+  "generator": "https://relay.example/image/ovW2nX8RnIbXEOGp1HcUK",
+  "icon": "https://social.example/media/xvzZJanGKllLkrCaxXm4Z.jpg",
+  "inReplyTo": [
+    "urn:uuid:0a52dd88-3c05-4a23-baa8-adbb2570ad02",
+    {
+      "type": "Link",
+      "href": "https://relay.example/image/01F625W54AKJR3WVMC68ABV59J",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Rio's garden",
+    "radius": 46.11,
+    "units": "inches"
+  },
+  "mediaType": "video/mp4",
+  "nameMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "de": "A rooftop garden feeds the office through the winter. (de)"
+  },
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/AihL5nNu7lbX8CK7ryBBb",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:7ca371b8-e86d-4504-8b41-0a1ec240bea4",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "published": "2025-07-05T14:54:20Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:web:calendar.example:users:kai"
+  },
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://files.example/hashtag/6261",
+      "name": "#harvest"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:mika",
+      "mediaType": "text/plain"
+    }
+  ],
+  "to": [
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/user/xu/actor/5994404c-302b-4d7c-8219-521a6e6380eb",
+      "name": "Ana Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:kai"
+    }
+  ],
+  "updated": "2024-08-19T18:11:12Z",
+  "coauthors": [
+    {
+      "id": "https://chat.example/authorizations/UO5rWpOSWS-_cNU4lUM2f"
+    }
+  ]
+}

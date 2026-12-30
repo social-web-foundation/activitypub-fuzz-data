@@ -1,0 +1,133 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "TravelAction": "https://schema.org/TravelAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/travel/01GK69NQF11HP5Y84SXAD624PZ",
+  "type": [
+    "Travel",
+    "TravelAction"
+  ],
+  "attachment": [
+    "https://relay.example/user/sam/travel/516",
+    {
+      "type": "Link",
+      "href": "urn:uuid:f4d9b9e9-6fdf-4e96-8787-824796e8ad8c"
+    }
+  ],
+  "attributedTo": [
+    "https://calendar.example/actor/01MF3H6FCM7657K7XRYGQYB2BY",
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/2655",
+      "name": "Mika Dlamini",
+      "preferredUsername": "xu"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/kai/actor/7607",
+    "rel": "alternate"
+  },
+  "bcc": {
+    "type": "Organization",
+    "id": "https://microblog.example/actor/36dD8IR8yaj9sdLakKiz1",
+    "name": "Sam Okonkwo"
+  },
+  "bto": [
+    {
+      "type": "Group",
+      "id": "https://relay.example/objects/a313e525-7543-42da-9f0f-5f635d8cf71b",
+      "name": "Rio Balogun",
+      "inbox": "https://photos.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/4793"
+    }
+  ],
+  "cc": "https://social.example/actor/4221",
+  "context": {
+    "type": "Link",
+    "href": "tag:microblog.example,2024:travel/516",
+    "mediaType": "video/mp4",
+    "rel": "canonical"
+  },
+  "duration": "PT2H47M7S",
+  "endTime": "2019-12-10T00:18:56Z",
+  "generator": [
+    "https://objectstorage.example/travel/DGrJkiuE6SablJtAxtQnU",
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/01JZV3QS6FSZN6MZARWZHE27JP"
+    }
+  ],
+  "icon": "https://objectstorage.example/media/Ty5gZtCoK1QQwkZTUbgRa.jpg",
+  "image": [
+    "https://social.example/media/oFnPhbpSaFwWWP_jtpZ3E.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/ug2ZADEdm5TE9RE_ysEVm.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/r19hJQTqqKWDk7elsuVH0.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Note",
+    "id": "https://photos.example/note/ZVVwRuADELAtGqi1IGek3",
+    "name": "perennials"
+  },
+  "instrument": [
+    "https://photos.example/user/ana/travel/516",
+    {
+      "type": "Note",
+      "id": "https://files.example/user/xu/note/00fcd85e-1da5-4eb1-9b62-30911c6757a2",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "origin": [
+    {
+      "type": "Document",
+      "id": "tag:aggregator.example,2025:note/4582",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c3c9f860-b839-4a5c-8c67-f6b279498f18",
+      "rel": "canonical"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:travel/516",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/sam/travel/516",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/travel/516"
+    }
+  ],
+  "published": "2022-07-08T03:31:04Z",
+  "replies": "https://microblog.example/user/kai/collection/767b7d93-75e5-4df6-b9c3-84ee4e18d135",
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "target": "tag:chat.example,2025:travel/516",
+  "to": "https://files.example/actor/01KPSK1AZERAR5BDQD4AD0TN3V",
+  "updated": "2026-09-10T17:20:55Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

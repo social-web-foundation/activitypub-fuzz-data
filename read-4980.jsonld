@@ -1,0 +1,139 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/user/sam/read/f6edac46-4cbf-4052-b393-87f843e08e7e",
+  "type": "Read",
+  "actor": [
+    "https://photos.example/objects/fdb23a5c-f311-4591-bf11-930cdfb6c05a",
+    {
+      "type": "Group",
+      "id": "https://microblog.example/objects/89d9be8a-bb27-4666-b6ea-f567ea075028",
+      "name": "Dev Dlamini"
+    }
+  ],
+  "altitude": 60.0571,
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "did:web:microblog.example:users:mika",
+      "name": "Ana Dlamini",
+      "inbox": "https://files.example/user/ana/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/objects/4a8c4028-f91d-4d61-b7c1-b335a00ce778",
+      "name": "Dev Okafor"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://files.example/objects/0b0b67a3-a057-444e-b95f-76f1f58c3f4e",
+      "name": "Mika Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/4c665ffd-04d8-4afc-8dfd-7023d8eff1a0",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://gateway.example/actor/5012"
+  },
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": {
+    "type": "Link",
+    "href": "did:web:objectstorage.example:users:nova",
+    "rel": "enclosure"
+  },
+  "duration": "PT11H40M44S",
+  "endTime": "2021-01-02T03:27:11Z",
+  "generator": "https://chat.example/read/01P5KD9ZZM03G08H2G77QXAQYQ",
+  "icon": [
+    "https://files.example/media/QMinWqW60hmkTlypxoJuH.jpg",
+    {
+      "type": "Link",
+      "href": "https://social.example/media/Z3OQm4VdtuY5pjf1Yq6Xe.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://files.example/read/LNBrMW1E6ToFF4QsQRarf",
+    "rel": "enclosure"
+  },
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/1881",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/objects/3bd5bc04-5bd2-476c-9df2-14cdc1b2f6d8",
+      "name": "orchard"
+    }
+  ],
+  "location": [
+    "https://objectstorage.example/place/4980",
+    "https://objectstorage.example/place/2XsCw84AfCaYUj-4U4NfK",
+    "did:web:chat.example:users:kai"
+  ],
+  "nameMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+  },
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://social.example/user/kai/read/c06d4389-099a-4725-8601-4014f2655e65",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/read/4980"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/read/GOfAdzDOH1PWqlr4Ebyhr",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "origin": "https://aggregator.example/read/01GC9EBJG15EMQZNZ8QKPMNHYH",
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/01GR82JYW092EFDYQBKFQF3ZJ9"
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2025:read/4980",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/collection/UBKnqdr1qMUyU_APqc66o"
+  },
+  "result": {
+    "type": "Link",
+    "href": "https://photos.example/user/lin/read/4980",
+    "mediaType": "image/jpeg"
+  },
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2026-02-07T01:31:32Z",
+  "summaryMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "tag": [
+    "https://photos.example/objects/f7c6c277-e591-43e7-ad01-4d4efb3a72b8",
+    {
+      "type": "Note",
+      "id": "did:web:calendar.example:users:nova",
+      "name": "#polytunnel"
+    }
+  ]
+}

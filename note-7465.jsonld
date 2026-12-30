@@ -1,0 +1,130 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/0837"
+  ],
+  "id": "tag:relay.example,2025:note/7465",
+  "type": "Note",
+  "altitude": 19.7308,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/note/7465",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/note/BSlkLQPPCzfiixgoWkHII"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Person",
+      "id": "https://relay.example/actor/zPlj3oVMxkjU5SruBxKy3",
+      "name": "Ana Okafor",
+      "preferredUsername": "quinn",
+      "inbox": "https://social.example/user/xu/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/objects/2d15184b-1c1b-43bf-be07-a3c2540d314a",
+      "name": "Lin Dlamini",
+      "inbox": "https://relay.example/user/dev/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://relay.example/user/nova/actor/a556540a-12ba-40ad-b50a-0927106d922c",
+      "name": "Kai Dlamini",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Service",
+      "id": "urn:uuid:6af777c1-95d7-4226-ad14-f79358b690ed",
+      "name": "Kai Mbeki",
+      "preferredUsername": "sam",
+      "inbox": "https://files.example/user/kai/inbox"
+    }
+  ],
+  "audience": [
+    "urn:uuid:9abcf136-9f67-4230-8115-43b6b86b30e9",
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/objects/4b18678e-30fd-4a2f-bcc2-f07e1b662557",
+      "name": "Xu Mbeki"
+    }
+  ],
+  "bto": {
+    "type": "Organization",
+    "id": "tag:files.example,2026:actor/3893",
+    "name": "Sam Dlamini"
+  },
+  "duration": "PT9H41M1S",
+  "endTime": "2025-06-24T19:52:16Z",
+  "generator": {
+    "type": "Page",
+    "id": "urn:uuid:771d3ab5-7cd8-435a-ac55-0b700cf10725",
+    "name": "vermiculture",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "image": {
+    "type": "Image",
+    "url": "https://calendar.example/media/4Yc0Rzx3n1tFH3-MH6pQr.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    "https://gateway.example/note/01HWBPVJGQH038MHTH780RN481",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/nova/note/b88d29e2-3855-4931-8373-e98b0b44f657",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/quinn/note/7465",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": "did:key:zJBvAu8U6tAMJ7lV0QhAJy",
+  "mediaType": "image/jpeg",
+  "published": "2020-05-19T16:02:21Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/user/xu/collection/a018f088-44ba-4bb4-8d08-2fccf6da349f"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2026-03-21T13:23:14Z",
+  "summaryMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "tag": [
+    "tag:aggregator.example,2025:hashtag/7465",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/8242e7f3-1b17-407c-90c3-f95c82e7e368",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "to": {
+    "type": "Service",
+    "id": "https://aggregator.example/actor/8hjZFupVm9zPQH1dH4Q5u",
+    "name": "Lin Mbeki",
+    "inbox": "https://photos.example/user/mika/inbox"
+  },
+  "updated": "2019-11-05T14:50:11Z",
+  "purpose": "request",
+  "publishes": {
+    "type": "Intent",
+    "id": "tag:relay.example,2025:note/7465#primary",
+    "action": "transfer",
+    "resourceConformsTo": "https://relay.example/resources/hM6OMeEomITp1P4JkomXQ",
+    "resourceQuantity": {
+      "hasUnit": "one",
+      "hasNumericalValue": "8"
+    }
+  }
+}

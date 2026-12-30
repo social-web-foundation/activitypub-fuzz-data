@@ -1,0 +1,207 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://gateway.example/user/nova/add/9883",
+  "type": "Add",
+  "actor": [
+    "did:web:calendar.example:users:mika",
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/objects/803f8ce6-55bf-4a66-a9a3-8c03e60d7454",
+      "name": "Rio Balogun",
+      "preferredUsername": "dev",
+      "inbox": "https://objectstorage.example/user/quinn/inbox"
+    }
+  ],
+  "attachment": [
+    "urn:uuid:b94ccc80-2a52-46e4-b572-b7ed2ce1c73d",
+    {
+      "type": "Link",
+      "href": "https://chat.example/add/01KSE6ECYH324GKCD0CDZ2PJCH",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "audience": {
+    "type": "Service",
+    "id": "https://relay.example/user/quinn/actor/2255",
+    "name": "Nova Okonkwo",
+    "preferredUsername": "rio"
+  },
+  "bcc": [
+    "urn:uuid:01c59fc4-08db-4252-92ae-ebf2636a785a",
+    {
+      "type": "Group",
+      "id": "tag:relay.example,2024:actor/2122",
+      "name": "Kai Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01KZ9P5QZNCJA0ZS10CSNNQ1N8",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bto": "as:Public",
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": [
+    "urn:uuid:b939c9d7-fabb-45d0-91cd-3fd5e199c9b8",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/objects/350ea667-c710-43f4-89d4-58b62d46db7b",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/add/01KJFYADZV66Y29QYZDFSATKCT",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "duration": "PT9H50M48S",
+  "endTime": "2026-05-04T17:14:24Z",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/EGGGp51VoHvw5FQsT_SZu.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/fL43xzEcCulFE1pyfnQQx.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/8Siln-que8YMnEABn5P4i.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/b7jmOZy7CPv6fInYAoWdx.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://relay.example/media/EFx3MCSGl3Gm6Steet742.jpg",
+    "mediaType": "image/png"
+  },
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/add/MfvcCzgNJQdYh0KdIw7VQ",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/dev/add/9883",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/0efde3c4-1b0d-4ed6-b798-e7a364801c54",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/rio/add/9883",
+      "mediaType": "text/html"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Nova's allotment",
+      "latitude": 18.7003,
+      "longitude": 6.078
+    },
+    {
+      "type": "Place",
+      "name": "Rio's greenhouse"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "origin": [
+    "tag:relay.example,2025:add/9883",
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/quinn/note/f537994a-c4bf-4474-b15b-68538e46ccac"
+    }
+  ],
+  "replies": "https://photos.example/collection/01GYEQ6R5TM171JKC9M42319G9",
+  "result": [
+    "did:plc:mfiIPpMSkzxQDKvVpiJxQ",
+    {
+      "type": "Link",
+      "href": "https://social.example/add/01PYSBWR7H2RDFVXRXW90D19GC",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "startTime": "2022-12-09T07:35:18Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": {
+    "type": "Note",
+    "id": "https://calendar.example/hashtag/m4vLX4p7LdocCAt8nCLPz",
+    "name": "#harvest"
+  },
+  "target": {
+    "type": "Link",
+    "href": "https://calendar.example/user/ana/add/9cb24d0c-1688-4d51-9153-1747a36241bd",
+    "mediaType": "text/plain"
+  },
+  "to": [
+    "urn:uuid:cc7778de-4315-4f3c-8299-16ff4242a04c",
+    {
+      "type": "Application",
+      "id": "https://gateway.example/actor/01PJJ6GKZMZ627Z29A5371W2VA",
+      "name": "Nova Mbeki",
+      "preferredUsername": "ana"
+    }
+  ],
+  "updated": "2020-12-07T05:21:26Z",
+  "url": [
+    "https://objectstorage.example/add/01K2CTN5YZXF3H0H5403J04DF1",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/add/144e666a-44e9-4940-9150-61320e8324c2",
+      "attributedTo": [
+        {
+          "type": "Group",
+          "id": "https://microblog.example/user/xu/actor/1826",
+          "name": "Dev Okonkwo"
+        },
+        {
+          "type": "Group",
+          "id": "did:key:zQlusQKEVDc85As8gf0FCn",
+          "name": "Mika Balogun",
+          "preferredUsername": "lin"
+        },
+        {
+          "type": "Application",
+          "id": "https://chat.example/actor/0MQ-pJwbwfy03KkNBmN-6",
+          "name": "Xu Okafor",
+          "preferredUsername": "nova"
+        },
+        {
+          "type": "Person",
+          "id": "tag:social.example,2024:actor/8738",
+          "name": "Quinn Balogun",
+          "preferredUsername": "kai",
+          "inbox": "https://aggregator.example/user/quinn/inbox"
+        }
+      ],
+      "height": 895,
+      "hreflang": "ga",
+      "preview": {
+        "type": "Page",
+        "id": "https://gateway.example/objects/d20bc770-de14-4bf1-9f2c-8cdec2673f33"
+      }
+    }
+  ],
+  "undoActivity": "https://microblog.example/undo/fRWhSJaLByvax4M5KY7Al"
+}

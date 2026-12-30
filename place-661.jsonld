@@ -1,0 +1,169 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "schema": "https://schema.org/",
+      "geo": "https://schema.org/geo",
+      "GeoCoordinates": "https://schema.org/GeoCoordinates"
+    }
+  ],
+  "id": "https://objectstorage.example/place/01M9PT7FSQJCPBMJE2458ZZWX7",
+  "type": [
+    "Place",
+    "schema:Place"
+  ],
+  "altitude": -44.0905,
+  "attachment": [
+    "https://aggregator.example/place/01GCAM2DMBNMN5DS4ZYP8NGB40",
+    "https://relay.example/user/dev/place/661"
+  ],
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/ZXM1F3dnZDbGOO932GSQ9",
+      "name": "Rio Okafor",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Person",
+      "id": "https://social.example/user/lin/actor/6574",
+      "name": "Dev Balogun",
+      "preferredUsername": "dev",
+      "inbox": "https://photos.example/user/dev/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "urn:uuid:711f709d-8e5e-4846-a53d-26de4fd50b69",
+      "name": "Dev Okonkwo"
+    },
+    {
+      "type": "Person",
+      "id": "did:web:files.example:users:mika",
+      "name": "Lin Okafor",
+      "preferredUsername": "dev"
+    }
+  ],
+  "audience": [
+    "https://objectstorage.example/actor/2605",
+    "https://microblog.example/actor/01PGT1KVD2ADD1D18XNNB7NTB7",
+    "did:key:zWANcBzqC9QBBmE965rvxu"
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "did:key:zEAJNIVGMvOKv4p8jqBSWv",
+      "name": "Nova Dlamini",
+      "inbox": "https://objectstorage.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zG1LybRgkjLzCmPHcptiVU",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": "as:Public",
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": "tag:microblog.example,2026:place/661",
+  "duration": "PT9H2M40S",
+  "endTime": "2023-02-17T17:02:54Z",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/UCBI4E_dPBRDho72lDQrm.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/WwiZDrjuG4WBTKbnfcOx-.jpg"
+    }
+  ],
+  "inReplyTo": "tag:relay.example,2024:place/661",
+  "latitude": -86.7442,
+  "location": "https://objectstorage.example/place/01PXBX4JQVK5SMGDB55PMQ1C4Q",
+  "longitude": 70.2429,
+  "mediaType": "video/mp4",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "preview": [
+    "https://gateway.example/place/6Ob4uJD4RHOc3dFuhvSyJ",
+    {
+      "type": "Page",
+      "id": "https://chat.example/user/nova/note/383e2e09-01b2-4967-8cd8-a10b38d2c514",
+      "name": "perennials",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "published": "2019-01-18T02:43:36Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:relay.example,2026:collection/661"
+  },
+  "startTime": "2025-11-23T21:46:28Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    "https://gateway.example/user/xu/hashtag/661",
+    {
+      "type": "Note",
+      "id": "tag:objectstorage.example,2025:hashtag/661",
+      "name": "#apiary"
+    }
+  ],
+  "to": [
+    "did:plc:NtUNsrCKgg7FfRRHwam9J",
+    {
+      "type": "Service",
+      "id": "tag:social.example,2024:actor/8432",
+      "name": "Mika Balogun",
+      "preferredUsername": "rio"
+    }
+  ],
+  "updated": "2023-07-24T03:47:45Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://files.example/place/01K5883S57YJ2J0H43M38YEX8R",
+      "attributedTo": [
+        "https://chat.example/user/lin/actor/53a4c8e9-bc68-49da-9b7c-25327a5500a1",
+        {
+          "type": "Person",
+          "id": "https://relay.example/actor/01GVKHSCWTDFK5VRGJRG8MA8Q6",
+          "name": "Sam Balogun",
+          "preferredUsername": "rio"
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/objects/f1a11938-f275-460c-8f60-46f5f3b880d9",
+          "mediaType": "image/jpeg"
+        }
+      ],
+      "height": 493,
+      "hreflang": "mi",
+      "width": 5256
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:b763bda6-4d08-47c3-a2f2-6e735a6c54b8",
+      "attributedTo": "https://calendar.example/actor/2343",
+      "hreflang": "mi",
+      "mediaType": "video/mp4",
+      "width": 3773
+    }
+  ],
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Work",
+      "vcard:Pref"
+    ],
+    "vcard:street-address": "6564 Cedar Ave",
+    "vcard:locality": "Fairview",
+    "vcard:region": "ON",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "24924"
+  },
+  "geo": {
+    "type": "GeoCoordinates",
+    "schema:latitude": -86.7442,
+    "schema:longitude": 70.2429
+  }
+}

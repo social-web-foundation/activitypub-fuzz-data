@@ -1,0 +1,203 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "RejectAction": "https://schema.org/RejectAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://files.example/reject/5553",
+  "type": [
+    "Reject",
+    "Activity",
+    "RejectAction"
+  ],
+  "actor": [
+    "https://chat.example/user/sam/actor/6549",
+    {
+      "type": "Organization",
+      "id": "https://files.example/user/ana/actor/d9ddd540-4485-437e-bca5-66cb612da85b",
+      "name": "Nova Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/628cc42b-9fe4-4d30-b06b-dc9529106050",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "altitude": 3.396,
+  "audience": [
+    "tag:social.example,2024:actor/1852",
+    {
+      "type": "Application",
+      "id": "https://microblog.example/actor/QyGnc1qQszKlIzIvTGij3",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01GZH02Q1K4MD2QCCMR1CH87KD"
+    }
+  ],
+  "bcc": [
+    "https://relay.example/actor/01JSC8S5BXSEX0XB70T6JYN3GZ",
+    {
+      "type": "Group",
+      "id": "https://social.example/user/quinn/actor/9414",
+      "name": "Sam Mbeki"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/actor/1RfX80xj-mCBDyAhyU6S5",
+      "name": "Nova Balogun",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01MGS4BFRQB8PB3GXTK4YGCEYM"
+    }
+  ],
+  "cc": {
+    "type": "Application",
+    "id": "https://photos.example/objects/8941a5d7-29a1-403e-9b02-dda8fd0e227c",
+    "name": "Quinn Dlamini",
+    "preferredUsername": "dev"
+  },
+  "contentMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "en": "The collective votes on new plots every equinox. (en)"
+  },
+  "context": {
+    "type": "Document",
+    "id": "did:web:photos.example:users:kai",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "duration": "PT2H29M19S",
+  "endTime": "2021-07-24T10:17:56Z",
+  "generator": [
+    "https://aggregator.example/objects/3cf7e7be-68d5-46b0-ad23-d72414d5b48e",
+    {
+      "type": "Article",
+      "id": "https://calendar.example/user/lin/note/a8d51c45-e695-4b98-9821-1d1a7307a5fc"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2026:reject/5553",
+      "mediaType": "text/html"
+    }
+  ],
+  "icon": [
+    "https://relay.example/media/-kwTXUvTvKB2rSjPCkjGU.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/OP2ZB0Lgo_KcEj6jKv-Nz.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    "https://objectstorage.example/user/sam/reject/5553",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/nova/note/1183"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "origin": {
+    "type": "Link",
+    "href": "https://social.example/reject/01H3A5D5KTJM61CFVCJSYHT18R"
+  },
+  "preview": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/quinn/reject/5553",
+    "mediaType": "application/ld+json"
+  },
+  "published": "2026-08-25T23:50:39Z",
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:c1dda3b9-1a48-45df-832a-eb6903e1d95b"
+  },
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2024-04-03T02:24:20Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/user/mika/actor/f89f23be-213d-4914-8e54-be96103cf48a",
+      "name": "Dev Okonkwo",
+      "height": 2256,
+      "preview": [
+        {
+          "type": "Link",
+          "href": "urn:uuid:66be8961-bf80-4b26-a6c2-16b9cd177ca7"
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/mention/5553",
+          "mediaType": "application/ld+json",
+          "rel": "preview"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:fa127f6d-8cc5-4c8f-a982-eda0caa7f37e",
+          "rel": "canonical"
+        },
+        {
+          "type": "Link",
+          "href": "https://gateway.example/mention/5553",
+          "mediaType": "text/plain"
+        }
+      ],
+      "rel": "https://relay.example/user/mika/mention/5553",
+      "width": 5084
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:2e852647-ad56-457b-86da-41659487e6da",
+      "name": "#vermiculture"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/lin/reject/f3a07a9d-6177-4e73-b3e2-afc25977b8a3",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/24eafa16-98de-4d80-8aad-162618e7641a",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:7edd6d22-ef5d-4481-998f-733af2fe5a81",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01HZP6E4PHYCXNPXEXFJVVV5B0",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2026:actor/8726",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "updated": "2025-05-24T08:56:23Z",
+  "url": "did:web:relay.example:users:kai",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

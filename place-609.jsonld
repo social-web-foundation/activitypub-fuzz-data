@@ -1,0 +1,148 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://files.example/user/sam/place/3528a3cd-9ebe-47d3-8d53-ebf335a83b5d",
+  "type": [
+    "Place",
+    "vcard:Location"
+  ],
+  "accuracy": 8.74,
+  "attachment": [
+    "https://microblog.example/user/rio/place/364b4074-c52c-4b96-aa18-e18bd7c01801",
+    "tag:calendar.example,2025:place/609",
+    "tag:objectstorage.example,2025:place/609"
+  ],
+  "attributedTo": [
+    "tag:objectstorage.example,2026:actor/5825",
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/s_W22JWb1_6dWNWpDgMxe",
+      "name": "Lin Mbeki",
+      "inbox": "https://relay.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:actor/6237",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://microblog.example/user/dev/actor/b93a050c-e71e-4867-8b6e-3eb42e3b9191",
+      "name": "Ana Dlamini"
+    },
+    {
+      "type": "Application",
+      "id": "https://relay.example/actor/01G83T77XDPN364XYYZ2C1BR9A",
+      "name": "Kai Okafor",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Person",
+      "id": "urn:uuid:8f308f23-ac28-4a7d-a6fd-20277cbfaf67",
+      "name": "Nova Dlamini",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Person",
+      "id": "https://social.example/actor/281",
+      "name": "Sam Okafor",
+      "preferredUsername": "nova",
+      "inbox": "https://chat.example/user/kai/inbox"
+    }
+  ],
+  "bto": [
+    "https://aggregator.example/user/quinn/actor/ca20f5f0-a459-4acc-9fd9-ba607275c81d",
+    {
+      "type": "Service",
+      "id": "https://calendar.example/actor/QO7-SpciX9bS9w4DAO6zV",
+      "name": "Xu Okafor"
+    }
+  ],
+  "cc": [
+    "https://gateway.example/actor/6779",
+    "https://files.example/user/lin/actor/50cf3a2a-d1a6-40d3-959f-aa29cb0014dc",
+    "urn:uuid:016c2a54-1623-4873-a7bc-35b75eeda4b0"
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": "https://social.example/place/609",
+  "endTime": "2026-04-25T18:50:55Z",
+  "generator": "https://calendar.example/objects/d81785d7-9fe8-4487-bab5-6e2e2b0138ac",
+  "icon": [
+    "https://aggregator.example/media/2DSJTBtRcBg4fNPjBCy_8.jpg",
+    "https://relay.example/media/jyPkc0skIzRvbVPKXAoZ2.jpg",
+    "https://photos.example/media/Hry12Nl3FD-6p9HQa8mkd.jpg"
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://calendar.example/user/quinn/place/609",
+    "mediaType": "text/html",
+    "rel": "enclosure"
+  },
+  "latitude": -72.1733,
+  "location": [
+    {
+      "type": "Place",
+      "name": "Rio's greenhouse",
+      "latitude": -29.9692,
+      "longitude": 64.695,
+      "radius": 114.86,
+      "units": "feet"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/sam/place/5c8d9138-517f-4e47-a35b-20038b82ef49",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "longitude": 19.5699,
+  "mediaType": "application/ld+json",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "preview": [
+    "https://relay.example/place/r5mpz6q8aJNuQit81iYZM",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/place/4b9e6395-23d7-41c2-a5fc-a7b206cedf7a",
+      "mediaType": "image/png"
+    }
+  ],
+  "published": "2022-09-20T17:06:20Z",
+  "radius": 177.94,
+  "replies": {
+    "type": "Collection",
+    "id": "https://social.example/collection/01P7REYSB2CW3SGN3YCGE8WSRD"
+  },
+  "startTime": "2023-01-22T11:32:09Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    "urn:uuid:d27a15e1-5c30-4c9d-9eea-8b3d77896456",
+    {
+      "type": "Note",
+      "id": "https://files.example/user/xu/hashtag/f6c3ecc0-4c94-41f7-a8bd-87d0c77a0427",
+      "name": "#polytunnel"
+    }
+  ],
+  "units": "feet",
+  "updated": "2020-03-09T15:20:17Z",
+  "url": [
+    "urn:uuid:56f5b093-52ab-43c1-9421-1f07b3ade9d5",
+    "https://relay.example/user/nova/place/823d56f2-ef43-439e-a7f2-b47907a5132a",
+    "https://relay.example/user/kai/place/f5c45495-30f8-4a33-b2b5-9960d89a6c50"
+  ],
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "1078 Maple Ave",
+    "vcard:locality": "Fairview",
+    "vcard:region": "NY",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "84110"
+  },
+  "networkTime": 15349645886642016535
+}

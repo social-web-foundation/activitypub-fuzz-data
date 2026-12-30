@@ -1,0 +1,189 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "did:web:gateway.example:users:nova",
+  "type": "Announce",
+  "actor": [
+    "https://chat.example/actor/01NCHV8E41C12HQBBHZRWE2R2F",
+    "https://calendar.example/actor/4680"
+  ],
+  "altitude": 21.6334,
+  "attachment": [
+    "did:web:microblog.example:users:ana",
+    {
+      "type": "Page",
+      "id": "https://chat.example/user/xu/note/3907",
+      "name": "orchard"
+    }
+  ],
+  "bcc": [
+    "urn:uuid:dcb0fdf9-ef56-48fd-899b-e8ae7bf41e7e",
+    {
+      "type": "Person",
+      "id": "tag:calendar.example,2026:actor/357",
+      "name": "Quinn Balogun",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/dev/actor/6073",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "bto": [
+    "urn:uuid:4082f67a-a866-4ccc-8db8-802d1f994495",
+    {
+      "type": "Person",
+      "id": "https://microblog.example/actor/8902",
+      "name": "Xu Dlamini",
+      "preferredUsername": "rio"
+    }
+  ],
+  "cc": [
+    "https://objectstorage.example/objects/d17b6361-203a-451a-8d2d-a8c2cad73090",
+    {
+      "type": "Application",
+      "id": "https://calendar.example/user/sam/actor/b17c2902-db9f-45ca-9771-cec7baf4f69d",
+      "name": "Dev Balogun",
+      "preferredUsername": "rio"
+    }
+  ],
+  "context": [
+    "https://gateway.example/user/sam/announce/ff1049d8-ad06-49b4-8be6-f382c703cf3f",
+    {
+      "type": "Document",
+      "id": "did:plc:G1qCrAbrRXhqQVLsEVjs2",
+      "name": "orchard",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:9a29fdd6-3edb-44b5-86d0-bd19e05466fb",
+      "mediaType": "image/png"
+    }
+  ],
+  "endTime": "2024-03-27T08:22:20Z",
+  "generator": {
+    "type": "Article",
+    "id": "https://files.example/note/2580",
+    "name": "orchard"
+  },
+  "icon": {
+    "type": "Link",
+    "href": "https://objectstorage.example/media/B2APS_SeMMvFDc5SMKfwU.jpg"
+  },
+  "image": [
+    "https://relay.example/media/Cv3UrhYIZQFmNpMrLO0eE.jpg",
+    "https://aggregator.example/media/PrrP9l_-E7euz-b9Fz4ij.jpg"
+  ],
+  "inReplyTo": [
+    "https://gateway.example/announce/01MCNQX94J8J3DD5XBXE0D2240",
+    {
+      "type": "Page",
+      "id": "https://social.example/objects/94ee0629-26d9-4240-9754-f44e19291c13",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/nova/announce/f209d396-154f-4db4-9f9b-9d2a5c1b2645",
+      "mediaType": "text/html"
+    }
+  ],
+  "instrument": [
+    "https://aggregator.example/announce/8584",
+    "https://gateway.example/user/rio/announce/90dcb44a-a90f-4017-8548-cd0153b24993",
+    "https://photos.example/user/sam/announce/3f4acdcb-3438-4a71-92e3-6a8df99cb6b3",
+    "did:plc:TqxiFEpp2qx5StqjjYwg7"
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Ana's garden",
+      "latitude": -36.4984,
+      "longitude": -81.6605
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/place/01J1NAJH93BNT2N9YJHV4SVVRX"
+    }
+  ],
+  "mediaType": "image/png",
+  "nameMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "ga": "The collective votes on new plots every equinox. (ga)"
+  },
+  "object": {
+    "type": "Link",
+    "href": "did:plc:xmd3UXMteyMbwXn1tjlFS",
+    "mediaType": "text/plain"
+  },
+  "preview": "https://photos.example/objects/274f64aa-32ce-47b0-83a7-5fda11f7689e",
+  "published": "2024-02-15T04:48:26Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:microblog.example,2024:collection/8584"
+  },
+  "result": "urn:uuid:3253a3ee-4fbb-4c4f-860c-2e737f6ff09c",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    "https://social.example/objects/2c83114b-d9a6-4872-9cc1-db2c75fa701d",
+    "tag:relay.example,2025:hashtag/8584"
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/announce/2f2d3c59-c5d5-4805-8c50-65d180826892",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/announce/mv88rEre0rHjZDnvjJzx7",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "to": [
+    "https://social.example/objects/3cf82fc4-2192-4118-99bb-e900bf46a50c",
+    {
+      "type": "Service",
+      "id": "https://relay.example/user/xu/actor/1418",
+      "name": "Lin Okonkwo"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2024-07-02T20:39:31Z",
+  "url": [
+    "https://microblog.example/announce/8584",
+    {
+      "type": "Link",
+      "href": "urn:uuid:cb61485c-1288-4d49-b42a-5ba703990e29",
+      "attributedTo": [
+        {
+          "type": "Application",
+          "id": "did:plc:WExws4snnYL3TUysq7RRj",
+          "name": "Sam Okonkwo"
+        },
+        {
+          "type": "Link",
+          "href": "https://microblog.example/actor/01M5JZYHMQHQVATPB6P1QP1ZZH",
+          "mediaType": "text/plain"
+        }
+      ],
+      "hreflang": "mi",
+      "preview": [
+        "https://photos.example/user/lin/link/316532ec-711e-4fce-8138-6a488ec67e30",
+        "https://social.example/link/eLceIOKdJH7OKZ_ZFAXr1",
+        "tag:calendar.example,2024:link/8584"
+      ],
+      "rel": "https://aggregator.example/link/mvoea3QDoysL7x7zDhXBn",
+      "width": 6707
+    }
+  ]
+}

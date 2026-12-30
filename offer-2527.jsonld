@@ -1,0 +1,162 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/offer/2527",
+  "type": [
+    "Offer",
+    "Action"
+  ],
+  "altitude": -61.1801,
+  "attachment": [
+    "https://calendar.example/objects/fac9696c-fc7d-4f72-87f0-92469d5b3984",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/sam/offer/2527",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/actor/8404",
+      "name": "Mika Okonkwo",
+      "inbox": "https://social.example/user/sam/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "tag:objectstorage.example,2025:actor/4004",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "kai"
+    }
+  ],
+  "bcc": "https://objectstorage.example/actor/01G44AK2KTXEHNP0CCFYGBE8ZD",
+  "bto": [
+    "https://files.example/actor/01MWCGN87CKZJ8AP9QK78HKMPP",
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/01NPVH6EGJ0N3K8CVSNE7W2K6K",
+      "name": "Quinn Dlamini",
+      "inbox": "https://aggregator.example/user/nova/inbox"
+    }
+  ],
+  "cc": {
+    "type": "Person",
+    "id": "https://gateway.example/objects/087e0837-df83-43e3-9f24-21796decc689",
+    "name": "Sam Mbeki"
+  },
+  "duration": "PT10H59M6S",
+  "generator": {
+    "type": "Link",
+    "href": "https://social.example/offer/2527",
+    "mediaType": "video/mp4"
+  },
+  "image": [
+    "https://chat.example/media/ripk2tYocqAfRFHCFp2Di.jpg",
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/DCki_1x0pS1L9jA1P3ciX.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2024:offer/2527",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/xu/offer/cc13ab68-91cf-482f-8e19-26822d0dbe7e",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:6430d49d-2f05-415e-828b-509eafd82dfa",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Xu's greenhouse",
+    "latitude": -10.5897,
+    "longitude": 65.5932,
+    "radius": 1.89,
+    "units": "inches"
+  },
+  "origin": {
+    "type": "Link",
+    "href": "https://relay.example/offer/NA_U5u-DvcFM_V44Mz8et",
+    "rel": "enclosure"
+  },
+  "result": [
+    "did:plc:YyLjfn7pdlSa0BgWLlRbW",
+    "https://files.example/offer/u-IxFm915X6Pz6VCoRVI6"
+  ],
+  "startTime": "2020-11-05T18:52:11Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "to": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:aa60d717-b656-4983-9614-1fc00065fc79",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/Jt6Ss_itmL4IjkFzCdiLf",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "updated": "2019-05-14T04:12:47Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/offer/2527",
+      "attributedTo": [
+        "urn:uuid:1382ff5a-18d3-4410-afdc-d51517f26cf8",
+        {
+          "type": "Service",
+          "id": "did:plc:FHp1m1gPCIX2nPf4liBLr",
+          "name": "Xu Okonkwo"
+        }
+      ],
+      "hreflang": "en",
+      "preview": "https://chat.example/user/ana/link/2527",
+      "width": 7717
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/xu/offer/2527",
+      "height": 5523,
+      "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/offer/Q0H8aKWaL2V31vl2mMhPW",
+      "attributedTo": [
+        "urn:uuid:335bec9d-4be2-4c8e-8856-7bedcbda2018",
+        {
+          "type": "Link",
+          "href": "did:plc:yfYdszGriwUxzuE3PBQqe",
+          "mediaType": "audio/mpeg"
+        }
+      ],
+      "mediaType": "audio/mpeg",
+      "nameMap": {
+        "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+        "de": "Compost turning day falls on the first Saturday of May. (de)"
+      },
+      "width": 4788
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

@@ -1,0 +1,168 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/user/sam/flag/775f3421-efb4-4cb4-a076-cca1443e2882",
+  "type": [
+    "Flag",
+    "Action"
+  ],
+  "attributedTo": [
+    "https://calendar.example/user/mika/actor/5018",
+    "https://calendar.example/actor/7876"
+  ],
+  "audience": "https://files.example/actor/MDcSWiONn6RWw7l21SzkX",
+  "cc": {
+    "type": "Group",
+    "id": "https://gateway.example/actor/8774",
+    "name": "Sam Dlamini"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/flag/2ANacLj_iGW7JnUtr4R0S",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:flag/5113",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/flag/mKsBJEEEKFcg9iQmXSWCa",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/dev/flag/5113",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "duration": "PT9H11M56S",
+  "generator": [
+    "https://aggregator.example/flag/5113",
+    {
+      "type": "Note",
+      "id": "urn:uuid:3b005796-ef4f-43b4-ab15-1413b57af994",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/tMfEnyMIcJdfoF0ZDIJWK.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/_AP8T_1icSbrwwPASVJsx.jpg"
+    }
+  ],
+  "image": [
+    "https://calendar.example/media/THWpEShYyS4v_pKkzi4Iq.jpg",
+    {
+      "type": "Image",
+      "url": "https://files.example/media/BNmaWsHD8kEH69BW2EZdH.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://microblog.example/user/mika/flag/e79175db-8918-4782-82ef-f33a6501e311",
+    "mediaType": "text/html"
+  },
+  "instrument": [
+    {
+      "type": "Page",
+      "id": "did:web:relay.example:users:quinn"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:microblog.example:users:quinn"
+    }
+  ],
+  "location": [
+    "urn:uuid:47a08072-0ae2-49cf-a055-29f19d831c2a",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/xu/place/6982d153-9223-451e-9b3a-b18e92d24613",
+      "mediaType": "text/html"
+    }
+  ],
+  "nameMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "object": [
+    "https://files.example/flag/01HC66WMT2EVNEJRKBKEKAQEDJ",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/3b33d2b0-6488-4ecf-9a2a-2954961e9e3c",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/kLtG-JrgE6pcEvMlEzFJR",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/flag/5113",
+      "rel": "canonical"
+    }
+  ],
+  "published": "2019-01-03T08:20:08Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/collection/wQlhogMOQi68GJeH2EfZe"
+  },
+  "result": [
+    "https://objectstorage.example/flag/01HBB5D5GAVJWAMVB3720PWY5Y",
+    {
+      "type": "Page",
+      "id": "https://files.example/note/01FYHET00SSK8S9H6E7QX49ZBF",
+      "name": "perennials",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/913c5f68-49c0-4086-ae17-450a65a92674",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/hashtag/01KW6F52HJQ8EM40VVZ16NJ31D",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/505fc24d-b801-4b04-acb3-8af5d500b59e",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "target": {
+    "type": "Document",
+    "id": "did:web:aggregator.example:users:ana"
+  },
+  "updated": "2026-05-08T03:57:14Z",
+  "url": "urn:uuid:2a905f50-2fde-4694-a7f1-89067b21e4a1",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

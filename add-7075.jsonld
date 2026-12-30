@@ -1,0 +1,114 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "did:web:files.example:users:lin",
+  "type": "Add",
+  "actor": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/ebea6e23-c793-4111-be7e-b30a0b39739d"
+  },
+  "altitude": 65.4953,
+  "attributedTo": {
+    "type": "Group",
+    "id": "https://photos.example/actor/33VyOnXOBN-27xTmG8Yls",
+    "name": "Mika Balogun"
+  },
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://gateway.example/objects/f6ad2bda-1e91-4b53-83c1-72733ede5c8c",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/mmFV4iasRqN-P-VaSx5RK",
+      "rel": "preview"
+    }
+  ],
+  "bcc": "as:Public",
+  "bto": [
+    "tag:chat.example,2025:actor/9703",
+    {
+      "type": "Person",
+      "id": "https://chat.example/objects/adcaa618-d280-4fb3-b621-05d7cfaa9ed6",
+      "name": "Xu Balogun",
+      "preferredUsername": "ana"
+    }
+  ],
+  "cc": [
+    "https://objectstorage.example/actor/4a7R0lTnDgGYkkSrfNpg5",
+    "https://chat.example/actor/u8dZwTNQTH19XVxEAj2hC",
+    "https://files.example/actor/8140",
+    "tag:relay.example,2026:actor/8949"
+  ],
+  "contentMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "duration": "PT2H25M13S",
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://social.example/add/7075",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2025:add/7075",
+      "mediaType": "text/plain"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": {
+    "type": "Document",
+    "id": "https://objectstorage.example/user/quinn/note/9677",
+    "name": "perennials",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "published": "2026-10-15T01:04:08Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/collection/l9Kf_RHuLj3IRhcwMLTdI"
+  },
+  "result": "tag:chat.example,2025:add/7075",
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/html"
+  },
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "target": "https://calendar.example/add/01KBEXTK3BS0A4WSTFJN2TP6WF",
+  "to": [
+    "https://microblog.example/actor/YfiqeUTRGi0RHogXeumyr",
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/actor/-szNNPkJ96JXmhOLGq5jN",
+      "name": "Mika Dlamini",
+      "inbox": "https://social.example/user/ana/inbox"
+    }
+  ],
+  "updated": "2025-03-25T21:04:45Z",
+  "url": {
+    "type": "Link",
+    "href": "https://photos.example/user/mika/add/946764b1-6411-4786-86ad-7ede7cff2b17",
+    "attributedTo": [
+      "did:web:microblog.example:users:sam",
+      {
+        "type": "Service",
+        "id": "did:web:photos.example:users:mika",
+        "name": "Kai Okonkwo",
+        "preferredUsername": "quinn",
+        "inbox": "https://chat.example/user/lin/inbox"
+      }
+    ],
+    "height": 5631,
+    "hreflang": "ga",
+    "mediaType": "text/plain",
+    "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "rel": "urn:uuid:73bf0803-c998-46e7-b640-a99f5ddc8868"
+  },
+  "undoActivity": "https://relay.example/undo/d11wgY2BYDr-984HXqp-z"
+}

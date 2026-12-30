@@ -1,0 +1,165 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://relay.example/objects/24f55cfb-5292-45f8-bde9-7f049abf2cff",
+  "type": [
+    "Travel",
+    "IntransitiveActivity"
+  ],
+  "actor": [
+    "https://relay.example/objects/68630ed0-7049-4dbf-bf98-e83d71658e8f",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01FXCKNFZXJJY7XDR8AT8ZXT7D",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "altitude": 83.0703,
+  "attachment": [
+    "https://files.example/objects/cc981ea6-8d1f-4c6e-ae5a-31cd15da8a67",
+    {
+      "type": "Link",
+      "href": "https://social.example/travel/984",
+      "rel": "webmention"
+    }
+  ],
+  "attributedTo": {
+    "type": "Application",
+    "id": "https://microblog.example/actor/9927",
+    "name": "Mika Okafor",
+    "preferredUsername": "xu",
+    "inbox": "https://social.example/user/lin/inbox"
+  },
+  "audience": [
+    "https://aggregator.example/actor/01G32Z6H49GD036G1ZDH5HX0EF",
+    "did:web:aggregator.example:users:xu"
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "urn:uuid:8d14672e-05fc-47b7-8f02-f4341f1db989"
+  },
+  "cc": [
+    {
+      "type": "Service",
+      "id": "https://chat.example/user/lin/actor/08dd9f59-0e6e-4968-b43b-3f5b2f6ad966",
+      "name": "Kai Mbeki",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/rio/actor/a291dcc4-98b4-4a19-8fc6-8fafbb204ded",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "contentMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "context": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:0d4e87d3-ec96-4c64-a1f4-ef7ca04f8ffe",
+      "name": "seedlings",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "https://photos.example/user/mika/note/7c3c489a-f3e7-4331-bb41-1ec6748071bd",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/user/dev/note/7b4a6a08-d2c6-447c-9824-8f9affbe7a8e",
+      "name": "harvest"
+    }
+  ],
+  "duration": "PT4H14M55S",
+  "generator": {
+    "type": "Article",
+    "id": "https://photos.example/user/lin/note/5e6d4971-ee46-4db7-a57d-885c54e48ac3",
+    "name": "orchard"
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/uEeV_ZdUjIqWMH-2WAsbq.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/vP6ua12P9XD3XAA40xs7V.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://files.example/media/sSDZTfIc3V9Os9Dh9et9n.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/wwnJnzHwRbhptBxTKwOqQ.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Page",
+      "id": "https://relay.example/objects/1e39e5de-a547-4c9c-9a7b-68550b60df31",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/ana/travel/984"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "origin": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/objects/7bdf7412-eb50-4f3f-bbe2-13f03ad49906"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/rio/travel/078340ec-8faf-4023-8488-d9e6ea8f391f",
+      "rel": "enclosure"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/objects/cdcf3a3c-04c5-475a-81fb-d0127d92faa9"
+  },
+  "result": [
+    "https://objectstorage.example/objects/74d04190-e200-4014-a2ec-089cc16b837b",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/kai/travel/7304e439-379f-4627-9233-a18d872aff28",
+      "mediaType": "image/png"
+    }
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2024-10-26T04:19:30Z",
+  "tag": [
+    "tag:files.example,2026:hashtag/984",
+    "https://chat.example/objects/bdf61e44-c1d4-4c28-8a51-7789708ff76f"
+  ],
+  "target": [
+    "did:plc:DPuzHDVrtdGAeCit5KwNd",
+    "https://files.example/travel/01KNYFT4YNWEX8BH2HRBJTH4GE",
+    "https://relay.example/travel/984"
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/1dfbf9a4-49ce-429f-9834-f487b811bdc3",
+      "mediaType": "image/png"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2024-02-24T12:41:20Z"
+}

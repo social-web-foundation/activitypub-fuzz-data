@@ -1,0 +1,150 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/user/kai/remove/f396c586-59be-44a2-a68d-35e177ed25cb",
+  "type": [
+    "Remove",
+    "Activity",
+    "Action"
+  ],
+  "actor": [
+    "https://microblog.example/actor/9670",
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/user/quinn/actor/e07d7991-2027-43e1-85b9-88bbf2a0f87d",
+      "name": "Quinn Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/actor/d03f9c8c-d7fa-4005-9ee9-c8daee9cff86",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "altitude": -28.6669,
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/quinn/actor/4912"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/452009fb-4c3b-4083-b7cd-df896911e6b6",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/6471bc2a-2b8e-4f93-9148-21f713bb787c",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    "https://chat.example/remove/01HGCC7NSQP9QT5T9YS9Y59TSE",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/2238",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "duration": "PT8H14M12S",
+  "endTime": "2019-05-04T13:39:19Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/remove/2331",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/remove/2tTu0AdHIRkQPwchG_PAM",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "icon": [
+    "https://photos.example/media/-6DXjVxr8ptpIe5bcTrU1.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/MFT-pD6h64X94a287YNL0.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    "https://objectstorage.example/media/9f-6AH8rRAID9_L-bVasm.jpg",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/STx7NkS1Ex56qOj6Q9Crx.jpg"
+    }
+  ],
+  "instrument": [
+    "did:plc:RtwqJhRJmDkXFQpXSRslb",
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/user/nova/note/282"
+    }
+  ],
+  "location": [
+    "https://files.example/user/ana/place/2331",
+    "https://aggregator.example/place/01JT7MAVE057JDC1H9JKG1HS5E",
+    "https://relay.example/user/kai/place/881a1983-a217-4845-939a-a86396a3f32c"
+  ],
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "ga": "The collective votes on new plots every equinox. (ga)"
+  },
+  "origin": [
+    {
+      "type": "Document",
+      "id": "https://calendar.example/objects/252fae79-7538-44ec-8563-a9488a5c46d1",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/FG7T-terNeKZ0paerDjIQ"
+    }
+  ],
+  "published": "2021-04-10T17:51:48Z",
+  "replies": "https://calendar.example/collection/2331",
+  "result": {
+    "type": "Link",
+    "href": "https://gateway.example/remove/2n9ZlPTO5eZW36_GfQqfy",
+    "mediaType": "text/html"
+  },
+  "startTime": "2025-10-13T02:04:45Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "https://calendar.example/actor/01J61PTDBEPAVGQEFFKTDX9YWM",
+    "name": "Rio Okonkwo",
+    "hreflang": "de",
+    "mediaType": "audio/mpeg",
+    "width": 6599
+  },
+  "updated": "2020-09-07T10:25:10Z",
+  "url": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/kai/remove/2331",
+    "hreflang": "en",
+    "mediaType": "image/png",
+    "name": "Seedlings harden off in the cold frame until June.",
+    "preview": [
+      "https://objectstorage.example/link/2331",
+      {
+        "type": "Note",
+        "id": "urn:uuid:aa9d9204-462f-49d3-9636-6b400da2aad5",
+        "content": "Compost turning day falls on the first Saturday of May."
+      }
+    ],
+    "width": 9610
+  },
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

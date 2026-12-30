@@ -1,0 +1,168 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "tag:gateway.example,2026:create/8124",
+  "type": "Create",
+  "actor": "https://objectstorage.example/actor/9183",
+  "attachment": {
+    "type": "Link",
+    "href": "did:key:z5SzvtmBCM5yLkxvKzXvAS",
+    "mediaType": "image/png"
+  },
+  "attributedTo": [
+    "https://relay.example/user/sam/actor/0f1c1fab-0250-4972-8139-65b0842d56fc",
+    {
+      "type": "Application",
+      "id": "https://microblog.example/user/xu/actor/9521",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "ana",
+      "inbox": "https://microblog.example/user/mika/inbox"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/01K8K8WEWX2G6BGMHYK25NJD8X",
+      "name": "Sam Mbeki",
+      "inbox": "https://chat.example/user/xu/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/user/xu/actor/4819393f-8b42-4ff3-a5c9-2ec53eca5a73",
+      "name": "Kai Okafor"
+    },
+    {
+      "type": "Organization",
+      "id": "https://chat.example/user/xu/actor/5484",
+      "name": "Dev Okafor"
+    }
+  ],
+  "bcc": [
+    "https://microblog.example/actor/2965",
+    "did:plc:i8PPk78To3ma80LL2VXtR",
+    "urn:uuid:2a02bae3-9f34-49bf-8083-b70288f49976"
+  ],
+  "bto": [
+    "https://gateway.example/actor/6879",
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/9086",
+      "name": "Rio Dlamini"
+    }
+  ],
+  "cc": [
+    "https://photos.example/objects/6fc7c6ce-6f36-43de-9600-a551193cc8f7",
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/user/nova/actor/f9939845-7056-4017-b6bc-a7f45587aa8d",
+      "name": "Sam Okafor",
+      "preferredUsername": "dev",
+      "inbox": "https://objectstorage.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2026:actor/8107",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "duration": "PT3H51M47S",
+  "generator": [
+    "https://microblog.example/create/T-IZt2UM628gXO-Dvtbr_",
+    "https://aggregator.example/user/ana/create/2025b346-22f4-448e-b9b7-aedb23c94658",
+    "https://chat.example/user/kai/create/a189965b-a580-44e2-ba20-a772986e6110",
+    "https://chat.example/user/xu/create/083fd806-b0e0-440f-9736-e1d64edbd477"
+  ],
+  "image": [
+    "https://calendar.example/media/NZWxAVl-te9f_WesIREtl.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/GUTlsqAJ0Cnv5i9Xcpkj5.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/9uXHJLAIguh5sdqAjuHth.jpg"
+    }
+  ],
+  "instrument": "https://calendar.example/create/0Qi9LjsrzSb5VDahKxY5G",
+  "location": [
+    "https://calendar.example/place/pF3gxGb5GSrb0rdttuLsz",
+    {
+      "type": "Place",
+      "name": "Mika's greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/place/8124",
+      "mediaType": "text/html"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "origin": "https://photos.example/user/dev/create/14c1f734-2ccb-497b-9063-5df833ea0458",
+  "preview": [
+    "tag:objectstorage.example,2025:create/8124",
+    {
+      "type": "Article",
+      "id": "urn:uuid:ea08ad76-d675-47b1-a83b-80a4fdda9628",
+      "name": "harvest",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "published": "2026-05-18T22:36:43Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:web:aggregator.example:users:quinn"
+  },
+  "result": [
+    "https://objectstorage.example/create/01MGTC1W6N83KB7EK6G9KK8YGZ",
+    {
+      "type": "Link",
+      "href": "https://chat.example/create/NSkdjoew_i8fHxhJ2dbPH",
+      "mediaType": "image/png"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "summaryMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "tag": [
+    "did:web:aggregator.example:users:sam",
+    "urn:uuid:28bb70a7-d9ca-460d-9a2d-74cdbf5962ac",
+    "https://aggregator.example/user/sam/hashtag/8124",
+    "https://calendar.example/hashtag/01GYMGK6GC93ZMZ7TMJRXSR1BN"
+  ],
+  "url": {
+    "type": "Link",
+    "href": "https://chat.example/user/quinn/create/53b4fcbd-1e59-4c70-b4f9-2f779a37b798",
+    "attributedTo": [
+      "https://social.example/user/ana/actor/29bdd27e-c169-46bd-a9d4-49e63ae07103",
+      {
+        "type": "Link",
+        "href": "https://gateway.example/user/xu/actor/8590",
+        "mediaType": "text/plain"
+      }
+    ],
+    "mediaType": "text/html",
+    "name": "Compost turning day falls on the first Saturday of May.",
+    "preview": [
+      "https://social.example/user/mika/link/8124",
+      {
+        "type": "Article",
+        "id": "urn:uuid:02abe1fb-d97c-42ba-9ed2-9597a02865fd"
+      }
+    ],
+    "width": 4274
+  },
+  "networkTime": 2244798719163833160
+}

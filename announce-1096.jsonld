@@ -1,0 +1,157 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ShareAction": "https://schema.org/ShareAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/objects/84150438-e7c3-400f-9696-a88e90bea2e0",
+  "type": [
+    "Announce",
+    "ShareAction"
+  ],
+  "actor": [
+    "https://photos.example/user/dev/actor/84357190-39bd-403f-9d74-ead0ff52861b",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/actor/6f3bb15f-4566-4227-8556-dadf893b5cf5",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "altitude": 57.4623,
+  "attachment": {
+    "type": "Link",
+    "href": "https://photos.example/user/quinn/announce/1096",
+    "mediaType": "text/plain",
+    "rel": "alternate"
+  },
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/01JZ2YFR3FZ64BW1MYWZRRRRJK",
+      "name": "Quinn Okafor",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:8468f0fa-bf78-4407-aec9-f90995ce7273"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "https://photos.example/actor/2982",
+      "name": "Dev Okafor",
+      "inbox": "https://chat.example/user/rio/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://photos.example/actor/xZDhPRtUDPc4gjbE-yoTy",
+      "name": "Ana Balogun",
+      "preferredUsername": "mika",
+      "inbox": "https://objectstorage.example/user/kai/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "urn:uuid:d63c3e59-1c98-479e-8a16-bde354719d7d",
+      "name": "Rio Mbeki",
+      "preferredUsername": "lin",
+      "inbox": "https://relay.example/user/sam/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "tag:photos.example,2026:actor/1980",
+      "name": "Ana Okonkwo"
+    }
+  ],
+  "cc": [
+    "tag:objectstorage.example,2024:actor/5528",
+    "urn:uuid:5ecc073c-a6b0-4a0e-af6c-3b62746c37b1",
+    "urn:uuid:af554a09-8abf-431b-8e17-5f192d69d446",
+    "https://social.example/actor/01KXJ9AF716FX2QHNHWS4WHJHM"
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": "https://aggregator.example/user/dev/announce/1096",
+  "duration": "PT7H4M45S",
+  "generator": [
+    "https://aggregator.example/user/sam/announce/1096",
+    {
+      "type": "Link",
+      "href": "https://photos.example/announce/KKm9XP1ZapUflp9FobcO-",
+      "mediaType": "text/html"
+    }
+  ],
+  "image": "https://microblog.example/media/Ur-wyvqEDvrshqqjgvnxc.jpg",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://chat.example/announce/1096",
+    "mediaType": "image/png"
+  },
+  "instrument": "https://photos.example/user/lin/announce/1096",
+  "location": [
+    {
+      "type": "Place",
+      "name": "Quinn's allotment",
+      "latitude": -37.7725,
+      "longitude": 8.8338,
+      "radius": 245.81,
+      "units": "cm"
+    },
+    {
+      "type": "Place",
+      "name": "Ana's bench",
+      "latitude": -53.6028,
+      "longitude": 58.6718
+    },
+    {
+      "type": "Place",
+      "name": "Mika's garden",
+      "latitude": 42.1988,
+      "longitude": -162.9014
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "origin": "https://social.example/objects/5bb4c984-6c9a-491a-8976-b214550486eb",
+  "preview": "https://social.example/announce/01KF2XQD368P00Y2SZMT1KHQB9",
+  "published": "2020-11-25T07:05:00Z",
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/ana/announce/502360b8-a747-429b-b5c0-da359d110e69",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/announce/01G10J4K0886EG9H5WGSRQJGRQ",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2024:announce/1096",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/announce/1096",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "updated": "2019-04-27T03:19:58Z",
+  "url": [
+    "https://calendar.example/announce/1096",
+    "tag:files.example,2025:announce/1096"
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

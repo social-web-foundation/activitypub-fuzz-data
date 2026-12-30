@@ -1,0 +1,182 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "urn:uuid:d9d12a3b-508d-42c5-8c7a-43eed23e6d30",
+  "type": "Create",
+  "altitude": 49.2342,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/4fa8b0df-eea0-49ec-81ef-658dff689af3",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/create/01M7WS8T8VKCZZMBZAYHG42WWM",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:kai",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/create/01JPQNS392HRZFGDZ1RKDDMD3Y",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/8091",
+      "name": "Nova Dlamini",
+      "preferredUsername": "sam",
+      "inbox": "https://chat.example/user/xu/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "urn:uuid:4ec5bca3-7299-48a8-a1b3-201c7497f774",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "nova",
+      "inbox": "https://chat.example/user/kai/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/user/dev/actor/5302",
+      "name": "Nova Balogun",
+      "inbox": "https://calendar.example/user/rio/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/user/sam/actor/776",
+      "name": "Xu Balogun"
+    }
+  ],
+  "audience": [
+    "did:plc:UPLPtEL1Vy0LfFQI7Rj8X",
+    {
+      "type": "Service",
+      "id": "https://photos.example/actor/01N9QKEZQQPN5KZTN0QHGXGFB6",
+      "name": "Sam Dlamini",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/actor/1964",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bcc": "https://objectstorage.example/objects/226ad619-9a4e-41b1-82f4-47a47a6d557c",
+  "bto": {
+    "type": "Link",
+    "href": "https://relay.example/actor/nOC1QUCxEVKyqLLt8WTDH",
+    "rel": "canonical"
+  },
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "endTime": "2025-04-13T22:21:52Z",
+  "generator": "https://relay.example/user/xu/create/9424",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/l7WGZUzHa0b7egREN7VGo.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/QBKhwAdt-bAZKx_147l5V.jpg"
+    }
+  ],
+  "inReplyTo": "https://calendar.example/create/obTvXk7p13LszLK3gzdp8",
+  "instrument": [
+    "https://chat.example/objects/ab1f5192-8fb0-4e0c-9343-e84857eb9a43",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/rio/create/e24c5e5c-c211-474a-82e2-dfb02f8294c7",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": [
+    "https://social.example/place/9424",
+    {
+      "type": "Place",
+      "name": "Kai's garden",
+      "latitude": 36.3325,
+      "longitude": 55.3289,
+      "radius": 377.97,
+      "units": "inches"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/8d38f5a5-928b-41b6-adb5-b7be8baaa38a"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "object": [
+    {
+      "type": "Note",
+      "id": "tag:calendar.example,2024:note/3960",
+      "name": "apiary"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/create/01N2VGNNK2D9F8MSP8KGMEZZS3"
+    }
+  ],
+  "origin": "https://gateway.example/user/lin/create/9424",
+  "replies": "did:web:gateway.example:users:lin",
+  "result": [
+    "https://photos.example/create/lgFAcZSNQvuQP1cP6USoQ",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/create/9424"
+    }
+  ],
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2023-03-03T21:03:57Z",
+  "summaryMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "en": "Seedlings harden off in the cold frame until June. (en)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "tag:relay.example,2026:hashtag/9424",
+      "name": "#seedlings"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:2aab307b-ba9a-4f62-8c37-820d6d2cefd9",
+      "name": "#gardening"
+    }
+  ],
+  "to": [
+    {
+      "type": "Application",
+      "id": "tag:relay.example,2024:actor/8422",
+      "name": "Mika Balogun",
+      "preferredUsername": "dev",
+      "inbox": "https://chat.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:f12c436d-dcab-4d60-bb4b-a7c7ea908107",
+      "mediaType": "image/jpeg"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2021-01-04T18:29:15Z",
+  "url": [
+    "did:plc:5HQmA4Jkqd4Bs7KoF4LVc",
+    "tag:photos.example,2025:create/9424",
+    "https://microblog.example/user/ana/create/9424",
+    "did:plc:1wh9vha2QvUg6jEUsX8FS"
+  ]
+}

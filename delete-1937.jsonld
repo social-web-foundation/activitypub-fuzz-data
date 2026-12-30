@@ -1,0 +1,131 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DeleteAction": "https://schema.org/DeleteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:gateway.example,2024:delete/1937",
+  "type": [
+    "Delete",
+    "Activity",
+    "DeleteAction"
+  ],
+  "actor": [
+    "https://calendar.example/actor/01MZN1Y0HKS6BKHQMWW3P5B3F3",
+    "https://relay.example/actor/01JQZW0Y7KJAFNXVZXABPHA7PW",
+    "https://social.example/actor/01FAXWEPMMXBFDSGT5V0N3MKWZ"
+  ],
+  "altitude": -62.9913,
+  "attachment": [
+    "https://microblog.example/delete/01NFEDBRF8X857CSBPXHBHBMQ9",
+    {
+      "type": "Page",
+      "id": "https://gateway.example/user/quinn/note/6815",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:xu",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "audience": [
+    "did:web:objectstorage.example:users:nova",
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/actor/VrGDQgzpAknC2pAeyf_lq",
+      "name": "Kai Okonkwo"
+    }
+  ],
+  "bcc": [
+    "did:web:aggregator.example:users:lin",
+    "https://chat.example/actor/01ES94F616WTAJ1JG82E59KCVR",
+    "https://calendar.example/actor/2631"
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "did:plc:1S40ea6BCxurldJKWo32y"
+  },
+  "cc": {
+    "type": "Link",
+    "href": "https://aggregator.example/objects/d656f37a-76ec-4e97-bf8d-3eb71abf0987",
+    "mediaType": "text/html",
+    "rel": "preview"
+  },
+  "context": "https://chat.example/delete/1937",
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/sam/note/4212",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Page",
+      "id": "tag:chat.example,2026:note/7321",
+      "name": "perennials"
+    },
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/xu/note/805",
+      "name": "perennials",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "location": [
+    "did:web:gateway.example:users:kai",
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:place/1937",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": "https://social.example/user/sam/delete/1937",
+  "origin": [
+    "tag:social.example,2024:delete/1937",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/user/sam/note/5cc97224-cc83-4ce5-88f6-0d13b554235e"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/sam/delete/1937"
+    }
+  ],
+  "preview": [
+    "https://relay.example/delete/1937",
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/mika/note/7902",
+      "name": "compost",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "published": "2025-05-13T20:08:11Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/user/xu/collection/1937"
+  },
+  "startTime": "2024-12-06T22:30:37Z",
+  "target": [
+    {
+      "type": "Note",
+      "id": "https://social.example/user/ana/note/4403"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/sam/delete/1937",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "updated": "2022-09-20T14:21:50Z",
+  "url": "urn:uuid:ab6e05a7-ebf6-4d99-ba4a-5f9f447622b0",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

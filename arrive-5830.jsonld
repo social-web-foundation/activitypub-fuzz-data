@@ -1,0 +1,163 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "tag:aggregator.example,2026:arrive/5830",
+  "type": "Arrive",
+  "actor": [
+    "did:plc:bbtXHiZCvsMDfQDv4j84K",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/lMhYvjE3pn_3ZD2ixIBou",
+      "rel": "enclosure"
+    }
+  ],
+  "altitude": -47.6236,
+  "audience": [
+    "https://calendar.example/actor/cm6QuojGuDTy7dYLsXyNj",
+    "https://objectstorage.example/actor/01NZPPM0KQJ6VHG9FFXWQHYJXJ"
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:b00bb230-0e14-4052-8305-94906c6156a7",
+      "name": "Sam Dlamini",
+      "inbox": "https://relay.example/user/dev/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/UnLwtDC7R2HIp2quA4sgS",
+      "name": "Rio Mbeki",
+      "inbox": "https://social.example/user/sam/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://gateway.example/user/lin/actor/402",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Service",
+      "id": "https://photos.example/user/rio/actor/d75373a1-f406-4339-a8ca-ba0886131bab",
+      "name": "Mika Okonkwo",
+      "inbox": "https://calendar.example/user/dev/inbox"
+    }
+  ],
+  "bto": "https://gateway.example/actor/9916",
+  "cc": [
+    "https://calendar.example/actor/9538",
+    {
+      "type": "Group",
+      "id": "tag:microblog.example,2025:actor/151",
+      "name": "Rio Mbeki",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/PiBt14G3XVXVDXCic_W8o",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/sam/arrive/be87dcd9-c06c-477d-9438-258ae2409c1f",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:8bf84e5e-f513-48f2-af3e-e9b1cec52b2c",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/arrive/AKhkaeREx2eLm2_-K88Gj",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT2H44M51S",
+  "endTime": "2023-04-19T07:39:07Z",
+  "generator": "https://aggregator.example/arrive/39fH1F53RBwxL5tL-rdIF",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/xyw3lvQxBT3YM1SsNXlOn.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/vquj5L_rPqvJtzdmhRKCF.jpg"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "https://social.example/note/xHKBX8ipibQrbaXEA7UXf"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/arrive/01PX5598X4HGQD1PFGM0SSV262",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/place/BwlRm0hzwASQkK5k0QX6_"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/place/5830",
+      "mediaType": "text/plain"
+    }
+  ],
+  "mediaType": "image/png",
+  "origin": [
+    "https://chat.example/arrive/5830",
+    {
+      "type": "Note",
+      "id": "https://files.example/user/xu/note/b23fd3f1-1004-4286-add7-16a56656af4a",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "preview": "https://aggregator.example/arrive/01JPMEZXZDF8TKBQC9GDVB0Y3D",
+  "published": "2021-08-20T20:10:01Z",
+  "replies": "https://objectstorage.example/user/quinn/collection/5830",
+  "result": {
+    "type": "Link",
+    "href": "https://chat.example/arrive/5830",
+    "mediaType": "text/html",
+    "rel": "webmention"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2019-02-12T14:37:56Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    "https://chat.example/user/lin/hashtag/5830",
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/f0fe8c45-e277-4b58-8459-4ae2fccd4e99",
+      "mediaType": "image/png"
+    }
+  ],
+  "to": [
+    "https://gateway.example/actor/7607",
+    {
+      "type": "Person",
+      "id": "https://files.example/user/sam/actor/3266",
+      "name": "Dev Okafor",
+      "inbox": "https://relay.example/user/sam/inbox"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2025-04-22T05:07:08Z",
+  "url": [
+    "https://files.example/arrive/01K0ECSGZ1CXS7RDJQ4DA47259",
+    "https://microblog.example/arrive/5830"
+  ]
+}

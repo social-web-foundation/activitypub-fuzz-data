@@ -1,0 +1,154 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "tag:photos.example,2025:organization/34",
+  "type": [
+    "Organization",
+    "vcard:Organization"
+  ],
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "did:plc:HJM8RgGzh3XWto24bTcIU",
+      "name": "perennials",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://microblog.example/objects/7e69bed4-e5a9-447e-a22f-14aedb4f403d",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/objects/47b3ff7a-8051-459f-9360-82e3969d85f1",
+      "name": "harvest"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:nova",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:2ee67b80-eb0b-4058-8fe7-e19bcaa0a40a"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/XJE9ZsGb3CqPpHnuZXgDq",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/31c655bc-73a6-4e2a-aa48-2957b97d9b82",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "tag:social.example,2025:actor/9064",
+      "name": "Kai Mbeki",
+      "preferredUsername": "ana",
+      "inbox": "https://aggregator.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01N51APMK79SD6RPV4WZ5MK86X",
+      "mediaType": "text/html"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://microblog.example/actor/QETT4bN7kg1N5zDjb5JA9",
+    "mediaType": "audio/mpeg"
+  },
+  "cc": {
+    "type": "Application",
+    "id": "https://chat.example/objects/1eba6abd-0d76-4940-a2aa-80593cf14d4d",
+    "name": "Ana Okonkwo",
+    "inbox": "https://chat.example/user/xu/inbox"
+  },
+  "content": "The collective votes on new plots every equinox.",
+  "followers": "tag:gateway.example,2025:organization/34",
+  "generator": [
+    "https://social.example/organization/01NCT5H28MT7ABQ5FWWC11TTQK",
+    "tag:chat.example,2024:organization/34"
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://social.example/media/MWKKUNa4pZ78iL-czP6zr.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/M_KnEddWI7S3VLK55yLWN.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/HLaz9Re_y7epBPX5g8TWr.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "did:key:z5LlPKZXPcE5cRNo9lIXgz",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/organization/hZhuUSBGWrzdaRbXEflL0",
+      "mediaType": "text/plain"
+    }
+  ],
+  "liked": "https://microblog.example/organization/fFQiEIZFrObvqALYV9qJ4",
+  "location": [
+    "urn:uuid:1a445877-6295-48dc-a19d-de7e55d88b9d",
+    {
+      "type": "Link",
+      "href": "https://social.example/place/34"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preferredUsername": "xu",
+  "published": "2024-04-28T12:04:28Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:microblog.example,2025:collection/34"
+  },
+  "shares": "https://chat.example/organization/34",
+  "streams": "https://microblog.example/user/mika/organization/34",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "to": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/4561",
+    "mediaType": "image/png",
+    "rel": "enclosure"
+  },
+  "vcard:hasFN": "Xu Dlamini",
+  "vcard:hasEmail": "mailto:lin@files.example",
+  "vcard:hasTelephone": {
+    "type": [
+      "vcard:Work",
+      "vcard:Text"
+    ],
+    "vcard:hasValue": "tel:+1-555-0109"
+  },
+  "vcard:hasUID": "a7c2223c-ec46-45fe-bc98-c709a0da54da",
+  "vcard:hasOrganizationName": "Objectstorage Cooperative",
+  "assertionMethod": [
+    {
+      "id": "tag:photos.example,2025:organization/34#assertion-key",
+      "type": "Multikey",
+      "controller": "tag:photos.example,2025:organization/34",
+      "publicKeyMultibase": "z6Mkp2uQYTmoBwpxsYooD766gQuT6QBPXJzjNuSvdXkcAXsq"
+    }
+  ]
+}

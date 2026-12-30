@@ -1,0 +1,125 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://objectstorage.example/relationship/8986",
+  "type": "Relationship",
+  "subject": {
+    "type": "Person",
+    "id": "https://relay.example/objects/69cf32b9-6aa9-4c29-b60b-8e8af896f39a",
+    "name": "Dev Dlamini",
+    "preferredUsername": "dev"
+  },
+  "relationship": "http://purl.org/vocab/relationship/acquaintanceOf",
+  "object": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/2349",
+    "rel": "enclosure"
+  },
+  "attributedTo": [
+    "https://files.example/actor/01Q95H2G2T4NADTBA51KWX58FM",
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/1018930e-cd5a-43ea-9fa5-0c3b4f173033"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:a4c669b4-516e-404a-ac99-d5d3e81ff1d8",
+      "name": "Kai Mbeki",
+      "preferredUsername": "lin",
+      "inbox": "https://objectstorage.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/6484"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/926",
+      "name": "Dev Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:435684aa-f61f-4026-a36d-ce8a083279ca",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "bto": {
+    "type": "Application",
+    "id": "urn:uuid:6e9dbb23-052c-4ced-8431-50203f041e9b",
+    "name": "Dev Okonkwo"
+  },
+  "cc": [
+    {
+      "type": "Application",
+      "id": "urn:uuid:a491a3c2-a880-4aab-9fae-92fcf4c35920",
+      "name": "Sam Dlamini",
+      "preferredUsername": "lin",
+      "inbox": "https://objectstorage.example/user/nova/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/ZsPn6kVAkf8OhmItOfGgN",
+      "name": "Sam Mbeki"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/3744",
+      "name": "Kai Mbeki",
+      "preferredUsername": "nova"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": {
+    "type": "Page",
+    "id": "https://aggregator.example/objects/9906a627-7e6a-4249-add1-f16d8ba88b09",
+    "name": "gardening",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "duration": "PT8H8M41S",
+  "generator": [
+    "did:plc:QdBNavFTpSdXUXiiyQgEb",
+    {
+      "type": "Page",
+      "id": "https://gateway.example/user/mika/note/7360"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zXvvSFjIy0tTpktiXThzom",
+      "rel": "enclosure"
+    }
+  ],
+  "inReplyTo": "https://gateway.example/user/rio/relationship/a145da56-172b-4cb6-8db6-0c91a4e9513c",
+  "location": {
+    "type": "Link",
+    "href": "tag:files.example,2024:place/8986",
+    "mediaType": "text/html"
+  },
+  "mediaType": "image/png",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "preview": "https://social.example/relationship/dkqzZqYN6emGx_nZjoMgn",
+  "published": "2023-01-25T13:47:26Z",
+  "replies": "https://microblog.example/objects/5474a435-eec7-4ede-9607-8ede2f7b20a7",
+  "startTime": "2026-12-09T21:16:56Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": {
+    "type": "Mention",
+    "href": "did:key:zBML4CkYcwXFCtUuaQhtHr",
+    "name": "Mika Dlamini",
+    "height": 7608,
+    "hreflang": "de",
+    "rel": "https://objectstorage.example/mention/8986"
+  },
+  "to": [
+    "https://chat.example/objects/26c83766-33b1-45f6-9cae-78665ee09328",
+    "https://files.example/user/ana/actor/4480"
+  ],
+  "updated": "2019-05-07T22:03:48Z",
+  "networkTime": 2331170002462609690
+}

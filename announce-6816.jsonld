@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ShareAction": "https://schema.org/ShareAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/user/mika/announce/6816",
+  "type": [
+    "Announce",
+    "ShareAction"
+  ],
+  "actor": [
+    "https://files.example/actor/01EK3BH1EX9AWZNS452CVEYHN2",
+    {
+      "type": "Group",
+      "id": "https://photos.example/actor/01EN283GJP420Z1747JBQVMY9F",
+      "name": "Nova Balogun",
+      "preferredUsername": "quinn",
+      "inbox": "https://files.example/user/xu/inbox"
+    }
+  ],
+  "altitude": -76.1973,
+  "attachment": [
+    "https://files.example/objects/0fef7ac2-0213-4767-924e-70f6bc96cc2f",
+    "https://microblog.example/user/mika/announce/e886bc99-f864-4abe-9017-8a60ffbabe1c",
+    "urn:uuid:6dccfa06-08ce-4985-9c53-e3ef6e043a44",
+    "https://chat.example/user/sam/announce/6511116e-d07a-4cd8-a421-31df78da4a91"
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/dev/actor/f3e19db3-c252-4314-b993-e0a7129ce685",
+    "mediaType": "application/ld+json",
+    "rel": "alternate"
+  },
+  "bcc": [
+    "https://aggregator.example/user/mika/actor/8105",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/dev/actor/8313",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bto": [
+    "https://calendar.example/actor/01HEX2QDTNVTD1XK4XH48YYD6B",
+    {
+      "type": "Organization",
+      "id": "tag:files.example,2026:actor/4828",
+      "name": "Kai Balogun",
+      "preferredUsername": "lin",
+      "inbox": "https://microblog.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/1127",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "cc": [
+    "https://chat.example/actor/01NFK8FZEAV8ZCAQCJQYEXY7A7",
+    {
+      "type": "Service",
+      "id": "https://files.example/user/mika/actor/4b479d10-85c4-4a33-a651-a2c76f3c2c82",
+      "name": "Sam Balogun",
+      "preferredUsername": "mika",
+      "inbox": "https://microblog.example/user/ana/inbox"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "duration": "PT4H26M17S",
+  "endTime": "2020-01-21T18:20:18Z",
+  "generator": [
+    "https://chat.example/announce/91IK6LzC_Y1sR_z38fHcb",
+    {
+      "type": "Note",
+      "id": "https://files.example/note/9978"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/announce/WNEYF5gRjv4Pwc51j7jai"
+    }
+  ],
+  "icon": [
+    "https://calendar.example/media/WM-dZdUkeX0IGMqSyDXG_.jpg",
+    "https://photos.example/media/7uRM94Ji5rbqSjdMpherA.jpg"
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://microblog.example/user/quinn/announce/6816",
+    "mediaType": "text/html"
+  },
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/user/nova/note/7206532d-5a0d-4cef-94d5-f102225cf0da",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/announce/4b690dc8-2d43-44b1-aec5-da737a9a819b",
+      "mediaType": "text/html"
+    }
+  ],
+  "location": "https://relay.example/place/01F70N786EQB3KZ687Q8AJ6D3W",
+  "mediaType": "text/plain",
+  "nameMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "object": {
+    "type": "Link",
+    "href": "https://photos.example/objects/67f3e8cd-e560-40b9-a4b1-312b68e3f5fe"
+  },
+  "preview": "https://photos.example/announce/6816",
+  "published": "2025-10-22T12:02:05Z",
+  "replies": "https://aggregator.example/user/ana/collection/6816",
+  "result": [
+    "https://aggregator.example/announce/6816",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/user/sam/note/8769"
+    }
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2021-12-27T15:41:37Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://files.example/actor/01NQBYC70V6G02CRJV999CJY6B",
+      "name": "Lin Balogun",
+      "mediaType": "text/plain",
+      "preview": {
+        "type": "Link",
+        "href": "https://photos.example/user/rio/mention/6816",
+        "mediaType": "video/mp4",
+        "rel": "canonical"
+      }
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/rio/hashtag/ba40b199-a8e0-452a-9a9a-56a31cacda0f",
+      "name": "#compost"
+    }
+  ],
+  "to": "as:Public",
+  "url": "https://calendar.example/announce/01MY693Z4RSK1AQM44HJ6NTZYW",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

@@ -1,0 +1,153 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany"
+  ],
+  "id": "did:web:files.example:users:kai",
+  "type": "Video",
+  "attachment": [
+    "https://files.example/objects/f54aa91e-e519-4c1d-a9bb-8ad1dcf901bc",
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/GNnmdDTQTBpDWGj3-7K-A"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:microblog.example:users:quinn",
+      "rel": "webmention"
+    }
+  ],
+  "attributedTo": [
+    "https://chat.example/user/dev/actor/509ca339-8740-4dd7-92e4-43ddb689aa8a",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/0b9b5ab9-0e63-4f7f-8944-efff2e207300",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Person",
+      "id": "did:web:microblog.example:users:nova",
+      "name": "Quinn Balogun"
+    },
+    {
+      "type": "Group",
+      "id": "did:plc:YlaHX9GRBVTihFSWgZLZd",
+      "name": "Kai Mbeki",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/3181",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "mika"
+    }
+  ],
+  "bcc": [
+    "https://chat.example/objects/309d9738-79ee-4ed9-97ca-c84fc4867d4d",
+    {
+      "type": "Person",
+      "id": "tag:photos.example,2026:actor/8186",
+      "name": "Mika Dlamini",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/25670328-88ca-4d80-82b9-d3c7b5d5795e",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "cc": [
+    "urn:uuid:909363c8-80de-4f91-96fd-d0fc48e07bc2",
+    "https://microblog.example/actor/2263"
+  ],
+  "duration": "PT3H45M38S",
+  "endTime": "2022-10-02T06:30:52Z",
+  "generator": [
+    "urn:uuid:fb45472a-61d4-4767-bb4d-5937728b5464",
+    {
+      "type": "Note",
+      "id": "https://files.example/note/01MPPDQ40GM870JWJ3JJ451F5Y",
+      "name": "vermiculture",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/video/01JT6K66Z8N9XHA2WRTTXR94FG"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/iJa4wfhmXkBBIrSNsLkr0.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/M6OwgayQpZf7VhCGd_wm3.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/PvgrikvZjtT_SyCJxgnfu.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://files.example/media/GbZFXvgYNorpoUBlmteYs.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": [
+    "urn:uuid:8f69371b-b6bb-4273-bdc0-4dcb174b7f1d",
+    {
+      "type": "Place",
+      "name": "Quinn's bench",
+      "latitude": 53.4168,
+      "longitude": 53.8345
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:b13ec910-4253-4d18-9f47-10686f9a54a5"
+    }
+  ],
+  "preview": "https://aggregator.example/video/-SRlJVnJNSuDFFMOCZLL3",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:relay.example,2025:collection/2443"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2023-03-16T14:18:55Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "to": "https://gateway.example/user/lin/actor/27fd2980-a042-44de-9f66-6d4d5a289042",
+  "url": [
+    "https://photos.example/user/ana/video/2443",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/video/0d0cb5e8-9517-4cfd-a74c-88e6b272e784",
+      "attributedTo": [
+        {
+          "type": "Link",
+          "href": "tag:gateway.example,2026:actor/898",
+          "mediaType": "audio/mpeg"
+        },
+        {
+          "type": "Link",
+          "href": "https://calendar.example/actor/01NGXEZB1VGTZCHM2ZJHYSSAZ7",
+          "mediaType": "video/mp4"
+        },
+        {
+          "type": "Link",
+          "href": "https://chat.example/actor/01NK4SF1Y7TFQRZ63TPNAH5B7Z",
+          "rel": "preview"
+        }
+      ],
+      "height": 31
+    }
+  ],
+  "sensitive": true
+}

@@ -1,0 +1,201 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7628"
+  ],
+  "id": "https://chat.example/objects/5e0c19ba-8f0a-472d-8b06-c8cb45091af7",
+  "type": "Service",
+  "attachment": [
+    "tag:photos.example,2025:service/1812",
+    {
+      "type": "Page",
+      "id": "urn:uuid:861befce-ed66-4d08-b94f-14401f3c6a94",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:d620caf0-f83f-43e8-8751-2a68abf874f5",
+      "mediaType": "image/png"
+    }
+  ],
+  "attributedTo": [
+    "https://aggregator.example/user/lin/actor/8167",
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/user/ana/actor/9737",
+      "name": "Quinn Okonkwo",
+      "inbox": "https://gateway.example/user/xu/inbox"
+    }
+  ],
+  "bcc": [
+    "https://objectstorage.example/actor/2223",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/objects/fe65ea8e-adc5-4da9-b65e-9cea8de434d3",
+      "name": "Kai Balogun",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:social.example:users:kai",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "urn:uuid:9f7e379f-6f61-4b49-abb6-192e99624570",
+    "mediaType": "text/plain"
+  },
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/quinn/actor/3ac9a670-12bd-47f8-beee-21cecfb36a12",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/xu/actor/b4af031a-3ade-4c37-9643-119732c1bc49",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "duration": "PT11H19M30S",
+  "endTime": "2024-06-25T02:01:20Z",
+  "followers": "https://gateway.example/user/mika/service/5e0899d5-14b4-4fcf-912d-1088ef467bb5",
+  "following": "https://calendar.example/service/01N7QW8SNCVAKPJCMCSX9F3N90",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "did:plc:QUBSit0fhDrkgVPcZu2qC",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/service/ThvGMF0n9T6Yj4RhZvtTi",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/7b7784fc-4b98-4bd9-a668-fda42d52b149",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": "https://files.example/service/1812",
+  "liked": "https://gateway.example/user/dev/service/1812",
+  "likes": "https://microblog.example/service/1812",
+  "mediaType": "video/mp4",
+  "nameMap": {
+    "fr": "Seedlings harden off in the cold frame until June. (fr)",
+    "mi": "Seedlings harden off in the cold frame until June. (mi)"
+  },
+  "outbox": "https://relay.example/user/xu/service/1812",
+  "preview": {
+    "type": "Page",
+    "id": "https://calendar.example/objects/3c7da05c-7888-4374-9959-ab5191c6c634",
+    "name": "greenhouse",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "published": "2021-11-12T14:03:28Z",
+  "replies": "did:plc:uAbMcqiWi2ee34jaZLNwP",
+  "shares": "https://gateway.example/service/1812",
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/markdown"
+  },
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://relay.example/actor/3165",
+      "name": "Nova Okonkwo",
+      "attributedTo": [
+        {
+          "type": "Link",
+          "href": "tag:gateway.example,2024:actor/4401"
+        },
+        {
+          "type": "Link",
+          "href": "https://social.example/user/rio/actor/a64d2d11-4886-4d65-b6a2-ca28ebb0d78e",
+          "mediaType": "audio/mpeg",
+          "rel": "webmention"
+        },
+        {
+          "type": "Link",
+          "href": "https://gateway.example/objects/06ddd73f-bdd6-4a2d-956b-5a0a34993e1d",
+          "mediaType": "image/png",
+          "rel": "preview"
+        },
+        {
+          "type": "Link",
+          "href": "https://chat.example/objects/380dcb7b-c5a3-49e6-a8c7-854bc61d0be9",
+          "mediaType": "text/html",
+          "rel": "enclosure"
+        }
+      ],
+      "hreflang": "en",
+      "mediaType": "application/ld+json",
+      "preview": "https://objectstorage.example/mention/1812"
+    },
+    {
+      "type": "Mention",
+      "href": "https://social.example/user/sam/actor/89947c2b-bd0f-45bc-9035-da50d68f17cb",
+      "name": "Sam Okonkwo",
+      "attributedTo": [
+        "https://social.example/user/ana/actor/4779",
+        {
+          "type": "Person",
+          "id": "did:key:zJjaQRpswWTLQ71JUPn7Qx",
+          "name": "Sam Dlamini",
+          "preferredUsername": "mika",
+          "inbox": "https://files.example/user/kai/inbox"
+        }
+      ],
+      "mediaType": "image/jpeg",
+      "width": 2095
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://social.example/user/kai/actor/65f44765-a6fc-4b42-a997-a18c9b97d8b3",
+      "name": "Kai Okafor",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/8cA5AG7bulNWv8PCGLT9v",
+      "name": "Rio Dlamini",
+      "preferredUsername": "xu",
+      "inbox": "https://objectstorage.example/user/ana/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/jVbfb0DK2WJMOogxcNn9K",
+      "name": "Ana Mbeki"
+    }
+  ],
+  "updated": "2020-10-07T15:18:56Z",
+  "url": [
+    "urn:uuid:cb292d2d-77d8-4df2-897a-a8335e231848",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/708996ea-81fd-46c5-81f1-b2aa43f2eb59",
+      "attributedTo": [
+        "https://relay.example/user/sam/actor/7000",
+        "urn:uuid:aa276654-a42d-4112-b3b3-8301ce9bc77a",
+        "https://relay.example/actor/n3aK231BYeA-Ce-qbHq7I",
+        "https://calendar.example/actor/01PDS3MC6F71PA3QG63XCFA0NR"
+      ],
+      "height": 1875,
+      "mediaType": "video/mp4",
+      "name": "Rainwater barrels line the north fence by the tool shed.",
+      "rel": "https://objectstorage.example/objects/9cf7690a-d3f2-4f48-a122-58c90773c496",
+      "width": 7280
+    }
+  ],
+  "movedTo": "https://microblog.example/actors/mBqWNPYXten7xUw1TiF49"
+}

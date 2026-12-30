@@ -1,0 +1,181 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ArriveAction": "https://schema.org/ArriveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/user/kai/arrive/d97f52b5-09c8-484e-b281-b3dd29b86743",
+  "type": [
+    "Arrive",
+    "ArriveAction"
+  ],
+  "actor": [
+    "https://files.example/user/lin/actor/2346",
+    "https://relay.example/actor/309",
+    "https://aggregator.example/actor/vdEWw4LBsdxz0-ibW-xA1"
+  ],
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01PNB2EAMKG28JN6RPP8H1KSMT"
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/user/kai/note/52694915-9e29-4427-b6e0-d275a208e38f",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "attributedTo": [
+    "tag:gateway.example,2024:actor/702",
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/01GMPDVP2GZVCDVN31ZJAH7TWV",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "rio"
+    }
+  ],
+  "audience": [
+    "tag:aggregator.example,2024:actor/2126",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/sam/actor/6759",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "https://gateway.example/user/mika/actor/3469ca4e-2186-4244-962b-1b1dfd1a0d95",
+      "name": "Sam Balogun",
+      "inbox": "https://chat.example/user/mika/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "urn:uuid:f550f49a-28ba-4c4a-8f3d-ca5560ebd144",
+      "name": "Kai Mbeki",
+      "preferredUsername": "kai",
+      "inbox": "https://photos.example/user/sam/inbox"
+    }
+  ],
+  "bto": [
+    "https://aggregator.example/actor/7869",
+    "https://files.example/user/lin/actor/6315",
+    "https://photos.example/user/sam/actor/7133",
+    "did:key:ztSDlAKAYUb2vorcWVa3LJ"
+  ],
+  "cc": [
+    "https://photos.example/actor/DWf_KxSzZuAVt2Isl4Zbw",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/915e9e5f-3658-4cce-83d2-a36dfe374d4e",
+      "rel": "canonical"
+    }
+  ],
+  "contentMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "context": "urn:uuid:f8a25695-66b4-4006-8272-9a7aff0303c0",
+  "duration": "PT10H19M15S",
+  "endTime": "2023-12-01T09:07:12Z",
+  "generator": [
+    "tag:social.example,2024:arrive/8482",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/arrive/rvbgNq7tTnq3gzIY_Kqka",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/G7dzKQzY59AB6d7mfVdPK.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/NZZhjdo5VAZ3yH_O_sCPI.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/woRqs313HPaIrS1w9Latz.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/bdQ9c4TQM4wa71lFZ9SeF.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/x_V2wBYh63hk7D2mHB4m3.jpg"
+    }
+  ],
+  "location": "https://microblog.example/objects/e7ec35c3-c8dd-4353-a030-3732496724cf",
+  "origin": [
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/2kNPIVcZtJDCyS3LJlI3Q"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:gqJk6VbIzNDKUZa2rap6q",
+      "mediaType": "text/plain"
+    }
+  ],
+  "published": "2022-12-22T07:46:48Z",
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/mika/hashtag/7f93ada9-0164-4efe-993e-49af13ff5031",
+      "name": "#greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/hashtag/8482",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "target": {
+    "type": "Document",
+    "id": "https://calendar.example/note/ZotvmOtnQQnIG_6bzBd4l"
+  },
+  "updated": "2025-02-15T09:48:32Z",
+  "url": {
+    "type": "Link",
+    "href": "https://relay.example/arrive/8482",
+    "attributedTo": [
+      "https://chat.example/actor/01K9NCDBFCTQDWKQ16G75WXHVW",
+      {
+        "type": "Organization",
+        "id": "https://social.example/actor/1889",
+        "name": "Quinn Mbeki",
+        "preferredUsername": "rio",
+        "inbox": "https://social.example/user/sam/inbox"
+      },
+      {
+        "type": "Link",
+        "href": "did:plc:qn0kN04lFbScvxkBUJSha",
+        "rel": "webmention"
+      }
+    ],
+    "height": 9174
+  },
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

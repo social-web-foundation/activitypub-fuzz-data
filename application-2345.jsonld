@@ -1,0 +1,143 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://gateway.example/application/sxZbl7Do6xvR7zMFrLoq3",
+  "type": "Application",
+  "attachment": [
+    "https://chat.example/objects/bcb29a33-5017-4b03-943d-dc614dd1421f",
+    {
+      "type": "Document",
+      "id": "https://chat.example/objects/5924b0b7-a1a6-46fa-ab07-dfd5eeac3c89"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/mika/application/6e25527e-73cb-4fce-85ee-3284a7b7ea07",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/390a5da0-5ea0-49ce-a8e1-cc3ccf9522dd",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:actor/1215",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/actor/3089",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/1a30d130-df49-4422-94a2-3983b6f4d939",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bcc": "https://files.example/actor/4594",
+  "bto": [
+    "tag:aggregator.example,2026:actor/2563",
+    {
+      "type": "Service",
+      "id": "tag:chat.example,2024:actor/1329",
+      "name": "Ana Dlamini",
+      "inbox": "https://chat.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/b843885b-2a49-4b26-87b4-078558dfe056",
+      "rel": "canonical"
+    }
+  ],
+  "cc": "as:Public",
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "duration": "PT10H7M49S",
+  "endTime": "2021-09-20T11:45:32Z",
+  "followers": "https://aggregator.example/objects/7219a6e4-f1bd-4ce2-82f3-5f5475db1f1c",
+  "following": "tag:microblog.example,2026:application/2345",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/objects/de84ce20-68f3-4bb9-86eb-a44cb48a796e"
+    },
+    {
+      "type": "Page",
+      "id": "did:key:zvnw3uOYkJp5C1dqiYyDAt"
+    },
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/objects/e2adf7d7-cc9d-45da-a358-71f77f817780",
+      "name": "orchard",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/6508",
+      "name": "orchard"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "https://aggregator.example/note/cXL9fSfwXf60N91NaXU5y",
+    "name": "polytunnel"
+  },
+  "liked": "urn:uuid:94948b72-442a-4c14-8d25-337c604ae04d",
+  "likes": "https://social.example/application/s7SrPqrM-dFnMBA3jKGwF",
+  "location": [
+    {
+      "type": "Place",
+      "name": "Ana's greenhouse",
+      "latitude": -27.844,
+      "longitude": 104.2155
+    },
+    {
+      "type": "Place",
+      "name": "Xu's bench",
+      "latitude": -8.1638,
+      "longitude": 34.256
+    },
+    {
+      "type": "Place",
+      "name": "Lin's bench"
+    }
+  ],
+  "mediaType": "text/html",
+  "outbox": "urn:uuid:c0a9f1f1-8466-4cdf-acc7-e23d41e144ae",
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/u_DUOEItRLc69asSxuuGq",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/4866",
+      "name": "gardening"
+    },
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/2831"
+    },
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/objects/d3617492-c0be-4381-9f0f-be1e8fe48c6c",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "published": "2025-02-19T12:04:49Z",
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:11309e08-ced1-4382-96c7-76d0e94c53ef"
+  },
+  "shares": "did:web:microblog.example:users:nova",
+  "streams": "https://chat.example/application/2345",
+  "summaryMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "to": "tag:relay.example,2025:actor/538",
+  "updated": "2019-04-07T12:17:41Z"
+}

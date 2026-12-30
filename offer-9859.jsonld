@@ -1,0 +1,137 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "urn:uuid:7014a561-977a-4ea5-9af7-c3aed136e890",
+  "type": "Offer",
+  "actor": [
+    "https://aggregator.example/actor/01P07RZGT2AEBSAJWRSPJ8MHFX",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/nova/actor/ff6d186d-6dd7-45f6-9f50-18c0cf7237b6",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": "https://photos.example/user/dev/actor/9505",
+  "audience": [
+    "https://photos.example/actor/3894",
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/h4x7rIFB5sRiNtm9JyLi2",
+      "name": "Ana Dlamini",
+      "preferredUsername": "sam"
+    }
+  ],
+  "bcc": {
+    "type": "Person",
+    "id": "tag:social.example,2024:actor/4676",
+    "name": "Ana Okafor",
+    "preferredUsername": "ana",
+    "inbox": "https://chat.example/user/quinn/inbox"
+  },
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/o0_PF_4uT-YqomelJmqO9",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:actor/2196"
+    }
+  ],
+  "cc": [
+    "https://social.example/user/quinn/actor/a754467f-d1f8-4199-a9b1-a447034450c3",
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/ab672a27-c19d-4080-bad7-a54993e495e4",
+      "mediaType": "text/plain"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:088972c7-24f6-46a7-a052-46b9d590004f"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/offer/LoMGr2n75oR4s4Qyaq6UV",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "endTime": "2024-09-11T15:41:36Z",
+  "generator": [
+    "https://aggregator.example/offer/HUfA5sYuw1E4Qwa-yjnOf",
+    "https://photos.example/offer/3n--23U0MKSgo2Mjqoo8M",
+    "urn:uuid:b3da43e8-a000-42c4-910f-a0f525592b6e",
+    "https://files.example/user/xu/offer/9859"
+  ],
+  "icon": "https://files.example/media/Dkw_lbN52lp93-dHbCdg4.jpg",
+  "image": {
+    "type": "Link",
+    "href": "https://social.example/media/yE7xKIQHPrPdSLZaTXsT9.jpg"
+  },
+  "inReplyTo": "https://chat.example/offer/srfv3tbEIMQ87uLYybcbX",
+  "instrument": [
+    "tag:chat.example,2024:offer/9859",
+    "https://relay.example/offer/kPgc5q6sKd7XqG84YJg1j",
+    "https://aggregator.example/user/dev/offer/9859",
+    "https://social.example/user/dev/offer/9859"
+  ],
+  "location": [
+    "https://chat.example/place/Vn4sk5hKhTPrS9gZa45JD",
+    {
+      "type": "Place",
+      "name": "Xu's greenhouse",
+      "latitude": 25.9707,
+      "longitude": 142.9126,
+      "radius": 161.14,
+      "units": "miles"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "nameMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "de": "A rooftop garden feeds the office through the winter. (de)"
+  },
+  "origin": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/user/nova/note/6499"
+    },
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/ana/note/42",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "result": [
+    "https://gateway.example/offer/9859",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/b4b1e3d8-c656-4b5c-a954-39cd6aa48191",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2024-01-04T12:49:14Z",
+  "summaryMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "target": {
+    "type": "Page",
+    "id": "tag:calendar.example,2025:note/8251",
+    "name": "compost"
+  },
+  "updated": "2023-09-12T21:01:00Z",
+  "to": "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+}

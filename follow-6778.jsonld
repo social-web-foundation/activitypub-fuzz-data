@@ -1,0 +1,144 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "FollowAction": "https://schema.org/FollowAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/user/nova/follow/6778",
+  "type": [
+    "Follow",
+    "FollowAction"
+  ],
+  "altitude": 28.6608,
+  "attachment": [
+    "urn:uuid:16dfa667-5446-4927-aa28-dbdaaead2c91",
+    "https://gateway.example/follow/lMypTHS3oMNuhCFnrViXt",
+    "urn:uuid:c66e9cfa-3bc9-4f03-a69e-7aceb20e070c"
+  ],
+  "bcc": [
+    "https://files.example/user/nova/actor/b75eabbe-5657-4fe3-9468-577941b629d2",
+    {
+      "type": "Application",
+      "id": "did:web:social.example:users:kai",
+      "name": "Sam Dlamini",
+      "preferredUsername": "lin",
+      "inbox": "https://gateway.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:actor/2260",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "cc": "as:Public",
+  "contentMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "context": [
+    "https://calendar.example/follow/bQRMc-xaMUefkwyYJrx3S",
+    {
+      "type": "Link",
+      "href": "https://chat.example/follow/6778"
+    }
+  ],
+  "duration": "PT5H50M20S",
+  "endTime": "2025-10-17T20:57:26Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://photos.example/follow/01FWEA481J0A9ZYA938XT9G5P3",
+    "mediaType": "text/html"
+  },
+  "image": [
+    "https://microblog.example/media/c-HV3pEGffK4vNhk2PXRc.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/jzvX9xPjZQ310GfmzO9R7.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": [
+    "https://files.example/user/dev/follow/8a216072-e83b-4533-b60b-af46ca022d72",
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:follow/6778"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "origin": {
+    "type": "Link",
+    "href": "https://relay.example/follow/01JSH584F0AC7G8QMFRA1Y28KW",
+    "mediaType": "application/ld+json"
+  },
+  "preview": "https://relay.example/follow/01FNPEQ50Q5CBER10XKV5QMX0N",
+  "replies": "urn:uuid:8c32c157-8acc-40ea-a4f0-601307c68729",
+  "result": [
+    {
+      "type": "Article",
+      "id": "https://relay.example/note/7024",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:dev",
+      "mediaType": "text/plain"
+    }
+  ],
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": "https://social.example/user/xu/hashtag/934954f2-fd90-402a-a92f-793b01f9dc26",
+  "target": [
+    "https://aggregator.example/objects/b80ac40b-09ca-4e2b-b3e4-bd5f95ee7fb6",
+    "https://social.example/user/rio/follow/66942678-cc04-4100-a034-6feff876d3cd"
+  ],
+  "to": "as:Public",
+  "updated": "2021-05-01T20:16:13Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2025:follow/6778",
+      "attributedTo": [
+        "tag:microblog.example,2025:actor/1863",
+        {
+          "type": "Application",
+          "id": "https://gateway.example/user/mika/actor/7f33eeeb-d31f-4d07-98da-729f6b028694",
+          "name": "Lin Mbeki"
+        },
+        {
+          "type": "Link",
+          "href": "tag:calendar.example,2024:actor/1549",
+          "mediaType": "video/mp4"
+        }
+      ],
+      "height": 760,
+      "mediaType": "text/plain",
+      "nameMap": {
+        "en": "Compost turning day falls on the first Saturday of May. (en)",
+        "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+      },
+      "preview": "https://chat.example/link/snRQYJXdVCted905Y0oQg",
+      "rel": "did:key:zG4tEXERLG7nfjyjIh7wWA",
+      "width": 1896
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/712c78b6-10f3-425a-8539-73a3054fe94e",
+      "attributedTo": "https://objectstorage.example/objects/031522ba-4747-4d9f-b565-6283d7204bc0",
+      "height": 9621,
+      "hreflang": "en",
+      "preview": {
+        "type": "Document",
+        "id": "https://social.example/note/ty1pyc9REvy6UBClN9mXn",
+        "content": "The collective votes on new plots every equinox."
+      },
+      "rel": "https://files.example/link/6778",
+      "width": 9983
+    }
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

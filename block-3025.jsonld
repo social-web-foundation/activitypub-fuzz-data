@@ -1,0 +1,167 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/block/01FE1EAW09TMPD16DDZH2V1ECH",
+  "type": [
+    "Block",
+    "Action"
+  ],
+  "actor": [
+    "urn:uuid:295daa30-9600-4b87-ab4c-27eb11972af3",
+    {
+      "type": "Group",
+      "id": "https://relay.example/actor/3854",
+      "name": "Sam Mbeki",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/67ND2x4uhO-W032fjd_Or",
+      "rel": "webmention"
+    }
+  ],
+  "attachment": [
+    "https://social.example/block/01EKPDTR9EFN375JBHP60GZPZM",
+    "https://microblog.example/user/ana/block/3025",
+    "https://microblog.example/user/sam/block/3025"
+  ],
+  "attributedTo": [
+    "urn:uuid:5ec226d4-cf54-4993-ae2f-d0ad00e863fa",
+    "https://calendar.example/actor/7548"
+  ],
+  "audience": [
+    "tag:microblog.example,2025:actor/5584",
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:nova"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://gateway.example/actor/2028",
+    "mediaType": "video/mp4"
+  },
+  "bto": [
+    "tag:calendar.example,2026:actor/7028",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/xu/actor/c17dc689-b53d-4488-bc08-f844dc3f6a53",
+      "mediaType": "text/plain"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/lin/actor/1e9589aa-d8c7-42e4-862a-e7ec0688a812",
+    "mediaType": "video/mp4"
+  },
+  "context": [
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/4Ewa1Vcn-iXCePMR8xdLF",
+      "name": "seedlings"
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/01PFZ7BBFBECRMHHTEF9VE9AKH",
+      "name": "polytunnel",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/01K6VP2CB17DG93K4W8YY4CAN7",
+      "name": "compost"
+    }
+  ],
+  "endTime": "2019-02-06T23:59:52Z",
+  "generator": [
+    "https://microblog.example/block/3025",
+    {
+      "type": "Link",
+      "href": "urn:uuid:b2954c84-6c9e-4b0b-bd1c-4e15bf05551f",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/LhhwooVRgHXdtK97B1Bt3.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/FN02asHgjGzr9HpjU3yBE.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/5pUMyVNupCLig_FPLlIyL.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/PmJ_09xEG0h8i3CQUYEye.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/J2Hd0U8Z4nprvMN7v6vTP.jpg"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://social.example/block/01JH6S4KM8QAGQJDTFPH0BB5BQ",
+    "mediaType": "text/html"
+  },
+  "location": [
+    "https://chat.example/user/nova/place/8e768d4a-5ad6-470d-92c2-baf3b3b60333",
+    {
+      "type": "Place",
+      "name": "Mika's greenhouse",
+      "latitude": 50.2118,
+      "longitude": 20.4777
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/place/DEXWCE6eoCGDNbbW2pCl6",
+      "mediaType": "text/html"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "origin": [
+    "https://calendar.example/user/sam/block/6f7b5080-5805-469f-bdfc-b1a1e8464473",
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/68"
+    }
+  ],
+  "startTime": "2024-03-14T06:55:14Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": {
+    "type": "Note",
+    "id": "did:plc:PMaqbwhkkqpTbDRUqr8pm",
+    "name": "#compost"
+  },
+  "target": [
+    "https://microblog.example/block/3025",
+    {
+      "type": "Link",
+      "href": "urn:uuid:d5c322a9-c008-4fba-adb3-6357fcb284bf",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2024-04-07T04:42:20Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

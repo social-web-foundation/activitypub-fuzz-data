@@ -1,0 +1,149 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AcceptAction": "https://schema.org/AcceptAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:gateway.example,2024:accept/6241",
+  "type": [
+    "Accept",
+    "AcceptAction"
+  ],
+  "actor": "https://photos.example/actor/KLMwERD-D6gElTrQMWa4K",
+  "altitude": -72.9419,
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:17903815-b8f3-44bc-bfc8-7310c978aabf",
+      "name": "orchard",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "urn:uuid:b9c3ab43-3c23-4184-963a-3e81ebb27255",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/8156"
+    },
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/xu/note/1caa5bf2-dbf5-46e1-ba31-916e3b1966b5"
+    }
+  ],
+  "attributedTo": [
+    "did:web:microblog.example:users:mika",
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/01FBHMYY8ANN10K6ZAKPEFF9G3",
+      "name": "Rio Okafor",
+      "inbox": "https://relay.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/2d596afb-75bf-4e98-bf4a-64b49c0991ff",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "https://social.example/objects/89cf5b19-455e-4f03-a8ab-8e1cb3da3c5f",
+      "name": "Quinn Okafor",
+      "inbox": "https://relay.example/user/nova/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/user/rio/actor/5019",
+      "name": "Ana Okafor",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "tag:relay.example,2025:actor/9054",
+      "name": "Rio Mbeki",
+      "preferredUsername": "ana"
+    }
+  ],
+  "contentMap": {
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "context": [
+    "urn:uuid:0a164c73-793e-4b65-85af-da8f67e1a965",
+    "https://social.example/objects/53f9f0b4-989b-4e58-87bb-209893c31ce3"
+  ],
+  "duration": "PT5H23M37S",
+  "endTime": "2021-08-18T22:07:00Z",
+  "generator": [
+    "https://photos.example/accept/bgygVzTZUn14JGzFvi_nT",
+    "urn:uuid:0debef4d-47a1-4cea-87ca-fd063e241894"
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://chat.example/media/jW0f9zgnfUue51fh1uGVz.jpg"
+  },
+  "location": [
+    "https://aggregator.example/user/mika/place/6241",
+    {
+      "type": "Link",
+      "href": "urn:uuid:a459b678-8111-4d44-b0c5-0eaf42a63eb1",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "origin": [
+    "https://gateway.example/user/quinn/accept/6241",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/objects/b13866fa-ab4a-467e-a569-7cad53281c0b",
+      "name": "vermiculture"
+    }
+  ],
+  "preview": [
+    "did:web:social.example:users:lin",
+    "https://gateway.example/accept/01FS38GBBH6D6EFR0DWQG0M8YM",
+    "https://relay.example/objects/09023ef1-15ad-4667-afe2-c0306cd8505c"
+  ],
+  "published": "2026-12-28T23:41:50Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/collection/bW4FqG3VcODRLRpiD2ZRS"
+  },
+  "result": {
+    "type": "Article",
+    "id": "tag:gateway.example,2025:note/918",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-12-01T03:06:11Z",
+  "target": [
+    "https://relay.example/accept/3Wgdcc5FktXKVbWD8xilx",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/quinn/accept/6241",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "to": [
+    "https://objectstorage.example/actor/1721",
+    "https://files.example/actor/8537",
+    "https://gateway.example/actor/5438",
+    "urn:uuid:0a3918ea-cff8-4009-a71a-aba6fb04cabc"
+  ],
+  "updated": "2022-06-28T04:05:34Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

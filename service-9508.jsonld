@@ -1,0 +1,155 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/8a8e"
+  ],
+  "id": "urn:uuid:b2076a92-31d3-4928-86d4-3b0148ca65f6",
+  "type": "Service",
+  "attachment": [
+    "did:web:photos.example:users:kai",
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:service/9508",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "attributedTo": [
+    "did:key:zmX1HwNNF5rBfl69BN6BzL",
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/3336",
+      "name": "Mika Dlamini",
+      "preferredUsername": "dev",
+      "inbox": "https://chat.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:ztESDf4nEi7NhhiqVonIC1"
+    }
+  ],
+  "audience": {
+    "type": "Organization",
+    "id": "https://photos.example/actor/9398",
+    "name": "Mika Okonkwo",
+    "inbox": "https://photos.example/user/mika/inbox"
+  },
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/01JY1D3PV8HEC50G6YD25TE3NC",
+      "name": "Sam Dlamini",
+      "preferredUsername": "rio",
+      "inbox": "https://chat.example/user/quinn/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://relay.example/user/rio/actor/2043",
+      "name": "Xu Mbeki",
+      "inbox": "https://chat.example/user/ana/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://relay.example/actor/7928",
+      "name": "Kai Mbeki",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/rRmCWPBdhzqXxf7o64F6S",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "mika"
+    }
+  ],
+  "bto": [
+    "did:web:aggregator.example:users:xu",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/5346",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "cc": {
+    "type": "Organization",
+    "id": "tag:objectstorage.example,2026:actor/2281",
+    "name": "Rio Mbeki",
+    "preferredUsername": "dev"
+  },
+  "context": [
+    "https://aggregator.example/user/quinn/service/9508",
+    {
+      "type": "Document",
+      "id": "https://photos.example/user/nova/note/7519881c-4839-488b-9fec-79604112e3e0",
+      "name": "compost"
+    }
+  ],
+  "duration": "PT8H37M8S",
+  "endTime": "2022-02-17T02:22:01Z",
+  "followers": "urn:uuid:f985433a-e341-4ea1-92dc-22c4cde49500",
+  "generator": [
+    "https://files.example/user/sam/service/8b5242b1-31e7-417c-a054-39d70b67fd2c",
+    "https://aggregator.example/service/5XKdTVlJhs0hHKt_SqWBB",
+    "https://gateway.example/service/9508",
+    "did:plc:pbDtFb8EYwz8JxWB7pMWl"
+  ],
+  "icon": [
+    "https://chat.example/media/msLJ71EEn3NKP20gNMasN.jpg",
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/3pSJD8ynWnosu-joJE0pi.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inbox": "https://chat.example/user/dev/service/9508",
+  "liked": "https://objectstorage.example/service/gvuGcikqdenrOWMCFMFQw",
+  "likes": "https://microblog.example/objects/37396b8c-1341-48ac-b0d8-e61066df1d8c",
+  "location": [
+    "did:web:calendar.example:users:kai",
+    {
+      "type": "Place",
+      "name": "Sam's bench"
+    }
+  ],
+  "mediaType": "text/plain",
+  "outbox": "did:web:gateway.example:users:kai",
+  "preview": "https://calendar.example/user/dev/service/88729170-f603-4fad-9613-01ed6874c05c",
+  "published": "2022-05-16T06:47:19Z",
+  "replies": "https://gateway.example/user/lin/collection/9508",
+  "shares": "https://aggregator.example/objects/6daef255-2893-4106-94d1-c321e19e4249",
+  "startTime": "2024-01-02T22:12:22Z",
+  "streams": "https://relay.example/service/01HG0NJ3PAEVEW7ZERM2WSFV8B",
+  "tag": [
+    "https://social.example/objects/5ce004fb-bcbc-4e92-9da0-e90f23d3a17f",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/hashtag/9508",
+      "name": "#apiary"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/hashtag/9508"
+    }
+  ],
+  "to": [
+    "https://photos.example/user/xu/actor/81bf58f6-ab9b-4094-9732-d388bb321034",
+    "https://gateway.example/user/kai/actor/9813",
+    "https://microblog.example/actor/5778"
+  ],
+  "updated": "2026-06-21T16:08:04Z",
+  "url": [
+    "https://gateway.example/service/wJVJx8pjApmVaXQz0_Qgp",
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:service/9508",
+      "attributedTo": [
+        "tag:chat.example,2024:actor/9611",
+        "urn:uuid:8b786b54-bcbf-4cdc-84cb-d03df71ec3ac",
+        "https://social.example/actor/01PPHXX2GG1TGH43HC4MYJPYRH"
+      ],
+      "height": 9015,
+      "rel": "https://calendar.example/user/mika/link/9508"
+    }
+  ],
+  "upcomingEvents": "https://objectstorage.example/events/C9SdxXoN6lds5RCgvyuaD"
+}

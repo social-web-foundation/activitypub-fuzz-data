@@ -1,0 +1,218 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "UpdateAction": "https://schema.org/UpdateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:726f8905-1e71-4434-90fa-99037b734aa8",
+  "type": [
+    "Update",
+    "UpdateAction"
+  ],
+  "actor": [
+    "https://calendar.example/user/nova/actor/4945",
+    {
+      "type": "Organization",
+      "id": "tag:objectstorage.example,2026:actor/7170",
+      "name": "Dev Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/f840bfbb-4993-4f37-a6c9-76de2a15518c",
+      "mediaType": "text/html"
+    }
+  ],
+  "attachment": [
+    "https://gateway.example/update/9410",
+    {
+      "type": "Note",
+      "id": "https://relay.example/objects/473f9cd7-bc4e-4e4a-9002-394ee2f10b70",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://files.example/actor/7502",
+    "mediaType": "image/jpeg",
+    "rel": "enclosure"
+  },
+  "audience": {
+    "type": "Person",
+    "id": "urn:uuid:6a69d37c-313d-46f0-bd7d-61d5ccbd3b09",
+    "name": "Ana Okafor",
+    "preferredUsername": "kai",
+    "inbox": "https://chat.example/user/sam/inbox"
+  },
+  "bcc": {
+    "type": "Organization",
+    "id": "https://files.example/user/ana/actor/1bb96216-2c7a-4d81-b9bb-23a7de6bbb25",
+    "name": "Nova Okonkwo"
+  },
+  "bto": {
+    "type": "Application",
+    "id": "https://gateway.example/objects/cc131bcd-406c-4cfc-a6e0-e75fcaf925ea",
+    "name": "Nova Okafor"
+  },
+  "cc": [
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/DsHL96k3clpv2G0D7yCsF",
+      "name": "Ana Okonkwo",
+      "inbox": "https://chat.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/mika/actor/407090c2-8e91-4a17-a42a-f8a424259972",
+      "mediaType": "text/plain"
+    }
+  ],
+  "context": {
+    "type": "Document",
+    "id": "https://aggregator.example/user/kai/note/6023",
+    "name": "vermiculture",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "duration": "PT10H45M35S",
+  "endTime": "2024-02-14T18:32:06Z",
+  "generator": [
+    "https://files.example/user/lin/update/9410",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/objects/d4c74f47-4b0d-4767-a3f9-ca712acd5f4d",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/update/01FSCR616PE6K3YH64MZYSNVHW",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/burQnmEWgGPsrjhBpp72m.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/AlMmK34NCRqiXoYgi545K.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/DxWrxB1etaPEzNnzNZ7tr.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    "https://aggregator.example/media/RELr2XehaedTw2DA8ZyIG.jpg",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/1xAs6nOWmvUsWtKZzB0pa.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "tag:objectstorage.example,2024:note/5607",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zomOeLNPOv5hfWAlFtlrTt",
+      "mediaType": "text/html"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Nova's greenhouse",
+      "latitude": 13.3749,
+      "longitude": 92.8958
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/57000ca0-3e7c-448f-9ea2-4957e07c6c07"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "object": {
+    "type": "Link",
+    "href": "https://relay.example/objects/dcf0ab49-7583-4456-85a4-c928c2195c36"
+  },
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/update/9410",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2024:update/9410",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:9ccfde27-ef4b-4dd5-93c4-b9b477957ffe"
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "tag:objectstorage.example,2026:update/9410"
+  },
+  "published": "2024-02-20T23:06:54Z",
+  "replies": "https://files.example/objects/29902fe1-d127-40ed-af79-1f095a2ec02b",
+  "result": {
+    "type": "Document",
+    "id": "urn:uuid:b9bf16d6-3b54-41a0-87c5-21f1a40f14a6",
+    "name": "harvest"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2022-11-06T12:55:47Z",
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:hashtag/9410",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/hashtag/9410"
+    }
+  ],
+  "target": [
+    "tag:microblog.example,2025:update/9410",
+    "tag:chat.example,2025:update/9410",
+    "tag:chat.example,2026:update/9410"
+  ],
+  "updated": "2026-09-27T08:35:31Z",
+  "url": [
+    "https://objectstorage.example/update/_KNi1Kyj6QcSjrv2U4NDF",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/33bc3c07-0f45-4199-8961-04029fa9c0ec",
+      "attributedTo": [
+        "https://social.example/objects/8b42367e-437a-4453-8440-5b30bce0dd43",
+        {
+          "type": "Link",
+          "href": "did:plc:OjemQfWrjiWgxoybkPKqd",
+          "mediaType": "audio/mpeg"
+        }
+      ],
+      "height": 3493,
+      "hreflang": "fr",
+      "rel": "did:key:zetQSqCNmVkDZNjZAlQWSK"
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

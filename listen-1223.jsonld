@@ -1,0 +1,155 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "did:key:zeSrHs3OnWUu9I390A6ne8",
+  "type": "Listen",
+  "altitude": 55.9788,
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "https://files.example/objects/053e0f32-5a49-4908-8c81-0e77254da019",
+      "name": "Sam Okafor",
+      "preferredUsername": "sam",
+      "inbox": "https://files.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/fe38ca89-2f5e-4b9b-bb49-fd9ce7a7a79f",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://calendar.example/objects/fa8c1155-045b-472d-a9d7-a1b74659d4be",
+      "name": "Sam Dlamini",
+      "preferredUsername": "nova",
+      "inbox": "https://social.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/DFPmgdu9-zjxWkHG_9set"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/rio/actor/71218329-8efb-4f5e-bad8-c65830a6742f",
+    "rel": "canonical"
+  },
+  "bto": [
+    "https://objectstorage.example/objects/8dd54182-31ae-4d84-9c1f-728421ad28ef",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/actor/ea01d395-48b9-4fe0-9d30-c464460f5d0a",
+      "mediaType": "text/plain"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Organization",
+      "id": "did:web:microblog.example:users:rio",
+      "name": "Kai Dlamini",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Application",
+      "id": "https://calendar.example/objects/b4a0c255-486e-4249-9ff0-519d17bd1cb2",
+      "name": "Dev Mbeki",
+      "preferredUsername": "kai",
+      "inbox": "https://chat.example/user/lin/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://photos.example/user/mika/actor/4e9a1368-afe3-478f-93cc-681cad499392",
+      "name": "Rio Dlamini",
+      "preferredUsername": "rio"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "duration": "PT5H27M22S",
+  "endTime": "2019-10-10T21:23:50Z",
+  "generator": [
+    "https://calendar.example/objects/f1d4e2e8-a200-467f-9dff-065c1f844715",
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:ana",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/5JLL5WM8zWRwkcJetokyu.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/7bnyRtOxNcdSUal09-yZD.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/--niXy0whpZ-I_HvRB-Sr.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": "https://photos.example/media/kofvdTN_QIzj6TrdDQrRa.jpg",
+  "inReplyTo": [
+    "https://files.example/listen/01HC3D0P0K2BG2DPQZ3EQMGWG9",
+    {
+      "type": "Page",
+      "id": "tag:social.example,2025:note/8475",
+      "name": "perennials",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/listen/1223",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    "https://photos.example/place/1223",
+    "https://aggregator.example/user/mika/place/1223",
+    "https://calendar.example/place/1223"
+  ],
+  "mediaType": "image/png",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "published": "2024-04-23T11:45:43Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/objects/0fbe21a5-6078-4f30-937c-5794e0bdd8d6"
+  },
+  "result": [
+    "https://social.example/user/sam/listen/1223",
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/9176",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/cb6bfb47-edbf-414f-82eb-e050eaf87263"
+    }
+  ],
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "summaryMap": {
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "target": {
+    "type": "Link",
+    "href": "https://aggregator.example/listen/01N510XHW18CTVHMGSBMYQAR45",
+    "rel": "enclosure"
+  },
+  "updated": "2019-09-12T01:33:45Z",
+  "url": "urn:uuid:461d48a6-fe82-4353-97c7-79e72c5f173c",
+  "undoActivity": "https://photos.example/undo/7o_fp7vEGvCxlJAGQcKiE"
+}

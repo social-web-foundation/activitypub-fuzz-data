@@ -1,0 +1,208 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ViewAction": "https://schema.org/ViewAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/user/kai/view/260",
+  "type": [
+    "View",
+    "ViewAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://gateway.example/user/quinn/actor/4395",
+    "mediaType": "image/png",
+    "rel": "alternate"
+  },
+  "attachment": {
+    "type": "Link",
+    "href": "https://relay.example/objects/7a9f86b6-73d6-4d53-9e0e-897f6b06dc6b",
+    "rel": "alternate"
+  },
+  "attributedTo": [
+    "https://microblog.example/actor/6573",
+    {
+      "type": "Application",
+      "id": "https://microblog.example/objects/d0c99165-e58f-474f-9229-4c0843eba54e",
+      "name": "Xu Mbeki",
+      "inbox": "https://microblog.example/user/lin/inbox"
+    }
+  ],
+  "audience": [
+    "https://microblog.example/user/rio/actor/956360d0-79e2-4072-9cfa-62aa83887495",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/Z1VoHBTkv5tkveH3GHtGM",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bto": [
+    "https://social.example/actor/01KK116EQXQ14T4SN89YXST62V",
+    "https://microblog.example/actor/iTP9neRm2HGmpMOdRB78x",
+    "urn:uuid:e2e75573-5715-48f3-bea7-5c60ec44eebe",
+    "https://photos.example/actor/01HYNTHHND7V7GMF7GCQAT8977"
+  ],
+  "cc": [
+    "https://social.example/user/mika/actor/7378",
+    {
+      "type": "Organization",
+      "id": "https://social.example/user/ana/actor/3407",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "nova"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "duration": "PT11H50M34S",
+  "endTime": "2023-01-23T08:01:20Z",
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/p_25zaWcvjt6pLfYbrjlS.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/AGVim424eyl80WCWwRE6P.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/skd5ZH9FGwj0RLkCgoKVL.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/qaLGwOVMyOKnHsEIhGO3g.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "https://social.example/user/rio/note/c4ff1168-7372-4cd6-a24a-ad968bad8c6b"
+  },
+  "instrument": {
+    "type": "Document",
+    "id": "https://microblog.example/user/mika/note/4552",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "mediaType": "application/ld+json",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "origin": {
+    "type": "Link",
+    "href": "https://relay.example/user/rio/view/260",
+    "mediaType": "text/plain"
+  },
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/objects/752ec8f0-3c2c-4a9b-9635-be9e56eaadc1"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/a2a657e3-eb23-4134-a9ff-41bd00ffea05",
+      "mediaType": "image/png"
+    }
+  ],
+  "published": "2024-06-03T00:56:32Z",
+  "result": [
+    {
+      "type": "Article",
+      "id": "https://files.example/note/7033",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:5uAGaK78c8TeGo6FhqFPh",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "tag": {
+    "type": "Link",
+    "href": "tag:calendar.example,2025:hashtag/260",
+    "mediaType": "text/plain"
+  },
+  "to": "https://objectstorage.example/actor/nAMkkRLht-TJlH4vha7z2",
+  "updated": "2024-07-16T23:56:52Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/view/01NNRRQATEDBW8ETHYKKQSKMFZ",
+      "height": 2158,
+      "hreflang": "mi",
+      "mediaType": "image/png",
+      "preview": [
+        "https://objectstorage.example/link/01G45CCXGKN39EP5374JSPTAAK",
+        "https://relay.example/user/ana/link/260",
+        "https://files.example/user/quinn/link/5a3da8b6-828e-402c-874b-ad72f6f269f0",
+        "tag:aggregator.example,2024:link/260"
+      ],
+      "width": 3941
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/nova/view/0935293b-099f-43be-b3da-1cafa6afc7a5",
+      "attributedTo": [
+        {
+          "type": "Organization",
+          "id": "https://gateway.example/actor/8539",
+          "name": "Lin Okafor",
+          "preferredUsername": "quinn",
+          "inbox": "https://social.example/user/quinn/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "did:plc:a2lytjnTEPnvzCFbbprYd",
+          "mediaType": "image/jpeg",
+          "rel": "canonical"
+        }
+      ],
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/view/260",
+      "hreflang": "fr",
+      "mediaType": "text/plain",
+      "preview": [
+        {
+          "type": "Article",
+          "id": "tag:photos.example,2024:note/4031",
+          "content": "Rainwater barrels line the north fence by the tool shed."
+        },
+        {
+          "type": "Note",
+          "id": "https://objectstorage.example/note/3886"
+        }
+      ],
+      "rel": "https://gateway.example/link/uuo0MthVv1BFWLBw6eeon",
+      "width": 780
+    },
+    {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:rio",
+      "height": 3225,
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://gateway.example/link/01FXZYSJ58FQBPRK5MHVATZQGT",
+          "mediaType": "audio/mpeg"
+        },
+        {
+          "type": "Link",
+          "href": "https://microblog.example/link/eA2aYd4C5Y-0UU-_JbN3p",
+          "mediaType": "audio/mpeg",
+          "rel": "enclosure"
+        },
+        {
+          "type": "Link",
+          "href": "https://calendar.example/link/01GXFKJY0P4294E6YVSM2NQCPH",
+          "mediaType": "audio/mpeg"
+        }
+      ],
+      "width": 9081
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

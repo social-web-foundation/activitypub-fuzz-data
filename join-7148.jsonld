@@ -1,0 +1,176 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "JoinAction": "https://schema.org/JoinAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/join/TUUQIST7ue26OHwLbP9qX",
+  "type": [
+    "Join",
+    "JoinAction"
+  ],
+  "actor": [
+    "https://files.example/objects/a311bcb7-c338-4632-b69a-5f094a3d109f",
+    {
+      "type": "Application",
+      "id": "urn:uuid:c9b6c0ce-eedc-41b2-a563-4e69106ea55c",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:95091929-d691-4fb3-b6c7-c0139a68bc59",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "attachment": [
+    "https://objectstorage.example/user/rio/join/7148",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/dev/join/7148",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": [
+    "https://social.example/objects/b57559b7-268e-4b40-a647-7ecd9ac52779",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/nova/actor/9630",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/user/lin/actor/8741",
+      "name": "Rio Balogun",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/actor/b10a51e2-b6de-469d-9028-016c1caeb0d0",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "tag:microblog.example,2026:actor/4381",
+      "name": "Kai Balogun"
+    },
+    {
+      "type": "Service",
+      "id": "https://chat.example/actor/01JC0DZT3BB3YT01MDR1FVPCV7",
+      "name": "Lin Mbeki",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/pifHyjtuhqqzbDZDtTKYN",
+      "name": "Kai Balogun",
+      "preferredUsername": "lin",
+      "inbox": "https://photos.example/user/nova/inbox"
+    }
+  ],
+  "bto": [
+    "https://microblog.example/actor/2047",
+    "https://chat.example/actor/01GJA5D3XGXWV6SM6GTZDBX81Z"
+  ],
+  "cc": [
+    "https://files.example/objects/0f37e537-169a-48d0-92bd-bad35913aa71",
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/actor/0-5Au27OORNugGx75teWT",
+      "name": "Rio Balogun",
+      "preferredUsername": "kai"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    "https://chat.example/join/Pj5XqgwcvyvMMvn63VWuP",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/join/01FPY1NYFTK4375N0TH56YFFSD",
+      "rel": "preview"
+    }
+  ],
+  "duration": "PT2H53M42S",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/28pxLQQ3dM0BUBRTWlXC9.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/4uW4Rfo42YcbCCZfFmLkT.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "https://microblog.example/user/mika/note/8213"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:gGptPmJsvSOmAACCex7lT",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Xu's garden",
+      "radius": 159.88,
+      "units": "m"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:z8BUccAOU8RUA1rlkBZWcx"
+    }
+  ],
+  "mediaType": "image/png",
+  "object": [
+    "https://calendar.example/objects/530cad72-8591-444c-ba9d-7d9b74e55638",
+    {
+      "type": "Article",
+      "id": "https://calendar.example/objects/7630585e-865c-40fd-979a-0d51376953b3"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/01NX9JQYX7RK5PCK47VV7X8PH4",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/f0761ecb-58f6-4ea3-8c87-997c1b13ce16",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/user/kai/note/da756983-a6cc-40b8-97c7-ad83a6f2dad3",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:join/7148",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "updated": "2024-12-11T08:48:19Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

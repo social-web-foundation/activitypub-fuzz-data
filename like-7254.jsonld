@@ -1,0 +1,161 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LikeAction": "https://schema.org/LikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/like/01GKEPEPYFVZXW5FM3EQA9ZW3G",
+  "type": [
+    "Like",
+    "LikeAction"
+  ],
+  "actor": [
+    "https://gateway.example/user/lin/actor/2880",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01PR4BBN82RTAZN5NRXESWTCPJ",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "altitude": -42.4111,
+  "attributedTo": [
+    "tag:relay.example,2025:actor/9376",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/ana/actor/2044",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "audience": [
+    "https://chat.example/actor/01HDDCZFJXA4VTF9K3DY7DWWES",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/actor/52b2084c-191a-416d-b6a3-54063b90e9ad",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bcc": "as:Public",
+  "bto": [
+    {
+      "type": "Group",
+      "id": "https://calendar.example/user/ana/actor/17b0bf96-9c14-4a7d-bd67-60e504537b3e",
+      "name": "Kai Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:ztlRMFNyyBEzaiBvgtdlRI",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "cc": [
+    "did:web:chat.example:users:lin",
+    {
+      "type": "Service",
+      "id": "urn:uuid:d4ab17e1-29c7-42d3-849c-243fcb12018b",
+      "name": "Kai Okafor"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "tag:social.example,2026:like/7254",
+    {
+      "type": "Link",
+      "href": "did:plc:7OEIMH0RdVaPTvFUGBUw7",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "duration": "PT5H59M9S",
+  "endTime": "2022-03-03T11:06:19Z",
+  "generator": [
+    "did:plc:7bCBP1wr2YGWOiW0k0pia",
+    {
+      "type": "Link",
+      "href": "https://relay.example/like/qEqT131QS5eAZfTDse0ra",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "icon": [
+    "https://calendar.example/media/EDvARVEVKKmRqaB_ETLeG.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/-gS0TNPqTN9F8byPh9GvZ.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    "https://photos.example/media/Vz-_j3e-Er7_iBq8BTezW.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/4tbgD8PUrWV4_XfNVI9eC.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://social.example/like/7254",
+    "mediaType": "image/jpeg",
+    "rel": "canonical"
+  },
+  "location": [
+    "https://files.example/place/01MRSWEET106Z56XB2FXJCG9ST",
+    {
+      "type": "Place",
+      "name": "Dev's greenhouse",
+      "latitude": 39.5786,
+      "longitude": 94.8211
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/nova/place/7254",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "nameMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "object": [
+    "did:key:zqQorl7pBvPuMp7vG3isHP",
+    "urn:uuid:05c8f392-fce3-4e85-a29e-ccb4ee5a2b61"
+  ],
+  "origin": "https://relay.example/like/01H32JRPYSGBBVVQDZMH565A34",
+  "preview": [
+    "urn:uuid:3dc950c2-02e2-45d9-94f0-9cb0e93513cb",
+    "https://social.example/objects/50f5efc8-0977-470a-90fe-9b53f4ecffb6",
+    "https://files.example/like/7254"
+  ],
+  "published": "2023-09-08T01:26:08Z",
+  "result": [
+    "https://objectstorage.example/like/60iTGGdqkmz3ErjS0n37Z",
+    "did:plc:xMDX8Ztm9xXR9b9hl4zxI",
+    "https://chat.example/like/lnAUt6MjVdqgXjANd8yII",
+    "https://social.example/objects/3e2b0d9e-465b-455e-8c18-dd4342c5377f"
+  ],
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/like/7254",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/like/01M5TR39BREXKYTQ5ZVXRRJ0Y0",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:dc930e87-7d8a-4147-b3eb-18f530c66856"
+    }
+  ],
+  "updated": "2022-10-02T13:39:38Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

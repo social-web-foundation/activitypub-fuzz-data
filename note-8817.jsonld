@@ -1,0 +1,150 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/171b",
+    "https://gotosocial.org/ns",
+    {
+      "gts": "https://gotosocial.org/ns#",
+      "gts:canReply": {
+        "@id": "https://gotosocial.org/ns#canReply",
+        "@type": "@id"
+      },
+      "fep171b": "https://w3id.org/fep/171b/",
+      "fep171b:canReply": {
+        "@id": "https://w3id.org/fep/171b/canReply",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/objects/8c935dfc-9a54-4a5c-a12c-a676e218140d",
+  "type": "Note",
+  "altitude": -69.5465,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/lin/note/8817",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2024:note/8817",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/note/8817",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:note/8817",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:f8b8e888-4a7e-4d67-8cdf-97701dd01860",
+      "name": "Xu Dlamini",
+      "preferredUsername": "ana",
+      "inbox": "https://social.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/2939"
+    }
+  ],
+  "bcc": [
+    "tag:social.example,2024:actor/22",
+    {
+      "type": "Link",
+      "href": "did:web:relay.example:users:xu"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://aggregator.example/actor/s6-o9en2bt0BvKEJDD_1e",
+    "mediaType": "image/jpeg"
+  },
+  "cc": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/mika/actor/6151",
+    "rel": "webmention"
+  },
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": "https://microblog.example/user/kai/note/4039185d-dcc6-4ca9-98b6-498ed88f8b51",
+  "duration": "PT4H19M20S",
+  "endTime": "2020-01-24T20:39:51Z",
+  "image": {
+    "type": "Link",
+    "href": "https://chat.example/media/VacHFrLpRNinw8mgpU4jn.jpg"
+  },
+  "mediaType": "video/mp4",
+  "preview": [
+    "https://social.example/note/8817",
+    "urn:uuid:abf33f22-61a8-434d-8892-c1f7e37fc513",
+    "urn:uuid:d724d742-0993-4b8d-b3e9-9c20a74dc354"
+  ],
+  "published": "2022-04-13T02:00:27Z",
+  "replies": "https://calendar.example/objects/b369caf8-06a7-4b37-92dd-8a201cdcf15e",
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-10-06T15:30:15Z",
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/hashtag/01KKK650NH0FZ2JXM1NQZK58S7",
+      "name": "#apiary"
+    },
+    {
+      "type": "Note",
+      "id": "https://social.example/hashtag/01K4EKVFRRNDNMQS1RDQYPMXHM",
+      "name": "#greenhouse"
+    }
+  ],
+  "to": [
+    {
+      "type": "Application",
+      "id": "tag:gateway.example,2025:actor/8459",
+      "name": "Kai Dlamini",
+      "inbox": "https://photos.example/user/sam/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://microblog.example/actor/01HE2CG38DWMYJFP3D1DKW87MC",
+      "name": "Xu Okafor"
+    },
+    {
+      "type": "Application",
+      "id": "tag:chat.example,2025:actor/4149",
+      "name": "Rio Dlamini",
+      "preferredUsername": "nova",
+      "inbox": "https://photos.example/user/kai/inbox"
+    }
+  ],
+  "updated": "2022-02-22T12:35:51Z",
+  "url": [
+    "https://relay.example/note/8817",
+    "https://chat.example/note/01NYBK7SX3564YW9BSM65QSSSA",
+    "did:plc:eRQvHq7yw0O8wbkBzZPgm",
+    "did:key:zNvqxuCBsn5bhUPi2x0wnQ"
+  ],
+  "contextHistory": "https://social.example/conversations/N-bOovDwP5KHA2Qn4LuCT",
+  "interactionPolicy": {
+    "canLike": {
+      "automaticApproval": "as:Public"
+    },
+    "gts:canReply": {
+      "automaticApproval": "https://social.example/followers/SXW8Y9tk-sqnNzjYzZwgZ",
+      "manualApproval": "as:Public"
+    }
+  },
+  "fep171b:canReply": [
+    "https://objectstorage.example/followers/96onk0YOSUO9tVBrXBbjZ",
+    "https://files.example/actors/UB-iumzT6oFpfQvZXe2qY"
+  ]
+}

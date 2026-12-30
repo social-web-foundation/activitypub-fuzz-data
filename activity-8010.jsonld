@@ -1,0 +1,199 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:0d70e560-1c94-4512-85d9-b9cb3da30cc5",
+  "type": [
+    "Activity",
+    "Action"
+  ],
+  "altitude": 40.1997,
+  "attachment": [
+    "https://objectstorage.example/user/kai/activity/1a8588fa-5ab6-479a-b7ad-b010426fd9d9",
+    "urn:uuid:c6d85a24-1cdd-4bae-b901-ee10a1100091"
+  ],
+  "audience": [
+    "https://photos.example/actor/9477",
+    "https://relay.example/actor/01FDRXD9HNAEAJ0W33BESJZAXX",
+    "tag:objectstorage.example,2026:actor/4094",
+    "https://aggregator.example/user/mika/actor/12a45c5b-fdb0-4237-bcc1-9566f089e06b"
+  ],
+  "bcc": {
+    "type": "Group",
+    "id": "tag:calendar.example,2026:actor/6878",
+    "name": "Kai Balogun",
+    "preferredUsername": "lin",
+    "inbox": "https://aggregator.example/user/dev/inbox"
+  },
+  "bto": [
+    "https://photos.example/actor/D5FeBMUYpo3VdnQVMAmzS",
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/4919",
+      "name": "Nova Balogun",
+      "preferredUsername": "mika"
+    }
+  ],
+  "cc": {
+    "type": "Application",
+    "id": "tag:files.example,2025:actor/8169",
+    "name": "Ana Dlamini",
+    "preferredUsername": "rio"
+  },
+  "contentMap": {
+    "en": "A rooftop garden feeds the office through the winter. (en)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "context": {
+    "type": "Document",
+    "id": "https://photos.example/user/rio/note/557",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "duration": "PT5H57M29S",
+  "endTime": "2026-06-13T05:26:04Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://relay.example/user/lin/activity/15e5d511-797a-4613-8e2d-0fd9209ce7f0",
+    "mediaType": "audio/mpeg",
+    "rel": "alternate"
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/4oEWIRO7Jx6jNlEYkoYPT.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/3GcTl1Day_b2-2d8mwIcu.jpg"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2025:activity/8010",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:microblog.example:users:dev",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "mediaType": "text/html",
+  "nameMap": {
+    "en": "Compost turning day falls on the first Saturday of May. (en)",
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+  },
+  "origin": {
+    "type": "Document",
+    "id": "https://files.example/note/01MX45SX6F0GBW9YTQJ3YB3C9G",
+    "name": "harvest",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/sam/activity/8010",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/sam/activity/8010",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2024:activity/8010",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:4b486ca4-9185-41bf-938f-3d43a3d72d02",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/objects/7f1edeae-3b6c-418e-9601-f17f6bbdb085"
+  },
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/quinn/activity/42f6d897-cf51-40ca-a320-8efc2acbd49f",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/288d2aa9-683f-4112-9a9d-8f95b5d9f1dd",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:999c1307-84ad-4ea2-bfee-e7f972470781",
+      "mediaType": "text/plain"
+    }
+  ],
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/hashtag/8010",
+      "name": "#orchard"
+    },
+    {
+      "type": "Note",
+      "id": "tag:photos.example,2024:hashtag/8010",
+      "name": "#perennials"
+    }
+  ],
+  "target": {
+    "type": "Link",
+    "href": "https://relay.example/activity/8010",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "to": [
+    "https://objectstorage.example/actor/01M38WCW8DH7PFBXYSP3WSKHRW",
+    {
+      "type": "Application",
+      "id": "urn:uuid:1aae68b8-7488-4c44-9170-5efb055bd4ac",
+      "name": "Dev Balogun",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/7228c836-e6ce-4eee-b81c-43e1b392e362"
+    }
+  ],
+  "updated": "2025-07-21T06:38:56Z",
+  "url": [
+    "did:plc:NZtdxb7IHJfcs0dkTazyx",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/activity/01P6E41JYG94FDE1PFNHHQR0S9",
+      "attributedTo": {
+        "type": "Service",
+        "id": "did:web:calendar.example:users:dev",
+        "name": "Sam Okonkwo",
+        "preferredUsername": "nova",
+        "inbox": "https://files.example/user/lin/inbox"
+      },
+      "hreflang": "ga",
+      "mediaType": "text/html",
+      "name": "Compost turning day falls on the first Saturday of May.",
+      "rel": "https://social.example/user/sam/link/bf8d1dfb-d62b-4dc8-9625-9de1274884c6",
+      "width": 1784
+    }
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

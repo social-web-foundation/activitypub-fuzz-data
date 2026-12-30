@@ -1,0 +1,215 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ReadAction": "https://schema.org/ReadAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Read",
+    "ReadAction"
+  ],
+  "attachment": [
+    "https://chat.example/user/xu/read/8776",
+    "did:web:photos.example:users:sam"
+  ],
+  "bcc": "https://microblog.example/actor/D2OvR5Hn9dpunFrW6NXhW",
+  "bto": [
+    {
+      "type": "Application",
+      "id": "tag:social.example,2025:actor/2727",
+      "name": "Mika Dlamini",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/1255",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "cc": [
+    "https://files.example/actor/24NhJfvtQ1JvNJG5HE3mu",
+    "did:plc:cR2Aw1iC0YXcjyCOTV2eT",
+    "https://social.example/user/kai/actor/1464",
+    "https://aggregator.example/user/sam/actor/81e730ee-0eec-4dd2-aa98-0cd1cc301585"
+  ],
+  "context": [
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/3wjr_PVZ4i8X-BlCmvs36",
+      "name": "orchard",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Article",
+      "id": "tag:calendar.example,2024:note/3487",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Document",
+      "id": "https://photos.example/user/rio/note/7bc74219-a510-47e5-86d6-5759b870fc55",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "duration": "PT6H54M42S",
+  "endTime": "2026-02-13T15:19:49Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:fb73f371-fe43-4c70-b6b4-bcd97a3af490",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:2cd2903b-638d-4cb7-ae13-b403e886eddb",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2025:read/8776",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "icon": [
+    "https://objectstorage.example/media/KuWqsX8Qr4WAxWo44_dB8.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/gmE1Jo6_oD1aefm0JPwH7.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/pj0hPpo4zoX43JLm-wAwU.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://chat.example/objects/a66008d2-c549-4db7-840c-acdc7e69d54a",
+    "urn:uuid:c75f8387-f44f-4bf2-b29b-c52bb90d2f88"
+  ],
+  "instrument": [
+    "https://microblog.example/user/nova/read/eca871c5-1048-43ee-9cd5-ff4b10055240",
+    {
+      "type": "Link",
+      "href": "urn:uuid:cdbe1132-c8b1-4977-8643-b1944313d858",
+      "rel": "alternate"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Dev's allotment",
+      "latitude": 43.1093,
+      "longitude": -145.0443
+    },
+    {
+      "type": "Place",
+      "name": "Kai's garden"
+    },
+    {
+      "type": "Place",
+      "name": "Nova's allotment",
+      "radius": 279.4,
+      "units": "km"
+    }
+  ],
+  "object": [
+    "urn:uuid:916f070d-6c78-45dc-ac43-a7d2255004ff",
+    {
+      "type": "Article",
+      "id": "https://calendar.example/user/kai/note/97a017ee-e7bf-4c67-bbfe-b4900ed056a2"
+    }
+  ],
+  "replies": "https://aggregator.example/collection/01JNWC7PTF50HT94P5EPB6QGV3",
+  "startTime": "2019-11-19T01:24:01Z",
+  "summaryMap": {
+    "de": "Seedlings harden off in the cold frame until June. (de)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://files.example/actor/1854",
+      "name": "Xu Okonkwo",
+      "mediaType": "application/ld+json",
+      "preview": [
+        "urn:uuid:74831b7e-0ae5-4b8b-8fa0-c29bb01f2f24",
+        {
+          "type": "Article",
+          "id": "https://gateway.example/note/9656",
+          "content": "The collective votes on new plots every equinox."
+        }
+      ],
+      "rel": "did:web:photos.example:users:xu",
+      "width": 9473
+    },
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/objects/d27927bf-cfa2-4999-b82d-61b076ac0c54",
+      "name": "Dev Mbeki",
+      "preview": [
+        "urn:uuid:f4d99a75-bec9-4ab0-9c75-937f0d28e5d1",
+        {
+          "type": "Link",
+          "href": "tag:chat.example,2024:mention/8776",
+          "mediaType": "audio/mpeg"
+        }
+      ],
+      "rel": "https://files.example/user/xu/mention/8789f7d5-24a2-41f9-becd-d3eb75cc2057"
+    },
+    {
+      "type": "Mention",
+      "href": "https://social.example/actor/5819",
+      "name": "Rio Mbeki",
+      "hreflang": "en",
+      "mediaType": "text/html",
+      "rel": "tag:files.example,2026:mention/8776",
+      "width": 7312
+    }
+  ],
+  "target": [
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/3501",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/read/8776",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "updated": "2022-08-28T13:01:13Z",
+  "url": [
+    "https://microblog.example/user/quinn/read/8776",
+    {
+      "type": "Link",
+      "href": "urn:uuid:2823270a-af44-4ddd-aa1b-826d6de1aa92",
+      "attributedTo": [
+        {
+          "type": "Application",
+          "id": "https://calendar.example/user/rio/actor/e34209e2-f53d-459d-a1c0-3afba3c039ca",
+          "name": "Quinn Okafor",
+          "preferredUsername": "dev"
+        },
+        {
+          "type": "Link",
+          "href": "tag:photos.example,2024:actor/7739"
+        }
+      ],
+      "hreflang": "en",
+      "nameMap": {
+        "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+        "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+      },
+      "preview": "https://calendar.example/objects/ef06cebf-a3db-473f-b600-e7b95c786367",
+      "rel": "tag:aggregator.example,2026:link/8776"
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

@@ -1,0 +1,138 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ArriveAction": "https://schema.org/ArriveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/objects/b9e55bd4-7bcb-4907-8314-f38dfe6fb41c",
+  "type": [
+    "Arrive",
+    "IntransitiveActivity",
+    "ArriveAction"
+  ],
+  "altitude": 56.5226,
+  "attributedTo": "tag:social.example,2025:actor/1775",
+  "bcc": [
+    "tag:photos.example,2024:actor/2082",
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/1281",
+      "name": "Xu Mbeki",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:actor/8082",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bto": [
+    "https://calendar.example/actor/11",
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/user/lin/actor/557b0bf9-f65b-4789-8727-ba91e1b1a3d1",
+      "name": "Dev Balogun"
+    }
+  ],
+  "cc": "https://photos.example/user/lin/actor/8227",
+  "duration": "PT6H50M21S",
+  "endTime": "2022-03-27T05:50:40Z",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "did:plc:wVbNy9SebIHU49jDnJlIS"
+    },
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/9816",
+      "name": "gardening"
+    }
+  ],
+  "icon": [
+    "https://calendar.example/media/kbho-rxs_ipBkOqLvvqoM.jpg",
+    "https://photos.example/media/Q9eRjbMMf2WtT-fISvW0r.jpg",
+    "https://gateway.example/media/mEIRq3jLX5zEJqCZPvl0u.jpg"
+  ],
+  "inReplyTo": [
+    "tag:social.example,2026:arrive/4738",
+    {
+      "type": "Article",
+      "id": "https://photos.example/objects/d16c7678-884d-484d-9a4e-171f6b2129be"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2025:arrive/4738",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "instrument": "https://photos.example/objects/1d9f1361-0d13-46dc-80a2-48d424ffc7c0",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "preview": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:aecc3579-9a20-4742-ae75-376f3b39d516"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:dfdd3533-ddaf-4fbd-a40f-21b9e438c79f",
+      "name": "orchard",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://chat.example/user/xu/note/6824",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "did:web:microblog.example:users:sam",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "published": "2024-07-22T06:25:13Z",
+  "replies": "did:plc:FofZBWH4wtasLqf9sbabo",
+  "result": {
+    "type": "Article",
+    "id": "did:plc:WHXYaPXZa8qUBbx7JkjpA",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2024-09-16T11:34:51Z",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "tag:objectstorage.example,2026:hashtag/4738",
+      "name": "#orchard"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/hashtag/4738",
+      "name": "#seedlings"
+    }
+  ],
+  "target": [
+    "did:web:calendar.example:users:rio",
+    {
+      "type": "Link",
+      "href": "did:plc:AyTeqDHEPaX9iIR9wfzKm"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://chat.example/actor/2450",
+    "mediaType": "audio/mpeg",
+    "rel": "enclosure"
+  },
+  "updated": "2025-09-02T10:33:52Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

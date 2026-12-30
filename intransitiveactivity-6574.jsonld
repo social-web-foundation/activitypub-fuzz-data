@@ -1,0 +1,129 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://microblog.example/intransitiveactivity/6574",
+  "type": "IntransitiveActivity",
+  "altitude": 29.8863,
+  "audience": [
+    {
+      "type": "Application",
+      "id": "https://microblog.example/user/xu/actor/dc698512-0522-44d6-a965-5c12fb58f98b",
+      "name": "Lin Dlamini",
+      "preferredUsername": "xu",
+      "inbox": "https://chat.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/37f271a9-3b80-4ab2-ab67-661fb8f67297",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Service",
+      "id": "https://chat.example/user/rio/actor/5870",
+      "name": "Nova Okafor",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/01K6VR121EC8GENYB4109ESQX0",
+      "name": "Mika Balogun",
+      "inbox": "https://social.example/user/quinn/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "did:web:calendar.example:users:sam",
+      "name": "Kai Mbeki",
+      "inbox": "https://calendar.example/user/xu/inbox"
+    }
+  ],
+  "cc": {
+    "type": "Organization",
+    "id": "https://objectstorage.example/actor/4049",
+    "name": "Sam Mbeki",
+    "preferredUsername": "rio"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "https://aggregator.example/user/kai/intransitiveactivity/6574",
+    "https://objectstorage.example/user/dev/intransitiveactivity/6574",
+    "https://photos.example/objects/359489da-b185-4ade-a6fa-8b93260e3e01",
+    "urn:uuid:73918535-1f27-4367-872b-f642d867c40a"
+  ],
+  "duration": "PT3H6M30S",
+  "endTime": "2026-07-21T00:45:41Z",
+  "image": [
+    "https://chat.example/media/VfmCQMhqI54B06gbv_rPq.jpg",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/swgdF4zikvv20JatjW8X1.jpg"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "tag:objectstorage.example,2026:place/6574",
+    "mediaType": "text/html",
+    "rel": "enclosure"
+  },
+  "origin": {
+    "type": "Article",
+    "id": "https://aggregator.example/note/01EQKJQ3DC1YTF2N4KFR020D7V",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "preview": [
+    "urn:uuid:06b3bc55-8b64-4d5b-ab0d-f972312d14ed",
+    "https://microblog.example/user/xu/intransitiveactivity/c43cb138-252d-430e-a339-4b889cd92f18"
+  ],
+  "published": "2019-06-13T06:52:58Z",
+  "replies": "urn:uuid:a41fb2f9-137b-4f12-b2ef-43c7dba16fa0",
+  "result": [
+    "urn:uuid:410ddb1b-142c-4c13-bd33-1586d3f894f4",
+    "https://aggregator.example/user/dev/intransitiveactivity/6574",
+    "https://microblog.example/user/ana/intransitiveactivity/d06617cb-82f5-4081-908f-96adc183cb04"
+  ],
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2022-02-06T17:12:29Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/lin/intransitiveactivity/6574",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/intransitiveactivity/6574",
+      "mediaType": "image/png",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/intransitiveactivity/6574",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/intransitiveactivity/eq81w3TcozCjbwu04H8X1",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "to": [
+    "https://chat.example/objects/5ca2d91a-a18f-4e0a-b848-e30d242994be",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/mika/actor/1770",
+      "mediaType": "image/png",
+      "rel": "preview"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2026-06-06T14:03:35Z",
+  "url": "https://microblog.example/objects/8e0369ff-b0af-42b2-ba8a-a4c3870dc6f4"
+}

@@ -1,0 +1,155 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany",
+    "https://w3id.org/fep/7628",
+    {
+      "as": "https://www.w3.org/ns/activitystreams#",
+      "as:movedTo": {
+        "@id": "https://www.w3.org/ns/activitystreams#movedTo",
+        "@type": "@id"
+      },
+      "fep7628": "https://w3id.org/fep/7628#",
+      "fep7628:movedTo": {
+        "@id": "https://w3id.org/fep/7628#movedTo",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/person/01JP8X63FXW76P52SRYM70XH5A",
+  "type": "Person",
+  "altitude": -80.0238,
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "https://social.example/note/2926"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/6136ae9c-fafd-462c-aae0-0b44b89d8acf",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attributedTo": [
+    "https://objectstorage.example/actor/8261",
+    "urn:uuid:7b6fe4de-d80d-4df5-85ce-0c18e7e3a9ce",
+    "did:plc:Xj0WOecdZcNtgpUSda1dn",
+    "https://gateway.example/objects/a5b2125b-3318-4a9a-9f84-02a743520d46"
+  ],
+  "audience": {
+    "type": "Person",
+    "id": "did:web:social.example:users:kai",
+    "name": "Xu Okonkwo",
+    "preferredUsername": "sam"
+  },
+  "bto": "https://photos.example/actor/01NCBF0BQ44WFDXVVT4QYJ578B",
+  "cc": [
+    "tag:chat.example,2025:actor/109",
+    {
+      "type": "Group",
+      "id": "tag:photos.example,2026:actor/1317",
+      "name": "Nova Dlamini"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": {
+    "type": "Link",
+    "href": "https://chat.example/person/1024",
+    "mediaType": "image/jpeg"
+  },
+  "endTime": "2021-05-28T08:54:53Z",
+  "followers": "urn:uuid:c2a483d9-5818-4cdd-a70a-5079df986d7b",
+  "following": "https://relay.example/person/1024",
+  "generator": {
+    "type": "Link",
+    "href": "tag:chat.example,2024:person/1024",
+    "mediaType": "image/jpeg"
+  },
+  "icon": [
+    "https://objectstorage.example/media/F5ZX5U6Fd3JqJjDyNTtFs.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/2eWwAqJFuueFjZ-ItIjUt.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/VePi1t5kQN-5K0eLmJvvq.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/GIK6nANQNT5O7NA-5dTmu.jpg"
+    }
+  ],
+  "inbox": "tag:objectstorage.example,2024:person/1024",
+  "liked": "did:plc:coCP9gk4GFck8vsOw1ieS",
+  "likes": "https://calendar.example/user/dev/person/1024",
+  "location": [
+    "https://objectstorage.example/place/1024",
+    {
+      "type": "Link",
+      "href": "https://files.example/place/wfTO3H6v2R-VMsgD3PpMg",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "The collective votes on new plots every equinox.",
+  "preferredUsername": "rio",
+  "published": "2023-02-07T14:03:53Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/user/kai/collection/b63c5ca4-96f4-4293-a8c4-6825eb83ebcd"
+  },
+  "shares": "https://photos.example/person/01GGRF778EZN48AJHZ3WZH09RR",
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2025-11-25T07:30:21Z",
+  "streams": "https://social.example/person/FLsT6DDgLKZS9NN8RDZeS",
+  "summaryMap": {
+    "mi": "A rooftop garden feeds the office through the winter. (mi)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/lin/hashtag/1024",
+      "name": "#harvest"
+    },
+    {
+      "type": "Note",
+      "id": "https://microblog.example/hashtag/Co1KPHteB5l_CJXI7cV0r",
+      "name": "#seedlings"
+    },
+    {
+      "type": "Note",
+      "id": "https://microblog.example/hashtag/01FJ7VM5R5NZ2N81KBTW0PJMQC",
+      "name": "#vermiculture"
+    },
+    {
+      "type": "Note",
+      "id": "did:key:znOFbBMsXXikAyzHQIyYL9",
+      "name": "#seedlings"
+    }
+  ],
+  "updated": "2021-12-05T03:22:30Z",
+  "url": [
+    "urn:uuid:3f70106c-e1b8-466c-9b9e-c783e95899c9",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/person/RNokMzYr4jCU4Yo6DdjEz",
+      "preview": {
+        "type": "Note",
+        "id": "https://social.example/note/01NCNH1NT8FB9VAHQ7T285CXVY"
+      },
+      "width": 7050
+    }
+  ],
+  "manuallyApprovesFollowers": false,
+  "as:movedTo": "https://calendar.example/actors/dhTkOvI4DRAaEFCKUhHSk",
+  "fep7628:movedTo": "https://calendar.example/actors/dhTkOvI4DRAaEFCKUhHSk"
+}

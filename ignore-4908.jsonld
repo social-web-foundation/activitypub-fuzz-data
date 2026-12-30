@@ -1,0 +1,163 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "IgnoreAction": "https://schema.org/IgnoreAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/user/quinn/ignore/702ee088-b19e-44ee-812f-0e079fbedbda",
+  "type": [
+    "Ignore",
+    "IgnoreAction"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/kai/actor/1136",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/quinn/actor/412"
+    }
+  ],
+  "altitude": 23.3616,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:f3f325c5-cfd9-43eb-a462-69cef78a3dee",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zFeOacPPMbo42dWWgGCtnn",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zm1RNAKs944TU9beiiJqLo",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/ignore/EvM7CebJfMMBBliRhhaOx",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": [
+    "did:web:files.example:users:quinn",
+    {
+      "type": "Person",
+      "id": "https://files.example/actor/1027",
+      "name": "Nova Okafor"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:d0265bc6-a52a-4bd5-9585-1f786672fe47",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zE3BugmRjcnPtjArQTWJqH",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "cc": {
+    "type": "Person",
+    "id": "https://aggregator.example/user/xu/actor/3698",
+    "name": "Nova Mbeki"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://gateway.example/user/kai/ignore/8eadc01d-cf54-4be1-89ca-979f27894c55",
+    {
+      "type": "Article",
+      "id": "did:key:zaf51mTQszZGRZJeC7reNl",
+      "name": "seedlings",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:10d25162-14b7-493f-a1d9-25bbe6936684",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "duration": "PT6H18M41S",
+  "endTime": "2025-11-23T15:56:01Z",
+  "image": [
+    "https://social.example/media/to_lqFwuFARYM2Iyxcb6y.jpg",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/73Wn5eWllhEOOS4mtPOC9.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://calendar.example/user/nova/ignore/4908",
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/01P8YRN1QGBB47B1QV7HD4JMMG"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/ignore/36158086-92f3-485d-af84-982bb0c1f975",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "object": {
+    "type": "Article",
+    "id": "https://chat.example/note/tluNN24mg1IJQT2cfEBRV",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "published": "2026-03-27T17:24:35Z",
+  "result": [
+    "https://microblog.example/user/kai/ignore/4908",
+    "https://social.example/objects/866f9110-207b-47a2-9146-0777c51728e9",
+    "https://aggregator.example/objects/e1ef90fa-ea1d-4290-a709-5f457814744e"
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2020-12-12T01:09:44Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    "https://photos.example/user/sam/hashtag/4908",
+    "https://relay.example/user/kai/hashtag/500a9b08-3c0f-45eb-9d1d-e3f5e7a57d8d",
+    "urn:uuid:7c436339-0707-4079-bf96-a364c177595d",
+    "https://gateway.example/user/quinn/hashtag/62bc59f8-73b7-4883-9c85-4d4da0e5bc00"
+  ],
+  "target": [
+    {
+      "type": "Document",
+      "id": "https://microblog.example/user/dev/note/3983",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/01Q3A8P5TKS65SZHSVFQKXBDRA",
+      "name": "apiary"
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/user/lin/note/6847",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/lin/note/7d55d8ba-6f48-4441-bf54-0b4eb63ad0a5",
+      "name": "perennials"
+    }
+  ],
+  "updated": "2022-12-03T04:54:06Z",
+  "url": "https://social.example/ignore/01KF7BX5NJ88CK4P8DMCZYYM3E",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

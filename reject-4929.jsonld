@@ -1,0 +1,223 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "RejectAction": "https://schema.org/RejectAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/user/sam/reject/4929",
+  "type": [
+    "Reject",
+    "RejectAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://photos.example/objects/c4cfeb5f-f3b5-4126-881e-239c25bcc402",
+    "mediaType": "image/png"
+  },
+  "attachment": {
+    "type": "Article",
+    "id": "did:web:relay.example:users:quinn"
+  },
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://calendar.example/actor/3714",
+      "name": "Nova Dlamini",
+      "preferredUsername": "mika",
+      "inbox": "https://social.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/lin/actor/0d9761a2-9c9c-4170-9db9-68060e12901c",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/actor/01M7TWYPM754NZT5E8JGH22GPN",
+      "name": "Ana Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/158c67d3-07f7-46d9-bb92-7fdc22bf4015",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bcc": [
+    "https://microblog.example/objects/e6fb3ce3-1934-4d9a-aca9-ff2a306c01ff",
+    {
+      "type": "Link",
+      "href": "urn:uuid:be110ad1-3cc9-492e-8af3-07f54e048cf7",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bto": [
+    "https://objectstorage.example/actor/1580",
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/actor/5620",
+      "name": "Nova Balogun",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01M72HFZ5W3SRH0W22GSQGGKYE"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01JDQHMA6MD2XC5XV65KDDGX6D",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/2635",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/8a7c1138-18bb-4ad4-9948-69067dd01dec",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/reject/dJZiqd5BLRF4OKxfi3kZl",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/243ce936-f943-4614-9cc3-c1b957b3c07b",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "endTime": "2023-01-01T03:34:43Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:20f99ee9-23bf-4663-8faa-d29b5cdb1f88",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:lin",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:99032f53-d966-4f89-8df1-681f01e85cff",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/c5d0cf7f-ce33-4b1e-8c30-fc311b787ab7",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    "https://microblog.example/media/_QHlTVWFYHFR8NjuMHPdh.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/v4qnZuWr-mwdCFdwqPih_.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/AFr1dePKCW9q8KXM9lZdp.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/sam/reject/4929"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:Vfb0fCnSE2LeRvhTNcfbA",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/reject/4929",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/sam/reject/2d05e3b5-04e4-4d7a-a7b1-8ec3ec507446",
+      "mediaType": "image/png"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://aggregator.example/reject/01ENQ8JAB0E73GWVVKB9N5JNAF",
+    "rel": "canonical"
+  },
+  "mediaType": "image/png",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": [
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/70tw8KbzJmyyC5V_TyRgE",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/nova/reject/fcf9406b-96d8-4bfe-a270-ad09b496a60c",
+      "mediaType": "image/png"
+    }
+  ],
+  "origin": [
+    "urn:uuid:f24e47c7-8eeb-45c9-b3ee-9c2290990240",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/xu/reject/8028a2a2-f443-4090-93f3-bb9d7c224f3b",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "preview": [
+    "https://microblog.example/reject/815wI-z2XNOUMVHPEXzfD",
+    "https://aggregator.example/reject/TFWY8HvB_lhJy09DukEhn"
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2026-06-03T19:25:45Z",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/hashtag/4929",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/hashtag/WzGUuua5QfdE0dGxbB12w"
+    }
+  ],
+  "target": "urn:uuid:61bf1618-8e5c-4be2-8672-58f9ea1147d2",
+  "updated": "2026-01-14T22:45:53Z",
+  "url": {
+    "type": "Link",
+    "href": "tag:photos.example,2025:reject/4929",
+    "attributedTo": {
+      "type": "Link",
+      "href": "https://microblog.example/user/dev/actor/1564",
+      "rel": "canonical"
+    },
+    "mediaType": "application/ld+json"
+  },
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

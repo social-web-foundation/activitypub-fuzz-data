@@ -1,0 +1,129 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/security/v1"
+  ],
+  "type": "Application",
+  "altitude": 53.817,
+  "audience": [
+    "https://social.example/user/lin/actor/a7e44b38-1464-4630-862b-7c494d4990c7",
+    "https://calendar.example/actor/7691"
+  ],
+  "bcc": {
+    "type": "Group",
+    "id": "https://chat.example/user/nova/actor/abeab8a3-72eb-47f3-984d-3fabe01857dd",
+    "name": "Rio Mbeki",
+    "inbox": "https://social.example/user/kai/inbox"
+  },
+  "bto": [
+    "https://microblog.example/user/ana/actor/1060",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:d3afead1-1787-4be1-a466-53f89403cc0a",
+      "name": "Xu Dlamini",
+      "inbox": "https://microblog.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/actor/5724"
+    }
+  ],
+  "cc": {
+    "type": "Person",
+    "id": "https://photos.example/actor/01KKKKX6V6829K5ZKXE2E1HBQ8",
+    "name": "Quinn Dlamini"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/quinn/application/2085"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2026:application/2085",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "followers": "https://relay.example/objects/d4e390cd-1061-4619-8e9e-ff65fe7c819e",
+  "following": "https://aggregator.example/application/01H0VV2SBHGS6QYMDXPXJ2R45G",
+  "generator": {
+    "type": "Article",
+    "id": "did:web:gateway.example:users:lin"
+  },
+  "image": [
+    "https://social.example/media/rbU4jYyDFI7wC2BYyVZPE.jpg",
+    "https://aggregator.example/media/xAYiUsqmbvEHy7-q21HVo.jpg",
+    "https://aggregator.example/media/L_1QHqmMo-ISaZOC-AJAr.jpg",
+    "https://calendar.example/media/rr8NYqVZl0qpPO2R9w3iC.jpg"
+  ],
+  "inbox": "tag:objectstorage.example,2026:application/2085",
+  "liked": "https://calendar.example/objects/15df1b91-ab29-4c5d-92f2-8d1464722967",
+  "likes": "tag:microblog.example,2024:application/2085",
+  "location": [
+    {
+      "type": "Place",
+      "name": "Xu's garden",
+      "latitude": -50.8611,
+      "longitude": 15.6532
+    },
+    {
+      "type": "Place",
+      "name": "Quinn's bench",
+      "latitude": -49.459,
+      "longitude": -47.3972,
+      "radius": 32.78,
+      "units": "miles"
+    },
+    {
+      "type": "Place",
+      "name": "Ana's allotment",
+      "latitude": 49.9789,
+      "longitude": 151.4751
+    },
+    {
+      "type": "Place",
+      "name": "Sam's greenhouse",
+      "radius": 386.4,
+      "units": "cm"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "outbox": "https://objectstorage.example/objects/3c2a729a-0e3d-45b9-9e43-1d2aba349e55",
+  "preferredUsername": "ana",
+  "published": "2022-09-06T21:30:46Z",
+  "replies": "https://objectstorage.example/objects/d329caca-b3da-4195-bb8c-1f8182072340",
+  "startTime": "2022-08-14T10:47:36Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "did:web:gateway.example:users:nova",
+      "name": "#polytunnel"
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/hashtag/2085",
+      "name": "#gardening"
+    },
+    {
+      "type": "Note",
+      "id": "did:web:relay.example:users:ana",
+      "name": "#greenhouse"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/objects/9e1051b8-4bf3-46fd-99f1-f20b37d50d26",
+      "name": "#polytunnel"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2022-06-21T22:23:51Z",
+  "id": "https://aggregator.example/actors/M6VG7ihzu0MDK_F1MflM3",
+  "publicKey": {
+    "id": "https://aggregator.example/actors/M6VG7ihzu0MDK_F1MflM3#main-key",
+    "type": "CryptographicKey",
+    "owner": "https://aggregator.example/actors/M6VG7ihzu0MDK_F1MflM3",
+    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA27m1U/5sUq0pJ+cEfoSS\n/p8bCAQ5ZINdazH2h1zEJaHVkynVHsVTccOU6jGJ/jHfhnLvHm+zlsWV9avvIaly\nH5ZfYtieozf8ePJ06pJGovcvoOdN9hBNtjH8SU+CLNKklKnZFucWP4eFNRjFxTGK\nAx9+Y02g5BmvZU43IvHkqWlJn8hlUsJiBW9paByq6tefH3ZVHeaKWX/+r1jbYwtq\nEAdBuk7/bZA04EVHQXLBnF5cJJxHRR7sBunU2DwQuadrkFw2mq0njH8FUxMHfoex\ngpNXbPZvYi6dC/D6MNrjxZ4xlg/Dkz+04Ldvr6T28EFIACaIjtJMAE9twDRiJVDV\n4QIDAQAB\n-----END PUBLIC KEY-----\n"
+  }
+}

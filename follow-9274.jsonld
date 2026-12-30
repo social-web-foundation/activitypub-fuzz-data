@@ -1,0 +1,283 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "FollowAction": "https://schema.org/FollowAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:5017a7c6-bc6b-4b7d-ad0a-9e13aee2c3b1",
+  "type": [
+    "Follow",
+    "FollowAction"
+  ],
+  "altitude": -5.7368,
+  "attachment": [
+    "https://aggregator.example/follow/Su3vkJTeQDoT2qascna80",
+    {
+      "type": "Page",
+      "id": "https://social.example/objects/880028a6-7247-4af1-8c95-a0a9c3af6aa1",
+      "name": "orchard"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "did:key:zJ1u0n3vTvLrimqGw7TLwN",
+      "name": "Ana Okafor"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/user/xu/actor/9148508b-1b42-4b99-b46a-4bfff01cef9c",
+      "name": "Kai Okafor",
+      "inbox": "https://gateway.example/user/xu/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://gateway.example/user/rio/actor/e1a4a15a-d198-4e9c-9a75-7c22dc604a32",
+      "name": "Quinn Okonkwo"
+    },
+    {
+      "type": "Service",
+      "id": "tag:objectstorage.example,2026:actor/8875",
+      "name": "Ana Dlamini",
+      "preferredUsername": "lin"
+    }
+  ],
+  "bcc": [
+    "did:plc:uv4IHvKvuyLqAgT1IYw2a",
+    {
+      "type": "Application",
+      "id": "https://chat.example/objects/676b5a7a-df97-44a5-97c1-d2c459e60d10",
+      "name": "Kai Mbeki",
+      "preferredUsername": "xu",
+      "inbox": "https://objectstorage.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c46ed064-f2fc-4fd8-8835-30b90a723f65",
+      "rel": "enclosure"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://relay.example/user/quinn/actor/4565",
+    "mediaType": "video/mp4"
+  },
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    "urn:uuid:8fa271e1-0608-495d-8a64-c9d42f45f40d",
+    "https://photos.example/objects/d5cda60c-d054-4528-9ccc-172e873b1c13",
+    "https://photos.example/user/lin/follow/9274"
+  ],
+  "duration": "PT11H4M18S",
+  "generator": [
+    "https://files.example/follow/9274",
+    {
+      "type": "Link",
+      "href": "https://relay.example/follow/nPL8eH3GK_KKd8CHtLBqF",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://files.example/media/J9xoF2jALRF4NNhyx-gz9.jpg"
+  },
+  "inReplyTo": [
+    "https://microblog.example/follow/9274",
+    {
+      "type": "Page",
+      "id": "https://social.example/user/ana/note/4c34bae4-9010-498a-b971-66d31245ec60",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2025:follow/9274"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Article",
+      "id": "https://files.example/user/ana/note/7170",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/oZNYCupwDNTes0eoaM6sg"
+    },
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/quinn/note/3290",
+      "name": "gardening",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/objects/2aa145bc-4d38-45b3-84ed-55dcb6d1d841",
+      "name": "perennials"
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/place/HPMTHtpe58UVuo4SnDbTP",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:f77f2eec-e8b9-46e0-b54e-b71fe187308a",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:place/9274",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:place/9274",
+      "rel": "preview"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/5e127b87-ebbe-4473-b66e-b67dceca77d2",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/ana/note/4cfef51c-e9e6-4ea1-a9be-9cb6c94ee37f",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/01Q12KQSR8X26BSAH2K8T8D0GG",
+      "name": "greenhouse",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "tag:social.example,2024:note/616",
+      "name": "harvest",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "did:plc:kFJCjqU63Qter6MBM8uzv",
+    "rel": "preview"
+  },
+  "preview": [
+    {
+      "type": "Page",
+      "id": "did:key:zCdEc0gkFBhDYQBoGBrt08",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Page",
+      "id": "tag:aggregator.example,2025:note/6868",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "published": "2024-06-28T09:57:11Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/user/quinn/collection/9274"
+  },
+  "result": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/1272",
+      "name": "orchard",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/wDsnAlA-RQVYqF1HtJB1z",
+      "name": "perennials"
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/user/xu/note/fee7659d-4d6c-480b-a593-14a369a8f7fd"
+    }
+  ],
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "target": [
+    "https://gateway.example/follow/9274",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/8373",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/follow/m55AYVAPCHjBLYOBIRtag"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "did:plc:0Yq0Yfx7Rmy1fw4wYHmzk",
+    "mediaType": "audio/mpeg",
+    "rel": "webmention"
+  },
+  "updated": "2019-09-15T10:41:23Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://social.example/follow/0I8wH7V7-Axenm9-CCXqi",
+      "attributedTo": [
+        "https://relay.example/actor/EJ0G_vFGldgqv4Pw6_gIu",
+        "https://relay.example/objects/a4a7aef1-ed82-4fce-9b72-81249b0c2553",
+        "tag:calendar.example,2024:actor/1170"
+      ],
+      "height": 7345,
+      "width": 5634
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/follow/2tvs1b02CtBX07VDqNovp",
+      "hreflang": "fr",
+      "nameMap": {
+        "mi": "Seedlings harden off in the cold frame until June. (mi)",
+        "en": "Seedlings harden off in the cold frame until June. (en)"
+      },
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://chat.example/link/9274",
+          "rel": "webmention"
+        },
+        {
+          "type": "Link",
+          "href": "https://files.example/link/srI5pd9oyMoRz9Ojer4AE",
+          "mediaType": "text/html"
+        }
+      ]
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/follow/9274",
+      "height": 9994,
+      "hreflang": "ga",
+      "preview": [
+        "https://files.example/link/9274",
+        {
+          "type": "Note",
+          "id": "https://microblog.example/user/nova/note/8786",
+          "name": "apiary"
+        }
+      ],
+      "rel": "https://microblog.example/link/reAmZFC2Kk0lblNu3IFaA",
+      "width": 1401
+    }
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

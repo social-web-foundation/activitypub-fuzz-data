@@ -1,0 +1,209 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "TravelAction": "https://schema.org/TravelAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/user/nova/travel/b126fb62-61eb-4446-b8f8-9be912958f32",
+  "type": [
+    "Travel",
+    "TravelAction"
+  ],
+  "actor": {
+    "type": "Service",
+    "id": "urn:uuid:b8fe44d0-7c8a-49e2-8797-7436d3fe2602",
+    "name": "Xu Balogun",
+    "inbox": "https://objectstorage.example/user/quinn/inbox"
+  },
+  "altitude": -52.5323,
+  "attachment": {
+    "type": "Link",
+    "href": "did:plc:a15OdM2gKvIchDneaburS",
+    "mediaType": "text/html",
+    "rel": "alternate"
+  },
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/actor/3347"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/sam/actor/3894",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/8589",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/530b00da-c669-4792-8609-4c608132ae25"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2026:actor/9780"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01N021Q8EXVRN8S78YHYQ01FDM",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/quinn/actor/1692",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "urn:uuid:eac5331c-69a0-4072-98f0-7f52f8879332",
+      "name": "Ana Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/jJL7XeTRVE4rum2UpQAfR"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/01G6G5SW7WCSCMQRCQYGD8445V",
+      "name": "Kai Balogun",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/user/sam/actor/9917",
+      "name": "Sam Balogun"
+    },
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/b_3E9rUuiXYEj0HPTVHii",
+      "name": "Dev Dlamini",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/user/sam/actor/3805",
+      "name": "Kai Mbeki",
+      "preferredUsername": "lin",
+      "inbox": "https://photos.example/user/quinn/inbox"
+    }
+  ],
+  "cc": "https://gateway.example/user/rio/actor/8451",
+  "contentMap": {
+    "ga": "Seedlings harden off in the cold frame until June. (ga)",
+    "en": "Seedlings harden off in the cold frame until June. (en)"
+  },
+  "context": [
+    "https://chat.example/user/ana/travel/4ac04e03-b0e0-4842-ab56-3f4a32530571",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/note/8865",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "duration": "PT10H37M49S",
+  "generator": {
+    "type": "Link",
+    "href": "https://objectstorage.example/travel/u020vT0dhB9A238R8rEJX",
+    "rel": "enclosure"
+  },
+  "icon": [
+    "https://gateway.example/media/LvylQLI_J_72dQM8KZSge.jpg",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/BwQP_NmfnGsbH_CZsxxW2.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://calendar.example/travel/5820",
+    "mediaType": "application/ld+json",
+    "rel": "alternate"
+  },
+  "instrument": {
+    "type": "Link",
+    "href": "https://files.example/user/ana/travel/5820",
+    "mediaType": "image/jpeg"
+  },
+  "location": "tag:objectstorage.example,2026:place/5820",
+  "mediaType": "video/mp4",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "origin": "https://objectstorage.example/user/rio/travel/5820",
+  "preview": {
+    "type": "Link",
+    "href": "urn:uuid:493fe020-7a6e-4edc-96e8-15efd91701fb",
+    "mediaType": "text/plain"
+  },
+  "published": "2019-12-06T17:46:51Z",
+  "replies": "https://files.example/collection/01KQBAX4QP5BY00D7QQK6ZVRHK",
+  "result": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:7b574d31-5c0a-4ee6-b26f-360ae8c5ff2f",
+      "name": "gardening"
+    },
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/user/kai/note/fd73a1d6-2840-4add-8754-87e7d4128d9c",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/objects/6e1b6beb-8e43-4dd4-90be-23781fd8f394"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "summaryMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "en": "The collective votes on new plots every equinox. (en)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "urn:uuid:0be13109-e32d-438c-b9e5-bb3950da58cd",
+      "name": "Rio Dlamini",
+      "height": 4633,
+      "rel": "urn:uuid:beabdf1b-3ddc-466f-b147-f2e21a097a94",
+      "width": 5318
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/sam/hashtag/2fc30f33-2da3-4046-834f-acfbb04334b4",
+      "name": "#orchard"
+    }
+  ],
+  "target": [
+    "https://files.example/travel/01HBK9DW139TBDPNGJM8777JZJ",
+    {
+      "type": "Link",
+      "href": "https://chat.example/travel/01NRR33GVPAJHHHDH59A2FT059"
+    }
+  ],
+  "to": [
+    "https://relay.example/user/quinn/actor/2991",
+    {
+      "type": "Link",
+      "href": "did:key:zARbDuOu9WtltQuWWAODOD",
+      "rel": "enclosure"
+    }
+  ],
+  "updated": "2023-11-09T03:52:51Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

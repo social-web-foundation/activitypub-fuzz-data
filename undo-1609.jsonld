@@ -1,0 +1,145 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:social.example,2026:undo/1609",
+  "type": [
+    "Undo",
+    "Action"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://social.example/actor/01MDZ8MSY6BWAHSDMKK6NQDZG2"
+  },
+  "attachment": "urn:uuid:fd12db92-e6fc-4b0f-a144-d72dcb26bb2b",
+  "attributedTo": [
+    {
+      "type": "Person",
+      "id": "did:web:photos.example:users:rio",
+      "name": "Rio Mbeki",
+      "preferredUsername": "rio",
+      "inbox": "https://chat.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/3F6npMGTgwcxwXQxHxE74",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "cc": "as:Public",
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    "https://chat.example/objects/c4bbd63c-d434-4389-835d-2238bbd3c9ea",
+    {
+      "type": "Document",
+      "id": "https://relay.example/user/xu/note/ab91f5b6-87a3-40f1-ac5a-5f564dbb521d",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/undo/Eem2m5LEVantGm_vUDkEE",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "duration": "PT3H48M41S",
+  "endTime": "2021-01-17T11:35:05Z",
+  "generator": [
+    "tag:objectstorage.example,2024:undo/1609",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/note/01GJX16DDGT4V4B0K2A63FTWC7",
+      "name": "seedlings",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/undo/1609",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://calendar.example/media/Le7eg6J5ooBz9MLdxXQYe.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "location": [
+    "urn:uuid:6ffe9909-9d33-4ef8-8470-c5cb635f8489",
+    "https://aggregator.example/user/ana/place/aa145ce8-b767-451c-81d3-63994a8cf928",
+    "urn:uuid:9dc83d2f-a4af-4b81-b489-846573146402"
+  ],
+  "mediaType": "text/html",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": "https://chat.example/undo/uSetwH4fmmcC0_vq9TcU_",
+  "origin": [
+    {
+      "type": "Document",
+      "id": "https://social.example/user/quinn/note/2871",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zHP05b2M9V4ADA18S8SJRd",
+      "rel": "canonical"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:ec5b9f60-a204-46d9-b261-c40625d9d042"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "https://chat.example/user/xu/actor/6d7ad874-01a9-44b1-af5b-fb2ad59efe84",
+    "name": "Kai Mbeki",
+    "attributedTo": {
+      "type": "Link",
+      "href": "https://chat.example/user/xu/actor/5a8c17cf-6780-42a7-b911-603b3d1896cc",
+      "rel": "canonical"
+    },
+    "mediaType": "image/png",
+    "preview": [
+      "https://microblog.example/mention/01MSRCQQ1A4Z80R3X7N6DPSMGM",
+      {
+        "type": "Page",
+        "id": "https://chat.example/user/kai/note/4255",
+        "name": "orchard",
+        "content": "Rainwater barrels line the north fence by the tool shed."
+      },
+      {
+        "type": "Link",
+        "href": "did:plc:5ACSzsDgOkOH84PjR2Pmk",
+        "mediaType": "image/jpeg",
+        "rel": "preview"
+      }
+    ],
+    "rel": "https://calendar.example/mention/31ISK7aTqbsNB-mG0u_f5"
+  },
+  "target": {
+    "type": "Link",
+    "href": "https://social.example/undo/1609",
+    "rel": "enclosure"
+  },
+  "to": "as:Public",
+  "updated": "2020-02-05T00:37:31Z",
+  "url": [
+    "https://objectstorage.example/undo/190pkHtsVUk9Q8Xlq9YJM",
+    "https://files.example/user/mika/undo/1609",
+    "tag:aggregator.example,2026:undo/1609",
+    "https://chat.example/user/rio/undo/1609"
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

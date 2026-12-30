@@ -1,0 +1,79 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "SocialMediaPosting": "https://schema.org/SocialMediaPosting",
+      "keywords": "https://schema.org/keywords"
+    }
+  ],
+  "id": "https://aggregator.example/user/rio/note/8713",
+  "type": [
+    "Note",
+    "SocialMediaPosting"
+  ],
+  "attachment": [
+    "https://relay.example/objects/dc77032a-1144-4f79-b529-0c2fde2c3cfe",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/note/8713"
+    }
+  ],
+  "attributedTo": [
+    "https://photos.example/actor/03t9g5je9thsCe9MGlXuV",
+    "https://relay.example/objects/48791290-04d3-4bd4-8af1-f8b4618647c9",
+    "https://objectstorage.example/actor/5r0hnSEOf_RnBPEQHKGNd",
+    "https://gateway.example/user/quinn/actor/5ddd67c3-ade0-4e58-bb8e-e5777651fd93"
+  ],
+  "bto": [
+    "did:web:photos.example:users:mika",
+    {
+      "type": "Application",
+      "id": "tag:calendar.example,2024:actor/7825",
+      "name": "Kai Mbeki"
+    }
+  ],
+  "cc": {
+    "type": "Service",
+    "id": "did:key:zMYCgud0RHt2CFgRF1De82",
+    "name": "Sam Balogun",
+    "preferredUsername": "quinn",
+    "inbox": "https://objectstorage.example/user/dev/inbox"
+  },
+  "context": {
+    "type": "Link",
+    "href": "urn:uuid:535ae362-45ab-4e5a-8835-734b9f4ac340",
+    "mediaType": "application/ld+json"
+  },
+  "endTime": "2024-12-19T20:31:21Z",
+  "inReplyTo": {
+    "type": "Page",
+    "id": "https://objectstorage.example/user/nova/note/fdade009-f147-49be-ac32-a9565fb58d47",
+    "name": "apiary"
+  },
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/01H1VZF03RZMK8GY0BJJSZ1BE4"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/note/QzLALLpNw6GCF-EbbAljQ",
+      "mediaType": "text/html"
+    }
+  ],
+  "replies": "tag:files.example,2024:collection/8713",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": {
+    "type": "Link",
+    "href": "https://files.example/hashtag/8713",
+    "mediaType": "audio/mpeg",
+    "rel": "webmention"
+  },
+  "to": "https://objectstorage.example/actor/01K9B1C60R9JE5QGXM1NVP0CZW",
+  "updated": "2020-08-17T08:16:07Z",
+  "keywords": [
+    "perennials",
+    "harvest"
+  ]
+}

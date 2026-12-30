@@ -1,0 +1,130 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/f12e"
+  ],
+  "id": "https://files.example/user/ana/article/1775",
+  "type": "Article",
+  "altitude": -19.4039,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/article/GPZ7xEser3WbYNtZ_0N5X",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/article/atO0d8PCswnKTakAUcREL",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "audience": "https://calendar.example/actor/01FS3CJMEB1CYMNJQ3M78QE12C",
+  "bcc": [
+    "urn:uuid:f52f9245-a12f-4025-badb-4d1b9c6ff1ec",
+    "https://calendar.example/user/rio/actor/5886",
+    "https://microblog.example/user/sam/actor/a99dd684-905f-4b7b-b787-0e4c9bd0d98d"
+  ],
+  "bto": [
+    {
+      "type": "Application",
+      "id": "https://photos.example/user/nova/actor/db687e49-255a-493d-a75a-4ce56fd97d93",
+      "name": "Sam Dlamini"
+    },
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/01H5WZ1GHBB5X3RF0BTBTMBQ0F",
+      "name": "Nova Okafor"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/01KV4FC1Z373CAVQF8AQG2WH25",
+      "name": "Quinn Okafor",
+      "preferredUsername": "kai",
+      "inbox": "https://relay.example/user/mika/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "tag:objectstorage.example,2025:actor/7930",
+      "name": "Mika Mbeki",
+      "inbox": "https://gateway.example/user/quinn/inbox"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Application",
+      "id": "did:web:microblog.example:users:sam",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "rio",
+      "inbox": "https://social.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/8d6a595b-c668-453f-8ba7-e4371fa3622d"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/article/kjiKXeFUYlZYaprY8vPfF",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/article/8iwUkk_90afCDc_AWIvhS"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/sam/article/1775",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/32584111-b4eb-4e3b-a93a-8ea1d58449a9",
+      "rel": "webmention"
+    }
+  ],
+  "duration": "PT8H57M22S",
+  "icon": {
+    "type": "Link",
+    "href": "https://social.example/media/vox09PZY25NWl3zec2aRK.jpg"
+  },
+  "mediaType": "audio/mpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "published": "2020-05-13T17:40:50Z",
+  "replies": "https://aggregator.example/collection/01ER6JY7EFFS3SRJ31E55AJS4G",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2025-03-14T04:23:03Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "to": [
+    "https://microblog.example/actor/01GPJZF7ACVN38RGKPYDV198XX",
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/3ebc0650-6d30-4ec1-b9eb-889528f19060",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "updated": "2026-10-05T17:26:42Z",
+  "url": {
+    "type": "Link",
+    "href": "https://chat.example/article/1775",
+    "mediaType": "video/mp4",
+    "rel": "tag:chat.example,2024:link/1775"
+  },
+  "attributions": {
+    "type": "Collection",
+    "items": {
+      "type": "Relationship",
+      "subject": "https://files.example/user/ana/article/1775",
+      "relationship": "https://schema.org/contributor",
+      "object": {
+        "type": "Link",
+        "href": "https://microblog.example/contributors/vLgPHgsRv2JX7OSeIzR0i"
+      }
+    },
+    "totalItems": 1
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/socialweb/webfinger"
+  ],
+  "id": "did:web:objectstorage.example:users:kai",
+  "type": "Person",
+  "altitude": 79.8413,
+  "attachment": [
+    "https://aggregator.example/objects/00cb1a85-4956-4746-b1e1-5fdd201f9d44",
+    {
+      "type": "Document",
+      "id": "urn:uuid:0f55fde4-b199-4893-bf5d-197c531cfb62",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2025:person/1128",
+      "rel": "preview"
+    }
+  ],
+  "audience": {
+    "type": "Person",
+    "id": "urn:uuid:18dedbb5-ccd3-4092-b478-e0dc2e5c82a4",
+    "name": "Mika Mbeki",
+    "preferredUsername": "kai"
+  },
+  "bto": "did:plc:3JEZ9PgDUbNPej1KbYqw3",
+  "content": "The collective votes on new plots every equinox.",
+  "duration": "PT4H44M19S",
+  "followers": "urn:uuid:5e4ac79a-fd5c-479f-ba65-5932cccacab0",
+  "following": "https://aggregator.example/user/nova/person/1128",
+  "generator": {
+    "type": "Page",
+    "id": "https://calendar.example/note/905",
+    "name": "gardening"
+  },
+  "icon": {
+    "type": "Link",
+    "href": "https://files.example/media/oAC83MDkpQqgRH8p2q7gH.jpg"
+  },
+  "inReplyTo": [
+    "https://files.example/person/01K17NMCZ15H7HWXY1RDP44W3W",
+    "https://objectstorage.example/user/dev/person/1128",
+    "urn:uuid:68313cb8-7b98-4ad9-be16-16e2dbbc4be8"
+  ],
+  "inbox": "https://aggregator.example/person/01PQ191NGXM24RMJ0DX44N4GMB",
+  "liked": "urn:uuid:6802aa64-97db-4124-989a-e91dbc61d9de",
+  "likes": "https://social.example/person/2n6ItFh4GqMdIpmrE1S7j",
+  "mediaType": "video/mp4",
+  "nameMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "https://social.example/collection/01FSF2GEJJGCMR0CPDTZPZ31BY"
+  },
+  "shares": "https://objectstorage.example/user/xu/person/1128",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-12-20T02:51:24Z",
+  "streams": "tag:files.example,2026:person/1128",
+  "tag": [
+    "https://chat.example/objects/80d42873-339a-48c8-961a-dcdda7be4894",
+    "tag:photos.example,2026:hashtag/1128",
+    "https://objectstorage.example/user/nova/hashtag/1128"
+  ],
+  "to": [
+    {
+      "type": "Service",
+      "id": "tag:chat.example,2024:actor/3568",
+      "name": "Kai Balogun",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/user/nova/actor/4ca893ae-429f-4735-a1d4-cb0c98518efb",
+      "name": "Dev Balogun",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/actor/5964",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "sam",
+      "inbox": "https://calendar.example/user/lin/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://chat.example/actor/9413",
+      "name": "Kai Okonkwo"
+    }
+  ],
+  "updated": "2021-06-25T00:22:23Z",
+  "url": "did:web:gateway.example:users:sam",
+  "vcard:hasFN": "Quinn Okafor",
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "6057 Larch Ave",
+    "vcard:locality": "Milford",
+    "vcard:region": "ON",
+    "vcard:country-name": "United States",
+    "vcard:postal-code": "98603"
+  },
+  "vcard:hasURL": "https://microblog.example/users/nova",
+  "webfinger": "ana@social.example"
+}

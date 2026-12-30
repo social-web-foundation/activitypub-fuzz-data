@@ -1,0 +1,117 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AddAction": "https://schema.org/AddAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:gateway.example,2024:add/315",
+  "type": [
+    "Add",
+    "AddAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://gateway.example/actor/1LDD778uGvLCyDnFlHV8j"
+  },
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:87530446-0a03-449f-ac74-a33efd7404d8",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/sam/actor/cbdbef24-bd84-4c27-ac06-25a02d84c44f",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "urn:uuid:78dbfac8-4fd0-4172-8ca8-decbbbf88941",
+    "did:web:calendar.example:users:xu"
+  ],
+  "endTime": "2026-01-05T12:04:13Z",
+  "generator": [
+    "https://microblog.example/add/315",
+    {
+      "type": "Link",
+      "href": "urn:uuid:650404d7-fbe8-485c-a955-1c006c83d116",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "image": [
+    "https://objectstorage.example/media/osh7fHb2RlYqGximpiwR8.jpg",
+    "https://objectstorage.example/media/zG2SMI_gqiMFDmJhuTpbI.jpg",
+    "https://microblog.example/media/qlxfSe4enoRmdX83EoWI-.jpg",
+    "https://social.example/media/awZ660Cp47pgqDGdDfehg.jpg"
+  ],
+  "location": "https://chat.example/user/dev/place/de2a3d56-47e0-447d-a97d-2f32729c5bb3",
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "origin": [
+    "did:plc:Lzata8HL4rkWtJGmWx0d9",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/add/315",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "published": "2024-02-10T13:00:36Z",
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/markdown"
+  },
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/rio/hashtag/315",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/hashtag/c883badb-f38a-45a9-b862-6c5a8e1fee7f",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e87e1c54-3f57-48a0-b92e-bd594021a278",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "target": {
+    "type": "Link",
+    "href": "https://gateway.example/objects/2cdf9da8-7916-42db-b48c-9e70e16d5e9a",
+    "mediaType": "audio/mpeg"
+  },
+  "to": [
+    "tag:social.example,2024:actor/6389",
+    {
+      "type": "Group",
+      "id": "https://calendar.example/user/mika/actor/0eaca673-6823-49f1-a007-5b82578f5653",
+      "name": "Mika Okafor",
+      "preferredUsername": "kai",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    }
+  ],
+  "url": [
+    "urn:uuid:806c0851-03f1-40fa-917f-68afca7d5cbd",
+    {
+      "type": "Link",
+      "href": "https://files.example/add/d1eNL6ZhkqphFKjFAaClO",
+      "height": 4089,
+      "width": 368
+    }
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

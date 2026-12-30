@@ -1,0 +1,139 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AddAction": "https://schema.org/AddAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/add/wxEKOXLOl_ycjVHR3tUAa",
+  "type": [
+    "Add",
+    "AddAction"
+  ],
+  "actor": "https://relay.example/objects/13540528-91bf-41b2-bac2-9f8ba7fdd95b",
+  "altitude": 16.5591,
+  "attributedTo": "https://chat.example/objects/3d4cc8f9-c24f-4e28-b93f-b2b917cb0e02",
+  "bcc": [
+    "tag:gateway.example,2024:actor/3007",
+    {
+      "type": "Application",
+      "id": "https://files.example/user/mika/actor/14fdca1f-39ff-44dc-a23e-e0e9c49cc075",
+      "name": "Ana Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/5754",
+      "rel": "enclosure"
+    }
+  ],
+  "bto": {
+    "type": "Organization",
+    "id": "did:web:files.example:users:quinn",
+    "name": "Nova Mbeki"
+  },
+  "contentMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "duration": "PT5H19M9S",
+  "endTime": "2021-05-01T08:57:16Z",
+  "image": {
+    "type": "Link",
+    "href": "https://microblog.example/media/T6aUMJofPBQSfhyz7c4qc.jpg"
+  },
+  "inReplyTo": [
+    "https://calendar.example/objects/83264fa0-27dc-4a05-9975-740e6ea2d82b",
+    "https://relay.example/user/dev/add/5931",
+    "https://aggregator.example/user/lin/add/5931"
+  ],
+  "instrument": "urn:uuid:3881b44d-113b-42b4-9db5-7082925cc03d",
+  "location": "https://aggregator.example/user/xu/place/c513debc-785e-423d-9e06-bdf1caf5273b",
+  "mediaType": "video/mp4",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    {
+      "type": "Article",
+      "id": "https://relay.example/user/rio/note/4ee114ef-dd34-4b30-b1c9-650529fe2f80",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/objects/8597d40e-6d7c-4a0e-bdc9-3983c0984199"
+    },
+    {
+      "type": "Page",
+      "id": "https://calendar.example/objects/0afa2009-d4bb-4377-9322-350d621bcd22",
+      "name": "apiary",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "origin": [
+    "https://objectstorage.example/add/01PN1CTJBYMS7S1QBNJBFXZM1F",
+    {
+      "type": "Page",
+      "id": "https://files.example/note/01NW7SDVTHF8BFZXXH08Z1NGK2",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/88cb6636-5130-4afe-bd88-87f3742ddc99",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "https://gateway.example/add/01Q3X8R0D2HYQ6BWB73ZDFFHFA",
+    "mediaType": "text/html",
+    "rel": "enclosure"
+  },
+  "result": [
+    "https://relay.example/user/mika/add/5931",
+    "https://files.example/add/du9dqWL9jw2cLPkOpu2pt"
+  ],
+  "startTime": "2019-03-23T04:56:30Z",
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "target": [
+    {
+      "type": "Document",
+      "id": "did:web:aggregator.example:users:dev",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "did:plc:fJ0L7lHwqA1Qda4hqKV6p"
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/objects/e455c70f-a49c-44f8-b874-a19c57969508",
+      "name": "compost",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://gateway.example/user/quinn/actor/2773",
+      "name": "Rio Mbeki"
+    },
+    {
+      "type": "Person",
+      "id": "https://microblog.example/user/mika/actor/fe8cbb7b-ee93-48bc-a51d-16fb1507bbf6",
+      "name": "Rio Okafor"
+    },
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/4193",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "quinn",
+      "inbox": "https://relay.example/user/ana/inbox"
+    }
+  ],
+  "updated": "2022-06-19T07:48:16Z",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

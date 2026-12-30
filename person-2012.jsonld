@@ -1,0 +1,143 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/identity/v1",
+    {
+      "Person": "as:Person",
+      "Organization": "as:Organization",
+      "name": "as:name",
+      "url": {
+        "@id": "as:url",
+        "@type": "@id"
+      },
+      "image": {
+        "@id": "as:image",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/person/01GK0VAS7FC719AAQ1PZVQBVYE",
+  "type": "Person",
+  "altitude": 34.562,
+  "attachment": [
+    "https://relay.example/user/sam/person/2012",
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/eed4b450-b4b8-4a35-ab8a-e5542d707db7",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": [
+    "https://files.example/user/rio/actor/bc5e33c3-c8d1-4465-9672-46b1db5b4f42",
+    "https://relay.example/actor/01F4PNEBEPFJH5V9G72W8VQ0NN",
+    "https://chat.example/actor/crnPDEfo8n6kry0xAYMIF"
+  ],
+  "audience": [
+    {
+      "type": "Application",
+      "id": "https://photos.example/user/dev/actor/2567",
+      "name": "Ana Mbeki",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/xm_oz25Gt1Sb3u6cGNaQI",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": "did:web:photos.example:users:mika",
+  "bto": [
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/01F76SW619SHBE0CAADF5163AV",
+      "name": "Mika Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/3969",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "tag:calendar.example,2026:actor/4777",
+    "mediaType": "text/html",
+    "rel": "webmention"
+  },
+  "content": "Seedlings harden off in the cold frame until June.",
+  "duration": "PT5H26M58S",
+  "endTime": "2026-01-21T08:25:46Z",
+  "followers": "https://gateway.example/person/01P87GGC02X29XZJDANBETBEQE",
+  "following": "https://relay.example/user/ana/person/2012",
+  "generator": [
+    "https://relay.example/objects/294e8b0a-7c6c-4186-b6c1-70bb4c60dc41",
+    {
+      "type": "Link",
+      "href": "https://photos.example/person/C_fwMQmfFZBA_PJ8eqH-k"
+    }
+  ],
+  "icon": "https://microblog.example/media/6ZPDO84ndrkOVNn7NyEAx.jpg",
+  "image": {
+    "type": "Image",
+    "url": "https://photos.example/media/yBDodpeEkfQXa4y1awTz6.jpg",
+    "mediaType": "image/png"
+  },
+  "inbox": "https://gateway.example/objects/d0288648-ce29-4d70-a614-a21c07dcb470",
+  "likes": "did:web:relay.example:users:nova",
+  "location": [
+    "https://social.example/user/ana/place/92348839-c0a4-41c0-a73b-cd5a46c4bdf7",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/ana/place/2012",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": "https://chat.example/objects/e80500e7-49e4-4059-bcd5-bf1b98c9410a",
+  "published": "2021-04-25T01:58:31Z",
+  "replies": "https://chat.example/collection/01EVE60QSS9KZBH915KRPG6V8J",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/nova/hashtag/2012",
+      "name": "#harvest"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/rio/hashtag/2012"
+    }
+  ],
+  "to": [
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/objects/b62116d2-e6ff-4b18-924c-d561f0bb0120",
+      "name": "Nova Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://microblog.example/user/sam/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "did:web:files.example:users:rio",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "kai"
+    }
+  ],
+  "updated": "2026-09-21T04:03:36Z",
+  "vcard:hasFN": "Ana Mbeki",
+  "vcard:hasEmail": "mailto:ana@relay.example",
+  "vcard:hasTelephone": {
+    "type": [
+      "vcard:Home",
+      "vcard:Cell"
+    ],
+    "vcard:hasValue": "tel:+1-555-0106"
+  },
+  "vcard:hasURL": "https://relay.example/users/ana",
+  "givenName": "Nova",
+  "familyName": "Okafor"
+}

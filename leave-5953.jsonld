@@ -1,0 +1,151 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://files.example/leave/01PHGREC7B64N4786JSTB5550K",
+  "type": [
+    "Leave",
+    "Activity"
+  ],
+  "attributedTo": [
+    "https://gateway.example/actor/01HKZSTDHV2JY5JKFCDR36Y88A",
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/kDPOuEZCi3F8dWXi0TpvM",
+      "name": "Lin Dlamini",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/1781",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "audience": [
+    "did:web:relay.example:users:nova",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/rio/actor/d021028e-1729-40b5-a010-ae6a26b08afa",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": {
+    "type": "Organization",
+    "id": "https://chat.example/actor/yqqPFFlpihFTnbQ8eMKPG",
+    "name": "Sam Okonkwo"
+  },
+  "bto": [
+    "did:web:gateway.example:users:quinn",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/ed8e330a-bf3a-410b-8b44-2308d9aae258",
+      "mediaType": "text/plain"
+    }
+  ],
+  "contentMap": {
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "context": [
+    {
+      "type": "Page",
+      "id": "tag:photos.example,2026:note/5830",
+      "name": "greenhouse",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:f1905e22-cf6f-42c9-87b0-092b7c9ee0db",
+      "name": "harvest",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Note",
+      "id": "tag:calendar.example,2024:note/1947",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "duration": "PT11H53M13S",
+  "endTime": "2024-02-18T00:24:52Z",
+  "generator": [
+    "https://relay.example/leave/ZIHqJmqu2EhzBer_JC8IS",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/rio/leave/5953",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "icon": "https://social.example/media/DLlv6jn39vQH_dN4Ca4Si.jpg",
+  "image": [
+    "https://social.example/media/mXZyHv3vQzMQ2R559tS2n.jpg",
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/QvrWv0BezFUuDJBlmcoNA.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/1lQaG2VBvu7h-kjP6nP3n.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Article",
+    "id": "https://microblog.example/objects/1513771c-f41b-459b-960e-b09b379b8f85",
+    "name": "polytunnel"
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Rio's garden",
+      "latitude": -15.1763,
+      "longitude": 96.1787
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/place/kwEp41GegY8oauEvR6HzD"
+    }
+  ],
+  "mediaType": "text/html",
+  "nameMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)"
+  },
+  "object": {
+    "type": "Link",
+    "href": "did:web:files.example:users:lin"
+  },
+  "origin": [
+    "https://chat.example/objects/7045456e-f01c-453b-a72d-5c695f424635",
+    {
+      "type": "Note",
+      "id": "urn:uuid:92400069-c769-4fbe-ad71-8d0fcfdbe9a2",
+      "name": "polytunnel",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/leave/01K6H4MXZVGDBWQBAB1NE7728H"
+    }
+  ],
+  "published": "2023-07-25T04:17:06Z",
+  "replies": "tag:files.example,2024:collection/5953",
+  "result": [
+    "urn:uuid:962c8cbd-1635-44be-92d5-363abe02b32a",
+    "https://calendar.example/leave/01J2YGQ6PJWWF0JYMHTJG6SR0Z"
+  ],
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    "did:plc:mKmawwJYe7bTNxKNOEDig",
+    {
+      "type": "Note",
+      "id": "did:web:files.example:users:nova",
+      "name": "#seedlings"
+    }
+  ],
+  "updated": "2019-11-15T07:19:10Z",
+  "url": [
+    "https://relay.example/leave/5953",
+    "https://chat.example/user/sam/leave/5953",
+    "urn:uuid:6ea320a4-9b8d-4e79-9999-d6ffa5e32fb5"
+  ]
+}

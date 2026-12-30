@@ -1,0 +1,268 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://files.example/user/mika/leave/c53672a3-5c42-4b89-aa80-164f246504e9",
+  "type": "Leave",
+  "actor": [
+    {
+      "type": "Link",
+      "href": "did:web:social.example:users:quinn",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/3760",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/ZWEAmOwzkgZzxdrh-d1yj"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/mika/actor/d5822955-659c-4500-acba-ba47238307e0",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "attachment": [
+    "did:web:calendar.example:users:lin",
+    {
+      "type": "Document",
+      "id": "tag:files.example,2026:note/9305"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/rio/leave/3301"
+    }
+  ],
+  "attributedTo": [
+    "https://social.example/user/xu/actor/4971",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/user/xu/actor/62fd9fbd-59aa-4612-ba36-6f5409c50d96",
+      "name": "Ana Dlamini",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/3932"
+    }
+  ],
+  "audience": [
+    "https://objectstorage.example/actor/iZ9e3b82Us1hbLctn-7MJ",
+    {
+      "type": "Organization",
+      "id": "tag:gateway.example,2024:actor/4721",
+      "name": "Sam Balogun",
+      "preferredUsername": "rio",
+      "inbox": "https://objectstorage.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/rio/actor/1973",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "bto": [
+    "https://gateway.example/user/mika/actor/1085",
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/01FJFK77G4MY7SPY68G9JDS13J",
+      "name": "Kai Dlamini",
+      "preferredUsername": "dev",
+      "inbox": "https://gateway.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:063993fe-b496-4c64-8d99-e3df3f756f65",
+      "rel": "alternate"
+    }
+  ],
+  "cc": "as:Public",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": "tag:microblog.example,2024:leave/3301",
+  "duration": "PT9H53M33S",
+  "endTime": "2022-05-24T23:39:46Z",
+  "generator": "did:plc:Y9GUtoSYVa76m3PCYWbeF",
+  "icon": [
+    "https://photos.example/media/7nEOmhb24ZzifVil9pb6y.jpg",
+    "https://microblog.example/media/I4mqaIwypuSBl73tgHaej.jpg"
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/ocqHgQbc7_b-wxf7rw4i1.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/4WXDAfFHRrpNgl6gf-i2-.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "did:web:objectstorage.example:users:kai",
+    {
+      "type": "Note",
+      "id": "urn:uuid:aafff523-45f6-4e40-8cf5-a01b824952ea"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/leave/Ipv7PvdFOu1Kdoh2LzlVx",
+      "rel": "preview"
+    }
+  ],
+  "instrument": "https://gateway.example/leave/3301",
+  "location": [
+    "urn:uuid:afaf47e2-d5be-4adb-82b2-7c8ae776de19",
+    "https://calendar.example/place/3301"
+  ],
+  "mediaType": "text/plain",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": [
+    "https://chat.example/leave/01HPRSGHJD50DBDPZW28BV211G",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/leave/3301",
+      "mediaType": "text/plain"
+    }
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "https://photos.example/user/sam/leave/3301"
+  },
+  "preview": [
+    "https://social.example/objects/9ad19f45-4f49-4db0-a900-954e371816d1",
+    {
+      "type": "Page",
+      "id": "did:key:zxTIEDzR5dvPdRf8FPsKF3",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/nova/leave/fd5d001a-5970-4f4d-8715-b80813d0c65c",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "published": "2025-07-07T10:39:05Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/objects/081c50b2-fb88-4fda-bfca-a705611b9a1a"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2025-01-10T08:54:56Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/user/rio/actor/a192708e-790a-4ea1-a3cd-05c299d03f33",
+      "name": "Nova Dlamini",
+      "attributedTo": [
+        "https://microblog.example/user/sam/actor/4677",
+        {
+          "type": "Person",
+          "id": "https://chat.example/actor/4830",
+          "name": "Ana Okonkwo",
+          "preferredUsername": "mika",
+          "inbox": "https://microblog.example/user/dev/inbox"
+        }
+      ],
+      "height": 6552,
+      "hreflang": "mi",
+      "rel": "https://microblog.example/objects/6b290e03-fa7f-415d-808c-ec39756f7b1d"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:0781216f-d66f-4ec3-9edc-70325ad0ca3d",
+      "name": "#vermiculture"
+    }
+  ],
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/leave/3301",
+      "attributedTo": [
+        "https://relay.example/actor/01FFMERCWS4Y2GCR41ESH950CR",
+        "https://calendar.example/actor/01EM4QAKVPKAW5894GJYREW5MK",
+        "tag:chat.example,2025:actor/4714"
+      ],
+      "height": 7187,
+      "preview": [
+        {
+          "type": "Note",
+          "id": "https://microblog.example/note/wfATsmndSQ00P-icoiHw1",
+          "name": "perennials",
+          "content": "The collective votes on new plots every equinox."
+        },
+        {
+          "type": "Article",
+          "id": "https://photos.example/note/01EQ6H40FRX7MQ0PR2005C5J1W",
+          "content": "A rooftop garden feeds the office through the winter."
+        },
+        {
+          "type": "Note",
+          "id": "https://photos.example/note/3170",
+          "content": "Compost turning day falls on the first Saturday of May."
+        },
+        {
+          "type": "Page",
+          "id": "urn:uuid:e8618968-4b1c-454f-acb6-bcd1dacf4cc7",
+          "name": "greenhouse",
+          "content": "Compost turning day falls on the first Saturday of May."
+        }
+      ],
+      "rel": "https://aggregator.example/link/3301"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:leave/3301",
+      "height": 319,
+      "hreflang": "fr",
+      "mediaType": "image/png",
+      "nameMap": {
+        "mi": "A rooftop garden feeds the office through the winter. (mi)",
+        "fr": "A rooftop garden feeds the office through the winter. (fr)"
+      },
+      "width": 2862
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2025:leave/3301",
+      "attributedTo": [
+        {
+          "type": "Organization",
+          "id": "https://files.example/actor/4568",
+          "name": "Kai Dlamini",
+          "preferredUsername": "dev",
+          "inbox": "https://aggregator.example/user/mika/inbox"
+        },
+        {
+          "type": "Person",
+          "id": "https://social.example/actor/6eWGpNcBqYmZC5Yea-DuU",
+          "name": "Kai Dlamini",
+          "preferredUsername": "dev"
+        },
+        {
+          "type": "Organization",
+          "id": "did:web:social.example:users:nova",
+          "name": "Mika Okonkwo"
+        },
+        {
+          "type": "Organization",
+          "id": "tag:relay.example,2026:actor/2616",
+          "name": "Dev Dlamini"
+        }
+      ],
+      "hreflang": "de",
+      "name": "Rainwater barrels line the north fence by the tool shed.",
+      "rel": "https://files.example/link/3301",
+      "width": 8474
+    }
+  ],
+  "networkTime": 12965742476614414634
+}

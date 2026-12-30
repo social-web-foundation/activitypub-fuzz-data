@@ -1,0 +1,142 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/5711"
+  ],
+  "id": "https://chat.example/objects/573f7a10-41c8-4e0a-a977-44f2351a7140",
+  "type": "Collection",
+  "items": [
+    {
+      "type": "Document",
+      "id": "https://photos.example/user/nova/note/111",
+      "name": "orchard",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/note/01H8RRT8ZC337CG6T88NRAWRFS",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "totalItems": 2,
+  "attachment": [
+    "https://aggregator.example/collection/01FR2R6JKEYQ8SP2F1XE0K7A7C",
+    "https://calendar.example/user/kai/collection/6e64df7c-59bc-4aeb-9a68-ef2d69094271"
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/lin/actor/c1786165-686d-4138-be1c-2e3a90007f4a",
+    "mediaType": "image/jpeg"
+  },
+  "audience": {
+    "type": "Link",
+    "href": "did:web:photos.example:users:mika",
+    "mediaType": "video/mp4"
+  },
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/objects/b082b1ff-8d33-4f40-957d-81dd98d4b490",
+      "name": "Lin Mbeki",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Organization",
+      "id": "https://chat.example/actor/5675",
+      "name": "Quinn Balogun",
+      "preferredUsername": "rio",
+      "inbox": "https://microblog.example/user/xu/inbox"
+    }
+  ],
+  "bto": [
+    "https://relay.example/user/mika/actor/46d190ff-6889-4ba4-b4ef-90e1e680a12e",
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2025:actor/1831",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "cc": [
+    "did:key:zQz5S4ew9DHr5t5qzjkhEr",
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/user/mika/actor/5157",
+      "name": "Xu Mbeki",
+      "preferredUsername": "kai"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "current": {
+    "type": "CollectionPage",
+    "id": "https://objectstorage.example/user/sam/page/4586",
+    "partOf": "https://relay.example/collection/01N8WD8APJ76T2P6Q9F8SJC1MT"
+  },
+  "duration": "PT1H20M31S",
+  "endTime": "2020-02-12T16:41:50Z",
+  "first": {
+    "type": "CollectionPage",
+    "id": "https://files.example/page/01PDJYDB7XKNESK09ZZ33DJR2H",
+    "partOf": "https://relay.example/user/quinn/collection/450bd51f-4236-42c0-abb2-293f5e7e247f"
+  },
+  "generator": [
+    "urn:uuid:0016006d-4870-4655-9bd3-00a6b17ef8d1",
+    {
+      "type": "Page",
+      "id": "tag:relay.example,2026:note/6152",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/collection/4586",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://files.example/media/-jq6EEt4Ky_g3KOHH0w8N.jpg",
+    "mediaType": "image/png"
+  },
+  "last": "https://aggregator.example/objects/df361683-7418-4785-a740-cfe7acd7591a",
+  "nameMap": {
+    "en": "A rooftop garden feeds the office through the winter. (en)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "preview": [
+    "urn:uuid:79d99ddc-3e00-4cd9-88af-6e8dfd6216eb",
+    "https://relay.example/collection/mlldqHjagYwm6f10R6gHt",
+    "did:plc:8S2TEfa0ChecpgFuV4WDQ"
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2020-07-21T07:16:39Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "to": {
+    "type": "Group",
+    "id": "https://social.example/actor/01PQ6GPXBFBK7XWR715MG2V4DQ",
+    "name": "Quinn Okafor",
+    "preferredUsername": "dev",
+    "inbox": "https://files.example/user/nova/inbox"
+  },
+  "updated": "2020-12-07T02:18:50Z",
+  "url": [
+    "urn:uuid:17739e6b-d125-4e83-bb65-c235d8cdc92d",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/collection/01M02EQHKZSGYJ0J3JTGX96G1M",
+      "height": 7675,
+      "hreflang": "en",
+      "mediaType": "text/html",
+      "name": "A rooftop garden feeds the office through the winter.",
+      "preview": {
+        "type": "Link",
+        "href": "did:web:microblog.example:users:rio",
+        "mediaType": "image/png",
+        "rel": "enclosure"
+      }
+    }
+  ],
+  "followersOf": "https://chat.example/actors/6Lev02a1OPgXuKk4tI0u2"
+}

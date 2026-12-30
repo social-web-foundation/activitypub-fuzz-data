@@ -1,0 +1,147 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "did:web:relay.example:users:lin",
+  "type": [
+    "TentativeAccept",
+    "Action"
+  ],
+  "altitude": 25.0973,
+  "attachment": "https://microblog.example/tentativeaccept/5141",
+  "audience": {
+    "type": "Link",
+    "href": "https://aggregator.example/actor/01N0DR620YEN5NQ2SBMWYZETHD",
+    "rel": "webmention"
+  },
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/97ehAvbE_7pk6E5KXdiR7",
+      "name": "Ana Okonkwo"
+    },
+    {
+      "type": "Person",
+      "id": "https://files.example/actor/4376",
+      "name": "Kai Okafor"
+    },
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/user/dev/actor/e2a723ea-2491-42f4-9d14-0a2aff5371a6",
+      "name": "Rio Balogun",
+      "preferredUsername": "ana"
+    }
+  ],
+  "context": [
+    "https://photos.example/user/sam/tentativeaccept/5141",
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2026:tentativeaccept/5141",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "duration": "PT6H56M52S",
+  "endTime": "2022-06-20T05:01:58Z",
+  "generator": "https://calendar.example/user/dev/tentativeaccept/5141",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/No_XNTnyVW8_MNbg-nODB.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/86-YEAGZgMxe-1zBbUz8-.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/Gp8B4gYGE95one-KDYU5j.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/uKto-dwtbS6q6Wd0_ycxA.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://social.example/user/xu/tentativeaccept/6b7b3148-af94-4f11-bb69-d3546933d2a7",
+    "https://files.example/tentativeaccept/5141",
+    "tag:chat.example,2024:tentativeaccept/5141",
+    "https://relay.example/user/sam/tentativeaccept/5141"
+  ],
+  "instrument": "https://objectstorage.example/user/xu/tentativeaccept/5141",
+  "location": [
+    {
+      "type": "Place",
+      "name": "Lin's greenhouse",
+      "latitude": 41.9417,
+      "longitude": -179.9249
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/xu/place/5141",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    "https://photos.example/objects/68dbe79b-198c-4b4d-9334-9a5648b816d4",
+    {
+      "type": "Link",
+      "href": "did:key:zGknwPNrsxPBxQ7pX7AAeQ",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "origin": {
+    "type": "Article",
+    "id": "https://chat.example/note/8947",
+    "name": "greenhouse"
+  },
+  "preview": [
+    "https://aggregator.example/objects/603828a6-76b8-4d05-aaa3-5a70e22c9e38",
+    "https://files.example/tentativeaccept/5141",
+    "urn:uuid:4e259e99-2bae-47a4-9e4e-4b99758cfc62",
+    "https://chat.example/user/rio/tentativeaccept/5141"
+  ],
+  "published": "2019-07-12T19:58:02Z",
+  "replies": "https://objectstorage.example/collection/01F9FJBE39J2T2D1YR0CS70PBD",
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/markdown"
+  },
+  "summaryMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "target": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/1666",
+      "name": "gardening",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "https://social.example/user/mika/note/fcc14a50-5c22-4b13-88b6-55ca75024cc7",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "https://chat.example/objects/e3ce2586-79a4-467e-914b-a32ba84de39c",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "updated": "2023-12-12T14:29:34Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

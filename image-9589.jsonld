@@ -1,0 +1,117 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/f12e"
+  ],
+  "id": "https://chat.example/user/xu/image/9589",
+  "type": "Image",
+  "altitude": 2.7909,
+  "attachment": {
+    "type": "Page",
+    "id": "https://chat.example/user/ana/note/326"
+  },
+  "audience": [
+    "https://chat.example/actor/01M4RAB60EA7MVHS1XNHYQRXRQ",
+    {
+      "type": "Person",
+      "id": "https://photos.example/actor/9373",
+      "name": "Kai Okafor",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/mika/actor/4565"
+    }
+  ],
+  "bcc": [
+    "tag:photos.example,2026:actor/6586",
+    {
+      "type": "Person",
+      "id": "https://chat.example/user/nova/actor/797fa5fc-2bac-498f-b6e6-08f2d2befb32",
+      "name": "Quinn Okafor",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/nova/actor/39810780-5eff-497a-88d1-ea94593d368c",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": "as:Public",
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    "https://chat.example/image/kQ-7qDrcaOdvKqorJyB-P",
+    {
+      "type": "Page",
+      "id": "https://microblog.example/user/nova/note/9165b5cf-9832-412a-8dc1-e6771b256cab",
+      "name": "compost"
+    }
+  ],
+  "duration": "PT11H2M39S",
+  "generator": {
+    "type": "Link",
+    "href": "https://microblog.example/image/tizowl94QvB-i0HhQDCdY",
+    "mediaType": "audio/mpeg",
+    "rel": "preview"
+  },
+  "image": [
+    "https://files.example/media/1FqsKApP2EPYyZY6B_krM.jpg",
+    "https://gateway.example/media/oUh-xqleNjNSlO23WAajf.jpg"
+  ],
+  "location": [
+    "https://relay.example/user/ana/place/9589",
+    "https://relay.example/user/kai/place/d5ebd4b5-c601-4298-aa7a-23334956d228"
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": [
+    "did:web:relay.example:users:xu",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/image/9589"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "tag:chat.example,2024:collection/9589"
+  },
+  "startTime": "2020-10-27T15:00:18Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    "tag:microblog.example,2025:hashtag/9589",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/c178af31-7505-427b-a785-03f76423d518",
+      "mediaType": "text/plain"
+    }
+  ],
+  "to": [
+    {
+      "type": "Service",
+      "id": "did:web:objectstorage.example:users:sam",
+      "name": "Mika Dlamini",
+      "preferredUsername": "xu",
+      "inbox": "https://relay.example/user/kai/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/objects/a2802350-fc25-454a-883a-9b2f6d75df37",
+      "name": "Rio Okafor",
+      "preferredUsername": "nova"
+    }
+  ],
+  "attributions": {
+    "type": "Collection",
+    "items": {
+      "type": "Relationship",
+      "subject": "https://chat.example/user/xu/image/9589",
+      "relationship": "https://schema.org/contributor",
+      "object": {
+        "type": "Link",
+        "href": "https://aggregator.example/contributors/XB5QR7v7DoY5E3mLi6n5c"
+      }
+    },
+    "totalItems": 1
+  }
+}

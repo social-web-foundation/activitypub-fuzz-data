@@ -1,0 +1,155 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/171b",
+    "https://gotosocial.org/ns",
+    {
+      "gts": "https://gotosocial.org/ns#",
+      "gts:canReply": {
+        "@id": "https://gotosocial.org/ns#canReply",
+        "@type": "@id"
+      },
+      "fep171b": "https://w3id.org/fep/171b/",
+      "fep171b:canReply": {
+        "@id": "https://w3id.org/fep/171b/canReply",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:9dcc6188-1370-451c-82a7-6ac17df1d309",
+  "type": "Note",
+  "altitude": -57.8234,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/note/5073",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/rio/note/b63bb9c4-4fd9-4695-8f10-a6462e41aa1f",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zJBniWwBeBkawdAJyqXQgj",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:AQmkndF8SlLPzb8oxiJy3",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "audience": "https://relay.example/actor/01HY7D9WZ76SE7628B1Q5AKMZ9",
+  "bto": [
+    "https://photos.example/actor/6576",
+    "https://gateway.example/actor/3410",
+    "https://aggregator.example/actor/7BnhFDUnTDWB7x4NkibXm"
+  ],
+  "cc": [
+    "https://objectstorage.example/objects/b07854c4-3f0b-4d99-809b-bfd7fcf3e956",
+    {
+      "type": "Person",
+      "id": "tag:chat.example,2024:actor/1377",
+      "name": "Rio Okonkwo"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "duration": "PT9H39M44S",
+  "endTime": "2026-11-23T12:31:29Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:d8e5715f-70aa-4cb6-8331-2914268a0201",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/note/WmyCSmOY9d-8kfAJ8u7Hf",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:iY3FfmWojIbUDx0QZn7fF",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/rio/note/82684acf-6ab0-4a52-ade1-e220706d7a51",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "image": [
+    "https://microblog.example/media/E8gzY3cNl1Y1_84eHoKfW.jpg",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/H0Fh6e-W6L_UBr3Flj_Q6.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://calendar.example/user/rio/note/5073",
+    {
+      "type": "Link",
+      "href": "https://photos.example/note/mnIKk_MmlTovdvg6iGAwF",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "mediaType": "text/html",
+  "nameMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "de": "Seedlings harden off in the cold frame until June. (de)"
+  },
+  "preview": {
+    "type": "Note",
+    "id": "urn:uuid:40ae155f-0e37-445d-b6a7-0575f7288f87"
+  },
+  "published": "2020-02-02T04:27:36Z",
+  "startTime": "2024-03-11T06:10:56Z",
+  "summaryMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)"
+  },
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/nova/hashtag/5073",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/hashtag/PrgRySBvgz94i9PalXX3C",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:hashtag/5073",
+      "mediaType": "text/html"
+    }
+  ],
+  "to": [
+    "https://gateway.example/actor/RjbQzM5J2lzMzw9SEnuc_",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/dev/actor/8693",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "contextHistory": "https://aggregator.example/conversations/V7ga7Mt_31MYy0NyBV6kj",
+  "interactionPolicy": {
+    "canLike": {
+      "automaticApproval": "as:Public"
+    },
+    "gts:canReply": {
+      "automaticApproval": "https://photos.example/followers/ED2capfAwIOcH-JtjMszW",
+      "manualApproval": "as:Public"
+    }
+  },
+  "fep171b:canReply": [
+    "https://social.example/followers/SgXTuCQW4_pr56QO7i0jN",
+    "https://aggregator.example/actors/Obatl2u_X8WSf7gwinte9"
+  ]
+}

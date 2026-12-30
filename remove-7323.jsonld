@@ -1,0 +1,213 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Remove",
+    "Action"
+  ],
+  "actor": [
+    "https://social.example/user/dev/actor/169",
+    {
+      "type": "Service",
+      "id": "urn:uuid:16e008de-cf15-487a-90a1-fd597ada4764",
+      "name": "Ana Okonkwo",
+      "inbox": "https://relay.example/user/mika/inbox"
+    }
+  ],
+  "altitude": 30.39,
+  "attributedTo": [
+    "https://microblog.example/actor/01HF3Y1868VWMBX4M1T23WVS2J",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/nova/actor/3153",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "audience": [
+    "https://calendar.example/user/nova/actor/1344",
+    "https://calendar.example/objects/73d83642-088c-460e-ae51-5e847a997cf8",
+    "https://microblog.example/user/sam/actor/eed360c9-d2b9-46d8-b77b-8bf6c8d86cd7",
+    "https://aggregator.example/user/lin/actor/d48f7dd3-2007-46a2-bf29-6b0fa5ddfbab"
+  ],
+  "bcc": [
+    "did:web:calendar.example:users:quinn",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:149a4276-ac2b-4bef-9531-c496b779a64d",
+      "name": "Mika Mbeki",
+      "preferredUsername": "ana"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://microblog.example/actor/rlcEaUNpu-SWu2vdnpB4e",
+    "mediaType": "video/mp4",
+    "rel": "alternate"
+  },
+  "cc": [
+    "https://aggregator.example/actor/uGbrv2zKCNesL35vPgbsO",
+    "https://files.example/user/xu/actor/d7e5345e-95df-4a1d-8f12-4f8218f29d92"
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://social.example/user/xu/remove/0e71f353-d5f6-4bb4-a29c-71afc34f56fc"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/remove/7323",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/nova/remove/7323",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "duration": "PT2H41M25S",
+  "endTime": "2020-07-04T23:54:32Z",
+  "generator": [
+    "did:web:files.example:users:mika",
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/user/lin/note/0eb24871-4b5a-4e6a-acf4-547cf69cc9e1"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/remove/01K7219VHHH768V26B6BVP1NTM",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "image": [
+    "https://files.example/media/yZh7dgOcW6AvcTAm2AdNv.jpg",
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/u1jcrYZ2reeattLIue8cW.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/rgckBsI_Y7ubdrkLLzv7C.jpg"
+    }
+  ],
+  "inReplyTo": "https://aggregator.example/remove/JwlYBIM96uYJnpEOK6iXK",
+  "instrument": [
+    "https://calendar.example/remove/7323",
+    "https://aggregator.example/remove/01P5TMN0NF3YF6W328A5CZPDQT",
+    "https://social.example/user/ana/remove/0a734843-1565-4cb0-840b-70b7b2d4512d"
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Mika's greenhouse",
+    "latitude": 4.0817,
+    "longitude": 0.349,
+    "radius": 294.83,
+    "units": "m"
+  },
+  "mediaType": "text/html",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    "https://social.example/user/dev/remove/567fb550-5b54-4d6e-8afd-45fd6e03d89d",
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/2377",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/remove/7323",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "origin": [
+    "tag:relay.example,2024:remove/7323",
+    {
+      "type": "Page",
+      "id": "https://calendar.example/user/rio/note/6661"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:d02f50c9-c295-4b8e-a8c8-353d9d957493",
+      "mediaType": "image/png"
+    }
+  ],
+  "preview": [
+    "did:key:zZu9ShHiuKvu3slwIGBUkI",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/remove/Ppn_Y2hGmynRixKpN50zV",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "published": "2021-10-10T05:11:05Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/objects/8b98a10c-5912-47da-b0d3-d068746b3df3"
+  },
+  "result": {
+    "type": "Note",
+    "id": "https://aggregator.example/note/9476",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://objectstorage.example/actor/5311",
+      "name": "Kai Okafor",
+      "attributedTo": [
+        "https://files.example/user/sam/actor/2934",
+        {
+          "type": "Link",
+          "href": "https://aggregator.example/objects/f3a95dbc-3922-469a-af64-f73204032c06"
+        }
+      ],
+      "hreflang": "ga",
+      "rel": "https://photos.example/mention/7323",
+      "width": 3970
+    },
+    {
+      "type": "Note",
+      "id": "did:web:files.example:users:xu",
+      "name": "#polytunnel"
+    }
+  ],
+  "target": [
+    "urn:uuid:4454c31c-5150-4769-bd6e-6a503c548e82",
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/7463",
+      "name": "orchard",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "to": [
+    "https://files.example/actor/8773",
+    "https://chat.example/objects/14084cb7-0424-4766-9f40-834b5b3aa485",
+    "https://relay.example/user/quinn/actor/cbd6d42b-7063-4c1f-bebd-d00b277d5817",
+    "https://photos.example/actor/gEUcBubmmMTTldVe7ttsk"
+  ],
+  "updated": "2023-12-03T06:49:27Z",
+  "url": [
+    "did:key:zLPDfC1FzZLTJnUazeyAA7",
+    "https://calendar.example/objects/1a48f4ef-1bc7-427d-a81e-3b9cb70ee8fa",
+    "https://social.example/remove/01FC44SK37Z06H7D25KFYK2S0T"
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

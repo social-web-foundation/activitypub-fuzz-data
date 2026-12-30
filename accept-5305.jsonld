@@ -1,0 +1,231 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AcceptAction": "https://schema.org/AcceptAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:3e9cecfa-c1e2-48af-8f87-ea5de49e7f8e",
+  "type": [
+    "Accept",
+    "AcceptAction"
+  ],
+  "actor": {
+    "type": "Service",
+    "id": "https://gateway.example/actor/01FTDRVK9MQKEZGGNMY6S01GRS",
+    "name": "Rio Okonkwo"
+  },
+  "altitude": -3.6377,
+  "attributedTo": "did:plc:ZAcXa5QzbQWaMkMHjogcg",
+  "audience": [
+    "https://files.example/user/nova/actor/966",
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/1020"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/user/sam/actor/9465cdb0-dc87-49ba-ae75-fde3f399ab5d",
+      "name": "Sam Okafor",
+      "inbox": "https://objectstorage.example/user/sam/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "tag:relay.example,2025:actor/6500",
+      "name": "Lin Okafor"
+    },
+    {
+      "type": "Organization",
+      "id": "urn:uuid:33ca50b6-b6a2-4390-a53c-4006e4e62e04",
+      "name": "Kai Okafor",
+      "preferredUsername": "sam",
+      "inbox": "https://social.example/user/kai/inbox"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/actor/10accb8d-b81c-4193-adc7-562043165f24"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/xnbeSj7I6wreP2C9mh2FY",
+      "rel": "preview"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/7904",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zsLzl6MRkAvsy85BWjULZ1",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/quinn/actor/5346dcdf-2abf-4f5d-8718-e3227a903458",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/ldxzzbWaaHI6wOIZEYE1s",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    "did:web:aggregator.example:users:quinn",
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/2139",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/accept/5305",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "endTime": "2025-08-15T21:49:53Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/rio/accept/d3d6544c-442e-4035-a830-0edfccb4e6e5",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/accept/151a81c9-fe79-45b2-8ae8-40f6bff640de",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/bph1Iv6mz9d13NP8pEir6.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/4EszWi48eRcm8YnNwzwl9.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://files.example/media/uCqSnAjxKcligy1wqgOIp.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://files.example/media/d7jtRH45htyjBFfU90t7G.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://aggregator.example/accept/5305"
+  },
+  "instrument": {
+    "type": "Document",
+    "id": "https://files.example/note/EiOoTtBwqfwAzqiYeuyT_",
+    "name": "vermiculture"
+  },
+  "location": [
+    "https://calendar.example/place/01MDZYF777663E8E1MST4QCBWX",
+    "https://files.example/place/01GBAZ3NECVNH87XYM03YZEN6F"
+  ],
+  "mediaType": "video/mp4",
+  "name": "The collective votes on new plots every equinox.",
+  "object": [
+    "https://photos.example/user/xu/accept/5305",
+    {
+      "type": "Link",
+      "href": "https://files.example/accept/5305",
+      "mediaType": "text/html"
+    }
+  ],
+  "origin": [
+    "urn:uuid:cf4df62f-bd25-408b-baf3-17f366e54c30",
+    {
+      "type": "Link",
+      "href": "did:plc:pDrZHN5PXZLvRMjQ3s7Bx",
+      "mediaType": "text/html"
+    }
+  ],
+  "preview": [
+    "https://social.example/accept/GJxEI-zcdgysR5NqKhQq-",
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/KVTVuk7tl-ZEELAeyhh3A"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:sam",
+      "rel": "enclosure"
+    }
+  ],
+  "published": "2024-07-04T11:30:29Z",
+  "replies": "https://files.example/objects/6cfceffe-68c2-43b5-a10e-325d55ad8f9d",
+  "result": [
+    "https://aggregator.example/accept/01NJD1AF26FZ8QZP3DF3PB147V",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/accept/01H9B56BTEF2FDWWH4EFB82AD9",
+      "rel": "alternate"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "The collective votes on new plots every equinox.",
+  "target": [
+    {
+      "type": "Link",
+      "href": "did:key:z2HFhYFMvyNZAsn6WMAAgV",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:b1fd9b74-1850-4496-8358-8309eb1eace2",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/kai/accept/28bbcd7a-5099-48b3-a4ec-b7a856e33a4b",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/accept/01H8QTRKC8ECJ1F9Y1HKE4F4A3"
+    }
+  ],
+  "to": [
+    "tag:relay.example,2025:actor/7474",
+    {
+      "type": "Application",
+      "id": "https://relay.example/user/quinn/actor/5837",
+      "name": "Ana Dlamini",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/sam/actor/c8db96fb-1e1b-434b-8510-bd5f9e4d8c9b"
+    }
+  ],
+  "updated": "2025-07-07T15:43:58Z",
+  "url": "https://social.example/accept/5305",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

@@ -1,0 +1,171 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DislikeAction": "https://schema.org/DislikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/objects/094b9539-6c3c-4011-a739-1390b13b3ab1",
+  "type": [
+    "Dislike",
+    "DislikeAction"
+  ],
+  "actor": {
+    "type": "Group",
+    "id": "https://relay.example/user/ana/actor/5044",
+    "name": "Quinn Okafor",
+    "inbox": "https://gateway.example/user/rio/inbox"
+  },
+  "altitude": 33.595,
+  "attachment": {
+    "type": "Link",
+    "href": "urn:uuid:267df7c9-8b05-4bb3-94c4-a31f55c35a52",
+    "mediaType": "text/plain",
+    "rel": "canonical"
+  },
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://objectstorage.example/objects/e447b4ea-b424-4c48-bd4f-69ffc30623c3",
+    "mediaType": "application/ld+json"
+  },
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/objects/7274757c-1ab5-4027-a259-8946a8d0adcd",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "rio",
+      "inbox": "https://microblog.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/2432",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bcc": "as:Public",
+  "cc": [
+    "did:key:zbnzAM5sXG1xHdTMi5nqB2",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/actor/3509",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    "https://social.example/user/dev/dislike/1576dd9a-bf29-4fb1-a832-058caed4e330",
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/f119d12a-c9f8-4a3d-b98b-f02d5b5b86cf",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "duration": "PT6H42M6S",
+  "endTime": "2020-10-14T01:43:16Z",
+  "generator": [
+    "did:plc:qO0sU0gNe8PoJpkzeZp8q",
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/mika/note/9434"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2024:dislike/9062",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://calendar.example/media/_nym4M8H_vf5GufSSUelv.jpg",
+    "mediaType": "image/png"
+  },
+  "image": [
+    "https://chat.example/media/ltWrz5NrOD_0KG3ylZ-9K.jpg",
+    "https://gateway.example/media/DS8JZZ2BrI62T9Yl69u_1.jpg",
+    "https://gateway.example/media/xtpazN1ppzCVXPLEhULWc.jpg",
+    "https://files.example/media/o_FNUEvSJ6VSbqFTFSX-2.jpg"
+  ],
+  "instrument": [
+    "https://photos.example/dislike/rMeStIPrVd9Dwmd0IHByw",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/xu/dislike/9062",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    "https://gateway.example/objects/b16da43a-6a54-49c0-97fa-0a152c88a23d",
+    {
+      "type": "Place",
+      "name": "Nova's allotment",
+      "latitude": -47.3011,
+      "longitude": -67.0576,
+      "radius": 190.7,
+      "units": "cm"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/place/01M0WXXZS2HC69ZQ2J9N65DJK5",
+      "mediaType": "image/png"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "The collective votes on new plots every equinox.",
+  "object": [
+    {
+      "type": "Document",
+      "id": "https://photos.example/user/sam/note/1b6bf72c-924d-4de7-a497-c2f49260e10b",
+      "name": "apiary",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/sam/dislike/9062",
+      "mediaType": "text/html"
+    }
+  ],
+  "origin": [
+    "https://chat.example/user/nova/dislike/9062",
+    "https://relay.example/dislike/9062"
+  ],
+  "preview": [
+    "https://aggregator.example/dislike/b5OeLPbmGJn6PaXaRAN7G",
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/mika/note/9c2cc739-143f-4b72-b3e3-f10473ba40b6",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-12-17T06:08:20Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "target": {
+    "type": "Link",
+    "href": "https://files.example/user/lin/dislike/38c63bc9-524c-4a57-b477-78258e0ff294"
+  },
+  "to": [
+    "https://files.example/actor/01MYRBNY80CW19W4Z0KGRH44Z4",
+    "urn:uuid:72367140-b62b-41cc-a63b-50b053eef0ea"
+  ],
+  "updated": "2024-09-26T04:44:28Z",
+  "url": {
+    "type": "Link",
+    "href": "https://chat.example/objects/6aeaa573-785d-4b72-a35e-140e78d7fe8c",
+    "hreflang": "mi",
+    "mediaType": "application/ld+json",
+    "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "rel": "urn:uuid:315e9d84-110e-4ec9-84e5-4019bc9907ce",
+    "width": 8848
+  },
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

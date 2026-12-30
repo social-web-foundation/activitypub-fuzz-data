@@ -1,0 +1,183 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LikeAction": "https://schema.org/LikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/user/nova/like/793213c9-0f72-45a5-b8f3-2b7f8f26d500",
+  "type": [
+    "Like",
+    "LikeAction"
+  ],
+  "actor": "https://social.example/objects/b6be597f-6f4f-4660-8b48-026cd528a0ee",
+  "altitude": -37.6166,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/xu/like/3198",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:156e9c54-60f4-4c30-8641-ad328ce7f439",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "attributedTo": [
+    "did:web:calendar.example:users:nova",
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/01F3Q5W9VW8B2VA57CW8CKVGPH",
+      "name": "Dev Okafor",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/xu/actor/9384",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://photos.example/actor/01PFH7K9CH5N6JKJMSVYDV8BKZ",
+      "name": "Rio Okafor",
+      "preferredUsername": "ana",
+      "inbox": "https://aggregator.example/user/xu/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "did:plc:01VHRe8PbHfA1wU8yTyqn",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/actor/DT-HnEOrR1hH6RMq4VCvK",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "sam",
+      "inbox": "https://calendar.example/user/kai/inbox"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/8353",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/mika/actor/2721",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/OC4NTVJBvf3fgjFfBeXCI",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:435f90a8-fe40-4980-bf33-55fd7433fe00",
+      "rel": "canonical"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "https://chat.example/actor/TYwE9qK_VeYO6RhJEp7vL",
+    "mediaType": "video/mp4"
+  },
+  "contentMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "context": [
+    "https://microblog.example/like/sLP_a2piFxX9VAFKT7MbO",
+    {
+      "type": "Link",
+      "href": "did:plc:Lq6Dkd3TyQijiwiL0xxdy",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "generator": {
+    "type": "Page",
+    "id": "https://social.example/objects/8d415f34-be61-4775-8391-cf6ec45a39bd"
+  },
+  "icon": "https://microblog.example/media/0gitsYbhEAK7PF9YNfVcz.jpg",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://objectstorage.example/objects/02d0bf47-ee73-403a-8e7e-f572eaf3b30d",
+    "mediaType": "text/plain"
+  },
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/8355"
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/lin/note/9749",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "https://files.example/note/01GR030H18BNGHS26JGZNREVCG",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "result": {
+    "type": "Link",
+    "href": "https://social.example/user/mika/like/879cfd65-38f1-470b-a587-66cafccd569a",
+    "mediaType": "video/mp4",
+    "rel": "alternate"
+  },
+  "startTime": "2021-05-02T12:50:46Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://calendar.example/user/dev/actor/9495",
+      "name": "Quinn Okonkwo",
+      "attributedTo": [
+        {
+          "type": "Link",
+          "href": "tag:aggregator.example,2024:actor/7390",
+          "mediaType": "image/jpeg",
+          "rel": "alternate"
+        },
+        {
+          "type": "Link",
+          "href": "https://files.example/user/kai/actor/db5e3b18-db06-47ff-8116-427c0f2c70bf",
+          "rel": "preview"
+        }
+      ],
+      "height": 2320,
+      "hreflang": "mi"
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/xu/hashtag/3198",
+      "name": "#apiary"
+    }
+  ],
+  "to": [
+    "https://gateway.example/actor/4453",
+    {
+      "type": "Group",
+      "id": "https://photos.example/user/ana/actor/eb9c33dc-d45c-48c9-b935-c541d0e5475e",
+      "name": "Mika Okafor",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    }
+  ],
+  "updated": "2022-12-06T00:43:07Z",
+  "url": "https://photos.example/like/lXAPmlUEcQQafnKs6P96z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

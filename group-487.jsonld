@@ -1,0 +1,128 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "https://aggregator.example/group/-_q_5tZeg5dn3B3HwGEC0",
+  "type": "Group",
+  "attributedTo": [
+    "tag:calendar.example,2024:actor/4335",
+    {
+      "type": "Group",
+      "id": "tag:gateway.example,2024:actor/9156",
+      "name": "Mika Mbeki",
+      "preferredUsername": "ana",
+      "inbox": "https://objectstorage.example/user/ana/inbox"
+    }
+  ],
+  "audience": {
+    "type": "Person",
+    "id": "https://files.example/actor/vYEESdLk7qGMYBLtLFDce",
+    "name": "Kai Mbeki",
+    "preferredUsername": "xu"
+  },
+  "bcc": "tag:gateway.example,2026:actor/1753",
+  "cc": {
+    "type": "Group",
+    "id": "https://calendar.example/actor/5388",
+    "name": "Sam Dlamini"
+  },
+  "duration": "PT2H39M7S",
+  "endTime": "2020-09-23T07:39:17Z",
+  "followers": "https://calendar.example/objects/9a3b6725-483f-4d5d-9e7d-caa233de2a77",
+  "following": "urn:uuid:35dcea42-1ccb-4a89-b92a-8e5aa28df9e5",
+  "icon": "https://gateway.example/media/FSQciA2_M5a7qJrFdErrD.jpg",
+  "inbox": "https://social.example/group/wYi9jyaTs7hKAZsCBK2dY",
+  "liked": "did:key:zGTgiIYA2BfTCnOiS7JtEJ",
+  "location": "https://social.example/place/487",
+  "mediaType": "audio/mpeg",
+  "preferredUsername": "sam",
+  "preview": {
+    "type": "Article",
+    "id": "https://microblog.example/note/3802",
+    "name": "compost",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "published": "2021-02-13T14:24:09Z",
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2025-10-26T13:05:38Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/user/xu/actor/59b3b06a-b5f5-4cec-88ee-e292a07d76a0",
+      "name": "Sam Okonkwo",
+      "hreflang": "en",
+      "preview": "https://objectstorage.example/user/dev/mention/487",
+      "width": 666
+    },
+    {
+      "type": "Mention",
+      "href": "https://files.example/actor/YireV18UUraR1L2yFO2HN",
+      "name": "Rio Okonkwo",
+      "height": 7890,
+      "hreflang": "de"
+    },
+    {
+      "type": "Mention",
+      "href": "https://objectstorage.example/user/quinn/actor/5230",
+      "name": "Dev Balogun",
+      "attributedTo": [
+        {
+          "type": "Application",
+          "id": "did:key:zu8o19zEqmCNXs383xOc0L",
+          "name": "Kai Okonkwo",
+          "preferredUsername": "kai",
+          "inbox": "https://aggregator.example/user/dev/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "https://aggregator.example/actor/1639",
+          "mediaType": "text/html"
+        }
+      ],
+      "preview": {
+        "type": "Page",
+        "id": "https://files.example/note/1179",
+        "content": "Rainwater barrels line the north fence by the tool shed."
+      },
+      "width": 8611
+    }
+  ],
+  "to": "as:Public",
+  "vcard:hasFN": "Rio Balogun",
+  "vcard:hasEmail": "mailto:nova@calendar.example",
+  "vcard:hasTelephone": {
+    "type": [
+      "vcard:Fax",
+      "vcard:Work"
+    ],
+    "vcard:hasValue": "tel:+1-555-0106"
+  },
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Work",
+      "vcard:Pref"
+    ],
+    "vcard:street-address": "4376 Larch Ave",
+    "vcard:locality": "Springfield",
+    "vcard:region": "NY",
+    "vcard:country-name": "United States",
+    "vcard:postal-code": "25987"
+  },
+  "vcard:hasURL": "https://calendar.example/users/nova",
+  "vcard:hasOrganizationName": "Example Co.",
+  "assertionMethod": [
+    {
+      "id": "https://aggregator.example/group/-_q_5tZeg5dn3B3HwGEC0#assertion-key",
+      "type": "Multikey",
+      "controller": "https://aggregator.example/group/-_q_5tZeg5dn3B3HwGEC0",
+      "publicKeyMultibase": "z6Mkp2uQYTmoBwpxsYooD766gQuT6QBPXJzjNuSvdXkcAXsq"
+    }
+  ]
+}

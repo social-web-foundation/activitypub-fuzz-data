@@ -1,0 +1,208 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "did:web:objectstorage.example:users:kai",
+  "type": "Invite",
+  "actor": [
+    "https://aggregator.example/actor/uuv4yxqgm-9gn5Mdf2P_7",
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01FE4Q1VTVNBF0JWVZKN6ACS3V",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "attachment": "tag:chat.example,2026:invite/6471",
+  "attributedTo": [
+    "https://gateway.example/actor/1660",
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/7NRfat3Dcm3ULI2Umc-3V",
+      "name": "Ana Mbeki",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/xu/actor/3443",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": [
+    "https://gateway.example/actor/7137",
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/objects/d7a1541c-2a30-4340-b5c6-7be8cef9d67d",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "rio"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Organization",
+      "id": "did:key:zmf6hUNDwj4BlzDklSgm2S",
+      "name": "Dev Okafor",
+      "preferredUsername": "kai",
+      "inbox": "https://microblog.example/user/quinn/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "did:web:calendar.example:users:rio",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "sam",
+      "inbox": "https://chat.example/user/dev/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/user/dev/actor/184f17bc-71ff-46db-96a4-ec32280a8db3",
+      "name": "Mika Mbeki",
+      "inbox": "https://gateway.example/user/ana/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "tag:relay.example,2024:actor/2422",
+      "name": "Mika Dlamini",
+      "preferredUsername": "kai",
+      "inbox": "https://chat.example/user/ana/inbox"
+    }
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/invite/6471",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/invite/O_TfSPt43ekICaxFCgPTE"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zZNDTDOfBq7rhZy9ycljhX"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/lin/invite/74836aef-c932-4fde-bddf-efd553cbe811",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "duration": "PT4H15M10S",
+  "endTime": "2021-09-26T06:37:51Z",
+  "generator": [
+    "https://social.example/user/rio/invite/53c5881f-0d22-4829-94be-12b1aba40f56",
+    "urn:uuid:42cc8392-ae6c-48ba-8cf1-e1ff866ad539",
+    "https://photos.example/user/nova/invite/f1fe37a3-87be-46cb-b9bf-5bf0ca260cdd"
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://microblog.example/media/4Vkc7FUig8XPST5Gg8Z7e.jpg",
+    "mediaType": "image/png"
+  },
+  "image": "https://microblog.example/media/RBve1igIgwv04YN9-9tC5.jpg",
+  "instrument": [
+    "https://files.example/objects/4477c8b3-da7c-454f-a345-bd418167538e",
+    {
+      "type": "Document",
+      "id": "https://microblog.example/objects/513f36c1-dbf6-4ead-98de-253c04dd666c",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/invite/6471",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "object": {
+    "type": "Article",
+    "id": "https://microblog.example/objects/9b30616c-a43d-4d34-ae41-1dc5a22ba52e"
+  },
+  "preview": [
+    "tag:social.example,2024:invite/6471",
+    {
+      "type": "Note",
+      "id": "https://files.example/objects/90d42200-233e-49bd-af5f-776f0fdac09c"
+    }
+  ],
+  "published": "2026-06-26T00:41:08Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/user/ana/collection/7eae5fbb-45c0-4568-a350-7b9678b83463"
+  },
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-09-19T23:30:29Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    "https://calendar.example/hashtag/6471",
+    "https://social.example/hashtag/01EWSKMT60GZ4TH4D1JQ1JNMD1",
+    "https://gateway.example/user/mika/hashtag/67eed41e-dca2-451a-a6be-f1f10697fd7e",
+    "https://photos.example/hashtag/6471"
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/267603a4-b44a-4e3e-9973-5c5f0435aff6",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/invite/01P6YCZKRCM1VTC1EQ7NJA2Y1J",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://social.example/user/mika/actor/f7debddc-f3d9-4bf3-85bb-9ea673ffcd98",
+      "name": "Nova Dlamini",
+      "preferredUsername": "ana",
+      "inbox": "https://microblog.example/user/lin/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://chat.example/user/sam/actor/5052",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "dev",
+      "inbox": "https://chat.example/user/sam/inbox"
+    }
+  ],
+  "updated": "2020-01-15T04:32:12Z",
+  "url": [
+    "https://gateway.example/objects/8b65f3c1-89c3-451a-95b0-9836076d3c34",
+    {
+      "type": "Link",
+      "href": "https://relay.example/invite/IfvaJ67cata_oNjTz5Q3s",
+      "attributedTo": [
+        "https://social.example/user/quinn/actor/6614c40d-5cf6-4ead-8e30-914e504936d3",
+        {
+          "type": "Organization",
+          "id": "https://photos.example/actor/7626",
+          "name": "Mika Mbeki"
+        }
+      ],
+      "hreflang": "fr",
+      "name": "The collective votes on new plots every equinox.",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://calendar.example/link/01FXKZ2ZSFST20CVZBP75RW546"
+        },
+        {
+          "type": "Link",
+          "href": "https://chat.example/link/6471"
+        }
+      ],
+      "rel": "https://social.example/link/6471"
+    }
+  ],
+  "undoActivity": "https://chat.example/undo/ZDol62tf85hynu_kURugG"
+}

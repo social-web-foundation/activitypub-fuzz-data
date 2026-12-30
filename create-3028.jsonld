@@ -1,0 +1,180 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "CreateAction": "https://schema.org/CreateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/user/xu/create/810a2dfc-5c37-460e-a85d-02961676bb0e",
+  "type": [
+    "Create",
+    "CreateAction"
+  ],
+  "actor": "https://gateway.example/user/ana/actor/ea83ba96-050e-497a-9dae-52a608749d1c",
+  "altitude": -85.2771,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2025:create/3028",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/kai/create/3028",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/75f10d3f-224f-43e7-8cc3-c99b914a786f"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/6d934935-a11a-4fa6-8a14-fb1da910b240",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/mika/actor/1314",
+      "mediaType": "image/png"
+    }
+  ],
+  "audience": "https://relay.example/actor/6568",
+  "bcc": [
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/01KDAR1CSE5ZWWA3W3HPCR5H7K",
+      "name": "Dev Okafor",
+      "preferredUsername": "ana",
+      "inbox": "https://relay.example/user/dev/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/8517",
+      "name": "Dev Okonkwo"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/nKw8MtRHuVOQ5GpCZeaVQ",
+      "name": "Dev Mbeki",
+      "preferredUsername": "lin"
+    }
+  ],
+  "bto": [
+    "https://aggregator.example/actor/jw_W4sIsHpJzE5nmPmSyt",
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/user/ana/actor/d85568c0-162b-4b4e-9d51-cd38f2e57ef2",
+      "name": "Dev Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://relay.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/lin/actor/3202",
+      "rel": "webmention"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/e9d8e601-a694-49ab-8c11-3ea2a094a1ad"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/7066"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "duration": "PT6H4M3S",
+  "endTime": "2025-04-28T03:42:49Z",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/objects/f4a7c870-c7e9-485c-86e1-c49f6f4c3efd",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/create/csmVK2ceLxMddPIhQGZKe",
+      "mediaType": "text/plain"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/_ca6Flr7bHObLYj8RLni6.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/NlKiu584JWK4Fhfd-v36T.jpg"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Kai's greenhouse",
+    "latitude": 5.7898,
+    "longitude": 116.3269
+  },
+  "mediaType": "text/html",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": {
+    "type": "Note",
+    "id": "https://social.example/objects/bb06053e-f1ce-438a-a3ee-6ec33aaaeced",
+    "name": "polytunnel",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "https://social.example/collection/3028"
+  },
+  "result": [
+    "https://chat.example/create/zgfbPsFhk6ZgQyyDU0QAF",
+    {
+      "type": "Note",
+      "id": "urn:uuid:72caacfb-f16c-4e6d-acc4-d4612aad0eee"
+    }
+  ],
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "tag:photos.example,2024:hashtag/3028",
+      "name": "#orchard"
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/hashtag/01FK42WGKDR88VGE1HBVYFDP64",
+      "name": "#orchard"
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/hashtag/MOH3ZOFAAlv-6d6wiVMI1",
+      "name": "#orchard"
+    }
+  ],
+  "target": [
+    {
+      "type": "Document",
+      "id": "https://social.example/user/mika/note/18",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:d3105b3d-7528-4650-a483-9b654e57a232",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "url": [
+    "tag:photos.example,2024:create/3028",
+    "https://photos.example/user/lin/create/3028"
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

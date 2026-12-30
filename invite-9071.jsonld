@@ -1,0 +1,119 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "InviteAction": "https://schema.org/InviteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/user/lin/invite/9071",
+  "type": [
+    "Invite",
+    "Offer",
+    "InviteAction"
+  ],
+  "actor": [
+    "https://social.example/user/rio/actor/2103",
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/actor/Np-l8KsfUMNPOZNGAFlMf",
+      "name": "Ana Mbeki"
+    }
+  ],
+  "altitude": 82.6435,
+  "bcc": {
+    "type": "Link",
+    "href": "tag:photos.example,2025:actor/5122",
+    "mediaType": "text/html"
+  },
+  "cc": {
+    "type": "Link",
+    "href": "https://chat.example/objects/03d0145f-c83f-41e9-871b-fdfa5780aa64",
+    "mediaType": "image/jpeg",
+    "rel": "alternate"
+  },
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": [
+    "https://gateway.example/invite/_nYx_Q2HT7FcA-8B0Nca0",
+    "https://calendar.example/user/sam/invite/9071",
+    "https://chat.example/invite/9071"
+  ],
+  "duration": "PT3H17M30S",
+  "endTime": "2020-10-17T02:17:10Z",
+  "icon": [
+    "https://files.example/media/_nUKXMPVcVGHM4xHJS4cK.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/0yCG-3217ZXdrLJCtFiUW.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/WZOuF6gjHwpd3muGwCL4k.jpg"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/507654f5-7c11-4df0-9bad-e9470c08969e",
+    "mediaType": "text/plain"
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Ana's bench",
+      "latitude": 39.6402,
+      "longitude": -27.4695
+    },
+    {
+      "type": "Place",
+      "name": "Sam's allotment",
+      "latitude": -12.039,
+      "longitude": -133.6186
+    }
+  ],
+  "mediaType": "text/plain",
+  "nameMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "object": {
+    "type": "Note",
+    "id": "urn:uuid:aa5c8fce-eefc-4e9a-b5a4-c8916d88b225",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "published": "2025-07-10T15:13:02Z",
+  "replies": "did:web:gateway.example:users:sam",
+  "result": "https://calendar.example/invite/01MAFRJN04VSFVJ16ANMKEPKG4",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2026-11-13T18:25:04Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    "https://objectstorage.example/hashtag/jxeKlhOjogTuFkvzC2JpR",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/dev/hashtag/e008db96-af8a-4c25-91cd-b2a4c22e8495",
+      "name": "#greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:HAYz2XgCRtyam8jUO1hd1",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "target": [
+    "did:web:relay.example:users:xu",
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/91Tk9p_LbmXEmhfz2AnH8"
+    }
+  ],
+  "to": "as:Public",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

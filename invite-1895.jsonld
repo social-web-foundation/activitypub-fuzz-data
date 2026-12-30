@@ -1,0 +1,181 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "InviteAction": "https://schema.org/InviteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Invite",
+    "InviteAction"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:30fb423d-03ac-4bc6-9ce8-0fcf70102e96",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/9Cvehh_j8_NxhDJ7rl50H",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "altitude": -38.4731,
+  "attachment": [
+    "https://files.example/objects/773af776-b92d-40de-ae53-b6c6d803108a",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/invite/01G3MAH3G3K1ZN0ZHCQPRG0V14",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/1798",
+      "name": "Ana Dlamini",
+      "inbox": "https://gateway.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:usACAUeSZzeIQ7BpcXlF0",
+      "rel": "preview"
+    }
+  ],
+  "audience": [
+    "did:plc:hbjfFe1sMyYZKVM2q3Xrn",
+    {
+      "type": "Application",
+      "id": "urn:uuid:5cc1f62b-03dd-4c10-8e45-cec750c6f745",
+      "name": "Nova Mbeki",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2024:actor/3296",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bcc": [
+    "https://social.example/user/nova/actor/e10369ef-86f6-4c07-8780-11871f01685b",
+    "did:key:zEjLNhK3wFMWhpk7FZZZsX",
+    "https://objectstorage.example/actor/3054"
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://objectstorage.example/objects/b2d81bc2-5eb9-40ec-a01e-de4d60d0607f",
+    "mediaType": "text/html"
+  },
+  "cc": "https://aggregator.example/objects/9eea9f16-80c3-48b0-b7c8-c16a39a405d7",
+  "duration": "PT1H59M9S",
+  "generator": {
+    "type": "Link",
+    "href": "https://relay.example/invite/lhB8ZIOUumrqEQRd-h99K",
+    "mediaType": "audio/mpeg"
+  },
+  "icon": {
+    "type": "Image",
+    "url": "https://aggregator.example/media/GsgUF13aB9KW26ai7R1ru.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/k6P6XpEGSFa9DYnOxLCt0.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/bvhm5k3yVsE3jV1ErTVrf.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/qtZhehajgtoDO4ZP3JKdy.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://relay.example/note/GoG7Gn6LUYP3QrQxhIgsG",
+      "name": "apiary",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2026:invite/1895",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": [
+    "tag:gateway.example,2024:invite/1895",
+    {
+      "type": "Document",
+      "id": "tag:gateway.example,2026:note/2554"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/invite/6dd9375d-3e05-4e2b-918d-18190f38f468",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "location": [
+    "urn:uuid:da974352-70b5-4b85-a494-fe6d7425798c",
+    "https://social.example/place/1895",
+    "https://photos.example/place/01N90YHDW8KQ88XS8WCF81VK8K"
+  ],
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "object": {
+    "type": "Link",
+    "href": "tag:calendar.example,2024:invite/1895",
+    "mediaType": "text/html"
+  },
+  "preview": [
+    "https://photos.example/objects/7c4f36aa-5c0d-426a-90e4-435b6f355207",
+    {
+      "type": "Link",
+      "href": "https://photos.example/invite/1895",
+      "rel": "preview"
+    }
+  ],
+  "published": "2025-08-08T15:29:28Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://photos.example/user/ana/collection/1895"
+  },
+  "result": "https://photos.example/user/ana/invite/184dc836-2d4f-44c3-8df1-de9773cd3ec2",
+  "tag": [
+    "https://gateway.example/hashtag/1895",
+    "https://relay.example/user/rio/hashtag/1895"
+  ],
+  "target": [
+    "https://gateway.example/invite/1895",
+    {
+      "type": "Note",
+      "id": "tag:microblog.example,2025:note/2789",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/nova/invite/1895",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "to": [
+    "https://aggregator.example/objects/074aa8b9-8205-4abf-a73d-e73b7b2a33c6",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:3bb19bb1-9f96-401b-8ea9-f2bcee7792c8",
+      "name": "Kai Dlamini"
+    }
+  ],
+  "url": "https://aggregator.example/user/mika/invite/58a43fcc-b9a2-4c75-9cf7-c103cfd76744",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

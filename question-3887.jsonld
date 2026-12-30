@@ -1,0 +1,142 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany"
+  ],
+  "id": "https://chat.example/question/3887",
+  "type": "Question",
+  "anyOf": [
+    {
+      "type": "Document",
+      "id": "https://files.example/user/lin/note/c5665817-ae28-4b13-8371-3a1f19ae364e",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/xu/note/4280",
+      "name": "apiary"
+    }
+  ],
+  "closed": true,
+  "actor": {
+    "type": "Link",
+    "href": "https://social.example/user/lin/actor/c747a7b9-aeb3-4a4b-83bc-74601ffd50fb"
+  },
+  "audience": [
+    "https://aggregator.example/objects/89dc1f70-70a8-4f9f-9159-e1e402340cbc",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:e4b13d0b-2dab-4525-b92b-6309267eb08c",
+      "name": "Kai Okonkwo",
+      "inbox": "https://objectstorage.example/user/ana/inbox"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "https://relay.example/actor/01P0RG84XAGKN1NJD8EG0YDQS7",
+      "name": "Lin Okafor",
+      "inbox": "https://files.example/user/nova/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://relay.example/user/kai/actor/fc9794ab-aac3-4a36-a778-0ce5c5da506e",
+      "name": "Lin Okonkwo"
+    }
+  ],
+  "contentMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "duration": "PT11H49M58S",
+  "icon": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/mP4c0QvAJi2O_sC2VFI_4.jpg"
+  },
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/2kaMMF0RhF01RCBGl45Pr.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/9RSKR3XiaAdBTYFCcoHH3.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/a8c34ad5-71c2-4973-b405-258784ddb399",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/mika/question/2279b9d2-a1b8-4860-9852-2e376e45a201",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "location": [
+    "urn:uuid:e3c460ca-0458-494d-b9c7-45313e179c60",
+    {
+      "type": "Place",
+      "name": "Sam's garden"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "The collective votes on new plots every equinox.",
+  "origin": [
+    "urn:uuid:b8ff03f5-e6ec-44de-bb04-e8ce416101b8",
+    {
+      "type": "Page",
+      "id": "https://social.example/objects/6738d7ff-cca8-4175-8a1d-aedabeef80ea",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "did:key:z6yvpltkcUj6OARoBZRj7c",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "replies": "https://calendar.example/objects/c33f2acb-cc6d-4245-b500-cef873fa7d09",
+  "result": {
+    "type": "Page",
+    "id": "did:web:objectstorage.example:users:rio",
+    "name": "orchard"
+  },
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": "did:plc:YPym3XYgG37Z1NDJwzyjD",
+  "target": {
+    "type": "Link",
+    "href": "did:key:zZ9qGoiJQ8Xr1AYI0Vv1hg",
+    "mediaType": "audio/mpeg",
+    "rel": "webmention"
+  },
+  "updated": "2024-08-17T10:13:55Z",
+  "url": [
+    "https://microblog.example/question/dXLyhW6hsB7AQU6LV5zM8",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/a2e0dbc0-5b48-4a1b-928a-65bb4fe853f7",
+      "hreflang": "de",
+      "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "did:plc:bXKaVHhgZoSqvqUOH1aj6",
+          "rel": "alternate"
+        },
+        {
+          "type": "Link",
+          "href": "did:web:gateway.example:users:sam",
+          "mediaType": "video/mp4",
+          "rel": "enclosure"
+        }
+      ],
+      "rel": "tag:objectstorage.example,2025:link/3887",
+      "width": 6982
+    }
+  ],
+  "sensitive": true
+}

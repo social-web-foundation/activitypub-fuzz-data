@@ -1,0 +1,143 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/171b",
+    "https://gotosocial.org/ns",
+    {
+      "gts": "https://gotosocial.org/ns#",
+      "gts:canReply": {
+        "@id": "https://gotosocial.org/ns#canReply",
+        "@type": "@id"
+      },
+      "fep171b": "https://w3id.org/fep/171b/",
+      "fep171b:canReply": {
+        "@id": "https://w3id.org/fep/171b/canReply",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/user/nova/article/5779",
+  "type": "Article",
+  "bcc": [
+    "did:key:zAv2bJawHAeUEj5DGRJE2E",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/quinn/actor/37798fbb-f760-48c8-a8c4-c9363cb15468",
+      "rel": "webmention"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "did:key:zD2WhaET6dqSq0MgvXIdlG",
+      "name": "Ana Mbeki"
+    },
+    {
+      "type": "Person",
+      "id": "urn:uuid:2e91871d-3de2-468d-8899-182f102d6a1c",
+      "name": "Quinn Okafor",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Service",
+      "id": "https://files.example/user/dev/actor/6a0e4a34-f76a-4dd2-b98d-b7756d1adc61",
+      "name": "Sam Balogun"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/objects/635a2290-9f14-42ef-8b8f-bdae950f8e3c",
+      "name": "Rio Mbeki"
+    }
+  ],
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": [
+    "did:plc:x1cWUOkdkFITr8AaHcVNi",
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01NCVVR1GDTHT87M79P2ZKTMN0",
+      "name": "seedlings",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/article/01GPZ7ZNN8V21ZP7GY8JCF1913",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT11H34M41S",
+  "generator": {
+    "type": "Page",
+    "id": "tag:microblog.example,2024:note/3736",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "icon": {
+    "type": "Image",
+    "url": "https://microblog.example/media/UAaaqYkklW0tTmp6UVWYs.jpg",
+    "mediaType": "image/png"
+  },
+  "mediaType": "application/ld+json",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": {
+    "type": "Page",
+    "id": "https://aggregator.example/user/ana/note/fe7d43e7-6d00-4fbe-94f9-82d62eae5437",
+    "name": "apiary",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "published": "2021-06-17T06:45:45Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:key:zAvL71ZZEaeAn8kCsCyQug"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2021-10-23T19:31:11Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    "https://social.example/hashtag/5779",
+    {
+      "type": "Note",
+      "id": "https://chat.example/hashtag/01JAMVSMRVX7MKNH8E3D49BAAD",
+      "name": "#polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/quinn/hashtag/5779",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://social.example/user/quinn/actor/62",
+      "name": "Lin Balogun",
+      "preferredUsername": "nova",
+      "inbox": "https://relay.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2026:actor/3993"
+    }
+  ],
+  "url": [
+    "tag:gateway.example,2025:article/5779",
+    "urn:uuid:dc6ac439-7260-44fb-be89-972a238b64d3",
+    "https://objectstorage.example/article/5779"
+  ],
+  "contextHistory": "https://files.example/conversations/xk0XtYCa1aV7z0qeX05fH",
+  "interactionPolicy": {
+    "canLike": {
+      "automaticApproval": "as:Public"
+    },
+    "gts:canReply": {
+      "automaticApproval": "https://social.example/followers/-TxQnvbNgXr-3g8T8O95e",
+      "manualApproval": "as:Public"
+    }
+  },
+  "fep171b:canReply": [
+    "https://calendar.example/followers/JFoYHi9FlwHVuj4-ZFVil",
+    "https://aggregator.example/actors/RwozyLD74SjrrOeHvr-FG"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ArriveAction": "https://schema.org/ArriveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/arrive/5362",
+  "type": [
+    "Arrive",
+    "ArriveAction"
+  ],
+  "actor": {
+    "type": "Service",
+    "id": "https://objectstorage.example/actor/9juJL66dQTuoQ1pwSF8P4",
+    "name": "Lin Mbeki"
+  },
+  "attributedTo": "https://microblog.example/actor/7662",
+  "audience": [
+    "https://relay.example/user/kai/actor/034d6488-65b9-4bb8-8bb3-c369170cbe7f",
+    {
+      "type": "Group",
+      "id": "https://relay.example/user/dev/actor/4139",
+      "name": "Quinn Balogun",
+      "preferredUsername": "mika",
+      "inbox": "https://photos.example/user/mika/inbox"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "tag:objectstorage.example,2025:actor/6996",
+    "mediaType": "text/plain"
+  },
+  "cc": [
+    "tag:aggregator.example,2026:actor/5343",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/mika/actor/41ab2666-1a27-41a8-8884-c2a6aa5b906c",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "endTime": "2021-08-27T02:19:14Z",
+  "generator": [
+    "https://chat.example/user/mika/arrive/5362",
+    "https://social.example/objects/6153632f-891b-4bec-a0b6-3ab9cb8e4a2c"
+  ],
+  "icon": [
+    "https://photos.example/media/SOMWS6im__t1e41y7mzxI.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/xh8m9eCmRfMZ66Yb0e-Wi.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Page",
+    "id": "https://microblog.example/note/hxrVgETblZe0Cf1gIdZmC",
+    "name": "vermiculture",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "mediaType": "video/mp4",
+  "nameMap": {
+    "de": "Seedlings harden off in the cold frame until June. (de)",
+    "mi": "Seedlings harden off in the cold frame until June. (mi)"
+  },
+  "origin": "https://relay.example/arrive/5362",
+  "replies": "https://relay.example/user/nova/collection/756f4f9e-077c-4194-98dd-1fd1dc1c5739",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2021-07-17T20:56:53Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "target": [
+    "did:web:gateway.example:users:sam",
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/01P9PFAB13G8GWYZ6FZPFYKF8A",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:xCpduup0hNacpPNFaq8rM",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "to": [
+    "urn:uuid:d3eed8d5-9030-4abd-a21d-9b068dfd6523",
+    "https://aggregator.example/user/mika/actor/9432"
+  ],
+  "updated": "2022-07-07T23:15:04Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://files.example/arrive/L1BLhmA_YCWESamkz5ES-",
+      "attributedTo": {
+        "type": "Application",
+        "id": "https://calendar.example/actor/7548",
+        "name": "Dev Okonkwo",
+        "preferredUsername": "quinn",
+        "inbox": "https://chat.example/user/lin/inbox"
+      },
+      "name": "Rainwater barrels line the north fence by the tool shed.",
+      "rel": "https://relay.example/user/ana/link/c66d28de-7f84-4c10-a770-1ad342310712"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/arrive/BLU-m3d9f8FNTyy-Dfac4",
+      "attributedTo": {
+        "type": "Link",
+        "href": "https://chat.example/actor/3khZ18mdlcxENh4fk039P",
+        "rel": "webmention"
+      },
+      "mediaType": "image/png",
+      "preview": [
+        "https://social.example/link/wYMlvUxiciLbNzq0UglWt",
+        {
+          "type": "Link",
+          "href": "https://gateway.example/user/quinn/link/5362"
+        }
+      ],
+      "rel": "https://objectstorage.example/link/5362"
+    }
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

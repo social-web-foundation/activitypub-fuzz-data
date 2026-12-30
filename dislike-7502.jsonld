@@ -1,0 +1,153 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DislikeAction": "https://schema.org/DislikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/user/rio/dislike/7502",
+  "type": [
+    "Dislike",
+    "DislikeAction"
+  ],
+  "actor": [
+    "https://aggregator.example/user/xu/actor/58a61c51-993c-4524-828e-8b5a8ff8f0de",
+    {
+      "type": "Application",
+      "id": "https://microblog.example/actor/6551",
+      "name": "Quinn Balogun",
+      "preferredUsername": "mika"
+    }
+  ],
+  "altitude": -55.5185,
+  "attachment": [
+    "https://microblog.example/objects/f9375d5e-c89c-4dd4-bce5-8308d6ffc6ed",
+    "https://aggregator.example/dislike/SOHeQl9SqQx7FJ3R7Yd6D",
+    "https://gateway.example/dislike/01KC3NF2MPN43GRPSV542WPPZE"
+  ],
+  "audience": [
+    "https://objectstorage.example/user/ana/actor/e46e75d0-3d6d-40f2-9cdb-3d98fbc9791e",
+    "did:web:relay.example:users:xu"
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://chat.example/actor/A_eCcxuP2G22BdihBMU7D",
+      "name": "Dev Mbeki",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Application",
+      "id": "https://photos.example/user/xu/actor/7573",
+      "name": "Sam Okafor"
+    },
+    {
+      "type": "Application",
+      "id": "https://chat.example/objects/a9d0754b-b556-4a41-82e0-3e4cd85647b2",
+      "name": "Rio Okafor"
+    },
+    {
+      "type": "Person",
+      "id": "https://relay.example/user/xu/actor/014e5ec8-7232-4d2a-8045-9cc27c3f1d6b",
+      "name": "Xu Balogun"
+    }
+  ],
+  "cc": [
+    "https://files.example/user/nova/actor/6147",
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/7646",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:aa341958-5e94-4a6e-a80d-11e0c170d860"
+    },
+    {
+      "type": "Article",
+      "id": "did:plc:4DyjleZ8aVZVzJSZFwvm9",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "did:web:microblog.example:users:sam",
+      "name": "perennials"
+    },
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/7QWVX0M0SkBGCUE743heS",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "duration": "PT9H8M32S",
+  "endTime": "2020-07-20T23:55:43Z",
+  "icon": [
+    "https://files.example/media/fZGbXLwUj8UNhst2RH1iU.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/wHTA-HHHYKDxSBmngxKRl.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/nd7ucGbKhEjdv8G23yHwu.jpg"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://photos.example/media/E2RioHGzW1ltCaVzwanwD.jpg",
+    "mediaType": "image/png"
+  },
+  "instrument": [
+    "https://files.example/dislike/01F5V11RCAM0EPVATXR7214B25",
+    "did:key:zGRi2WTzb6SgJxquKrGSxS"
+  ],
+  "location": [
+    "https://aggregator.example/place/01J98P4Z88WZ1XRF4MMSA3B1PS",
+    {
+      "type": "Link",
+      "href": "did:web:microblog.example:users:ana",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": {
+    "type": "Note",
+    "id": "https://files.example/note/01NZF4N5H24R7G1M8KY8564C8Z"
+  },
+  "preview": [
+    "https://chat.example/user/ana/dislike/b66912b6-3135-43f3-9669-4a32e8595577",
+    {
+      "type": "Link",
+      "href": "tag:social.example,2024:dislike/7502",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "replies": "urn:uuid:cd8496e3-3659-4c1c-9732-486446c55e39",
+  "result": [
+    "https://relay.example/dislike/01FEQ5VRDPHEJFG2V8KVED0Q7V",
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/01P9TCPZYTNC0FR1MV70Z5VPXS",
+      "name": "greenhouse"
+    }
+  ],
+  "startTime": "2020-09-14T12:08:57Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "target": "https://chat.example/user/rio/dislike/7502",
+  "url": [
+    "tag:files.example,2025:dislike/7502",
+    "did:web:files.example:users:nova"
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

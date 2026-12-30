@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DeleteAction": "https://schema.org/DeleteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/delete/yZRlwNz08iOD7NuKm2XE2",
+  "type": [
+    "Delete",
+    "DeleteAction"
+  ],
+  "actor": [
+    "tag:microblog.example,2026:actor/698",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/rio/actor/58a2a516-6f10-47df-ba28-287db5609192",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "altitude": -72.9484,
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/6lD5zz3ZBVX-Tk1P61elm",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:lin",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "attributedTo": [
+    "https://photos.example/actor/01HSDS5VHZH4P82XB300RXW6AE",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/b74124ed-3698-474e-8c6a-f3b6e40e4a13",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "audience": {
+    "type": "Service",
+    "id": "https://aggregator.example/user/xu/actor/5810",
+    "name": "Dev Okonkwo",
+    "inbox": "https://chat.example/user/xu/inbox"
+  },
+  "bto": [
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/user/xu/actor/4329",
+      "name": "Mika Balogun",
+      "preferredUsername": "dev",
+      "inbox": "https://objectstorage.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/5789",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "cc": [
+    "did:web:social.example:users:nova",
+    "https://files.example/actor/5318",
+    "https://relay.example/user/nova/actor/7179"
+  ],
+  "contentMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "duration": "PT1H47M19S",
+  "endTime": "2020-03-03T02:55:24Z",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/01N5NZVT42NVSZ1GC2FFTHRQFM",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/delete/HiMlzMtQ3ICYzMtaNKK1l",
+      "mediaType": "text/plain"
+    }
+  ],
+  "instrument": [
+    "https://chat.example/user/lin/delete/4433",
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/FFMrlGvcs1JHPnSusEXsI",
+      "name": "orchard"
+    }
+  ],
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": {
+    "type": "Article",
+    "id": "https://files.example/user/kai/note/6195",
+    "name": "perennials"
+  },
+  "origin": [
+    "did:plc:oYxYNa43OLpxz2hQicli5",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/01M6AFYQ3ZKWE8CZJ8RX88G84G",
+      "name": "vermiculture",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://files.example/collection/4433"
+  },
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/01HPT2XT0DN88RWQ6G335R5WBY",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:quinn",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/hashtag/A0RYfSVlA8TGDErFILZpU"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/hashtag/onIgKKs3KV-3AFYiwbFnN",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:51a82886-ac35-44ca-a605-486b9d569213",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "target": {
+    "type": "Link",
+    "href": "did:key:zGpKU3m6Svpx9vkvYoDtpk",
+    "mediaType": "application/ld+json",
+    "rel": "preview"
+  },
+  "updated": "2022-06-09T05:20:01Z",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

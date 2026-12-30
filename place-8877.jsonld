@@ -1,0 +1,158 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://aggregator.example/place/01FQ0T0Z33KAGW18H0R3A3F7SG",
+  "type": "Place",
+  "accuracy": 9.42,
+  "altitude": -79.2039,
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/h3M9FcI_ADVoliFcKMoB-",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "tag:gateway.example,2026:note/642",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Note",
+      "id": "tag:files.example,2025:note/3384",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/objects/29235d06-fa05-4265-b44f-9d7112f57ad0"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/-H8i0J9vtWmB5HtEbPH7G",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01J50QF78F97R8FJ4180NCEFMA",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/kai/actor/6533",
+      "rel": "webmention"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/user/kai/actor/1008",
+      "name": "Nova Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/nova/actor/9717",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://gateway.example/objects/59184335-dbfe-4c6e-9c1a-6ef954fdc1d8",
+    "mediaType": "audio/mpeg"
+  },
+  "contentMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "context": [
+    "https://aggregator.example/user/lin/place/8877",
+    "https://photos.example/user/quinn/place/8877",
+    "https://social.example/user/lin/place/e7e91723-d550-421c-a6ef-d06b2fc71e36"
+  ],
+  "duration": "PT11H31M16S",
+  "endTime": "2021-11-03T04:43:58Z",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/1-eyKlXFtO0ixgV3O6dXu.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://files.example/media/m2iRPcsus2F8QYsFb4huN.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/iqU-9isKzJMTp3EBbWH65.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/7fDHilQLs7-ukMlTVcqQB.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    "https://relay.example/user/kai/place/2004b05c-bcc0-426c-a6e4-fdeebbc29a5d",
+    {
+      "type": "Link",
+      "href": "https://chat.example/place/jKpo0UVia6qpxn7FF4zN6",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "latitude": 49.7036,
+  "longitude": 88.2338,
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": [
+    "https://aggregator.example/user/sam/place/f4727a2b-524b-426e-a973-2e8e7e72267f",
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/PRO4iwHtoOn09w9vGUbkH",
+      "name": "greenhouse",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "published": "2020-01-03T10:24:40Z",
+  "replies": "urn:uuid:40933dd9-03da-4044-9b0e-58f7291b90ca",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2025-02-16T06:43:30Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "to": [
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/objects/d47e6e49-5d2e-4fd4-a0a0-6428dd56d593",
+      "name": "Sam Okafor",
+      "preferredUsername": "kai",
+      "inbox": "https://social.example/user/sam/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://relay.example/objects/6df792a7-4487-4f95-8d51-dac47372d38c",
+      "name": "Xu Balogun"
+    },
+    {
+      "type": "Service",
+      "id": "did:key:z3ASyBBJhTPqYSvkOqReLe",
+      "name": "Ana Balogun",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Person",
+      "id": "tag:gateway.example,2026:actor/6604",
+      "name": "Quinn Balogun",
+      "inbox": "https://aggregator.example/user/kai/inbox"
+    }
+  ],
+  "units": "m",
+  "updated": "2026-10-27T22:12:20Z",
+  "networkTime": 4588985517853242117
+}

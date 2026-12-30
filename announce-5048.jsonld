@@ -1,0 +1,143 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "type": "Announce",
+  "actor": [
+    "https://aggregator.example/user/dev/actor/4075",
+    {
+      "type": "Application",
+      "id": "https://relay.example/actor/01J3MF8CN2T48RM13HZ0NS6T5Z",
+      "name": "Dev Balogun",
+      "preferredUsername": "nova",
+      "inbox": "https://chat.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:f41fef0e-1d6f-4c72-8ae5-c8272317233b",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://gateway.example/actor/4742",
+    "mediaType": "image/jpeg",
+    "rel": "alternate"
+  },
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:rio",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/sam/actor/682",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/4422",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:rio",
+      "mediaType": "text/html"
+    }
+  ],
+  "bto": [
+    "urn:uuid:b91dc31e-4f98-479b-b683-aeba871ebfc6",
+    {
+      "type": "Application",
+      "id": "https://gateway.example/actor/01EREW89TT33V3K2RYZEWCPW6D",
+      "name": "Nova Okafor",
+      "preferredUsername": "dev"
+    }
+  ],
+  "cc": [
+    "https://social.example/objects/18250111-cd3f-42da-979d-5c312ba9642a",
+    {
+      "type": "Person",
+      "id": "tag:objectstorage.example,2024:actor/2853",
+      "name": "Kai Mbeki",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01PJ36NKX348SX0QZP0905G9X0",
+      "rel": "canonical"
+    }
+  ],
+  "contentMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+  },
+  "context": {
+    "type": "Page",
+    "id": "https://objectstorage.example/note/64iJ9rjBtGWaCKQz3uros",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "duration": "PT8H31M17S",
+  "icon": {
+    "type": "Image",
+    "url": "https://social.example/media/Mlyw1l-tV_GW1o8AnN6A1.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "instrument": {
+    "type": "Link",
+    "href": "https://photos.example/announce/GOjmeeNl_bCWrmodNNogU",
+    "mediaType": "text/html"
+  },
+  "location": {
+    "type": "Link",
+    "href": "https://chat.example/place/tevGLzIKc4KA15Myj3M4w",
+    "mediaType": "text/plain"
+  },
+  "mediaType": "text/plain",
+  "nameMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "object": [
+    "urn:uuid:89ba6ad1-b44b-4077-b5fa-a7e55548125f",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/01KYJXBYQZMAZEN4CJ7ABDYG0A",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/f9f926dc-bd19-4415-bd9e-42b8d34b2b31",
+      "rel": "webmention"
+    }
+  ],
+  "origin": {
+    "type": "Page",
+    "id": "https://objectstorage.example/note/3750",
+    "name": "seedlings",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "published": "2019-07-07T16:08:00Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/user/xu/collection/aca9190d-2796-48af-8d1c-f5875a4c8f76"
+  },
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2023-01-10T17:19:47Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "target": "tag:photos.example,2024:announce/5048",
+  "to": {
+    "type": "Application",
+    "id": "did:web:relay.example:users:xu",
+    "name": "Nova Okafor",
+    "preferredUsername": "ana"
+  },
+  "updated": "2020-04-07T00:15:36Z",
+  "undoActivity": "https://aggregator.example/undo/9PWsUFtQ1dmgeMrGos6Zd"
+}

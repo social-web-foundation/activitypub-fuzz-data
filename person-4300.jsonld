@@ -1,0 +1,123 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/identity/v1",
+    {
+      "Person": "as:Person",
+      "Organization": "as:Organization",
+      "name": "as:name",
+      "url": {
+        "@id": "as:url",
+        "@type": "@id"
+      },
+      "image": {
+        "@id": "as:image",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/person/shcxw8vmEfrD5jPXBB1ty",
+  "type": "Person",
+  "altitude": -2.5803,
+  "attributedTo": "https://microblog.example/objects/f25fd3d7-42e7-4756-b452-0c39a9614e4e",
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/9210",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/223147ed-cb84-470d-b431-38bdac7cd45d",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "context": {
+    "type": "Link",
+    "href": "tag:files.example,2026:person/4300",
+    "mediaType": "image/png"
+  },
+  "duration": "PT5H36M9S",
+  "endTime": "2021-11-10T19:13:01Z",
+  "generator": [
+    "urn:uuid:2ff15400-c8cd-4e61-b4d0-ba8ca0213714",
+    {
+      "type": "Document",
+      "id": "https://files.example/objects/f2c02709-9db8-4480-be8a-d31b1243b6fd",
+      "name": "perennials",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://relay.example/user/nova/note/2e414ce7-a856-4a95-8065-2450cfdb47d9"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/person/4300",
+      "mediaType": "image/png"
+    }
+  ],
+  "inbox": "https://photos.example/person/4300",
+  "likes": "urn:uuid:b5774c32-3002-476c-9325-3b0f036d4ceb",
+  "location": [
+    "https://photos.example/user/nova/place/ea274b7e-b48d-49f2-bf82-f3d5285a65cb",
+    {
+      "type": "Place",
+      "name": "Lin's garden",
+      "latitude": -29.4768,
+      "longitude": 18.0529
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "outbox": "https://photos.example/user/rio/person/eb73263d-790c-47c0-944e-127b68804567",
+  "preferredUsername": "quinn",
+  "published": "2022-02-07T08:39:34Z",
+  "shares": "https://microblog.example/user/nova/person/4300",
+  "streams": "https://photos.example/objects/78022753-a62e-490a-b6b4-19860ecd7dad",
+  "summaryMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "tag": {
+    "type": "Link",
+    "href": "urn:uuid:2b7d2cea-829a-45ba-ba9f-98d4661b30c2",
+    "mediaType": "video/mp4",
+    "rel": "enclosure"
+  },
+  "to": [
+    "https://files.example/actor/01MZTN4QMGKKTXMYTBK58EP9EE",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/sam/actor/707",
+      "mediaType": "text/html"
+    }
+  ],
+  "vcard:hasFN": "Ana Balogun",
+  "vcard:hasEmail": "mailto:mika@gateway.example",
+  "vcard:hasTelephone": {
+    "type": [
+      "vcard:Fax",
+      "vcard:Work"
+    ],
+    "vcard:hasValue": "tel:+1-555-0106"
+  },
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Work",
+      "vcard:Pref"
+    ],
+    "vcard:street-address": "8238 Maple Ave",
+    "vcard:locality": "Springfield",
+    "vcard:region": "ON",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "70796"
+  },
+  "givenName": "Sam",
+  "familyName": "Balogun"
+}

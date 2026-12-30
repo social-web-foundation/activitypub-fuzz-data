@@ -1,0 +1,176 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "UpdateAction": "https://schema.org/UpdateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Update",
+    "Activity",
+    "UpdateAction"
+  ],
+  "actor": [
+    "did:plc:2qakpIYReD9DdQou1ekR3",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/6477",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "attachment": [
+    "https://calendar.example/update/5978",
+    {
+      "type": "Link",
+      "href": "urn:uuid:72ad9410-524a-49c5-9cf2-0e0ec114a988",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Person",
+      "id": "https://photos.example/actor/lWLXwuq0EmmpLKn36vlSP",
+      "name": "Xu Okonkwo"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/objects/e2cf5d51-5cae-46f2-bbf3-8ce21a30e9ac",
+      "name": "Nova Mbeki",
+      "preferredUsername": "lin",
+      "inbox": "https://files.example/user/ana/inbox"
+    }
+  ],
+  "bcc": [
+    "https://aggregator.example/actor/01Q42GPNH65Y3DNY5P8YST325Z",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01NNKZD9ZS89N2T426ECMQ1YHR"
+    }
+  ],
+  "bto": {
+    "type": "Group",
+    "id": "did:plc:suhvymj5lZyG4gHlLCDp6",
+    "name": "Quinn Balogun",
+    "preferredUsername": "sam",
+    "inbox": "https://chat.example/user/quinn/inbox"
+  },
+  "cc": [
+    "https://photos.example/actor/78jcR7qkPwi0sNqSyYHMu",
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/01Q2FJVWJWRBT7X1Z7ZTHNCY8F",
+      "name": "Sam Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01J5B9MAB5B4F3PFT7THVJAGM7",
+      "mediaType": "image/png"
+    }
+  ],
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": {
+    "type": "Link",
+    "href": "https://files.example/update/01JXXB3R90HHH3RA9FG7AMQQG9"
+  },
+  "duration": "PT7H56M1S",
+  "endTime": "2019-01-10T12:30:10Z",
+  "generator": [
+    "https://calendar.example/update/eISaWSgZHL96lSGbTWDHQ",
+    "https://calendar.example/user/dev/update/0a40b31a-9b0f-46ee-a117-c9c7886a83ec"
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://social.example/media/pWjPqedgQP4fSA4RQavyX.jpg",
+    "mediaType": "image/png"
+  },
+  "image": "https://microblog.example/media/h1fWsIKNrJAPf2ceDWrOm.jpg",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://chat.example/objects/2d715d3b-da18-45d4-9c9b-e9cfbfb2eea8",
+    "mediaType": "image/png"
+  },
+  "location": [
+    "https://social.example/objects/024b3019-4d4f-46ac-826b-96eddeec0db0",
+    {
+      "type": "Place",
+      "name": "Nova's garden",
+      "latitude": -45.4802,
+      "longitude": 20.6567
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/place/5978",
+      "mediaType": "text/plain"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "object": [
+    "urn:uuid:eec94f43-7353-489b-96f2-6d1ee4994fc2",
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/01Q2R7MED9TDNNNVDZSMRDVCXE"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:fc374f49-52af-4930-9aaa-f0a165fe103d",
+      "rel": "webmention"
+    }
+  ],
+  "origin": [
+    "did:web:gateway.example:users:kai",
+    {
+      "type": "Article",
+      "id": "did:plc:0UaYcB9aTKmFAsb2kHSgM",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/ana/update/5978",
+      "rel": "canonical"
+    }
+  ],
+  "preview": {
+    "type": "Page",
+    "id": "urn:uuid:91397f1c-290b-41e1-ba3f-676beab291ee",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/collection/01PRTKSEKBAV3NXT5K0VYB4RTE"
+  },
+  "startTime": "2024-11-13T16:09:51Z",
+  "tag": {
+    "type": "Note",
+    "id": "https://aggregator.example/user/xu/hashtag/5978",
+    "name": "#apiary"
+  },
+  "target": {
+    "type": "Link",
+    "href": "https://gateway.example/update/01MMV5N59HX0S6CWYAVBG13FRR",
+    "mediaType": "video/mp4",
+    "rel": "enclosure"
+  },
+  "to": [
+    {
+      "type": "Link",
+      "href": "tag:social.example,2026:actor/2610",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/TFbf68WT7unGD9YOhuYxK",
+      "rel": "enclosure"
+    }
+  ],
+  "url": [
+    "https://objectstorage.example/user/quinn/update/38200373-885c-4dd9-92c4-19ee69e42dfa",
+    "did:web:social.example:users:lin",
+    "https://photos.example/user/ana/update/7b845d4f-671d-4caf-b316-fd3463ba426f"
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

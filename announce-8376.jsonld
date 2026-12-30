@@ -1,0 +1,231 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ShareAction": "https://schema.org/ShareAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/user/rio/announce/6fab9525-005d-47aa-9550-4381aa50e4f2",
+  "type": [
+    "Announce",
+    "Activity",
+    "ShareAction"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:ca1b7aa7-63fe-408c-a399-63e4d2cddedb"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/676",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/quinn/actor/decdb312-5a94-4d1d-8791-f41e68bc8296",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/0c83c6bc-be05-41c6-9970-6ad839cae704",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "altitude": -51.9121,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "did:key:zrtbZg6D0MX6GnJeUeGoWZ",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/quinn/announce/4cdfcc14-20d2-4dfb-a6ef-56e6830f77b6",
+      "mediaType": "image/png"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/actor/9977",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/9e6d143a-c426-41e8-85e4-8c28e037773d",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:actor/7106"
+    }
+  ],
+  "cc": [
+    "https://aggregator.example/actor/01K2FAWW07NGKW1P8VDR95JMHZ",
+    {
+      "type": "Application",
+      "id": "https://files.example/user/dev/actor/e2c6d988-570d-4e7a-98e6-80425f087732",
+      "name": "Ana Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01MTY1AEDD28R65C45XMQJN81N",
+      "rel": "preview"
+    }
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": {
+    "type": "Document",
+    "id": "https://social.example/note/7000",
+    "name": "seedlings"
+  },
+  "duration": "PT1H12M25S",
+  "icon": [
+    "https://aggregator.example/media/MO6nbhbJ0Te2idho4rCiK.jpg",
+    "https://aggregator.example/media/LZOIoCFI1zBQ-IUrCKtGP.jpg"
+  ],
+  "image": [
+    "https://aggregator.example/media/tdd9RQo-u-1_16xW3-mMM.jpg",
+    "https://chat.example/media/77d1l2zcZOlkm7oXNhqN7.jpg"
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "did:key:zPyYnS5PCz2HomP0eIdfmD",
+    "mediaType": "video/mp4"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Quinn's bench",
+    "radius": 441.1,
+    "units": "feet"
+  },
+  "mediaType": "text/html",
+  "origin": [
+    "https://calendar.example/announce/DX_vfa3XQqc2xNltOipjM",
+    {
+      "type": "Article",
+      "id": "https://photos.example/user/kai/note/2d6d81cf-980e-4795-b3cf-97bd748922c3"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/announce/01NSKKEHNRC11GHAFT3RDP9657",
+      "mediaType": "image/png"
+    }
+  ],
+  "published": "2022-01-10T19:34:52Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/user/ana/collection/8376"
+  },
+  "result": {
+    "type": "Article",
+    "id": "https://relay.example/note/j2uZ96N95iJ7qszKPTNkU",
+    "name": "vermiculture"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2025-03-26T12:33:20Z",
+  "summaryMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "target": [
+    "https://gateway.example/objects/7d67c848-1cdc-4eb6-8146-e436efd0be4b",
+    {
+      "type": "Link",
+      "href": "did:key:zK3u8IJ4mOZ7oNkvZ4qzPF",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://social.example/announce/8376",
+      "attributedTo": [
+        "https://objectstorage.example/user/mika/actor/9d5102f2-c3c8-48ed-87d4-7da449226407",
+        {
+          "type": "Service",
+          "id": "https://aggregator.example/actor/01GS7PZ9V3YMAYCV3ZT2XN03B5",
+          "name": "Sam Okafor",
+          "preferredUsername": "rio"
+        }
+      ],
+      "mediaType": "application/ld+json",
+      "preview": [
+        "tag:objectstorage.example,2026:link/8376",
+        {
+          "type": "Link",
+          "href": "urn:uuid:05c1c63c-8430-48ac-87b6-6d8fbd775be3",
+          "rel": "enclosure"
+        }
+      ],
+      "rel": "https://objectstorage.example/link/01JQW5WNNSVXM70Y0M3VVKWY9X"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:f620b8fa-db9c-45a6-8530-324136303044",
+      "attributedTo": [
+        "tag:social.example,2025:actor/4403",
+        {
+          "type": "Link",
+          "href": "https://files.example/actor/01KNA3BFB9N12XR6P5Z12FVV0C",
+          "mediaType": "image/png"
+        }
+      ],
+      "hreflang": "de",
+      "mediaType": "text/plain",
+      "name": "A rooftop garden feeds the office through the winter.",
+      "rel": "did:plc:sjjOwV5bSJQi15MIvQHcW"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:kai",
+      "attributedTo": [
+        {
+          "type": "Service",
+          "id": "https://gateway.example/objects/f4dfea19-5ac7-49f3-acf5-b95ae695e981",
+          "name": "Sam Mbeki"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:bce1226f-5ffa-4eaa-9482-352c65b3739d",
+          "mediaType": "audio/mpeg"
+        }
+      ],
+      "height": 3772,
+      "hreflang": "en"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/xu/announce/f4db425c-87c2-42b9-9f4a-c760aee73518",
+      "attributedTo": [
+        "did:web:objectstorage.example:users:nova",
+        {
+          "type": "Application",
+          "id": "https://objectstorage.example/user/xu/actor/eb2d2257-70c6-4e88-85be-07abc38e97cf",
+          "name": "Kai Balogun"
+        },
+        {
+          "type": "Link",
+          "href": "https://aggregator.example/actor/01GKXPWD9CKDEH6C9XKG7HNZZ1",
+          "rel": "alternate"
+        }
+      ],
+      "height": 6391,
+      "hreflang": "mi",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

@@ -1,0 +1,229 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "TravelAction": "https://schema.org/TravelAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/objects/e11a85f2-b4ab-4b92-b6db-e11953b684a8",
+  "type": [
+    "Travel",
+    "IntransitiveActivity",
+    "TravelAction"
+  ],
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/objects/0028d0ae-6c26-40e8-a6e3-4c18a143d154",
+      "name": "Lin Balogun",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Application",
+      "id": "urn:uuid:d48ef51d-a86a-451e-af24-1d3c8a8f2647",
+      "name": "Quinn Balogun",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "altitude": 34.2356,
+  "attributedTo": [
+    "https://objectstorage.example/user/ana/actor/55b03284-26c3-4479-8623-46b657aab850",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/7c9960d0-3449-45ed-8c69-2b3cf2787301",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "bcc": [
+    "tag:relay.example,2024:actor/3007",
+    "urn:uuid:bd58563f-644e-4ed3-a4d8-8b5f30a02afe",
+    "https://gateway.example/actor/n3N0Y9rJPTpyveHUJ7Txa"
+  ],
+  "bto": [
+    "did:key:zVAK9otehvTz5XAzOuWB1X",
+    "tag:files.example,2026:actor/6027",
+    "tag:microblog.example,2024:actor/1798"
+  ],
+  "cc": [
+    {
+      "type": "Group",
+      "id": "https://social.example/user/kai/actor/8383",
+      "name": "Nova Balogun",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:actor/943",
+      "mediaType": "text/html"
+    }
+  ],
+  "contentMap": {
+    "fr": "Seedlings harden off in the cold frame until June. (fr)",
+    "de": "Seedlings harden off in the cold frame until June. (de)"
+  },
+  "context": [
+    "https://social.example/user/kai/travel/8bb35104-b7b0-4648-ac7d-5913a6346f1f",
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/kai/note/284",
+      "name": "orchard",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "duration": "PT7H22M24S",
+  "endTime": "2022-11-04T13:36:57Z",
+  "generator": [
+    "tag:social.example,2026:travel/3324",
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:travel/3324",
+      "mediaType": "text/html"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://social.example/media/g79X-czYClxkN3BBLCHrE.jpg",
+    "mediaType": "image/png"
+  },
+  "image": [
+    "https://aggregator.example/media/Iep6XEhpFOrexpH-dGBcq.jpg",
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/c8eLp9f6Ifa3661NTlVEU.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "tag:gateway.example,2025:travel/3324",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/ana/travel/abece837-0850-44e4-8ac4-e431921de5e0"
+    }
+  ],
+  "instrument": [
+    "https://relay.example/user/ana/travel/3324",
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/objects/525c6e2f-aed7-42e1-b1a3-38ce4664358e"
+    }
+  ],
+  "location": [
+    "tag:calendar.example,2024:place/3324",
+    {
+      "type": "Place",
+      "name": "Mika's greenhouse",
+      "latitude": 6.4752,
+      "longitude": -127.9187,
+      "radius": 98.79,
+      "units": "km"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/rio/place/3324",
+      "mediaType": "text/html"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": [
+    "https://microblog.example/travel/3324",
+    {
+      "type": "Document",
+      "id": "tag:chat.example,2024:note/7498",
+      "name": "vermiculture"
+    }
+  ],
+  "published": "2023-06-19T16:27:44Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:web:photos.example:users:kai"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-07-13T22:50:02Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "tag": {
+    "type": "Note",
+    "id": "https://relay.example/user/nova/hashtag/3324",
+    "name": "#polytunnel"
+  },
+  "target": "https://microblog.example/user/kai/travel/6cb7812c-4ce6-4da5-b21a-c50d3355052f",
+  "to": [
+    "https://objectstorage.example/objects/eabc59ea-870d-4b94-be2b-20785fbae839",
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:actor/6639"
+    }
+  ],
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/travel/3324",
+      "height": 60,
+      "hreflang": "mi",
+      "preview": [
+        "https://relay.example/link/01F96N46SCS04NS1KXZF23YC1N",
+        {
+          "type": "Article",
+          "id": "tag:relay.example,2024:note/9803",
+          "name": "greenhouse",
+          "content": "The collective votes on new plots every equinox."
+        },
+        {
+          "type": "Link",
+          "href": "https://social.example/user/lin/link/bc668380-4a32-49e4-97b8-75a290d0d850",
+          "mediaType": "application/ld+json"
+        }
+      ],
+      "width": 7441
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:travel/3324",
+      "height": 6071,
+      "hreflang": "mi",
+      "mediaType": "application/ld+json",
+      "nameMap": {
+        "en": "Compost turning day falls on the first Saturday of May. (en)",
+        "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+      },
+      "width": 3913
+    },
+    {
+      "type": "Link",
+      "href": "did:key:z6KIHALBfFPFJt0F0j6Msk",
+      "height": 4888,
+      "rel": "https://aggregator.example/objects/74328f6c-5da2-421a-b7b1-d466ecb73a2b"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/travel/01NM15B064S4VJRMCAWJDN5F6T",
+      "attributedTo": [
+        "urn:uuid:7107e8d6-5549-4a41-8ff9-f9957f6452c6",
+        {
+          "type": "Person",
+          "id": "urn:uuid:2394b130-0897-4170-bbcb-9e6517422755",
+          "name": "Sam Okonkwo"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:52e94796-dcb8-44f4-81b6-6aa4f04d0d91",
+          "mediaType": "video/mp4",
+          "rel": "webmention"
+        }
+      ],
+      "height": 7252,
+      "hreflang": "en",
+      "mediaType": "image/png",
+      "preview": "https://gateway.example/user/dev/link/05f5aead-c2a1-43ae-981a-1912d151de62",
+      "rel": "https://chat.example/user/quinn/link/3324"
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

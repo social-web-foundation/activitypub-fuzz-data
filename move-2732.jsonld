@@ -1,0 +1,228 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:89c09e07-745d-4f78-bc5a-389f975724fb",
+  "type": [
+    "Move",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:43ce4408-f262-4c1b-a7b8-f720c37ca478",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/7dcd177d-53c7-4553-8978-8bf9d64a19af",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/qj0Felw6oY9JL4aSbfoPd",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/actor/1091",
+      "name": "Quinn Balogun",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Person",
+      "id": "https://photos.example/actor/01KSBAXGA3JW4RE20BGH9FTTS9",
+      "name": "Dev Balogun",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Person",
+      "id": "did:key:zoPGpY3nMwWhP7550PWrK3",
+      "name": "Nova Okonkwo"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/objects/2378beb1-fb0b-43bf-b55d-b410c7d0f66e",
+      "name": "Quinn Okafor",
+      "preferredUsername": "sam",
+      "inbox": "https://aggregator.example/user/nova/inbox"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/2496",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "nova",
+      "inbox": "https://microblog.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2026:actor/6783",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bcc": [
+    "https://chat.example/actor/2475",
+    "https://objectstorage.example/actor/6874",
+    "https://files.example/actor/2602",
+    "did:plc:Gbb6KsGe2oDFmGZ05IVC4"
+  ],
+  "bto": [
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/997",
+      "name": "Ana Okonkwo"
+    },
+    {
+      "type": "Service",
+      "id": "did:key:zI3B0yS6AtRW8oMG6nqImh",
+      "name": "Nova Balogun"
+    }
+  ],
+  "cc": {
+    "type": "Service",
+    "id": "did:plc:3FBj9ngZxcjHvDbbEK0hL",
+    "name": "Sam Balogun",
+    "preferredUsername": "sam",
+    "inbox": "https://gateway.example/user/nova/inbox"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "urn:uuid:71c5006e-f4cc-4828-a7be-44dc004f7033",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/aj-IEGBzcVX28PQ8jqTUL",
+      "name": "seedlings",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "endTime": "2019-06-14T10:40:06Z",
+  "generator": "did:key:z393kcVzrmDb8I1Fu6Eskm",
+  "icon": {
+    "type": "Link",
+    "href": "https://photos.example/media/F5VL2H31zEHLRDcEmVO1K.jpg"
+  },
+  "image": [
+    "https://chat.example/media/FMSYGxwaiePvr9IsnVk8y.jpg",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/dKRN6c1v8Vvvp3pmJAwf5.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://relay.example/move/2732"
+  },
+  "instrument": [
+    "https://chat.example/user/mika/move/2732",
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/01MTEQW10BFM1YF0H5XC4W5T5A",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Ana's garden"
+  },
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    {
+      "type": "Page",
+      "id": "https://social.example/note/01PPFGZGVTA1KW6SGKBFSPK0C5"
+    },
+    {
+      "type": "Article",
+      "id": "urn:uuid:504a377a-8242-4953-91ee-32746eb8b21b",
+      "name": "greenhouse",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/rio/note/8859",
+      "name": "apiary",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/dfa6bf84-a12d-4d9e-b679-03a29dbf24ca",
+      "name": "gardening"
+    }
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "urn:uuid:fc6345c8-96e2-436d-80cc-99c18f58a0b5",
+    "rel": "webmention"
+  },
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://files.example/objects/c1b2be32-f928-4964-9ab9-50298c9e25a0",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Article",
+      "id": "tag:microblog.example,2025:note/793",
+      "name": "compost",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "did:key:zAQ617TE9PVDPd85Wb7Nt4",
+      "name": "perennials"
+    }
+  ],
+  "published": "2025-10-07T19:27:10Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/collection/qfYaN83hH_jlrvkfQYQaV"
+  },
+  "result": {
+    "type": "Link",
+    "href": "https://photos.example/user/quinn/move/75400160-e1f7-40cf-a2a9-d012b93a4974",
+    "mediaType": "image/png"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": {
+    "type": "Link",
+    "href": "https://calendar.example/hashtag/01M3NHEX6XCQ1BVYEKJG40W810",
+    "mediaType": "image/jpeg"
+  },
+  "target": "https://microblog.example/move/2732",
+  "to": [
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:actor/1486",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/dev/actor/35b54e3b-7e37-4a02-90e7-d707b267861f",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "url": [
+    "did:web:aggregator.example:users:mika",
+    "https://photos.example/objects/fefed88b-2a56-4dbc-aad9-9466dd1a6a34",
+    "tag:relay.example,2024:move/2732",
+    "https://calendar.example/move/2732"
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

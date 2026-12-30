@@ -1,0 +1,147 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/0499"
+  ],
+  "id": "did:web:gateway.example:users:kai",
+  "type": "Person",
+  "altitude": 37.8417,
+  "attachment": [
+    "https://calendar.example/person/01EWQSMHCQEF10XKE4T13RP6JA",
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/ana/note/9b16e129-7438-4496-9a94-28702fb253c8"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/person/01G2XS288FR6Y8MERBM4JCFMCH",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "attributedTo": [
+    "https://files.example/user/nova/actor/3107",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/a186b71f-b191-4137-ae79-a5abd2abfa69",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/c2b6db24-f206-4ee6-82df-84052aa75b95",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/6896",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/f55821f9-cc89-4e1a-b445-f4224538f487",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:actor/8052",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "cc": [
+    "https://objectstorage.example/user/dev/actor/e871a5a0-7104-4459-8365-6681fa5a122d",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:9ebb5ce2-1efd-4f58-9c78-97e3510c8d75",
+      "name": "Quinn Okonkwo",
+      "preferredUsername": "rio",
+      "inbox": "https://files.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:calendar.example:users:sam",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "contentMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "context": [
+    "https://aggregator.example/user/nova/person/75151f5f-c731-4dc3-925f-d02dc290aea8",
+    "https://microblog.example/user/rio/person/436c6ad7-5834-4e9d-84a9-e1b3c1a287dc",
+    "https://social.example/person/6pTc699yZOYjjBECjNgD9",
+    "tag:chat.example,2025:person/6744"
+  ],
+  "duration": "PT10H13M35S",
+  "endTime": "2025-04-07T02:31:33Z",
+  "following": "https://files.example/person/-ehtn6hcAlog8CvptAlHu",
+  "icon": [
+    "https://calendar.example/media/_mUTsV49fdGmvT-zj67OO.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/ukDHG_hvrhOINK6I1KUWP.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://aggregator.example/media/EzRLPNtBFEMimPMKuaRDX.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://files.example/person/01GWN6WP542TBGTCGF98XCZEW1",
+    {
+      "type": "Note",
+      "id": "did:plc:8qjfnJiJR2PAex6Zj22lH",
+      "name": "seedlings"
+    }
+  ],
+  "likes": "https://files.example/person/6744",
+  "mediaType": "video/mp4",
+  "outbox": "https://calendar.example/user/rio/person/6744",
+  "preferredUsername": "quinn",
+  "published": "2020-05-09T06:55:32Z",
+  "startTime": "2021-01-21T23:06:40Z",
+  "streams": "https://social.example/person/_QcIpLh1Ra6aMKlts0QxC",
+  "tag": {
+    "type": "Link",
+    "href": "https://calendar.example/user/nova/hashtag/6744",
+    "mediaType": "text/plain",
+    "rel": "preview"
+  },
+  "to": [
+    "https://gateway.example/user/kai/actor/7625",
+    {
+      "type": "Service",
+      "id": "https://calendar.example/user/kai/actor/422",
+      "name": "Xu Mbeki",
+      "preferredUsername": "mika",
+      "inbox": "https://microblog.example/user/mika/inbox"
+    }
+  ],
+  "updated": "2021-05-06T23:48:36Z",
+  "vcard:hasFN": "Xu Okafor",
+  "vcard:hasEmail": "mailto:sam@aggregator.example",
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Work",
+      "vcard:Pref"
+    ],
+    "vcard:street-address": "603 Cedar Ave",
+    "vcard:locality": "Fairview",
+    "vcard:region": "ON",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "11397"
+  },
+  "vcard:hasOrganizationName": "Aggregator Example Inc.",
+  "endpoints": {
+    "multibox": "https://social.example/multibox/y_WvuKRAucJrRGn0YX9Ue"
+  }
+}

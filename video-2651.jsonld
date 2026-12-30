@@ -1,0 +1,205 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/268d"
+  ],
+  "id": "https://objectstorage.example/video/9Ug56nC0QfFpMGWcrAFrB",
+  "type": "Video",
+  "attachment": [
+    "https://relay.example/user/ana/video/2651",
+    {
+      "type": "Document",
+      "id": "https://photos.example/user/rio/note/5608",
+      "name": "compost",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/kai/video/2651",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "did:key:zrO9vqXeWIp3JdWu59kVMh",
+    "mediaType": "application/ld+json"
+  },
+  "bcc": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:54fc8378-dc38-4393-9c95-272c9f26495a",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Person",
+      "id": "did:key:z2uJQvJIWqn61y4SeF4u0N",
+      "name": "Lin Okafor",
+      "inbox": "https://calendar.example/user/rio/inbox"
+    }
+  ],
+  "bto": [
+    "https://microblog.example/user/quinn/actor/873a6f62-0d44-4960-9230-5732c391653c",
+    {
+      "type": "Link",
+      "href": "did:key:zXMEzxc7m4Z0DFqM2sGbhB",
+      "rel": "enclosure"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "https://photos.example/actor/01P7S3VB8DM2DHAYQ1TBDA4BQ6",
+    "mediaType": "text/html",
+    "rel": "enclosure"
+  },
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    "https://chat.example/objects/69905b67-f164-4b2b-9b4e-270cbd3a658c",
+    {
+      "type": "Link",
+      "href": "urn:uuid:89e655b9-73a0-4bda-a262-cf346c902674",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "duration": "PT4H19M29S",
+  "endTime": "2021-03-25T13:43:57Z",
+  "generator": "https://photos.example/video/01EJS33CJY75DFZ1BNY65HDX76",
+  "image": [
+    "https://microblog.example/media/kaL3zRgmzkdBbQaNAZiPx.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/dRUxjqipRIPlV2GUd_Gjb.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": "https://gateway.example/place/01MBWMCV3CYK8R6Y2CPFS9NC7D",
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "fr": "Seedlings harden off in the cold frame until June. (fr)",
+    "de": "Seedlings harden off in the cold frame until June. (de)"
+  },
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/video/K41rBPXG0VR29GH00y7SA",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/99dacbff-40e6-44f5-9891-e1760a83374f",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:video/2651",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://social.example/collection/2651"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2021-10-06T23:12:46Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "https://microblog.example/actor/3543",
+    "name": "Lin Okonkwo",
+    "attributedTo": {
+      "type": "Service",
+      "id": "https://files.example/user/nova/actor/3375",
+      "name": "Mika Mbeki",
+      "inbox": "https://objectstorage.example/user/nova/inbox"
+    },
+    "preview": {
+      "type": "Note",
+      "id": "https://relay.example/user/kai/note/25f65ec6-54a7-4493-8336-d8768c91f6c9",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  },
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/zbler6EzKjp4_c1gmLp7L",
+      "name": "Ana Okonkwo"
+    },
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/1525",
+      "name": "Ana Mbeki"
+    },
+    {
+      "type": "Service",
+      "id": "https://files.example/objects/e19ff407-a9ba-468b-b043-dbfb2e1b70fc",
+      "name": "Dev Dlamini"
+    }
+  ],
+  "updated": "2025-08-10T16:20:14Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/nova/video/7a975948-8dcf-4225-9ba5-80aafd24cc4e",
+      "hreflang": "ga",
+      "mediaType": "text/html",
+      "preview": [
+        {
+          "type": "Article",
+          "id": "https://relay.example/user/kai/note/615b648c-f647-4905-83d4-eb5c567867fa"
+        },
+        {
+          "type": "Link",
+          "href": "https://relay.example/user/rio/link/2651",
+          "mediaType": "text/plain"
+        }
+      ],
+      "rel": "https://calendar.example/link/2651",
+      "width": 5639
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:video/2651",
+      "height": 4161,
+      "hreflang": "en"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/video/2651",
+      "hreflang": "mi",
+      "mediaType": "text/plain",
+      "name": "Rainwater barrels line the north fence by the tool shed.",
+      "preview": [
+        "https://gateway.example/link/HTAgwtzVN2HlKHRr5WkyI",
+        {
+          "type": "Page",
+          "id": "https://aggregator.example/objects/9c59ca05-95a4-41ac-8077-e60481265461",
+          "name": "apiary",
+          "content": "Compost turning day falls on the first Saturday of May."
+        },
+        {
+          "type": "Link",
+          "href": "https://chat.example/user/sam/link/2651",
+          "mediaType": "video/mp4"
+        }
+      ],
+      "rel": "https://social.example/link/PgviJ5BNyc3X7_d-os2Zi",
+      "width": 3683
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:3da219a0-59ee-41fa-8c29-eabd1ab0e65d",
+      "mediaType": "image/jpeg",
+      "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+      "rel": "https://calendar.example/user/dev/link/94ae9349-441f-4686-9763-0ae31822c935",
+      "width": 8873
+    }
+  ],
+  "searchableBy": "https://files.example/followers/RXDr9fxTKyJnbzsl69BkR"
+}

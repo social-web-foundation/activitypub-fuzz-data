@@ -1,0 +1,152 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://social.example/like/2730",
+  "type": "Like",
+  "actor": [
+    "urn:uuid:13707bf2-5d92-4ea0-974a-0d37264f7835",
+    "https://chat.example/user/dev/actor/4265f3d4-4c63-4acf-95a6-1601fa3fad89",
+    "https://relay.example/actor/3825",
+    "https://objectstorage.example/actor/2707"
+  ],
+  "audience": [
+    "urn:uuid:4a768d1b-4720-4f23-af09-787fb59e9e83",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/BxjpX2pPwJPHx6-VGHJ5e",
+      "rel": "alternate"
+    }
+  ],
+  "bcc": {
+    "type": "Organization",
+    "id": "https://chat.example/actor/8NSB8w9AzUhnJ2s2T0FOW",
+    "name": "Xu Okafor",
+    "inbox": "https://social.example/user/sam/inbox"
+  },
+  "bto": {
+    "type": "Link",
+    "href": "did:plc:M6zBv595vbWaWU3cnJ67P",
+    "rel": "canonical"
+  },
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/0W2qs9C9p_O0N7Sj99g2o"
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/8430",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "duration": "PT10H55M27S",
+  "endTime": "2024-07-12T10:13:16Z",
+  "generator": [
+    "https://files.example/user/dev/like/2730",
+    {
+      "type": "Page",
+      "id": "https://gateway.example/user/sam/note/4659",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:381e6b59-f6e9-4555-b49a-20f36190be43"
+    }
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/hVtxI72Qc4Mzjv9opT7UB.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/fq7F7LkHfT9ZztGgQv-Wn.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/uPPcWckR2gpC5D9ACV-ww.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/7R857RsCOoi8QDOyNTKaO.jpg"
+    }
+  ],
+  "inReplyTo": "https://microblog.example/user/mika/like/4b11ee62-0893-4009-870c-87ef71225123",
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/v_WtJj6u-UX25caPbrjD4",
+      "name": "compost"
+    },
+    {
+      "type": "Article",
+      "id": "urn:uuid:a2f49da2-64d4-4587-b589-cce3c547c6f4"
+    },
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/GqGyMl-Sm3AFmlcx0z4nt",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "did:key:z36GAkiJQgDjR2JRC4w2jw",
+      "name": "gardening"
+    }
+  ],
+  "location": [
+    "did:web:chat.example:users:lin",
+    {
+      "type": "Place",
+      "name": "Quinn's greenhouse",
+      "latitude": -26.9984,
+      "longitude": 178.4942
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/place/01GTFDENN8WWX5PPTTTQWK0D36",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "object": {
+    "type": "Link",
+    "href": "tag:relay.example,2026:like/2730"
+  },
+  "origin": "https://social.example/like/2730",
+  "published": "2023-07-09T11:17:32Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/collection/VrwLvDb8cLUM-W6MSJDqv"
+  },
+  "result": "tag:aggregator.example,2025:like/2730",
+  "summaryMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "tag": "https://gateway.example/hashtag/01JZ3G2ZG1H6JM9ZNP6704C8WJ",
+  "target": [
+    "https://microblog.example/like/01HFD8CGAGH87YQ0EHN21FD0H4",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/1192",
+      "name": "greenhouse",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/mika/like/7e75abd6-c5e4-4e79-9c8d-cc04d260c6f3",
+      "rel": "canonical"
+    }
+  ],
+  "to": [
+    "tag:relay.example,2025:actor/6035",
+    "did:plc:yk4m3HmvRpsjO0y9YyGFR",
+    "https://objectstorage.example/user/nova/actor/c0a03f5f-fbfa-4762-b13b-5059dee73fd6",
+    "https://relay.example/user/xu/actor/434",
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2025-12-24T01:13:19Z"
+}

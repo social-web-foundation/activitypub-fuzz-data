@@ -1,0 +1,141 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LikeAction": "https://schema.org/LikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/like/Q6oaKawC1XI0C9L-zhmUM",
+  "type": [
+    "Like",
+    "LikeAction"
+  ],
+  "actor": [
+    "https://chat.example/actor/RVgNmeE5VdB-0H-8S36sr",
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2024:actor/4242",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "altitude": -42.2493,
+  "attachment": {
+    "type": "Article",
+    "id": "https://chat.example/note/01NFB1CA16DD9STBX4S61XHJT1"
+  },
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "https://photos.example/actor/4425",
+      "name": "Xu Balogun",
+      "inbox": "https://objectstorage.example/user/lin/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/mFtuZWVJW8JRhpJDV7xlQ",
+      "name": "Mika Okonkwo",
+      "inbox": "https://files.example/user/xu/inbox"
+    }
+  ],
+  "audience": [
+    "https://social.example/actor/01NFFPMZXVR06KH9B9VNW5BVAT",
+    "https://relay.example/actor/01Q7493WHYM8EPVXJR3J2ZSS6N",
+    "https://aggregator.example/user/mika/actor/dc3ca8f0-fadb-4272-8d45-f0fed81891ae",
+    "https://aggregator.example/actor/01P7B5A67MJKVQSPHZRQDA6NXA"
+  ],
+  "context": [
+    "urn:uuid:8e4db686-74d3-4448-8958-a1846811fedb",
+    "https://objectstorage.example/like/01JETT7KKK7BATRAHNT01ZJBTZ",
+    "https://microblog.example/like/01PCDN3HGMYYB2F0SA8QB69XTN",
+    "https://calendar.example/like/01F4TNHEZC1KSKX42TSTMA1NFQ"
+  ],
+  "duration": "PT10H20M50S",
+  "generator": {
+    "type": "Link",
+    "href": "https://photos.example/user/ana/like/a01a3bf9-dcda-4f84-bf93-028cd149e317",
+    "mediaType": "video/mp4"
+  },
+  "icon": [
+    "https://gateway.example/media/MCP-cnU54uS0jn9mTZwvI.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/KeNjCOFpO-vPzZF9idErY.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": "https://calendar.example/media/PGQFtaPBjtNvymfT2oNc1.jpg",
+  "inReplyTo": [
+    "https://relay.example/like/RyUX6vKgvFwoknQ5RRIgt",
+    {
+      "type": "Page",
+      "id": "https://social.example/objects/5f2db496-7603-440e-90e2-bd32b8e97190",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "instrument": [
+    "tag:social.example,2024:like/702",
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/nova/note/d159b367-706e-4d66-ad81-bc7a8914eb54",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/ana/like/2225567c-1647-4b6e-a991-57e6cb135806",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "tag:photos.example,2026:place/702",
+    "mediaType": "text/plain",
+    "rel": "canonical"
+  },
+  "mediaType": "image/png",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/4745",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/dev/like/097448c4-e874-4875-b0c1-79e483380457",
+      "mediaType": "image/png"
+    }
+  ],
+  "published": "2025-07-06T07:40:07Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/collection/702"
+  },
+  "result": [
+    "https://photos.example/like/01Q4FB10VQPZN8SAMJTNJ9B8MR",
+    "https://chat.example/like/01EYEFBJHFR2N4P67Y3616546B",
+    "did:plc:VL5ZEPKbRaAQP0IFxaulF"
+  ],
+  "startTime": "2020-04-09T15:47:00Z",
+  "summaryMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "tag": [
+    "tag:objectstorage.example,2024:hashtag/702",
+    {
+      "type": "Note",
+      "id": "https://files.example/objects/be4c4d1e-5d1f-4294-91b6-e20f1aab426d",
+      "name": "#gardening"
+    }
+  ],
+  "to": "https://chat.example/user/rio/actor/9e0a1eff-158b-4a33-ad67-d4510fe5a121",
+  "updated": "2022-04-10T05:26:26Z",
+  "url": "https://calendar.example/like/702",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

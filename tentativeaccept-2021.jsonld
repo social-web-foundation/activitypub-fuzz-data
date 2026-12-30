@@ -1,0 +1,151 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/tentativeaccept/rdwED39UU-JDbku-snx9M",
+  "type": [
+    "TentativeAccept",
+    "Accept",
+    "Action"
+  ],
+  "actor": [
+    "https://chat.example/actor/5418",
+    {
+      "type": "Link",
+      "href": "urn:uuid:088c02d1-723e-49b9-9600-b5f9ee9ca7b5",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "altitude": -48.0531,
+  "attributedTo": "https://files.example/objects/4d2342bc-7099-49d0-90aa-d0a9437cc9b4",
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "https://social.example/user/rio/actor/6813",
+      "name": "Dev Balogun",
+      "preferredUsername": "quinn",
+      "inbox": "https://objectstorage.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/8357",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "bto": [
+    "did:key:zbhv0vZK2bwIyEcYz0SpH0",
+    "https://relay.example/actor/3tjcaY7gqUtyRCNvQN5aE",
+    "did:plc:TyLboQkdkNItj7WPdb9yK"
+  ],
+  "cc": [
+    "https://chat.example/user/xu/actor/7380",
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/01F7WYRA3Z49DWTBNZ9AW9F67G",
+      "name": "Xu Okonkwo",
+      "preferredUsername": "kai",
+      "inbox": "https://objectstorage.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2026:actor/2833"
+    }
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "https://calendar.example/user/sam/note/cbab3a00-7646-4f2e-b119-c183c578cc96",
+      "name": "harvest"
+    },
+    {
+      "type": "Article",
+      "id": "https://files.example/user/rio/note/b5f1007b-e12c-4f13-a287-5625b7e18423",
+      "name": "vermiculture"
+    }
+  ],
+  "image": "https://files.example/media/yYkrKGIbwkq0rjPlMe0Vo.jpg",
+  "inReplyTo": "did:web:relay.example:users:sam",
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/sam/tentativeaccept/2021",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:d2c72ae4-6350-4548-8070-3ddcaa8aa49e",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "origin": [
+    "https://aggregator.example/user/rio/tentativeaccept/1529ae75-5b96-4e66-af9f-0ab338328b15",
+    "did:web:aggregator.example:users:nova",
+    "urn:uuid:a78dac52-8af5-4f99-8ffc-4eb96a5046e9",
+    "https://aggregator.example/user/xu/tentativeaccept/2021"
+  ],
+  "preview": [
+    "urn:uuid:f61ec343-6a15-42ac-92e5-87d9ed031f34",
+    {
+      "type": "Article",
+      "id": "urn:uuid:1bc0cb90-ba62-409d-ae82-1b1ea3b616d8"
+    }
+  ],
+  "published": "2021-08-23T07:09:24Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://social.example/collection/qVCvUPbPwqDTcOOMo2dad"
+  },
+  "result": [
+    "https://relay.example/objects/7a313d53-7db2-4560-a9fd-36be1a8aeeca",
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:tentativeaccept/2021",
+      "mediaType": "image/png"
+    }
+  ],
+  "summaryMap": {
+    "ga": "Seedlings harden off in the cold frame until June. (ga)",
+    "mi": "Seedlings harden off in the cold frame until June. (mi)"
+  },
+  "tag": [
+    "https://aggregator.example/hashtag/2021",
+    "urn:uuid:ef0d6d71-ec9e-439b-9d15-960e93b96303",
+    "https://chat.example/user/mika/hashtag/742cf6c3-20ec-4353-959d-742019b2c27f",
+    "https://gateway.example/hashtag/2021"
+  ],
+  "target": [
+    "https://calendar.example/objects/696bec51-a976-413b-8f17-8ed8d019b9b0",
+    {
+      "type": "Link",
+      "href": "did:plc:JeEqxfsBD5YzNhaTyO9Qi",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "to": [
+    "urn:uuid:4b11944f-d221-41eb-978c-6209cb9edf04",
+    {
+      "type": "Application",
+      "id": "https://gateway.example/actor/zXEj7ZN0_55Ehu3vKUewa",
+      "name": "Lin Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:ykNiGmD7kO0jRpdAe5C8y",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

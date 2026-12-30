@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ArriveAction": "https://schema.org/ArriveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/arrive/7858",
+  "type": [
+    "Arrive",
+    "IntransitiveActivity",
+    "ArriveAction"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/83281d63-2ca1-4f0d-af59-1f89f6aafd8e"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:actor/7341",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "attachment": {
+    "type": "Article",
+    "id": "https://aggregator.example/objects/e169af8d-5673-4f9b-ac56-a26bb71fd52e",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "attributedTo": "https://photos.example/actor/fP1InSCk5k2Ty13ELBdmX",
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/Yj7aT08c26XI6B9Fgxh4e",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01EWD16KG63CH7Y6FX51JZ6BES",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/34011c09-5a24-4314-bfd2-179c99e525b7",
+      "mediaType": "text/html"
+    }
+  ],
+  "cc": "as:Public",
+  "contentMap": {
+    "ga": "Seedlings harden off in the cold frame until June. (ga)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "context": [
+    "https://objectstorage.example/arrive/01FAYX23J0NGN8VXWCYB3NY2SF",
+    "https://files.example/arrive/01JNTGKY1ZTY77G2RHVAY1D6FA"
+  ],
+  "duration": "PT5H30M56S",
+  "endTime": "2019-09-25T20:19:13Z",
+  "generator": "tag:calendar.example,2024:arrive/7858",
+  "image": {
+    "type": "Image",
+    "url": "https://gateway.example/media/7nQ3KlqECo6Kg4KVkd8BL.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Rio's bench",
+    "latitude": 9.9236,
+    "longitude": -43.8671
+  },
+  "mediaType": "application/ld+json",
+  "origin": [
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01KDPEGC303HWXP33BBXAQ5TPV",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "tag:aggregator.example,2024:note/7393"
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "https://files.example/arrive/HGb_Wvz5yjwc-0Dfv1EJc"
+  },
+  "replies": "https://chat.example/user/lin/collection/7858",
+  "result": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:871b5b3e-e6af-418b-9c1c-d9170b106583",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/arrive/7858"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/arrive/hap22HRFVr1raqPWf0-if",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/arrive/7858",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    "did:key:z8hzyZkp091fVIuZKUYA4F",
+    {
+      "type": "Note",
+      "id": "https://files.example/user/ana/hashtag/861027fb-6e6f-43ca-a8fd-e071a197b8b7",
+      "name": "#orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/hashtag/92f863df-bc25-49e7-aef5-6784364a04da",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "target": {
+    "type": "Page",
+    "id": "https://files.example/user/quinn/note/41e7a915-a941-4900-a27a-068732cc8222",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/objects/012a4b7d-9596-4f9a-baaf-e0efb4121b57",
+      "name": "Dev Okonkwo",
+      "inbox": "https://relay.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/a6710df8-ad02-47e6-b55f-4fee9de93bbd",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "updated": "2025-04-05T00:19:53Z",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

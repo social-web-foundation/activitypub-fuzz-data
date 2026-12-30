@@ -1,0 +1,157 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://microblog.example/leave/3gKeUwA1WjtDIfCCZxJQE",
+  "type": "Leave",
+  "actor": [
+    "urn:uuid:b0c60149-165a-4c7f-ba29-f75b6cbd7771",
+    {
+      "type": "Person",
+      "id": "did:plc:sO7HkMfkWT2ss6m8beDiq",
+      "name": "Sam Mbeki",
+      "inbox": "https://calendar.example/user/nova/inbox"
+    }
+  ],
+  "attributedTo": [
+    "https://files.example/actor/NwjzDYmQv291Jbq-V9R5y",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/ana/actor/3273"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/01Q6ZSDW1JEMCTGWRKCCNN9BMN",
+      "name": "Xu Balogun",
+      "inbox": "https://microblog.example/user/lin/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://files.example/objects/eca9b867-569a-445d-89f3-4bae59c90602",
+      "name": "Rio Dlamini"
+    }
+  ],
+  "bcc": "as:Public",
+  "cc": [
+    {
+      "type": "Group",
+      "id": "urn:uuid:70a4e155-8092-4bde-86b1-df6c7ad71f75",
+      "name": "Ana Okafor",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/2321"
+    }
+  ],
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": [
+    "https://microblog.example/leave/01KYS60WH4163XFSYFFXQS2P0F",
+    {
+      "type": "Link",
+      "href": "https://photos.example/leave/wC3R-pCFyrEmZqPmR0JLK",
+      "rel": "enclosure"
+    }
+  ],
+  "duration": "PT10H45M33S",
+  "endTime": "2025-02-04T18:14:45Z",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/7uhElBj5IZTffglv81F5c",
+      "name": "compost"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/01GQ8P8ZQF6BH9D50V1B25FBHW",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "did:plc:X291KIitK4HpDr37n3DQ6"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/8255",
+      "name": "harvest",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "icon": [
+    "https://microblog.example/media/f3mivrZ70Fn6eHN9EE4nP.jpg",
+    {
+      "type": "Link",
+      "href": "https://files.example/media/bAnbyL_2L36u2UYQjqSgV.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/pJOPYPbFrKt-UB7ZFFAE5.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/yxwX75FbJIm_o3QR9DGun.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "tag:gateway.example,2025:note/7270",
+    "name": "apiary"
+  },
+  "instrument": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/quinn/note/01a6643b-e215-438b-9daf-a295a3dce4a5",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/leave/02589be9-1e12-4b82-9c5d-dbeb3b1c04af"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    "urn:uuid:b04e346a-d3bb-47ec-bcfe-c81f5b6500a0",
+    "tag:objectstorage.example,2026:leave/1741"
+  ],
+  "preview": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:cdc528ff-4143-458e-b88f-04d19d09b447",
+      "name": "apiary"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/leave/ba76ad4c-761f-4c40-a316-65856027c8c0"
+    }
+  ],
+  "replies": "https://social.example/user/ana/collection/ceaeda19-59d0-4759-85ba-288ae0c55ad4",
+  "result": "https://calendar.example/leave/01MSV4NV81DQVNV86Y1QDCXTW0",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-08-18T13:24:10Z",
+  "summaryMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "ga": "The collective votes on new plots every equinox. (ga)"
+  },
+  "tag": {
+    "type": "Note",
+    "id": "tag:social.example,2024:hashtag/1741",
+    "name": "#perennials"
+  },
+  "to": {
+    "type": "Link",
+    "href": "https://relay.example/objects/80eea8b0-99ae-4597-9a65-8d6b14635587",
+    "mediaType": "audio/mpeg"
+  },
+  "updated": "2020-04-07T08:36:12Z",
+  "networkTime": 2986571086279165140
+}

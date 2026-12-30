@@ -1,0 +1,205 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/user/dev/move/8660",
+  "type": [
+    "Move",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Person",
+      "id": "did:key:zR8aWv3bOcBLLZPMbThJQi",
+      "name": "Rio Balogun",
+      "preferredUsername": "kai",
+      "inbox": "https://objectstorage.example/user/kai/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "tag:aggregator.example,2024:actor/7382",
+      "name": "Nova Dlamini"
+    },
+    {
+      "type": "Service",
+      "id": "tag:chat.example,2025:actor/4588",
+      "name": "Xu Balogun",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "attachment": [
+    "https://calendar.example/user/lin/move/8660",
+    {
+      "type": "Link",
+      "href": "https://photos.example/move/01G6H2XX2BCF731PD1TFX560GX"
+    }
+  ],
+  "attributedTo": [
+    "https://calendar.example/actor/4796",
+    "https://photos.example/actor/01FCK9G6S5VQGHABY165BFXDQZ"
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "tag:microblog.example,2024:actor/302",
+      "name": "Nova Mbeki",
+      "preferredUsername": "lin",
+      "inbox": "https://chat.example/user/rio/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/4348",
+      "name": "Ana Dlamini",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/actor/3YhLMBHQj96H-E83s8dzh",
+      "name": "Sam Okafor",
+      "inbox": "https://objectstorage.example/user/ana/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://files.example/objects/1bc98052-86a2-48a3-b62b-38bc0f858b09",
+      "name": "Ana Dlamini",
+      "inbox": "https://files.example/user/kai/inbox"
+    }
+  ],
+  "bcc": [
+    "https://relay.example/user/mika/actor/9323",
+    "https://chat.example/objects/2fcc4475-6d9e-4c42-b730-f9f8c434cb10",
+    "tag:files.example,2026:actor/4419"
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:476614b1-cb12-416f-a108-d5c64f34bb46",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/WPg_iyZ1TFdFozBS5V0GH",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "duration": "PT2H10M21S",
+  "endTime": "2021-02-21T19:05:56Z",
+  "generator": {
+    "type": "Note",
+    "id": "https://files.example/note/4679",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "image": {
+    "type": "Image",
+    "url": "https://photos.example/media/7H2Wt8-g4H3jiEWvIRBAw.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/kai/move/8660",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:m7USPSzbcTXRKQWWxqDz3",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/mika/move/8660",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/dev/move/176271a8-8683-4224-a070-9ba70dd47bc2",
+      "rel": "canonical"
+    }
+  ],
+  "location": [
+    "https://chat.example/place/8660",
+    "https://calendar.example/place/01JW91F9K81XKFE4PJQHK4M5H4",
+    "https://microblog.example/place/8660"
+  ],
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "origin": {
+    "type": "Article",
+    "id": "https://chat.example/note/UNL5hCoe_BC5pxFDAA4AW",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "preview": [
+    "https://chat.example/move/svH9UYYm9uDFU92j-FhUK",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/objects/92a2489d-690f-4a88-a1bc-d13fba5de958",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "published": "2026-09-12T04:35:32Z",
+  "replies": "https://calendar.example/collection/vwnsN25nkt0_rxiSG7dqE",
+  "result": [
+    "https://photos.example/user/kai/move/606b2d2e-adb6-43e7-a2d8-3fda303ea6d1",
+    {
+      "type": "Page",
+      "id": "https://microblog.example/user/mika/note/065063f8-60fd-4b0d-9fb2-924c88ff60e4",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/move/01JHX8KGTM30EZMFK6J1JPCKT4",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2022-04-06T19:10:12Z",
+  "target": [
+    "https://chat.example/user/kai/move/8660",
+    "https://chat.example/move/fZcuXgdh-ranDp0YwQD1d",
+    "https://calendar.example/move/55rDteBkQsGgGh9hv5GLc",
+    "https://gateway.example/user/nova/move/8660"
+  ],
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://social.example/user/ana/actor/4548",
+      "name": "Nova Dlamini",
+      "preferredUsername": "kai",
+      "inbox": "https://aggregator.example/user/ana/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://relay.example/user/lin/actor/126bb65f-bbec-41c1-b2b9-b5f16f464391",
+      "name": "Lin Okonkwo"
+    },
+    {
+      "type": "Person",
+      "id": "did:plc:P0DkLvTRYW4esWUMaBqEb",
+      "name": "Quinn Okafor",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/objects/c5785287-9bae-46e1-868f-ce1efdb4b225",
+      "name": "Mika Okafor",
+      "inbox": "https://calendar.example/user/xu/inbox"
+    }
+  ],
+  "updated": "2025-12-27T08:52:23Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

@@ -1,0 +1,166 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:bdacf244-1289-4301-b425-9c0747ad616e",
+  "type": [
+    "Undo",
+    "Action"
+  ],
+  "actor": [
+    "https://social.example/user/dev/actor/9616",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/ITgVMV9M3KOLlU4Dj6fRm",
+      "mediaType": "image/png"
+    }
+  ],
+  "altitude": -20.4935,
+  "attachment": [
+    "https://files.example/undo/vJVbxfxBXICeWrpY8Hc8A",
+    {
+      "type": "Link",
+      "href": "https://relay.example/undo/7225",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": [
+    "https://social.example/user/dev/actor/ef5b2162-22a6-411f-891b-5cff37d7c457",
+    {
+      "type": "Organization",
+      "id": "tag:relay.example,2025:actor/5434",
+      "name": "Ana Dlamini"
+    }
+  ],
+  "context": [
+    {
+      "type": "Article",
+      "id": "did:key:z3sC15ngvl1Lohc4NFntb4",
+      "name": "compost",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/lin/undo/7225",
+      "rel": "alternate"
+    }
+  ],
+  "duration": "PT8H59M4S",
+  "endTime": "2019-02-10T22:47:31Z",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://photos.example/user/sam/note/43b6e854-30fe-4770-88f0-050dfeeec9ec",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/01F6X5A5GDVKCHTA0TQQE2B2NY",
+      "name": "seedlings"
+    },
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/rio/note/7496",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/lin/note/bd6ca6fa-204d-453b-9061-76c3a1fb83de",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "icon": [
+    "https://social.example/media/o7teyB1YxTOYtq1vI7ZPO.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/jm9-RaqNPjkCCSgWYem2q.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    "https://aggregator.example/media/41T3NFKQbGGAttl2ViYdK.jpg",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/aXpTgW-EbWGSetL2UBoKC.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2025:undo/7225",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:undo/7225"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:undo/7225",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "instrument": "https://aggregator.example/undo/01J42Y87GHFV07ZX3X1MMPY745",
+  "location": {
+    "type": "Link",
+    "href": "https://photos.example/place/7225",
+    "rel": "preview"
+  },
+  "nameMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "object": "https://gateway.example/user/sam/undo/7225",
+  "origin": {
+    "type": "Link",
+    "href": "https://microblog.example/user/ana/undo/fd1c59e2-4c71-4b2c-ab08-e49231aa2067"
+  },
+  "preview": {
+    "type": "Page",
+    "id": "https://photos.example/note/825",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "published": "2026-10-03T11:09:56Z",
+  "result": [
+    "https://calendar.example/objects/dfdd6eb4-3396-482b-a5fd-f14de5d59152",
+    {
+      "type": "Note",
+      "id": "https://relay.example/objects/b4f394aa-e77d-41c2-82c4-05cd9dbd6b1a",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/ana/undo/6a034c12-df74-466e-9ca4-74eeeefa3e5a"
+    }
+  ],
+  "startTime": "2022-03-03T10:33:34Z",
+  "summaryMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+  },
+  "tag": {
+    "type": "Note",
+    "id": "https://chat.example/hashtag/24WSISVQQY8OJpx599kLw",
+    "name": "#orchard"
+  },
+  "to": [
+    "https://calendar.example/actor/6211",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/01NBZERSRFGJRH0DPS8WWG87YM",
+      "name": "Sam Dlamini",
+      "preferredUsername": "sam"
+    }
+  ],
+  "url": "https://gateway.example/user/mika/undo/502843ed-4590-4487-915d-58b65cfb275b",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

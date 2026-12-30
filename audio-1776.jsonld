@@ -1,0 +1,177 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://gateway.example/user/nova/audio/6f38ad7b-23b1-4543-900f-4ac8eefe64e9",
+  "type": [
+    "Audio",
+    "Document"
+  ],
+  "attachment": [
+    "https://relay.example/audio/1776",
+    {
+      "type": "Page",
+      "id": "tag:chat.example,2024:note/884",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "attributedTo": {
+    "type": "Group",
+    "id": "https://social.example/user/quinn/actor/2145",
+    "name": "Lin Balogun",
+    "preferredUsername": "rio",
+    "inbox": "https://files.example/user/xu/inbox"
+  },
+  "audience": {
+    "type": "Application",
+    "id": "urn:uuid:6b708709-a3ab-4c0c-937c-ce8322281625",
+    "name": "Mika Dlamini",
+    "preferredUsername": "rio",
+    "inbox": "https://chat.example/user/nova/inbox"
+  },
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/7005",
+      "name": "Nova Okafor",
+      "inbox": "https://relay.example/user/xu/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/objects/8eee42f6-017c-4cef-8da9-dc5fc7a0f3ff",
+      "name": "Mika Okonkwo"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "did:plc:8tueAf2GS4bwh17RI6LOh",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:53773be0-4ed8-44df-9f6d-19db14cc6c90",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "cc": [
+    "https://relay.example/actor/_C-c_sfWhjFvM26izNvIX",
+    {
+      "type": "Person",
+      "id": "urn:uuid:e230a702-8abf-4ffa-adb8-1085fec5cb68",
+      "name": "Sam Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/84JP6gCIsMDl8lp8zUKGu",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "contentMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "context": [
+    "https://files.example/audio/vn9iVhkqnmQq60riYls0_",
+    {
+      "type": "Note",
+      "id": "did:plc:TlFWl4I9LITwv6m3ciUnY",
+      "name": "perennials",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "duration": "PT4H21M3S",
+  "endTime": "2023-04-21T16:05:16Z",
+  "icon": [
+    "https://calendar.example/media/6w4IetBA3Dk6wfQ4dRSud.jpg",
+    "https://gateway.example/media/gSPGAgNuUQBgm8VT7AByi.jpg",
+    "https://photos.example/media/h2yRITd2shwZYS91c098a.jpg"
+  ],
+  "image": [
+    "https://gateway.example/media/cT-gZjIZn_0l1PEFribta.jpg",
+    "https://relay.example/media/kjYQMXfKEIzAJW4D_UKTi.jpg"
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/audio/1776",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/audio/01Q0RAQJDG0549NV3J62W1T3R4",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/caf5f12f-e1a8-43d3-b22f-2aa9e0f81b08",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/102b8c8d-476a-4bbb-815b-ba6d4ac12ef2",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Xu's garden"
+    },
+    {
+      "type": "Place",
+      "name": "Nova's bench",
+      "latitude": 1.8796,
+      "longitude": -166.1891
+    },
+    {
+      "type": "Place",
+      "name": "Ana's greenhouse",
+      "radius": 252.89,
+      "units": "feet"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "published": "2020-09-23T13:08:04Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:gateway.example,2026:collection/1776"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2020-03-10T07:17:39Z",
+  "summaryMap": {
+    "en": "Compost turning day falls on the first Saturday of May. (en)",
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+  },
+  "to": [
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/user/xu/actor/704dc1d4-e547-4414-9df4-84425f4e8e36",
+      "name": "Xu Balogun",
+      "preferredUsername": "nova",
+      "inbox": "https://chat.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/6886",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "updated": "2024-05-04T04:07:02Z",
+  "url": [
+    "https://photos.example/audio/01F506YB3E39D970KN6TMZK9FW",
+    "https://objectstorage.example/audio/01M05ABT1TJ5EHC2B0MD2W1XH7",
+    "https://gateway.example/user/quinn/audio/1776",
+    "https://social.example/objects/5864059b-786b-4199-af22-8ab06577dfc2"
+  ],
+  "networkTime": 8437008255457281923
+}

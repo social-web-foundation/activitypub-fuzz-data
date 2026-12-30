@@ -1,0 +1,145 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "urn:uuid:12e0155d-bdd3-4f1c-b6db-bf966ddad1cd",
+  "type": "Listen",
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://microblog.example/user/xu/actor/9b292edf-af5f-4328-94f5-e06661a94d45",
+      "name": "Kai Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/306e8421-5142-4512-a27a-c7b148e6bbf6",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "attachment": {
+    "type": "Link",
+    "href": "https://relay.example/listen/xTZtB2am7Q0f1t7gGJlPu"
+  },
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/actor/5426",
+      "name": "Ana Mbeki"
+    },
+    {
+      "type": "Group",
+      "id": "did:key:zX0gvfkLKf6ChEIUUPrOhq",
+      "name": "Nova Balogun",
+      "preferredUsername": "lin"
+    }
+  ],
+  "bcc": [
+    "https://gateway.example/actor/2249",
+    "did:plc:ryFGQAN28Hw9LDPLbcmyv",
+    "urn:uuid:e81720b6-c17f-4fbb-890a-fe54f570048a",
+    "https://calendar.example/actor/01JXDTDBWBPSJZ7D9SN8YAV8J2"
+  ],
+  "bto": "https://aggregator.example/user/dev/actor/1649",
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "urn:uuid:99ac016d-0801-4df0-bf2b-269f07b406e9",
+    {
+      "type": "Note",
+      "id": "https://files.example/objects/aa3fe123-567c-43ad-83bb-202cafdb1f01",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "endTime": "2020-05-18T03:41:25Z",
+  "image": {
+    "type": "Image",
+    "url": "https://calendar.example/media/YkPQzGgvGR7YTlVHjwpj7.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    "https://aggregator.example/objects/4897a0ab-b016-4d2c-ab1b-747cd0bbbb3f",
+    {
+      "type": "Note",
+      "id": "did:key:zHHMzNW5f8dQrGOzWqIubi",
+      "name": "perennials"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/user/lin/note/9ce98c27-41ab-4211-a8d3-7b723db9d6e7",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/3106"
+    },
+    {
+      "type": "Document",
+      "id": "tag:photos.example,2026:note/4466",
+      "name": "vermiculture",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "https://photos.example/user/rio/listen/9075"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:7258bff7-9193-4a22-a384-a4df675cb64c"
+  },
+  "result": {
+    "type": "Document",
+    "id": "urn:uuid:8e667ad7-5300-47eb-903e-9c188d7b7d39",
+    "name": "polytunnel",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/html"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "urn:uuid:3767ad00-5e28-4e19-bad7-6f7a5c60d19b",
+      "name": "Xu Balogun",
+      "preview": [
+        {
+          "type": "Document",
+          "id": "https://social.example/note/-9lPNhkRqOJtx4ZW-DUay",
+          "name": "vermiculture",
+          "content": "Compost turning day falls on the first Saturday of May."
+        },
+        {
+          "type": "Note",
+          "id": "https://relay.example/note/01GH8CYTW4MSY6WTFEBDWGJJ59",
+          "name": "harvest",
+          "content": "A rooftop garden feeds the office through the winter."
+        },
+        {
+          "type": "Page",
+          "id": "https://social.example/user/xu/note/9effdb19-efd5-4c8c-919f-81ac53798a1e",
+          "name": "polytunnel"
+        },
+        {
+          "type": "Note",
+          "id": "https://chat.example/note/01NNV23FK3SE2AJSSX1YEJCQT3",
+          "name": "seedlings"
+        }
+      ],
+      "rel": "https://microblog.example/mention/01NP8DTSGDHT4621VDR7Y109GV"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:d0321e81-8ca6-400d-b447-6a9d1c2b1414",
+      "name": "#gardening"
+    }
+  ],
+  "to": [
+    "tag:aggregator.example,2025:actor/9537",
+    "https://photos.example/user/mika/actor/5092",
+    "https://aggregator.example/user/ana/actor/dc002f14-8111-4b6b-beb3-ee9dc8e25b3b"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://relay.example/add/01FZJPY1J4BHJQJ4RDT0WJ91RX",
+  "type": "Add",
+  "altitude": 21.8116,
+  "attachment": {
+    "type": "Link",
+    "href": "https://relay.example/objects/453d89b8-79f5-4c2c-9875-e1a5571699bd",
+    "mediaType": "application/ld+json"
+  },
+  "audience": {
+    "type": "Application",
+    "id": "https://relay.example/actor/01J2AKZX56M6RPRDB5HVDDCTVJ",
+    "name": "Lin Okafor",
+    "preferredUsername": "quinn"
+  },
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:14e80d87-5011-4fc0-a42f-7125cc7e2ddf"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/nova/actor/5d4a9a11-ff85-4c48-bc82-b3d3ff5f09cf",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/rio/actor/2f613cc8-be7e-40e9-b94d-c5bd1ea26043"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/sam/actor/6045",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/2737",
+      "name": "Rio Dlamini",
+      "preferredUsername": "sam",
+      "inbox": "https://gateway.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/6753",
+      "rel": "preview"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT4H7M41S",
+  "endTime": "2020-11-21T01:44:09Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/add/YKgVEhJCVXYCyjh4QoWlM",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/add/-AgyqlUhVC9_DKeFtaT13",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/ttrQppRI9vuTCZSz9vxKE.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/VFtBr1PKOIO8zcMQbadyp.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/18ryuIMxEgrn9EybCOb3j.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/IOb7Smgd4jFub2qW2DFpX.jpg"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://gateway.example/media/CG4ur_XHgXPZFj4NITsqH.jpg"
+  },
+  "inReplyTo": {
+    "type": "Article",
+    "id": "https://relay.example/note/6Iwprj4TMejfO3w5bv8qX",
+    "name": "gardening",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "mediaType": "text/plain",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": {
+    "type": "Page",
+    "id": "https://photos.example/note/7551",
+    "name": "greenhouse"
+  },
+  "origin": [
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/3188"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/63874802-79a8-495a-968e-e24b534983dc",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/user/rio/collection/8b9502df-9157-471a-94ac-c512a50e6a33"
+  },
+  "result": {
+    "type": "Document",
+    "id": "https://gateway.example/note/kF7bfHC-S7qjTZ5z9EBhw"
+  },
+  "startTime": "2021-08-01T14:20:34Z",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "tag:chat.example,2025:hashtag/8843",
+      "name": "#perennials"
+    },
+    {
+      "type": "Note",
+      "id": "https://social.example/hashtag/8843",
+      "name": "#orchard"
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/hashtag/01KVQCEX0MYY2AZV42SBMM466M",
+      "name": "#perennials"
+    },
+    {
+      "type": "Note",
+      "id": "https://social.example/user/kai/hashtag/8843",
+      "name": "#vermiculture"
+    }
+  ],
+  "target": [
+    "https://files.example/user/sam/add/f601c5fb-1ed4-49f1-abf8-caee46c4b85e",
+    "https://photos.example/objects/22ef968e-a801-429b-94d4-3b9b3144d380",
+    "https://relay.example/user/rio/add/19f386fa-a6b9-4160-b16e-104f66836223",
+    "https://objectstorage.example/add/8843"
+  ],
+  "to": {
+    "type": "Application",
+    "id": "https://aggregator.example/objects/ee9c83ba-3347-4a9a-b3f7-8cf0c9cbf0e3",
+    "name": "Lin Okafor",
+    "inbox": "https://photos.example/user/xu/inbox"
+  },
+  "url": [
+    "https://objectstorage.example/objects/da2f7d60-3e67-4531-ac95-4be45fd703ee",
+    "https://gateway.example/user/lin/add/1ac08e4c-2c77-496b-9dc5-81a8d75a19fc",
+    "did:web:calendar.example:users:mika",
+    "https://aggregator.example/objects/7026d10f-2f46-45bc-8d33-6596ae7a9c11"
+  ],
+  "networkTime": 18176442247847915666
+}

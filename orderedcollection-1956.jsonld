@@ -1,0 +1,168 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/1985",
+    "https://w3id.org/fep/5711"
+  ],
+  "id": "https://photos.example/user/dev/orderedcollection/53eb4670-c1bd-4fed-9904-6048331f018f",
+  "type": "OrderedCollection",
+  "orderedItems": [
+    "https://calendar.example/note/1956",
+    {
+      "type": "Link",
+      "href": "urn:uuid:0f89a702-964a-404e-9bfe-5eb7ec086530",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "totalItems": 2,
+  "attributedTo": {
+    "type": "Organization",
+    "id": "urn:uuid:8498269e-bdfe-44d8-9df1-ba7cf72a7160",
+    "name": "Sam Dlamini",
+    "preferredUsername": "nova",
+    "inbox": "https://objectstorage.example/user/quinn/inbox"
+  },
+  "audience": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/7570",
+    "mediaType": "audio/mpeg"
+  },
+  "bcc": [
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/objects/d85e1d3f-fe32-4775-b6f8-89ec6aa83c83",
+      "name": "Sam Dlamini",
+      "preferredUsername": "lin",
+      "inbox": "https://photos.example/user/rio/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "did:plc:Y2aLP1wLbwmlCAbiBTadq",
+      "name": "Nova Dlamini"
+    }
+  ],
+  "bto": [
+    "https://microblog.example/user/mika/actor/865",
+    {
+      "type": "Group",
+      "id": "did:web:microblog.example:users:lin",
+      "name": "Rio Okafor",
+      "preferredUsername": "dev"
+    }
+  ],
+  "cc": "https://social.example/user/quinn/actor/612",
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/orderedcollection/eb38e4af-278e-4ef1-ab15-e0e1eab82692",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/dev/orderedcollection/1956",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "duration": "PT3H34M7S",
+  "endTime": "2025-08-16T08:48:35Z",
+  "first": "https://objectstorage.example/objects/676b3df8-a3d9-448f-8a08-1c3204f474ee",
+  "generator": {
+    "type": "Link",
+    "href": "https://relay.example/orderedcollection/1956",
+    "rel": "webmention"
+  },
+  "icon": [
+    "https://gateway.example/media/eVO2fxnJPK0kBeoJJtJaN.jpg",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/u75UF_L3XoTrU6x6-PwPa.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "did:key:zD0DDdOBXoPEOX3jQ1Ws0j"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/bec6b014-5d91-4a83-a0e5-5ff48c27d67d",
+      "mediaType": "text/plain"
+    }
+  ],
+  "last": {
+    "type": "OrderedCollectionPage",
+    "id": "https://social.example/page/1956",
+    "partOf": "tag:objectstorage.example,2025:collection/1956"
+  },
+  "location": [
+    "https://chat.example/user/sam/place/1956",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/1c0e4cd5-2124-4b0f-9d9e-5858249de278",
+      "mediaType": "text/html"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "The collective votes on new plots every equinox.",
+  "preview": "https://calendar.example/user/dev/orderedcollection/1956",
+  "published": "2026-11-21T04:52:16Z",
+  "replies": {
+    "type": "OrderedCollection",
+    "id": "https://relay.example/user/ana/collection/1956"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-01-05T21:52:55Z",
+  "tag": [
+    "tag:files.example,2026:hashtag/1956",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/hashtag/01NBP7JFK7ZPM6CS1K1M03MC09",
+      "name": "#perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/xu/hashtag/1956"
+    }
+  ],
+  "to": [
+    {
+      "type": "Organization",
+      "id": "did:plc:L4hGWIqzKjCJYnC7BjSxf",
+      "name": "Sam Mbeki",
+      "preferredUsername": "lin",
+      "inbox": "https://chat.example/user/quinn/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "tag:photos.example,2025:actor/5059",
+      "name": "Kai Mbeki"
+    },
+    {
+      "type": "Application",
+      "id": "https://calendar.example/objects/a4036435-40e9-4fb4-8941-58d7a294258e",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "updated": "2021-01-24T10:19:37Z",
+  "url": [
+    "https://photos.example/user/sam/orderedcollection/1956",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/sam/orderedcollection/1956",
+      "hreflang": "ga",
+      "mediaType": "text/html",
+      "preview": [
+        "https://chat.example/user/mika/link/e1f40cc2-34b5-4b9b-9521-5ff69318b152",
+        "did:key:z1q8I9Uza0yjG6sh9QJA0A"
+      ],
+      "rel": "https://files.example/link/01HM5JYWPEYCH9HT4GBAQSPAJT"
+    }
+  ],
+  "orderType": "ForwardChronological",
+  "followersOf": "https://microblog.example/actors/2FcvjxViX2J50WYNnFthu"
+}

@@ -1,0 +1,280 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ReadAction": "https://schema.org/ReadAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:3d35363f-4b4a-423b-aca5-ad33de9401f9",
+  "type": [
+    "Read",
+    "ReadAction"
+  ],
+  "actor": [
+    "https://social.example/user/lin/actor/0216b4cb-6470-4f9e-86cb-74212c8101d5",
+    {
+      "type": "Group",
+      "id": "https://files.example/actor/01Q65E7XBFXZ8DZ5Y38KAMC4AQ",
+      "name": "Dev Mbeki"
+    }
+  ],
+  "altitude": 10.051,
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:a73daefe-a8d5-4203-b2eb-e769f2928eea"
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/01P6B4YK20VZVWECQ827VEV2FA",
+      "name": "seedlings",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Article",
+      "id": "tag:aggregator.example,2024:note/5081",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "attributedTo": [
+    "https://relay.example/actor/01MXBSDJFDCVGEHRRZNJRTN4Y4",
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01FAJDWBNFGD9R1N1BM87TR4PQ"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/sam/actor/76114b64-bf1e-41b0-9657-23abbec652a7"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01Q67J249WQS7ZYG7J8FK3FPE9",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/57c34606-d5db-4d5f-88db-5b5c64b65c1c"
+    }
+  ],
+  "bto": [
+    "https://calendar.example/objects/dc8a9a73-969a-4488-b16f-a40c2857354e",
+    {
+      "type": "Group",
+      "id": "https://social.example/user/dev/actor/1135",
+      "name": "Dev Dlamini",
+      "preferredUsername": "mika",
+      "inbox": "https://relay.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/actor/8281"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/actor/5427",
+      "name": "Lin Balogun",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/1107",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "duration": "PT4H47M48S",
+  "endTime": "2020-05-19T18:00:05Z",
+  "generator": [
+    "https://calendar.example/objects/dc6749eb-3472-4d89-a288-a8e1d807e18c",
+    {
+      "type": "Page",
+      "id": "https://calendar.example/user/sam/note/6175",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2025:read/9712",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://photos.example/media/HbhJ3im4-YZSlURnP5a8M.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://microblog.example/objects/5c8631b4-3147-4cdd-85aa-51dff4112125",
+    {
+      "type": "Link",
+      "href": "did:plc:lOfrc9aeamaBW7nXF8d0Z",
+      "rel": "alternate"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/read/9712",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/dev/read/9712",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:microblog.example:users:lin",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "did:web:files.example:users:dev"
+  },
+  "mediaType": "text/plain",
+  "nameMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)"
+  },
+  "origin": [
+    "https://social.example/read/9712",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/dev/note/82dc2ef6-c482-4334-9ee4-1dc875b2cc57",
+      "name": "seedlings",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/9fe67782-e5a5-40e1-abfd-30684dd6daf6",
+      "rel": "preview"
+    }
+  ],
+  "published": "2024-12-12T07:18:29Z",
+  "result": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/objects/1bc7553b-1486-468d-8612-3d36c5653e42",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/read/01JT667WN7ZNJJM3MTG2Y7G485",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/markdown"
+  },
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://objectstorage.example/actor/01KMKRPQFF6DSQ7JBTNJVPYC2C",
+      "name": "Mika Mbeki",
+      "attributedTo": [
+        {
+          "type": "Group",
+          "id": "https://microblog.example/user/ana/actor/1428",
+          "name": "Kai Okafor",
+          "preferredUsername": "sam",
+          "inbox": "https://aggregator.example/user/kai/inbox"
+        },
+        {
+          "type": "Application",
+          "id": "https://files.example/actor/9cx7EL1wEXNs9PVgiLZzA",
+          "name": "Ana Dlamini"
+        },
+        {
+          "type": "Service",
+          "id": "tag:aggregator.example,2024:actor/7512",
+          "name": "Kai Dlamini",
+          "preferredUsername": "lin",
+          "inbox": "https://files.example/user/sam/inbox"
+        },
+        {
+          "type": "Service",
+          "id": "did:key:zTAvExtBDXnE8alSVpZUgi",
+          "name": "Lin Dlamini",
+          "inbox": "https://aggregator.example/user/quinn/inbox"
+        }
+      ],
+      "hreflang": "mi",
+      "width": 8021
+    },
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/objects/c9ba9a25-13be-47ed-8eea-18d466b56f86",
+      "name": "Nova Dlamini",
+      "attributedTo": [
+        {
+          "type": "Link",
+          "href": "https://microblog.example/actor/102",
+          "mediaType": "video/mp4",
+          "rel": "webmention"
+        },
+        {
+          "type": "Link",
+          "href": "https://microblog.example/user/mika/actor/9625",
+          "mediaType": "image/jpeg",
+          "rel": "enclosure"
+        },
+        {
+          "type": "Link",
+          "href": "https://aggregator.example/user/dev/actor/2040",
+          "mediaType": "image/png",
+          "rel": "alternate"
+        }
+      ],
+      "rel": "https://chat.example/user/dev/mention/9712",
+      "width": 1198
+    }
+  ],
+  "target": "https://chat.example/read/9712",
+  "to": [
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/01J34SHMRNFBP5J6VP8C3SH4F2",
+      "name": "Lin Mbeki"
+    },
+    {
+      "type": "Service",
+      "id": "https://calendar.example/user/quinn/actor/2c1bbebd-6a70-45a3-9f18-45610f5351b3",
+      "name": "Xu Okonkwo",
+      "inbox": "https://social.example/user/quinn/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://microblog.example/objects/2343b458-0252-4f9c-be3d-491fb65778f8",
+      "name": "Kai Dlamini",
+      "inbox": "https://files.example/user/xu/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "urn:uuid:8426f6ba-ff7d-4636-9550-a41a1408c49e",
+      "name": "Mika Mbeki",
+      "preferredUsername": "quinn",
+      "inbox": "https://files.example/user/rio/inbox"
+    }
+  ],
+  "updated": "2019-04-16T15:48:08Z",
+  "url": [
+    "tag:objectstorage.example,2025:read/9712",
+    "https://chat.example/read/yEIdZwyIyqhw69fCKg6nH",
+    "https://microblog.example/read/9712",
+    "urn:uuid:38791d58-9222-43c8-869d-eec1a1654a82"
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

@@ -1,0 +1,173 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "tag:relay.example,2026:flag/3345",
+  "type": [
+    "Flag",
+    "Activity"
+  ],
+  "actor": [
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/user/kai/actor/9944",
+      "name": "Quinn Okafor",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Application",
+      "id": "did:key:zt6icOkhsBZcxd4clPsp3o",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Organization",
+      "id": "urn:uuid:a477a92c-a989-439b-8c0d-08de0291706a",
+      "name": "Rio Okafor",
+      "inbox": "https://relay.example/user/quinn/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://photos.example/objects/feaff126-4ded-4852-a103-b5369546986f",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "xu"
+    }
+  ],
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://photos.example/user/lin/actor/4fb76bb2-b631-434c-bba8-f20149c2f3e3",
+    "name": "Xu Okafor",
+    "preferredUsername": "rio",
+    "inbox": "https://gateway.example/user/xu/inbox"
+  },
+  "audience": {
+    "type": "Organization",
+    "id": "https://social.example/user/rio/actor/6975",
+    "name": "Xu Dlamini"
+  },
+  "bcc": [
+    "did:web:relay.example:users:dev",
+    {
+      "type": "Link",
+      "href": "urn:uuid:367ab3e5-32c9-4ec6-8cbd-7b6db1de09aa",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "cc": [
+    "https://social.example/user/xu/actor/5cb5c7a4-c25a-43c5-8c48-4c9bf22a470e",
+    "https://chat.example/user/xu/actor/7335f11e-1a03-490b-8174-aab310cdb8e7",
+    "https://gateway.example/user/quinn/actor/143bf700-1dcc-441f-8874-26c2a4b8fdac"
+  ],
+  "context": [
+    "urn:uuid:d7bb65da-e7c3-4abd-8b7f-ff09ce3cc450",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/NAY5-2M00F8CDpQVobDrr",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/flag/59f2Bj6KVZHOiXQdWOfF6",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "duration": "PT8H15M55S",
+  "generator": [
+    "https://aggregator.example/user/ana/flag/3345",
+    "tag:chat.example,2024:flag/3345",
+    "https://files.example/flag/3wiEo7pr9Q6DHSiitEeGZ",
+    "urn:uuid:a0a8b17c-3394-4629-8a1d-c7c6a985a10f"
+  ],
+  "icon": [
+    "https://gateway.example/media/3aqWuPydwB7ic7shbpWP8.jpg",
+    {
+      "type": "Image",
+      "url": "https://files.example/media/tIxyVjkHIB3D9NcZACxSr.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/Fm_6_uMIRIDqi6GZrtpYw.jpg"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://chat.example/media/379vdVa_Y8d-SPlmZxEbP.jpg"
+  },
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "did:web:aggregator.example:users:ana",
+      "name": "polytunnel",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:flag/3345",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/bd20fc43-5db7-44d1-9ad4-d879844afe10",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/fa951012-f484-4601-a102-310a24df1635",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e5f515f7-c02d-41d5-90f2-0d595391a815",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/place/BL3opURASTWAT2-i6fdbO",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "mediaType": "text/html",
+  "nameMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "object": "tag:microblog.example,2025:flag/3345",
+  "origin": [
+    "did:plc:6ocdvuVLWr0RyxTBqmj3q",
+    {
+      "type": "Link",
+      "href": "https://photos.example/flag/01F7V79A1MAJBMMQ19TTZWQ3AP",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "https://files.example/flag/3345"
+  },
+  "published": "2022-09-18T08:27:39Z",
+  "replies": "https://microblog.example/user/rio/collection/3345",
+  "result": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/nova/flag/6c92ace3-379a-4a6d-8f6a-4fca213ba050"
+  },
+  "startTime": "2021-02-26T02:23:39Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    "https://gateway.example/hashtag/3345",
+    "https://photos.example/hashtag/3345",
+    "did:web:photos.example:users:quinn"
+  ],
+  "updated": "2026-07-25T02:27:28Z",
+  "url": [
+    "https://social.example/flag/3345",
+    "https://microblog.example/objects/f6a437dc-4622-494c-88a9-688c0420d6fa",
+    "https://microblog.example/user/sam/flag/3345"
+  ],
+  "networkTime": 16916583424470490264
+}

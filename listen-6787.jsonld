@@ -1,0 +1,221 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://microblog.example/listen/48phCDHx7QRhxdukDAkhZ",
+  "type": "Listen",
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/01GGR8NPA8056XQP1D49DG9TA1"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:f857f69f-c410-4ec0-83f7-a1d14f9705e9"
+    }
+  ],
+  "attachment": [
+    "https://gateway.example/objects/f8d91d69-42c6-44bc-ab81-cd6f2d1408c1",
+    {
+      "type": "Note",
+      "id": "urn:uuid:b4083d32-d191-443d-9776-3e5e14a9831c"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/listen/6787",
+      "rel": "alternate"
+    }
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://microblog.example/actor/01MD063X3DNVEYYR31X0NVKFQK",
+    "mediaType": "application/ld+json",
+    "rel": "alternate"
+  },
+  "audience": [
+    {
+      "type": "Application",
+      "id": "urn:uuid:51b827e4-5441-4816-852a-ce6416bff916",
+      "name": "Rio Okafor",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01JQF1VR2YC72E5KK79X078EN7",
+      "mediaType": "image/png"
+    }
+  ],
+  "bcc": [
+    "https://gateway.example/actor/N3U8amPztHPXqC4FwRb2W",
+    {
+      "type": "Person",
+      "id": "urn:uuid:f7312107-a848-4c5e-bbe9-70392d5e926a",
+      "name": "Mika Dlamini",
+      "inbox": "https://microblog.example/user/nova/inbox"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Application",
+      "id": "tag:relay.example,2026:actor/1246",
+      "name": "Ana Okafor",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/actor/3258",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "cc": [
+    "https://social.example/user/quinn/actor/2612",
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/actor/01PF7XAEVYYGPK67T3Y8SH5R9W",
+      "name": "Kai Mbeki",
+      "preferredUsername": "kai"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": {
+    "type": "Link",
+    "href": "https://calendar.example/user/mika/listen/6787",
+    "rel": "webmention"
+  },
+  "duration": "PT4H33M28S",
+  "generator": [
+    "https://chat.example/listen/01J4D9T7DJWP34WJBQ9YR8BRZD",
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/01JJJTMMY0AN5B5V09CED4TEE4",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/0ab24946-b38b-4b29-841c-ce751138d4b9",
+      "mediaType": "text/plain"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://social.example/media/SrQUN66HWTU_jzcZRgWPa.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": {
+    "type": "Link",
+    "href": "https://photos.example/media/4WzoDx9vO55QFpgLnjjup.jpg"
+  },
+  "inReplyTo": "https://gateway.example/user/xu/listen/b16c4b10-9297-4c9d-ae2a-48aaeb08049a",
+  "instrument": [
+    "https://files.example/user/quinn/listen/6787",
+    "urn:uuid:f3a3cc42-26c3-4102-8194-d8d45d118b65",
+    "https://chat.example/user/mika/listen/5ab3abd7-0e35-4487-a729-5d57ae965dd4"
+  ],
+  "location": [
+    "https://calendar.example/objects/d8f5729a-c692-4d37-8bca-af15e0041593",
+    {
+      "type": "Place",
+      "name": "Mika's bench",
+      "radius": 201.11,
+      "units": "miles"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/47245e61-db3f-475f-b618-4f0c049d67fb"
+    }
+  ],
+  "mediaType": "image/png",
+  "nameMap": {
+    "mi": "A rooftop garden feeds the office through the winter. (mi)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "object": "did:key:zJKQ4CLPMma5HM21ZR2SzC",
+  "preview": [
+    "did:web:gateway.example:users:dev",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/listen/6787",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "published": "2020-06-17T23:00:24Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/user/rio/collection/6787"
+  },
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/dev/note/3542"
+    },
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01H8S14X11ZYSDJMYFVG6K75RM",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/mulrLJLJHtd75Ihwp32Wg",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/user/lin/note/6e280ddf-64c2-4720-8385-9f38fd58ce27"
+    }
+  ],
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2024-07-18T18:35:46Z",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/hashtag/01Q8EP02Y691DTCKB53W7F42H5",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:1961f441-fc7b-44db-b91b-ad952c82195b",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/ee5f1ca8-dc3c-4659-89e9-1cb7d16951a5"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/abefa7ae-cae5-4583-840f-29fd44c57e92",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/t_0NO0Y21c-WIj5DxS5Nb",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01KNS2135W052H9WTTEANB8B23",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:5e3d5ff5-3ad5-41ed-abd5-b3f7d1f20a42",
+      "mediaType": "text/plain"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "url": {
+    "type": "Link",
+    "href": "tag:microblog.example,2025:listen/6787",
+    "height": 6469,
+    "mediaType": "image/jpeg",
+    "rel": "https://calendar.example/link/JV3LKsY8bU-LYYLgmA-B7",
+    "width": 8479
+  }
+}

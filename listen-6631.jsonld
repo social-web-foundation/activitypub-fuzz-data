@@ -1,0 +1,179 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ListenAction": "https://schema.org/ListenAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Listen",
+    "ListenAction"
+  ],
+  "attachment": {
+    "type": "Note",
+    "id": "https://files.example/user/rio/note/6706"
+  },
+  "audience": [
+    "urn:uuid:6b2cf347-df34-4e82-a2d2-8629a22fc078",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/lin/actor/610d32b8-c4ed-49cd-bfd9-19f541aa7f30",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bcc": [
+    "https://files.example/actor/01Q322STNYWSNR7D9J7PVRKEVQ",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/actor/8868",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bto": "as:Public",
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": [
+    "https://chat.example/user/sam/listen/6631",
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/dev/note/7689",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "duration": "PT11H14M41S",
+  "endTime": "2023-01-25T04:23:57Z",
+  "icon": [
+    "https://objectstorage.example/media/Pvvasd5AelIKALz6DGxLu.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/iAg89ThAgMYyTAhk6FWtd.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Page",
+    "id": "urn:uuid:36b70538-2b85-4d02-b66f-0455c0200fa6",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/listen/01EQJWHCDC0VH63NTCA9B7KB61",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/0028c099-2106-41dc-a286-518fc98f823a",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/listen/01GZT9HTJKHWJN854WDMT92JXF",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Lin's bench",
+      "latitude": -38.2092,
+      "longitude": -170.7745,
+      "radius": 161.76,
+      "units": "km"
+    },
+    {
+      "type": "Place",
+      "name": "Rio's allotment"
+    },
+    {
+      "type": "Place",
+      "name": "Rio's garden"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "object": [
+    "did:plc:luMmgVYmGrasmP6a7cGNb",
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/4816",
+      "name": "harvest"
+    }
+  ],
+  "origin": [
+    "https://calendar.example/listen/6631",
+    {
+      "type": "Page",
+      "id": "tag:aggregator.example,2025:note/8494",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/ana/listen/6631",
+      "rel": "webmention"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Page",
+      "id": "tag:chat.example,2024:note/6130",
+      "name": "vermiculture",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/mika/listen/6631",
+      "mediaType": "image/png"
+    }
+  ],
+  "published": "2026-01-01T22:28:32Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://files.example/collection/01K8FCWD1J62K4EB1PG7FGQPDN"
+  },
+  "result": {
+    "type": "Page",
+    "id": "https://social.example/objects/a3ad620d-430d-4c53-bf24-e351fa02a87f",
+    "name": "polytunnel",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "startTime": "2020-07-23T21:54:24Z",
+  "tag": {
+    "type": "Mention",
+    "href": "https://objectstorage.example/actor/ynBR-aVeTKLN7Tp65EF9t",
+    "name": "Lin Mbeki",
+    "attributedTo": [
+      {
+        "type": "Application",
+        "id": "urn:uuid:8f96dd6e-fee9-4893-bdbb-bdf5acf60b92",
+        "name": "Xu Dlamini",
+        "inbox": "https://aggregator.example/user/nova/inbox"
+      },
+      {
+        "type": "Link",
+        "href": "https://chat.example/user/xu/actor/3547",
+        "rel": "webmention"
+      }
+    ],
+    "preview": {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/mention/f4648b14-b4b9-4e5d-b3e9-86a73b739095",
+      "mediaType": "image/png"
+    },
+    "width": 5008
+  },
+  "to": [
+    "https://chat.example/actor/4210",
+    {
+      "type": "Person",
+      "id": "tag:gateway.example,2024:actor/3510",
+      "name": "Xu Balogun",
+      "preferredUsername": "xu"
+    }
+  ],
+  "updated": "2024-12-23T05:44:19Z",
+  "url": "https://objectstorage.example/listen/6631",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

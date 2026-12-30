@@ -1,0 +1,236 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ListenAction": "https://schema.org/ListenAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/listen/01NBQCEN8W82348S7ZBK0W4S8N",
+  "type": [
+    "Listen",
+    "ListenAction"
+  ],
+  "actor": [
+    {
+      "type": "Service",
+      "id": "tag:microblog.example,2025:actor/2566",
+      "name": "Dev Okonkwo",
+      "inbox": "https://aggregator.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:7ad97bd9-fad8-42a3-81fd-9603c893167f",
+      "mediaType": "text/html"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "tag:gateway.example,2025:note/7006",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "tag:social.example,2026:note/9025",
+      "name": "perennials"
+    },
+    {
+      "type": "Article",
+      "id": "did:key:z8ZbAyBe9gX6adKzvXjaVw",
+      "name": "polytunnel"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/kai/actor/9024",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/xu/actor/9163",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/rio/actor/2554",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:6bea4847-4ef3-40aa-900c-a36f938fa916",
+      "rel": "alternate"
+    }
+  ],
+  "audience": {
+    "type": "Person",
+    "id": "https://microblog.example/actor/01J0VX1GH9NYZQGMX9PRP61CGN",
+    "name": "Xu Dlamini",
+    "inbox": "https://social.example/user/nova/inbox"
+  },
+  "bcc": [
+    "https://calendar.example/user/quinn/actor/5834",
+    {
+      "type": "Service",
+      "id": "urn:uuid:4d57f592-0322-4f63-b8af-42b7f49b4755",
+      "name": "Kai Okafor",
+      "inbox": "https://microblog.example/user/kai/inbox"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/rio/actor/a0795018-ea20-414d-9ce6-6f8e55988388",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/-2MHZJyv00TyQEJx0Npz4",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "cc": {
+    "type": "Person",
+    "id": "did:key:zFyKCkHXAlnBoLJQftkJMR",
+    "name": "Sam Balogun",
+    "preferredUsername": "ana"
+  },
+  "context": [
+    "https://social.example/objects/d4788a10-d653-4f4b-8644-38a005a1eed5",
+    {
+      "type": "Page",
+      "id": "https://files.example/user/lin/note/b6b70dff-244f-44df-9b7f-5badeed37f62"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/rio/listen/d0d524d3-3ffa-4f60-bd6b-dc5ee60da5eb",
+      "rel": "canonical"
+    }
+  ],
+  "duration": "PT6H39M49S",
+  "image": [
+    "https://social.example/media/Q5cihXiuWs-hZhCJdBkpT.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/R2vEsxKotgy5347bQ10VR.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/aNy9k8q1dkq4GH9keGlTk.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "urn:uuid:e7e3254e-bc61-47e1-a1be-ca3aaa1d2193",
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/nova/note/4874",
+      "name": "seedlings",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2024:listen/6319",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "instrument": "https://files.example/objects/04962400-bbeb-4480-a98c-fdf1f19dca6b",
+  "location": [
+    {
+      "type": "Place",
+      "name": "Quinn's allotment",
+      "latitude": -17.8918,
+      "longitude": 139.9371
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/place/I1TxZB2-oAFaRi6LPbNEY"
+    }
+  ],
+  "nameMap": {
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "object": [
+    {
+      "type": "Document",
+      "id": "https://files.example/note/01FTNKD9T940X06CNZTXNRJ4CH"
+    },
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/mika/note/0ce91c02-0865-4453-800b-9ab18a48942c",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "origin": [
+    "https://gateway.example/listen/01MXQJN36YY1A1ADFKRMC17827",
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/2d27db42-1ea8-427c-b6ca-588a923a88c8",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "preview": [
+    "https://gateway.example/user/ana/listen/7a160042-f369-4e6d-b686-44dc899d16a1",
+    {
+      "type": "Page",
+      "id": "https://files.example/note/01NGT5RBCBZKD47YSBTNEE7GT6",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/lin/listen/0ec35f3a-e35b-4fb8-90d0-1b420b8b7e9d",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "published": "2022-02-28T10:47:05Z",
+  "replies": "https://objectstorage.example/collection/01FD1DTGJJ2ZF0S1QC0TQ3S1D5",
+  "result": [
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/vrTyIcUhZMxNssEcvItGS",
+      "name": "apiary",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/T2ZJPWFBq6sST2CmJpluy"
+    },
+    {
+      "type": "Article",
+      "id": "https://microblog.example/objects/11ca8186-79b4-43c2-b2f5-388dd65d656f",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "tag": "did:key:zVBxeTWwLFmbRN0SKoYAlh",
+  "target": {
+    "type": "Document",
+    "id": "https://microblog.example/objects/2f1f856a-122e-4c58-94ec-19b584e1bec6"
+  },
+  "to": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:13bf99b1-b0ff-4b2a-a7ab-91894e7bd1d7",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/YaXa5Hc_boXDqofHIy7Ac"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:5d48d98b-5b07-4344-81e8-6075b19c310c"
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

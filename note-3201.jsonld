@@ -1,0 +1,215 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/171b",
+    "https://gotosocial.org/ns",
+    {
+      "gts": "https://gotosocial.org/ns#",
+      "gts:canReply": {
+        "@id": "https://gotosocial.org/ns#canReply",
+        "@type": "@id"
+      },
+      "fep171b": "https://w3id.org/fep/171b/",
+      "fep171b:canReply": {
+        "@id": "https://w3id.org/fep/171b/canReply",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/user/kai/note/67e14ed6-f739-40b3-a99b-795dfdbbb9fe",
+  "type": "Note",
+  "altitude": -69.1631,
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://gateway.example/actor/ZQbnpC0AtL0F5w3cD-J-S",
+    "mediaType": "video/mp4",
+    "rel": "preview"
+  },
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/sam/actor/c0203f39-3dbe-402c-b4ef-2c67b718d525",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:oZSZUfFdk8ap8wdRl5o97",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/6899"
+    }
+  ],
+  "bcc": [
+    "https://microblog.example/objects/432d4be0-d6bf-4311-b87c-57fcbb041908",
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/7614",
+      "name": "Lin Okonkwo",
+      "inbox": "https://calendar.example/user/ana/inbox"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Group",
+      "id": "urn:uuid:966ed9fc-9d48-407c-beb8-70a66f41e989",
+      "name": "Lin Mbeki",
+      "inbox": "https://relay.example/user/dev/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://relay.example/user/kai/actor/708",
+      "name": "Quinn Balogun",
+      "inbox": "https://files.example/user/mika/inbox"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01MSVN3S7XB1HP7T3AQ85RTYZT",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/9469",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "contentMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "duration": "PT5H7M39S",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/user/quinn/note/f4fd432a-509b-4484-927c-c59e4e0531dc",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/sam/note/416446aa-b1e7-4d8d-9178-3d39f4503ca5"
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:60568a2f-f04c-4710-9aff-679891c19c6a",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/2209"
+    }
+  ],
+  "icon": [
+    "https://photos.example/media/E2z9shr5VYyef6u8atG67.jpg",
+    "https://chat.example/media/xsIY_ueS8srP6mkMqWiG9.jpg",
+    "https://aggregator.example/media/Zabr_0njaJ0FUccJ5cgOs.jpg",
+    "https://relay.example/media/8sHfcmWKWpWT1pVJp8eYu.jpg"
+  ],
+  "image": [
+    "https://social.example/media/cEKuMVJM06D1R031WNCxk.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/HNvoUXRAt32ahuJPwm0ni.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/ana/note/acdc45ca-f737-41db-ba70-699015b79176",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:ana",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/a1e74dd1-3705-4880-a9bb-7a462f790a8e",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Nova's allotment",
+      "latitude": 38.181,
+      "longitude": -84.9393
+    },
+    {
+      "type": "Place",
+      "name": "Quinn's greenhouse",
+      "latitude": 59.0928,
+      "longitude": -56.2597
+    },
+    {
+      "type": "Place",
+      "name": "Xu's allotment",
+      "radius": 125.79,
+      "units": "inches"
+    },
+    {
+      "type": "Place",
+      "name": "Quinn's bench",
+      "latitude": 43.7223,
+      "longitude": 13.9681
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": [
+    "https://chat.example/note/3201",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/lPYtn-PVOvKfeWfOkfFn7",
+      "name": "seedlings",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "published": "2023-08-19T14:17:32Z",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-07-24T17:00:42Z",
+  "to": [
+    "https://social.example/actor/01MJA99HBZPYDPCE6ZHFMK42TG",
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/actor/7193",
+      "name": "Dev Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:relay.example:users:ana"
+    }
+  ],
+  "updated": "2024-08-25T21:38:22Z",
+  "url": [
+    "https://files.example/note/KiJgxvZQVlk8rsv2cMt3U",
+    "https://calendar.example/note/01MHDE6MS40RZ1EN2XF6TZ03XZ",
+    "https://relay.example/note/01MVDD708W5HAJDY7KVFZ5RZDF"
+  ],
+  "contextHistory": "https://chat.example/conversations/Flt4vSHxR-FMJA5oE8E5U",
+  "interactionPolicy": {
+    "canLike": {
+      "automaticApproval": "as:Public"
+    },
+    "gts:canReply": {
+      "automaticApproval": "https://chat.example/followers/mrCodm0x-ihuKeHdoSVAe",
+      "manualApproval": "as:Public"
+    }
+  },
+  "fep171b:canReply": [
+    "https://chat.example/followers/By5vci70ooRZfyj1c9lyZ",
+    "https://chat.example/actors/6etnw8_iYtH-_l9F7vWBh"
+  ]
+}

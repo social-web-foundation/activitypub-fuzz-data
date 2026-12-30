@@ -1,0 +1,160 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/undo/8785",
+  "type": [
+    "Undo",
+    "Activity",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Application",
+      "id": "https://chat.example/objects/540f1dfb-d7c3-4e9b-a3f5-0e6ecc554a33",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "mika",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/01H7JJMP368Q57G1J0R5QSMGR5",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "ana"
+    }
+  ],
+  "altitude": -30.6293,
+  "attachment": {
+    "type": "Document",
+    "id": "https://files.example/user/dev/note/78138921-e97c-498a-b10f-5f9a8079b042"
+  },
+  "attributedTo": [
+    "https://photos.example/user/dev/actor/91f33ffa-a60a-493e-9092-cfed03eab84c",
+    "https://relay.example/objects/b6917535-d0cc-400c-a83b-1758776421de"
+  ],
+  "audience": {
+    "type": "Person",
+    "id": "https://files.example/user/sam/actor/7018",
+    "name": "Sam Dlamini",
+    "preferredUsername": "mika",
+    "inbox": "https://photos.example/user/xu/inbox"
+  },
+  "bcc": [
+    "https://chat.example/objects/3fcf96ff-5c60-4410-a3c6-9edc45ba1d93",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:9d2f6ca6-78af-4699-8ec4-01cb7deeea10",
+      "name": "Nova Okafor"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/actor/0d1995cc-7c2c-4dc9-a254-a69f74806ff7",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/136",
+      "mediaType": "text/plain"
+    }
+  ],
+  "cc": "https://relay.example/user/mika/actor/548612b9-0e89-4da7-9740-c5c0afee38a6",
+  "context": {
+    "type": "Page",
+    "id": "did:key:zgwVqAp7rDh1qCtL5OC2ne",
+    "name": "harvest"
+  },
+  "duration": "PT8H11M55S",
+  "endTime": "2021-02-24T15:34:10Z",
+  "generator": {
+    "type": "Article",
+    "id": "https://calendar.example/note/7382",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/F9x7C6Feg_2h4dneDuIK5.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/aDra-EXaBkCt7NI2A4q2x.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": "https://chat.example/media/QsHOm9xcVsNWbW3PCfBiu.jpg",
+  "inReplyTo": "https://relay.example/undo/8785",
+  "location": {
+    "type": "Link",
+    "href": "https://relay.example/place/weW6S3HHjHcq3w02-AOfL",
+    "mediaType": "image/jpeg",
+    "rel": "canonical"
+  },
+  "mediaType": "image/png",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": "https://aggregator.example/user/rio/undo/8785",
+  "preview": [
+    "https://objectstorage.example/user/dev/undo/8d439492-cfb7-4c9b-b5fd-bbef17a42002",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/lin/undo/c6ce8725-4a0d-495f-8ba3-be58b6b8cb99",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "published": "2020-10-09T04:03:24Z",
+  "result": [
+    "https://social.example/user/mika/undo/8785",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/objects/75f21b56-194d-4ab1-b21a-769ce8172db8",
+      "name": "vermiculture"
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2020-11-07T09:28:36Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/sam/hashtag/37783ddb-7faf-4fc1-9983-800d829b61d0",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:sam",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "to": [
+    "https://microblog.example/objects/70a7fb87-29be-42af-9056-2f828198b53b",
+    {
+      "type": "Person",
+      "id": "urn:uuid:e8d42427-73ac-4f1e-aada-dc18f8784be1",
+      "name": "Xu Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01JPN0X8MH7TBY1GSWSYYS5DMR",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "updated": "2026-06-21T01:55:01Z",
+  "url": [
+    "https://objectstorage.example/user/kai/undo/94938c0f-ebc0-4b9d-85d5-f6eb99bf849a",
+    "https://objectstorage.example/objects/5e44971b-8254-498a-ab44-c05c2ce6de1e"
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

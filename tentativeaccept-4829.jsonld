@@ -1,0 +1,216 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:relay.example,2025:tentativeaccept/4829",
+  "type": [
+    "TentativeAccept",
+    "Accept",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Application",
+      "id": "https://calendar.example/user/xu/actor/3a4aac93-99b9-4e49-a0ef-327b365b8664",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "mika",
+      "inbox": "https://microblog.example/user/kai/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "tag:objectstorage.example,2024:actor/131",
+      "name": "Kai Okonkwo",
+      "inbox": "https://aggregator.example/user/rio/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/user/lin/actor/685ac882-b577-4543-85d3-98e1f7fe78f2",
+      "name": "Sam Mbeki",
+      "inbox": "https://relay.example/user/ana/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://photos.example/user/mika/actor/93372dde-06f9-49fd-9624-8cfdf55ece02",
+      "name": "Rio Okonkwo"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Person",
+      "id": "https://chat.example/user/dev/actor/c564ee23-a6b9-4b57-86e7-0f2db368624c",
+      "name": "Kai Balogun",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Group",
+      "id": "https://social.example/objects/fb402211-3120-4bd7-8391-287dab35889c",
+      "name": "Sam Balogun"
+    }
+  ],
+  "cc": [
+    "https://gateway.example/actor/2147",
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/objects/64741192-83f7-4a9d-8d13-b8a203719148",
+      "name": "Sam Mbeki",
+      "preferredUsername": "xu",
+      "inbox": "https://objectstorage.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/kai/actor/53e3b01c-a1bf-4500-80e4-6f2609218b40",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "duration": "PT5H9M9S",
+  "endTime": "2024-07-20T11:08:32Z",
+  "generator": [
+    "urn:uuid:879e2b43-5f65-48fd-a0ab-cffb7e8b276e",
+    {
+      "type": "Article",
+      "id": "tag:objectstorage.example,2025:note/7851",
+      "name": "harvest",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:79dd0bfa-acdd-4c96-9ed0-bb29937a6571",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/CAXzfzS__GUMLpE82kbWt.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/TokAwJO8iMB0P39pX_1vS.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    "https://calendar.example/media/SQKEIavN4mhe9gIXmKMF7.jpg",
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/lo5Syfjfj1sT8k_BGEhtW.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "tag:objectstorage.example,2026:tentativeaccept/4829",
+    {
+      "type": "Link",
+      "href": "https://relay.example/tentativeaccept/l3Way3x1jwkWsxoCkDF2X",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:55b07e06-b90c-4d05-b96e-15de6ef613a9",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/01NBW4BG0CDB5390XRHYJRH8PC",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "did:key:zBYMwxXkHyBcumnnQScKmN",
+    "mediaType": "audio/mpeg"
+  },
+  "mediaType": "text/html",
+  "origin": [
+    "tag:aggregator.example,2025:tentativeaccept/4829",
+    "https://microblog.example/tentativeaccept/I9nxEURUPD4mv4WVhz62S",
+    "tag:microblog.example,2024:tentativeaccept/4829",
+    "https://social.example/tentativeaccept/oRKYkjVtxZj9YtksUn2SB"
+  ],
+  "result": {
+    "type": "Link",
+    "href": "did:web:chat.example:users:mika",
+    "mediaType": "text/html"
+  },
+  "startTime": "2025-02-09T02:21:46Z",
+  "to": [
+    {
+      "type": "Person",
+      "id": "did:key:z16uoJmUCNWlWKku1vdJOe",
+      "name": "Nova Okonkwo"
+    },
+    {
+      "type": "Person",
+      "id": "https://photos.example/user/kai/actor/1d34af80-da5c-42dd-a7ec-e85c20b1084b",
+      "name": "Dev Mbeki",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/actor/XDUqbkj8aIK7ZU3Q1dEI-",
+      "name": "Lin Mbeki",
+      "preferredUsername": "quinn",
+      "inbox": "https://calendar.example/user/ana/inbox"
+    }
+  ],
+  "updated": "2022-03-25T04:56:06Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/tentativeaccept/01G3SY50X52W80VE3DA6NBDT7N",
+      "attributedTo": [
+        {
+          "type": "Link",
+          "href": "https://microblog.example/actor/01JMMDDJF47HWVXH5A928H57MT",
+          "mediaType": "image/jpeg"
+        },
+        {
+          "type": "Link",
+          "href": "https://social.example/actor/01M11TEXQJWKCBQM3AEJEKSZZB",
+          "mediaType": "image/jpeg"
+        },
+        {
+          "type": "Link",
+          "href": "https://social.example/actor/7118",
+          "mediaType": "application/ld+json",
+          "rel": "enclosure"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:846c277b-897b-4b34-adb4-46daa1370229",
+          "mediaType": "text/plain"
+        }
+      ],
+      "height": 5219,
+      "hreflang": "en",
+      "nameMap": {
+        "fr": "Seedlings harden off in the cold frame until June. (fr)",
+        "ga": "Seedlings harden off in the cold frame until June. (ga)"
+      }
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:tentativeaccept/4829",
+      "height": 913,
+      "preview": {
+        "type": "Note",
+        "id": "https://photos.example/note/CPLemVFSrF2C9iR41q0cn",
+        "name": "seedlings"
+      },
+      "rel": "https://microblog.example/objects/9710f53f-63dd-4e28-81ff-c68f149e0a09"
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

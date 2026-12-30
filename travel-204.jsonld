@@ -1,0 +1,173 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "TravelAction": "https://schema.org/TravelAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/user/quinn/travel/204",
+  "type": [
+    "Travel",
+    "TravelAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://photos.example/objects/dd69ee6d-8f69-44cf-be29-712710795dbd",
+    "mediaType": "audio/mpeg",
+    "rel": "preview"
+  },
+  "altitude": 11.8916,
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "tag:microblog.example,2024:note/5270",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/dev/note/c1e60be7-24fa-4e0e-a8a6-5233584dcd5c",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Page",
+      "id": "tag:relay.example,2024:note/4662"
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/5619",
+      "name": "polytunnel",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "attributedTo": "https://objectstorage.example/actor/2752",
+  "audience": "did:key:zaD1V2SfAIUvffuuTHzr0S",
+  "bcc": "as:Public",
+  "bto": [
+    {
+      "type": "Service",
+      "id": "https://photos.example/user/kai/actor/c6e1da94-5d94-4d88-8bae-72dadc9b0714",
+      "name": "Sam Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/4909",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/c1XV3s8SWZYtTSrsFt3DN.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/Bfu6hEDkqMYGJTERTv_Xi.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/g0QF2fgXh1fWXj7dnRA4G.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/gNQAZ_cRPC66XslYL1VwW.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/tiuallxqacd-IWkeI1P7q.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/MS8FqAhwhp0JM6J7OeegQ.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/FpaGv6PTo9uN4IHbyelMp.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "instrument": "did:key:zjYUgYPiNo0IhfaTSU05nl",
+  "location": [
+    "urn:uuid:11a32136-3660-4c60-9a06-54985d2dbf84",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/rio/place/8300f665-8300-4804-a6ea-ef41415dcda0",
+      "rel": "webmention"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "origin": [
+    "did:web:objectstorage.example:users:quinn",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/dev/note/766a3683-89a3-4bb0-a077-8086d4a4f377",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/travel/Q3lGLAS7NuQzk5Rx9s2-S",
+      "rel": "webmention"
+    }
+  ],
+  "preview": "urn:uuid:f4c3f651-9d14-499b-ae35-a60f571a6937",
+  "published": "2024-03-23T16:03:52Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:photos.example,2024:collection/204"
+  },
+  "summaryMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:files.example,2026:actor/9942",
+      "name": "Sam Balogun",
+      "hreflang": "fr",
+      "mediaType": "image/png",
+      "rel": "https://gateway.example/mention/P2TjlMxJ8jKBZ85uTykm2"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/mika/hashtag/204",
+      "name": "#orchard"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/travel/9f63ed2f-d72b-43a6-a4f8-efb82b6047c0",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/travel/204"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/travel/01HEBQRWFRZX0JHE31PHBDFN6Q",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "to": [
+    "https://aggregator.example/actor/01NEW76DA3VDD9JXG2F5VAGGJN",
+    "https://photos.example/user/mika/actor/c894da16-0b3f-4fe0-9ecb-1591ecf0988e",
+    "https://chat.example/user/lin/actor/d0e3496e-8577-4f64-8fb3-8857e1697d3d"
+  ],
+  "updated": "2026-11-21T22:56:12Z",
+  "url": "https://microblog.example/travel/gsh44RQkT2-BDVPHORFPz",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

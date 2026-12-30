@@ -1,0 +1,147 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://objectstorage.example/dislike/6774",
+  "type": "Dislike",
+  "actor": {
+    "type": "Application",
+    "id": "https://calendar.example/actor/01JGZ2SDTX1XHS90TKKNH8J2N0",
+    "name": "Nova Okafor",
+    "preferredUsername": "dev"
+  },
+  "audience": [
+    "https://calendar.example/user/mika/actor/5893",
+    {
+      "type": "Person",
+      "id": "did:web:microblog.example:users:nova",
+      "name": "Ana Balogun",
+      "inbox": "https://files.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/Rsqu8GEvNTDM29dAl6BTV",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/dev/actor/4081",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/dev/actor/ed5ba99a-374b-461e-af74-ba80f8b30d79",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:nova",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bto": "as:Public",
+  "duration": "PT4H40M20S",
+  "endTime": "2023-08-13T01:35:03Z",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "https://social.example/objects/e5eb6f88-ec01-41a3-9d01-0c371d23bf66",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/lin/dislike/6774",
+      "mediaType": "text/plain"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://gateway.example/media/Q8VTS16da2KJDqk_SwS6s.jpg",
+    "mediaType": "image/png"
+  },
+  "image": {
+    "type": "Link",
+    "href": "https://social.example/media/BBd9pf4FJtfG5X74EmOR0.jpg"
+  },
+  "inReplyTo": [
+    "https://social.example/user/xu/dislike/6774",
+    "https://gateway.example/dislike/c4oDh-JkJaiq-TXw8Vvls"
+  ],
+  "mediaType": "image/png",
+  "origin": "https://photos.example/dislike/01EQV6SY6Y13S60VVTJ31WNF8Q",
+  "preview": [
+    "https://gateway.example/objects/256dac15-1674-4e49-bbf9-4ce0b650d692",
+    {
+      "type": "Note",
+      "id": "did:web:relay.example:users:dev"
+    }
+  ],
+  "published": "2026-12-12T23:41:58Z",
+  "replies": "https://relay.example/objects/a48a20c1-8d37-4613-be27-650051ba10ca",
+  "result": [
+    "urn:uuid:d497e030-2ac4-4e65-94f1-b4e18922ee43",
+    {
+      "type": "Note",
+      "id": "tag:calendar.example,2025:note/2574",
+      "name": "perennials"
+    }
+  ],
+  "summaryMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "mi": "Seedlings harden off in the cold frame until June. (mi)"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://relay.example/objects/e7e07ec4-f464-4784-bebd-a533c7bfd292",
+    "name": "Rio Okonkwo",
+    "attributedTo": {
+      "type": "Link",
+      "href": "https://social.example/actor/01FPFJPG71RMH1NWD1G2FTRTWQ",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    },
+    "height": 6705,
+    "preview": [
+      "did:key:zfwA3XGnebBKQt8hdYB5WO",
+      "https://calendar.example/mention/ixCMaij6LK48oEbKFTjV-",
+      "https://files.example/mention/RLNOv8iHyfqYxKZjjk5iJ",
+      "https://objectstorage.example/mention/IZs60GYc73Zx5ujwscCBd"
+    ]
+  },
+  "to": [
+    "https://social.example/user/kai/actor/629433cf-adec-45ba-8963-fde750d0de25",
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/01JRYXQVDGZ0BGBBFE8C1HS439",
+      "name": "Mika Dlamini"
+    }
+  ],
+  "url": [
+    "https://files.example/objects/803854c6-021c-4231-a953-1680afec51f7",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/dislike/3b566770-086a-4c4a-8ffe-cd864db76128",
+      "attributedTo": [
+        {
+          "type": "Group",
+          "id": "urn:uuid:f0edbaca-669e-4afe-aaa7-2e790563163b",
+          "name": "Lin Mbeki",
+          "preferredUsername": "kai"
+        },
+        {
+          "type": "Link",
+          "href": "https://files.example/objects/97d320e4-8499-457a-8fb8-03d106cc7a9c",
+          "mediaType": "image/jpeg"
+        }
+      ],
+      "height": 5438,
+      "mediaType": "video/mp4"
+    }
+  ],
+  "undoActivity": "https://photos.example/undo/OiaheGPc5kc1Z2a8U4Bwk"
+}

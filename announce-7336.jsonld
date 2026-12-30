@@ -1,0 +1,215 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ShareAction": "https://schema.org/ShareAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/announce/LoTd3BRxah2MugZvL67OO",
+  "type": [
+    "Announce",
+    "ShareAction"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/4222",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/5597",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/9969",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/f47803dc-22b4-4cb6-9762-31877a28c599",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:872bb84c-7e4e-4279-bdf8-903fca4831a0",
+      "name": "Mika Balogun",
+      "inbox": "https://photos.example/user/rio/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/01N7SR241J1ETWRJP196822RHB",
+      "name": "Dev Dlamini",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://chat.example/actor/01H9MMHH5R5X63MBMFN6B8NM4Q",
+    "mediaType": "image/jpeg"
+  },
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/xu/actor/83"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:30530d9a-7c8b-4532-a41f-a7d91f6ca26b",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bto": "as:Public",
+  "contentMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "endTime": "2023-03-14T09:43:52Z",
+  "generator": {
+    "type": "Document",
+    "id": "https://calendar.example/user/nova/note/8883",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "icon": [
+    "https://files.example/media/dhqwwHAb34r88wo7dvpID.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/WUs7tI0TZkkE_4SQbOwlU.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/MOcDKDpQYEupD9QPlH2R9.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://gateway.example/user/ana/announce/35b94e0e-88e2-447e-855e-6569276974b8",
+    "https://aggregator.example/announce/01J6B3MW3J61HMT8YKPN40ZRPD",
+    "urn:uuid:e2606d42-acb9-4422-9ac6-62bfea55089d"
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "did:plc:POcICEPt3NJjSHB2OBYfa",
+    "mediaType": "text/plain"
+  },
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    "https://calendar.example/announce/01H6N8KZV6WC7GWJ3PK0YP8GC9",
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/nova/note/6015",
+      "name": "apiary",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "origin": [
+    "did:web:social.example:users:mika",
+    {
+      "type": "Document",
+      "id": "tag:chat.example,2026:note/6868"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/01JWPGERNS4P6TANQQ8RARD6S0",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:lXabgpxa0RR5MbSgHsLcw"
+    }
+  ],
+  "published": "2025-04-26T05:03:51Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/collection/dmks97Nb1YKWRP34hQioa"
+  },
+  "result": {
+    "type": "Page",
+    "id": "tag:calendar.example,2026:note/5697",
+    "name": "vermiculture",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://photos.example/actor/wEW1W-uCK4C2eyXlPTZ23",
+      "name": "Ana Balogun",
+      "attributedTo": "https://aggregator.example/actor/l8k_7KMS7YcCub2ZNpYFI",
+      "hreflang": "de",
+      "preview": [
+        {
+          "type": "Page",
+          "id": "did:plc:zAaaq0iyyLopKxqw1W43n",
+          "content": "Compost turning day falls on the first Saturday of May."
+        },
+        {
+          "type": "Note",
+          "id": "urn:uuid:3988717d-a94e-4951-ad31-b22bf1afacd8"
+        },
+        {
+          "type": "Article",
+          "id": "https://files.example/objects/a50f33af-08a8-4637-a8e9-3b7c03c6ec8e",
+          "name": "perennials"
+        }
+      ],
+      "rel": "https://photos.example/mention/NR4hKN0QpYSfUTYo6l3-o"
+    },
+    {
+      "type": "Note",
+      "id": "tag:gateway.example,2025:hashtag/7336",
+      "name": "#vermiculture"
+    }
+  ],
+  "target": [
+    {
+      "type": "Note",
+      "id": "tag:social.example,2026:note/4989",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://social.example/user/mika/note/41244126-8040-4127-924c-14890ebf89a8",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/xu/note/e50de289-9319-4a02-9758-4053b086c733"
+    }
+  ],
+  "to": [
+    "https://files.example/actor/RooxlqGJZMlq5TEUl3Ila",
+    {
+      "type": "Service",
+      "id": "https://calendar.example/user/kai/actor/380892e9-3fd5-4dd6-822c-5e7a1b03377a",
+      "name": "Mika Balogun",
+      "preferredUsername": "dev",
+      "inbox": "https://relay.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:5dbbd737-434f-4cc1-a824-334879bed91e",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "updated": "2020-06-24T18:18:14Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

@@ -1,0 +1,124 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://calendar.example/follow/01FZ1QAZKPWEYSVKCPWYFFGQVR",
+  "type": "Follow",
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/user/dev/actor/b72a1917-ff1b-4dd0-87a7-c041c08ae5db",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/iASJ0ySPgij7egZF0_KOO",
+      "name": "Ana Mbeki",
+      "preferredUsername": "xu"
+    }
+  ],
+  "altitude": 9.7131,
+  "attachment": [
+    "urn:uuid:7ec2f50d-8648-45c1-a5f2-bc370f977ead",
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:follow/8754",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "attributedTo": "tag:relay.example,2026:actor/4093",
+  "cc": {
+    "type": "Service",
+    "id": "https://gateway.example/user/nova/actor/eea3799a-6140-44e7-8e09-47422caf12fe",
+    "name": "Ana Okafor",
+    "preferredUsername": "quinn"
+  },
+  "context": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:6fc6066b-11b3-4b3a-a035-0d008d7ed504",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/follow/8754"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://calendar.example/media/7ynI5DveuwUElCSIRKk_h.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "tag:files.example,2026:follow/8754",
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/46iCYNhq8urRRRiI06SCa"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/follow/8754",
+      "rel": "preview"
+    }
+  ],
+  "instrument": "https://chat.example/user/sam/follow/eed2270b-4feb-40ee-bad2-7048f75c130e",
+  "location": "https://calendar.example/objects/2c5e618c-2c7d-4ccf-a64e-8731c712c216",
+  "mediaType": "image/jpeg",
+  "object": [
+    "https://objectstorage.example/follow/8754",
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/01FYT816SXB07AWDC774RNQ7QH",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/follow/8754",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "origin": [
+    "did:web:files.example:users:kai",
+    {
+      "type": "Note",
+      "id": "urn:uuid:e1b9064a-4d58-4227-8136-aa09406880e2"
+    }
+  ],
+  "result": [
+    "https://aggregator.example/objects/710c7ebf-9a0c-4886-b551-7185f7c81863",
+    {
+      "type": "Note",
+      "id": "did:key:zsRqmHJH7G3rJAdBoa9qGc",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "startTime": "2019-08-03T07:46:08Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    "urn:uuid:4ff951ed-7488-49cc-863c-ce2b2cc13e87",
+    {
+      "type": "Note",
+      "id": "tag:microblog.example,2026:hashtag/8754",
+      "name": "#polytunnel"
+    }
+  ],
+  "target": "tag:social.example,2024:follow/8754",
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/363",
+      "name": "Rio Mbeki",
+      "inbox": "https://social.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/lin/actor/f4d79a17-a6e9-4369-8270-22bb2d9907ca"
+    }
+  ],
+  "updated": "2026-10-01T15:01:58Z",
+  "rejectActivity": "https://gateway.example/reject/B8Ge-e6J41u22ppPvUEQh"
+}

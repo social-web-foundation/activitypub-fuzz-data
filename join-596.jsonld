@@ -1,0 +1,150 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "JoinAction": "https://schema.org/JoinAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/join/01KY7A5MAE08AMBD9EKNJEMTV6",
+  "type": [
+    "Join",
+    "JoinAction"
+  ],
+  "altitude": -42.0256,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/objects/72a24b30-7ef4-4a24-b3d5-fde638b2a66b"
+    },
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/01G3EYNWKDF108E2JXGCMYEJBV",
+      "name": "vermiculture"
+    }
+  ],
+  "attributedTo": {
+    "type": "Person",
+    "id": "urn:uuid:f638ea23-2d39-4374-957e-dce0afb3d1df",
+    "name": "Kai Dlamini",
+    "inbox": "https://social.example/user/mika/inbox"
+  },
+  "audience": [
+    "https://social.example/user/lin/actor/7739",
+    {
+      "type": "Service",
+      "id": "did:web:files.example:users:rio",
+      "name": "Lin Dlamini",
+      "inbox": "https://calendar.example/user/xu/inbox"
+    }
+  ],
+  "bcc": [
+    "urn:uuid:e0522c57-b17f-42dd-9353-d3eec9c10f4c",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/4GDMnvvosf7VVeuTFB1s-",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Service",
+      "id": "https://photos.example/objects/bd239ecf-ba01-43a1-8237-a3b30ed2fded",
+      "name": "Kai Dlamini",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/7618",
+      "mediaType": "text/plain"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": {
+    "type": "Page",
+    "id": "tag:gateway.example,2025:note/8325",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "endTime": "2023-02-23T18:39:34Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/41c8c381-7175-4a03-9c59-3c9a49358501",
+    "mediaType": "image/png"
+  },
+  "image": [
+    "https://files.example/media/9_3V09iQfIaxtlacw398o.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/rc123YDG485d-y1uSnUR8.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/7jfQr5QnBIfMqcqicdvGd.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Article",
+    "id": "https://chat.example/user/lin/note/6815",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "instrument": {
+    "type": "Link",
+    "href": "https://objectstorage.example/join/596",
+    "mediaType": "text/html"
+  },
+  "location": [
+    "https://calendar.example/place/596",
+    {
+      "type": "Link",
+      "href": "https://relay.example/place/596"
+    }
+  ],
+  "mediaType": "text/html",
+  "object": {
+    "type": "Link",
+    "href": "https://gateway.example/objects/c8becb22-288c-4a11-bfe9-052c41ab20b4",
+    "mediaType": "text/plain",
+    "rel": "preview"
+  },
+  "origin": "tag:aggregator.example,2025:join/596",
+  "published": "2021-08-13T13:21:21Z",
+  "replies": "https://gateway.example/objects/0c615b03-1861-45a5-ad63-d9f84a01a416",
+  "result": [
+    "tag:files.example,2024:join/596",
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:dev",
+      "mediaType": "text/html"
+    }
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "summaryMap": {
+    "de": "Seedlings harden off in the cold frame until June. (de)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "tag": [
+    "https://aggregator.example/hashtag/596",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/rio/hashtag/596",
+      "name": "#seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2025:hashtag/596"
+    }
+  ],
+  "to": [
+    "https://social.example/objects/a6cd34d8-4c47-4871-b815-a176ab6fb2ab",
+    "https://chat.example/actor/01KYXMEJ868C494KTA3HYEMGYS"
+  ],
+  "updated": "2026-01-06T18:38:22Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

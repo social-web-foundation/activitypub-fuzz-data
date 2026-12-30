@@ -1,0 +1,141 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LeaveAction": "https://schema.org/LeaveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/user/nova/leave/fbada833-a9db-4ade-b873-257f8fe973e5",
+  "type": [
+    "Leave",
+    "LeaveAction"
+  ],
+  "actor": [
+    "urn:uuid:93161514-0c48-4311-b261-80b109542c66",
+    {
+      "type": "Person",
+      "id": "https://files.example/user/quinn/actor/8608",
+      "name": "Sam Mbeki",
+      "preferredUsername": "ana",
+      "inbox": "https://objectstorage.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/a415307e-f62b-4859-a120-a7c904b1b15f",
+      "mediaType": "text/plain"
+    }
+  ],
+  "altitude": -37.3402,
+  "attachment": [
+    "did:plc:TLrF4cfgI6Jl7QAprDQwI",
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/545",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "https://social.example/objects/6866453a-f8fb-40f9-b84e-a2c790917240",
+      "name": "Rio Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01NBT5K50XDM6H9N6MNQ1FKGA2"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:06cc716c-7f82-465b-84a9-9b8ab6547109"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/quinn/actor/6131"
+    }
+  ],
+  "cc": "did:key:zjgqnCXAABJkR4sMq6QCgO",
+  "content": "The collective votes on new plots every equinox.",
+  "duration": "PT10H51M48S",
+  "endTime": "2020-07-25T18:06:53Z",
+  "icon": [
+    "https://objectstorage.example/media/Kn0zlPMO9IlYFoE98wLAg.jpg",
+    "https://chat.example/media/2UXoPJqw8pqKpvYYOl-sc.jpg",
+    "https://objectstorage.example/media/R98o_8aqJm7_T2ay6d25p.jpg",
+    "https://chat.example/media/su3EpxwH-_ob_q2lxRgS0.jpg"
+  ],
+  "image": [
+    "https://social.example/media/2aUmUwdvGjAsi1_VgpA54.jpg",
+    "https://social.example/media/DDS0atJRRAftWcYHwSbHq.jpg"
+  ],
+  "inReplyTo": [
+    "https://photos.example/leave/01HVJZQB3A8G2SJPG5PR6BSK5G",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/8059",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "https://microblog.example/place/01JA8CPZSA1CEF469PXRY31RRZ",
+    "mediaType": "audio/mpeg",
+    "rel": "alternate"
+  },
+  "nameMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "object": [
+    "https://files.example/leave/01HH4JPF1ZDQ10T4BP2DPKSMVD",
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:leave/1325",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "origin": {
+    "type": "Note",
+    "id": "tag:photos.example,2024:note/8477",
+    "name": "greenhouse"
+  },
+  "preview": "https://files.example/leave/01FFNHGT6R05W7VKQE0FK4HYWF",
+  "published": "2022-02-13T00:46:22Z",
+  "replies": "https://photos.example/collection/01JB5VY0V6MYTKVMMSQAFQXZA8",
+  "result": [
+    "tag:aggregator.example,2026:leave/1325",
+    {
+      "type": "Link",
+      "href": "https://files.example/leave/jBM7cEss3fuoApCa9pwh3",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2024-03-09T20:38:53Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "target": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:2f587f3a-7ab3-4822-935f-32503914a172",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/01JRA5K1NST7FWW59CJM524WDF",
+      "name": "seedlings"
+    }
+  ],
+  "to": "https://aggregator.example/actor/2085",
+  "updated": "2025-11-17T23:06:28Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

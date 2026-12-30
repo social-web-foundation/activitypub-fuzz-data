@@ -1,0 +1,203 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "https://microblog.example/user/nova/group/6727",
+  "type": [
+    "Group",
+    "vcard:Group"
+  ],
+  "attributedTo": [
+    {
+      "type": "Person",
+      "id": "https://photos.example/actor/67cuGVwKunmjQkHda7pJ2",
+      "name": "Lin Mbeki"
+    },
+    {
+      "type": "Service",
+      "id": "https://calendar.example/actor/1599",
+      "name": "Sam Okafor",
+      "inbox": "https://social.example/user/kai/inbox"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:actor/9615",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/xu/actor/4131"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": [
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:sam",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/actor/d771e8bf-49b3-436c-a349-39cbeaab4aab"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/V-AQL45gYjVrkwBRa345-",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/sam/actor/5c10ad8e-7505-4716-b36b-5bc7f405b04b"
+    }
+  ],
+  "contentMap": {
+    "fr": "Seedlings harden off in the cold frame until June. (fr)",
+    "mi": "Seedlings harden off in the cold frame until June. (mi)"
+  },
+  "context": {
+    "type": "Link",
+    "href": "https://microblog.example/group/Wqr_psoSOq8JIPsEZRN5T",
+    "rel": "webmention"
+  },
+  "duration": "PT10H14M44S",
+  "endTime": "2024-08-07T13:12:50Z",
+  "followers": "tag:calendar.example,2025:group/6727",
+  "following": "https://photos.example/group/6727",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/ELFZCFPNjwNHAyqq0zkaw.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/27zp6qs8xRH356C7E41BO.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/group/01Q2TQ8GTE5HDS63GQFQ0BMG4T"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/group/6727",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/2f19a310-0a95-4d4c-bc60-a8e3598e5741",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/rio/group/6727",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "inbox": "https://gateway.example/group/6727",
+  "liked": "urn:uuid:a07cc4d1-470d-43a2-a482-d700beac1afb",
+  "likes": "https://gateway.example/user/lin/group/6727",
+  "location": {
+    "type": "Place",
+    "name": "Rio's bench",
+    "latitude": 6.0344,
+    "longitude": 15.7321
+  },
+  "mediaType": "text/plain",
+  "nameMap": {
+    "de": "Seedlings harden off in the cold frame until June. (de)",
+    "mi": "Seedlings harden off in the cold frame until June. (mi)"
+  },
+  "preview": [
+    "tag:chat.example,2025:group/6727",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/lin/group/6727",
+      "mediaType": "image/png"
+    }
+  ],
+  "published": "2020-10-04T05:30:25Z",
+  "shares": "https://chat.example/user/quinn/group/ffc8eb25-1e95-4e94-86da-df75273080b9",
+  "streams": "https://microblog.example/group/6727",
+  "to": [
+    "tag:chat.example,2026:actor/29",
+    {
+      "type": "Application",
+      "id": "did:plc:CetjzBn4XEPe7DBa6p0nG",
+      "name": "Mika Dlamini",
+      "preferredUsername": "mika",
+      "inbox": "https://chat.example/user/lin/inbox"
+    }
+  ],
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/group/01KPBN0B2METNC3D915C9S4TCN",
+      "attributedTo": [
+        "https://aggregator.example/actor/01FH9JG931ESG4N2CV9XQPRPJW",
+        "https://files.example/user/lin/actor/607ad1ad-8e61-46c1-9763-605eb2c1105a"
+      ],
+      "rel": "https://gateway.example/user/nova/link/518b95e2-1fbe-4ee6-8d1e-531d4050bd0a",
+      "width": 2649
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/xu/group/817b1970-a033-4027-a047-7b50b7d99d79",
+      "preview": [
+        "https://gateway.example/link/01N9VN3W0JYETM1AH5YW9QNAW6",
+        {
+          "type": "Note",
+          "id": "did:plc:vAm0wai2NBAqTXXaXt66l",
+          "name": "greenhouse"
+        },
+        {
+          "type": "Link",
+          "href": "tag:microblog.example,2025:link/6727"
+        }
+      ],
+      "rel": "https://files.example/user/sam/link/e6aedb51-a804-4743-897a-15a94fd8be4c"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:a9e45a50-8454-4ba6-afc2-8acf436127d5",
+      "preview": "https://social.example/link/GdM8Ol6ECScud-1wDLIid",
+      "width": 758
+    }
+  ],
+  "vcard:hasFN": "Lin Balogun",
+  "vcard:hasEmail": "mailto:sam@aggregator.example",
+  "vcard:hasTelephone": {
+    "type": [
+      "vcard:Home",
+      "vcard:Cell"
+    ],
+    "vcard:hasValue": "tel:+1-555-0107"
+  },
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Work",
+      "vcard:Pref"
+    ],
+    "vcard:street-address": "1774 Larch Ave",
+    "vcard:locality": "Riverton",
+    "vcard:region": "ON",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "55421"
+  },
+  "vcard:hasNickname": "sam",
+  "assertionMethod": [
+    {
+      "id": "https://microblog.example/user/nova/group/6727#assertion-key",
+      "type": "Multikey",
+      "controller": "https://microblog.example/user/nova/group/6727",
+      "publicKeyMultibase": "z6Mkp2uQYTmoBwpxsYooD766gQuT6QBPXJzjNuSvdXkcAXsq"
+    }
+  ]
+}

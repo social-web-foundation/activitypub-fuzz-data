@@ -1,0 +1,140 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany"
+  ],
+  "id": "https://microblog.example/event/01J0PQ407WQMY3H1WHG8VYS6R4",
+  "type": "Event",
+  "attributedTo": "did:web:gateway.example:users:kai",
+  "audience": [
+    {
+      "type": "Application",
+      "id": "https://microblog.example/user/dev/actor/8958",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/6731",
+      "name": "Quinn Okonkwo",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/y-iLuMWu5FD13I_L1F1hb",
+      "name": "Xu Balogun"
+    },
+    {
+      "type": "Person",
+      "id": "tag:files.example,2025:actor/6115",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "dev",
+      "inbox": "https://social.example/user/rio/inbox"
+    }
+  ],
+  "bto": {
+    "type": "Organization",
+    "id": "https://gateway.example/actor/3054",
+    "name": "Sam Dlamini",
+    "preferredUsername": "ana",
+    "inbox": "https://objectstorage.example/user/mika/inbox"
+  },
+  "cc": [
+    "https://aggregator.example/user/rio/actor/4584",
+    "https://calendar.example/actor/t71HCnBdnUU0YqxMu85kp",
+    "https://objectstorage.example/actor/ikGVwwHGx_34Qhhi0eDvM"
+  ],
+  "context": [
+    "https://aggregator.example/event/7764",
+    {
+      "type": "Note",
+      "id": "did:plc:Clxkqfjo2MNnLNpBXIMk5",
+      "name": "orchard",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/3cd964ba-062e-48e1-9a83-fdaa6488ef2e",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT9H11M54S",
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/np9AJKMOdJgFYQd2Cxjnx.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/3L3CtFk-5yeMmbd1Aalwl.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/66ZE6S8HY8D1aY1U9b8SW.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/Lne5Zv8BIXIX_cT1JZxrA.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://social.example/objects/5cc7c0bc-13df-4132-8d1d-82b54145df7e",
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/kai/note/4836",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:event/7764",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "preview": [
+    "tag:social.example,2026:event/7764",
+    "did:key:z9BrpkUn6B2r1rWK5ZDhAA",
+    "https://calendar.example/event/7764",
+    "https://gateway.example/user/nova/event/300c60d7-3db8-4537-a2de-7f6e826671b5"
+  ],
+  "published": "2024-03-18T09:41:05Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    "tag:gateway.example,2025:hashtag/7764",
+    "https://social.example/objects/ae6407e0-46c8-4190-a882-75695b6aeb55",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/zD1Z973Y_QwN9mwsvq803",
+      "sensitive": true
+    }
+  ],
+  "updated": "2022-01-24T23:17:06Z",
+  "url": [
+    "https://microblog.example/user/ana/event/2ea5c418-e655-434c-ae9b-f608a6afa695",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/event/b3cf498c-7c4b-4b2c-aa83-8f9bc6c8ab9e",
+      "height": 808,
+      "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+      "preview": [
+        {
+          "type": "Document",
+          "id": "tag:relay.example,2026:note/8195",
+          "content": "Seedlings harden off in the cold frame until June."
+        },
+        {
+          "type": "Note",
+          "id": "https://aggregator.example/user/kai/note/3239",
+          "name": "compost"
+        },
+        {
+          "type": "Article",
+          "id": "https://social.example/note/01K696J55TZQXQKW5CEM5NJ6X7"
+        }
+      ],
+      "rel": "did:web:chat.example:users:kai"
+    }
+  ]
+}

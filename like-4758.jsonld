@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LikeAction": "https://schema.org/LikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/like/H2kNqWrUG5X2_NVWSmQN0",
+  "type": [
+    "Like",
+    "LikeAction"
+  ],
+  "attributedTo": [
+    "https://photos.example/actor/01G3BEWG85WJG0QRPZ7WX3PA7D",
+    {
+      "type": "Group",
+      "id": "did:web:files.example:users:kai",
+      "name": "Mika Balogun"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "urn:uuid:ae1d988a-5713-44f5-a744-752404000823",
+    "mediaType": "video/mp4"
+  },
+  "bcc": "https://calendar.example/user/ana/actor/a85d5f24-da0e-4a37-93ee-3db54236bcd4",
+  "cc": [
+    {
+      "type": "Service",
+      "id": "https://relay.example/objects/d011f6e8-b6ec-4992-9802-e2760dfff549",
+      "name": "Dev Mbeki",
+      "preferredUsername": "xu",
+      "inbox": "https://microblog.example/user/quinn/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://social.example/user/ana/actor/3641",
+      "name": "Dev Mbeki",
+      "inbox": "https://microblog.example/user/nova/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/actor/01N5HE2ES53HAS9XKCCD6XEE62",
+      "name": "Kai Mbeki"
+    },
+    {
+      "type": "Application",
+      "id": "tag:photos.example,2026:actor/7446",
+      "name": "Nova Balogun"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": "https://relay.example/user/quinn/like/074f9710-c21d-4bad-9c89-cf94e009f600",
+  "duration": "PT9H48M15S",
+  "endTime": "2024-08-23T22:45:08Z",
+  "icon": [
+    "https://files.example/media/cjoTza1f-FUM8gMhzC4N3.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/XnLEm-RZBqoxr3G-fdFod.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/iHv4usrP1w-FlPntmarBk.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/z9F1qCKWRj1k2OR3LX4iZ.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "urn:uuid:9c6a422e-2929-44fc-8772-ea4887d9dbd0",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "instrument": [
+    "tag:gateway.example,2025:like/4758",
+    {
+      "type": "Page",
+      "id": "tag:microblog.example,2025:note/280",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:like/4758",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Ana's allotment",
+    "latitude": 44.3379,
+    "longitude": 60.7895,
+    "radius": 1.72,
+    "units": "m"
+  },
+  "mediaType": "audio/mpeg",
+  "object": [
+    {
+      "type": "Page",
+      "id": "https://gateway.example/user/dev/note/52f99da0-2bb6-45f1-9bc4-627e91ca3966",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "tag:social.example,2025:note/6077",
+      "name": "compost",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "origin": [
+    "https://gateway.example/like/ly1FjHeE8QiEEmrsU2DTG",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/like/4758",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "replies": "tag:calendar.example,2024:collection/4758",
+  "result": {
+    "type": "Link",
+    "href": "https://aggregator.example/like/01JCFFSBYQWD6A2ZV5X19CZ1S1",
+    "mediaType": "application/ld+json"
+  },
+  "startTime": "2020-08-21T07:10:05Z",
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/like/01KGG6E7B7B19H6DRXGFQ2Q8YC",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/like/4758"
+    }
+  ],
+  "to": [
+    "https://objectstorage.example/user/xu/actor/ba7153f2-5f4f-4a42-907e-793330a22b8c",
+    {
+      "type": "Group",
+      "id": "https://photos.example/user/rio/actor/4319ccf5-4b51-45a6-a623-37c84e4098f1",
+      "name": "Dev Mbeki",
+      "preferredUsername": "lin"
+    }
+  ],
+  "updated": "2020-08-24T06:43:19Z",
+  "url": "https://gateway.example/like/4758",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

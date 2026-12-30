@@ -1,0 +1,150 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ItemList": "https://schema.org/ItemList",
+      "numberOfItems": "https://schema.org/numberOfItems"
+    }
+  ],
+  "type": [
+    "OrderedCollection",
+    "Collection",
+    "ItemList"
+  ],
+  "orderedItems": [
+    "https://calendar.example/note/1904",
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/8266",
+      "name": "orchard",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "totalItems": 2,
+  "altitude": 40.0341,
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/53ZlqLqxf0yGf9UxlDFSc",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/1352"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:actor/4008",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/9895",
+      "mediaType": "text/html"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:e1709a29-394d-4947-8e06-100a3cae422c",
+      "name": "Kai Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://calendar.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/xu/actor/2739",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": "https://files.example/actor/bkvY-FzDdiwb1UGn4jU94",
+  "cc": [
+    "https://chat.example/actor/2046",
+    {
+      "type": "Service",
+      "id": "https://photos.example/objects/4e33814a-3498-4613-a684-dbd4da720dd2",
+      "name": "Mika Okonkwo",
+      "inbox": "https://gateway.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/nova/actor/574edef9-766e-4e58-a1a1-ee491450b90f",
+      "rel": "webmention"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "current": "https://chat.example/user/nova/page/1904",
+  "duration": "PT11H48M30S",
+  "endTime": "2024-08-28T17:31:43Z",
+  "first": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/quinn/page/18813f3a-ec88-4d6b-afb2-352444e0997b",
+    "mediaType": "application/ld+json",
+    "rel": "enclosure"
+  },
+  "generator": "tag:gateway.example,2024:orderedcollection/1904",
+  "icon": [
+    "https://social.example/media/gQ3bujkugciWIw37XDfDA.jpg",
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/hy4cRgLk0maAeN5TIN91M.jpg"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://calendar.example/media/bgsSP4qEGPXUxC0GqUXIl.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    "https://gateway.example/user/dev/orderedcollection/1904",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/rio/note/14",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "last": {
+    "type": "OrderedCollectionPage",
+    "id": "tag:objectstorage.example,2026:page/1904",
+    "partOf": "https://relay.example/user/sam/collection/cae38e85-43f1-49f8-bce3-25bddc74dcfa"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Nova's bench",
+    "radius": 172.4,
+    "units": "miles"
+  },
+  "mediaType": "application/ld+json",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "preview": {
+    "type": "Document",
+    "id": "https://calendar.example/note/01MEMCMBVCK6TJR7DVZDVK9V6D"
+  },
+  "replies": {
+    "type": "OrderedCollection",
+    "id": "https://aggregator.example/collection/2keyEpzqkGL5KNRGCi09M"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    "https://social.example/hashtag/Jb_s9i5WWio5LmBszOteY",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/0983571b-3d8b-4b66-a478-92724ac94554",
+      "name": "#vermiculture"
+    }
+  ],
+  "to": {
+    "type": "Application",
+    "id": "https://social.example/objects/531dbb65-552a-43bc-a8a4-ca11608bc9f3",
+    "name": "Dev Dlamini",
+    "preferredUsername": "quinn"
+  },
+  "updated": "2022-02-03T17:48:10Z",
+  "numberOfItems": 2
+}

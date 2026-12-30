@@ -1,0 +1,159 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "RejectAction": "https://schema.org/RejectAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/reject/9921",
+  "type": [
+    "Reject",
+    "RejectAction"
+  ],
+  "actor": {
+    "type": "Organization",
+    "id": "https://objectstorage.example/user/lin/actor/16689140-eb40-4991-aa5f-2c072b84774a",
+    "name": "Rio Balogun",
+    "preferredUsername": "xu"
+  },
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://relay.example/user/mika/actor/998ad31c-275d-4441-a07e-16c9953c1df7",
+    "mediaType": "text/html"
+  },
+  "audience": [
+    "https://chat.example/user/lin/actor/5916",
+    "did:key:z5A2pj8MWYuwb8BeLhAuMk",
+    "https://calendar.example/actor/SkktqfRfRcPmYDooypHja"
+  ],
+  "bcc": [
+    "tag:microblog.example,2026:actor/1697",
+    {
+      "type": "Group",
+      "id": "https://photos.example/user/ana/actor/1209",
+      "name": "Sam Dlamini",
+      "inbox": "https://objectstorage.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/01KGVSGSA9BKB9Y4GAX5PPEJRG",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "cc": "as:Public",
+  "content": "The collective votes on new plots every equinox.",
+  "context": "https://social.example/reject/9921",
+  "duration": "PT2H57M35S",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:reject/9921",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/reject/bsObq9x-Duq-8qH8GTe2w"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:ee852c54-3dea-417a-82b0-8aeb9dd84518",
+      "mediaType": "text/html"
+    }
+  ],
+  "image": [
+    "https://social.example/media/6Sg56Db_sfEzM89Y3mQ9k.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/tZhvzJ4cd1mXF68pnhgMM.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/YOAMqOL62RmZP_u6u8sAu.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:c332f2ca-bcfc-45e8-81d7-67be3d952be0"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:ee6723be-3e65-41eb-8c62-d6b50ac9ed97"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zqAwyCNhTLlQPOliYopBWF",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/quinn/reject/9921",
+      "rel": "alternate"
+    }
+  ],
+  "instrument": [
+    "tag:photos.example,2025:reject/9921",
+    {
+      "type": "Document",
+      "id": "urn:uuid:811315dc-9da4-4dc1-bf50-138169175e0c",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/reject/mjbfvQBvsV3fOp3yo2zRo",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "location": [
+    "https://social.example/place/go5cTTtyajTL3PXkY_ine",
+    "tag:photos.example,2026:place/9921"
+  ],
+  "mediaType": "image/jpeg",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "origin": {
+    "type": "Link",
+    "href": "https://social.example/user/mika/reject/9dcda3c0-00c6-468a-a0ec-fed40032d354",
+    "mediaType": "video/mp4",
+    "rel": "enclosure"
+  },
+  "preview": {
+    "type": "Link",
+    "href": "https://relay.example/reject/01FAYGD6G601CKF0CGF8T424T5",
+    "rel": "preview"
+  },
+  "published": "2019-06-27T21:21:15Z",
+  "replies": "https://microblog.example/collection/9921",
+  "startTime": "2024-07-01T05:16:36Z",
+  "summaryMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "tag": {
+    "type": "Link",
+    "href": "did:key:zjbfBV9EBArYXCFccZpTmz",
+    "mediaType": "audio/mpeg"
+  },
+  "target": [
+    "did:plc:DEDSeFenqcrFYjobRtfZ6",
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/f46ba6ac-db72-435b-951b-c3b3e0feb542"
+    }
+  ],
+  "to": {
+    "type": "Group",
+    "id": "https://microblog.example/actor/1440",
+    "name": "Kai Balogun"
+  },
+  "updated": "2020-02-19T08:47:27Z",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

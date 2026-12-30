@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://calendar.example/user/nova/travel/36f2afb4-df8e-45df-a085-3c200c2c0c6d",
+  "type": [
+    "Travel",
+    "IntransitiveActivity"
+  ],
+  "attachment": {
+    "type": "Document",
+    "id": "did:web:files.example:users:lin",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "bcc": [
+    "tag:social.example,2026:actor/3677",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/mika/actor/1927",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Group",
+      "id": "tag:gateway.example,2025:actor/7180",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/5982",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "cc": "as:Public",
+  "contentMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "en": "Seedlings harden off in the cold frame until June. (en)"
+  },
+  "duration": "PT11H53M41S",
+  "endTime": "2021-05-17T21:26:46Z",
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "tag:relay.example,2026:note/5556",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/nova/travel/3220",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://social.example/user/ana/travel/ec526095-4e1f-4c4a-bc10-292f9fb98162"
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Ana's bench"
+    },
+    {
+      "type": "Place",
+      "name": "Sam's greenhouse"
+    },
+    {
+      "type": "Place",
+      "name": "Lin's greenhouse",
+      "radius": 213.03,
+      "units": "cm"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "origin": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/xu/travel/3220",
+    "mediaType": "audio/mpeg"
+  },
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/objects/bc76bec1-4a66-4b67-8813-edfe36bd3d41",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2026:travel/3220",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/user/dev/collection/3220"
+  },
+  "result": [
+    "https://gateway.example/travel/KiO9d_QagNuzzG8Vp74qv",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/sIgQOM6fz3PCp071HAWtf",
+      "name": "apiary",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:602092c3-b6f3-45a8-ad8f-d820a2578098",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2021-03-18T00:14:53Z",
+  "summaryMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "did:web:social.example:users:quinn",
+    "name": "Lin Mbeki",
+    "attributedTo": [
+      "urn:uuid:31ce684f-afac-4d7f-bf16-2d9cb601d75a",
+      {
+        "type": "Application",
+        "id": "https://objectstorage.example/user/sam/actor/87c89247-c82c-4eb2-bd60-2412bc3e12bd",
+        "name": "Kai Okafor",
+        "preferredUsername": "sam"
+      }
+    ],
+    "preview": [
+      "https://relay.example/mention/ibMcKmQYmSzQ1p3AK_3Cg",
+      {
+        "type": "Link",
+        "href": "https://files.example/mention/3220",
+        "mediaType": "text/plain"
+      }
+    ]
+  },
+  "to": {
+    "type": "Service",
+    "id": "https://relay.example/user/rio/actor/64b87163-a273-4b43-9724-f55a37142d83",
+    "name": "Quinn Dlamini",
+    "preferredUsername": "nova"
+  },
+  "updated": "2023-07-24T03:03:56Z",
+  "undoActivity": "https://objectstorage.example/undo/QbmgH-NY_IO-4joa8L_k4"
+}

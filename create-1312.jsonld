@@ -1,0 +1,273 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://objectstorage.example/create/01FZAPYE3M1PRMNBDBVJ05DH69",
+  "type": "Create",
+  "actor": [
+    "https://chat.example/actor/01F4F1P02F6EX0DZHHZN81DZ9B",
+    "https://relay.example/user/dev/actor/b360006c-c7e2-4b9f-bd82-e8f180f5550f"
+  ],
+  "altitude": 5.3071,
+  "attachment": [
+    "https://photos.example/create/01PHSY40MY0PQ5BVF3SGHATCJW",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/quinn/create/1312",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/user/quinn/actor/5843",
+      "name": "Xu Dlamini",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/kai/actor/5371",
+      "rel": "preview"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Group",
+      "id": "did:plc:piL8wD4No1Q57ijzioaFI",
+      "name": "Nova Mbeki",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01PX1M9GQMRV01XWDTYF1HB0RH",
+      "mediaType": "text/plain"
+    }
+  ],
+  "cc": {
+    "type": "Person",
+    "id": "did:key:zn4rSiABpFRFZSQG1KtozB",
+    "name": "Lin Mbeki",
+    "inbox": "https://gateway.example/user/nova/inbox"
+  },
+  "duration": "PT2H26M9S",
+  "endTime": "2021-02-06T16:47:44Z",
+  "generator": [
+    {
+      "type": "Note",
+      "id": "did:plc:IIZOHlmdPmrpub2bXoFzw",
+      "name": "orchard",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://social.example/user/ana/note/1776"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/jF0jOKZiG5CU6y-WTsbjZ.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/sbMzZB_pBaqBnZp1DLYEl.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://social.example/note/62",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/pPT1RxAGJKLwvMzx3rIbO"
+    },
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/objects/4bcd8782-0d4f-47f4-9017-42adc4f9623b",
+      "name": "seedlings"
+    },
+    {
+      "type": "Page",
+      "id": "tag:gateway.example,2025:note/3886",
+      "name": "apiary"
+    }
+  ],
+  "instrument": [
+    "https://social.example/user/xu/create/ee453b72-05d7-482c-9fb1-c42057197d69",
+    {
+      "type": "Link",
+      "href": "https://social.example/create/VaqCOIlKep7nY73RMYvmt",
+      "rel": "alternate"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Nova's greenhouse",
+    "latitude": -34.0157,
+    "longitude": 0.0057
+  },
+  "mediaType": "image/jpeg",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "origin": [
+    "https://chat.example/user/rio/create/dacb5dee-131b-4880-931b-3940a7143d33",
+    {
+      "type": "Document",
+      "id": "https://social.example/note/BjMMFn0Nky7HR0MFqb33p",
+      "name": "apiary"
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/quinn/create/ba4fcaeb-8cac-42c8-a3c2-fda7f0b3d3d1",
+    "mediaType": "image/png"
+  },
+  "published": "2025-06-11T07:28:20Z",
+  "replies": "tag:photos.example,2026:collection/1312",
+  "result": {
+    "type": "Note",
+    "id": "urn:uuid:c75adbc9-d33e-493e-bfb0-65130a46d262",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-04-07T06:29:11Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://social.example/actor/4993",
+      "name": "Mika Balogun",
+      "attributedTo": [
+        "tag:calendar.example,2024:actor/6235",
+        {
+          "type": "Link",
+          "href": "urn:uuid:4304812c-0af2-4caa-b781-44a8fb1a3fb1"
+        }
+      ],
+      "preview": [
+        {
+          "type": "Note",
+          "id": "https://files.example/user/mika/note/1076",
+          "content": "Compost turning day falls on the first Saturday of May."
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/mention/1312",
+          "mediaType": "text/html",
+          "rel": "canonical"
+        }
+      ],
+      "rel": "https://files.example/user/ana/mention/1312"
+    },
+    {
+      "type": "Mention",
+      "href": "https://files.example/actor/k9Zbbk_8vhutzSJwMqrC-",
+      "name": "Lin Okafor",
+      "attributedTo": [
+        {
+          "type": "Group",
+          "id": "https://social.example/user/kai/actor/888187aa-77d9-41b8-be75-ad5d152a17a3",
+          "name": "Quinn Okonkwo",
+          "preferredUsername": "rio"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:1a9c3677-9513-41c1-8370-2472283aa4d3"
+        }
+      ],
+      "hreflang": "fr",
+      "preview": [
+        "https://gateway.example/user/dev/mention/0cb329da-166f-4bcb-b564-92dd351104b6",
+        {
+          "type": "Article",
+          "id": "https://calendar.example/note/01P350JKKBJJZWDFS035JZG8EN",
+          "name": "compost"
+        },
+        {
+          "type": "Link",
+          "href": "https://calendar.example/user/nova/mention/1312",
+          "mediaType": "text/html",
+          "rel": "webmention"
+        }
+      ],
+      "rel": "did:plc:D7UkYXv2SQpaz00WF7SFK"
+    },
+    {
+      "type": "Mention",
+      "href": "https://calendar.example/actor/x2tcF-wW7dgES5zH8shzX",
+      "name": "Mika Okafor",
+      "attributedTo": [
+        "https://objectstorage.example/user/dev/actor/7560",
+        {
+          "type": "Group",
+          "id": "https://relay.example/actor/01P22WN7QZEDVDXX4X9VYY828B",
+          "name": "Xu Okafor"
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/objects/acc03369-fae1-4496-a355-e4a1325d9f57",
+          "mediaType": "image/png",
+          "rel": "enclosure"
+        }
+      ],
+      "hreflang": "mi",
+      "mediaType": "audio/mpeg",
+      "preview": "https://photos.example/mention/E6ChtfhQDVEugs5bVN9_5",
+      "rel": "https://objectstorage.example/mention/01M493R6V97KCHFWYWFD38NKQC",
+      "width": 4896
+    },
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/actor/9349",
+      "name": "Rio Okafor",
+      "height": 5702,
+      "hreflang": "mi",
+      "mediaType": "text/plain",
+      "preview": {
+        "type": "Document",
+        "id": "urn:uuid:5999701c-6ea1-40f6-aa98-9d3ec51b823c",
+        "name": "greenhouse",
+        "content": "Seedlings harden off in the cold frame until June."
+      }
+    }
+  ],
+  "target": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/eec729d2-8ba8-4c9a-b6b5-ac5c393fc1da"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/quinn/create/1312",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "to": [
+    "tag:microblog.example,2026:actor/7353",
+    "tag:gateway.example,2024:actor/4911",
+    "urn:uuid:9e796109-70f2-4c98-b015-4a5daa34c668",
+    "https://gateway.example/user/rio/actor/9256a9ea-4908-45fb-937c-bb1cf5dbf0e6",
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2019-03-01T16:20:15Z",
+  "url": {
+    "type": "Link",
+    "href": "https://photos.example/create/01ERJPEDEZ69V0BT8G6VCC9QSV",
+    "height": 5186,
+    "mediaType": "image/png",
+    "nameMap": {
+      "fr": "Seedlings harden off in the cold frame until June. (fr)",
+      "ga": "Seedlings harden off in the cold frame until June. (ga)"
+    },
+    "width": 8521
+  }
+}

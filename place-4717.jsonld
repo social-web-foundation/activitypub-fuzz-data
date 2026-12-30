@@ -1,0 +1,193 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "schema": "https://schema.org/",
+      "geo": "https://schema.org/geo",
+      "GeoCoordinates": "https://schema.org/GeoCoordinates"
+    }
+  ],
+  "id": "https://chat.example/user/mika/place/4717",
+  "type": [
+    "Place",
+    "schema:Place"
+  ],
+  "accuracy": 21.12,
+  "altitude": 0.4358,
+  "attributedTo": [
+    "https://aggregator.example/actor/01Q7A5S1R3TFBMS4AFQJ7GV7R6",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/9203"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "did:key:zXxlEp1TxbBdoTOkcGAZmf",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/k_Obzjr3YMNdLOnN9bqUj"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01GTE54XKN1MMYVM7CWZHZNMC7"
+    }
+  ],
+  "bto": "as:Public",
+  "context": [
+    "https://photos.example/place/4717",
+    "https://gateway.example/user/sam/place/4717",
+    "tag:objectstorage.example,2026:place/4717"
+  ],
+  "duration": "PT7H2M8S",
+  "endTime": "2025-12-28T18:08:08Z",
+  "generator": [
+    {
+      "type": "Note",
+      "id": "https://files.example/note/01KX9MFA09K586T1ZYYVQCZPQN",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/place/01NH8WP2WS78P8TKKC4RBGCR94",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://social.example/user/sam/place/116b3229-acc0-465d-9bc8-f8bb915781a7",
+    "rel": "preview"
+  },
+  "latitude": 17.5423,
+  "location": [
+    "https://gateway.example/objects/e1c7e9b0-d5b4-46d8-8d32-90cf9423e740",
+    {
+      "type": "Place",
+      "name": "Nova's garden",
+      "latitude": -43.6952,
+      "longitude": -72.2038
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/place/mS4NEU3Uc1mXFxGKZScFO",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "longitude": -62.2857,
+  "name": "A rooftop garden feeds the office through the winter.",
+  "preview": [
+    "https://microblog.example/place/01H2Q36TR2AZDHZ52ZAF7RAYBP",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/nova/place/4717",
+      "mediaType": "text/plain"
+    }
+  ],
+  "published": "2019-03-04T18:03:46Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:key:zYBhk9HfW9YetFVFoIToRv"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2026-08-11T16:48:45Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://relay.example/actor/1539",
+      "name": "Sam Okonkwo",
+      "attributedTo": [
+        {
+          "type": "Group",
+          "id": "urn:uuid:92750c02-b605-4f64-8a32-c3a1ac1b05f0",
+          "name": "Rio Mbeki",
+          "preferredUsername": "lin",
+          "inbox": "https://chat.example/user/ana/inbox"
+        },
+        {
+          "type": "Link",
+          "href": "https://gateway.example/objects/e5465ae5-31e3-4605-95d5-9893694ee93b",
+          "mediaType": "text/plain",
+          "rel": "webmention"
+        }
+      ],
+      "rel": "https://gateway.example/mention/01J9TH6CZ7PAY5WVQX0ZQDJPWT"
+    },
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/user/dev/actor/079dc7c6-02b4-4d6d-b738-f07609c2d02a",
+      "name": "Rio Okonkwo",
+      "attributedTo": [
+        "https://files.example/objects/5932eaf0-e41d-4c74-9fcd-9c7608377090",
+        {
+          "type": "Group",
+          "id": "https://photos.example/user/nova/actor/50a16744-deea-4037-abdf-9083df29bf3c",
+          "name": "Mika Mbeki",
+          "preferredUsername": "rio"
+        },
+        {
+          "type": "Link",
+          "href": "https://photos.example/actor/01HEDABQV4MTVPZSYA2FEST2WE",
+          "mediaType": "image/png"
+        }
+      ]
+    },
+    {
+      "type": "Mention",
+      "href": "https://social.example/actor/YSdDBpx71DYBBCIeR7KiV",
+      "name": "Dev Okonkwo",
+      "attributedTo": "tag:chat.example,2025:actor/5622",
+      "height": 6992,
+      "mediaType": "image/png",
+      "width": 9473
+    }
+  ],
+  "to": [
+    "https://files.example/actor/6274",
+    {
+      "type": "Person",
+      "id": "https://microblog.example/actor/763",
+      "name": "Sam Balogun",
+      "preferredUsername": "lin",
+      "inbox": "https://files.example/user/sam/inbox"
+    }
+  ],
+  "units": "m",
+  "updated": "2024-05-15T03:31:11Z",
+  "url": {
+    "type": "Link",
+    "href": "https://social.example/user/sam/place/db2258bd-ce31-4cef-9a36-32766e1b500b",
+    "height": 9756,
+    "mediaType": "image/png",
+    "preview": [
+      "https://files.example/link/4717",
+      "https://aggregator.example/user/ana/link/f2a1e9cd-d22f-472a-b848-c34055ab1be5",
+      "https://calendar.example/user/rio/link/816f37c4-3e15-4744-989b-51c9bc71b841",
+      "urn:uuid:9034e95c-0100-44b4-9108-17aedb97adc3"
+    ],
+    "width": 1679
+  },
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "9577 Larch Ave",
+    "vcard:locality": "Fairview",
+    "vcard:region": "NY",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "59740"
+  },
+  "geo": {
+    "type": "GeoCoordinates",
+    "schema:latitude": 17.5423,
+    "schema:longitude": -62.2857
+  }
+}

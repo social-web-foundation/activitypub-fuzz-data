@@ -1,0 +1,152 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AskAction": "https://schema.org/AskAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/user/mika/question/68e6086c-29a2-4b44-9ac8-3040dc2d8c30",
+  "type": [
+    "Question",
+    "AskAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://relay.example/user/dev/actor/13e00cd8-b6b3-455b-80a8-74181725b08e",
+    "mediaType": "image/jpeg",
+    "rel": "alternate"
+  },
+  "altitude": -82.3715,
+  "attachment": [
+    "did:key:zYRrIUaIQr6svXEeZ8XtKM",
+    "https://files.example/user/rio/question/3627",
+    "did:plc:bIKiBj6gteQHSoIeSvgYf",
+    "https://social.example/question/GjWTYugz9ThokWsRqZ9yv"
+  ],
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://photos.example/actor/01K9RPXEB1GCFNM88GZC0QWABR",
+      "name": "Sam Mbeki",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/user/mika/actor/fdc60f6f-069b-4ab3-b51e-b5c12bebfc14",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/01FSNGBWVCTW91HJVJMYH04SC3",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Application",
+      "id": "did:plc:o7p3zqb8DSboatMjCET22",
+      "name": "Quinn Dlamini",
+      "inbox": "https://aggregator.example/user/lin/inbox"
+    }
+  ],
+  "audience": {
+    "type": "Service",
+    "id": "https://photos.example/user/kai/actor/4276062b-891d-481b-9e16-b84478cdebdc",
+    "name": "Mika Dlamini",
+    "preferredUsername": "rio"
+  },
+  "bcc": [
+    "https://microblog.example/user/dev/actor/f27e59a0-37d1-4fcb-8712-8c33a6894c2f",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/dev/actor/9109",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Organization",
+      "id": "tag:microblog.example,2024:actor/5903",
+      "name": "Mika Balogun",
+      "preferredUsername": "lin",
+      "inbox": "https://photos.example/user/kai/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/IYxKsohhpsqQmWJ1yzqQ5",
+      "name": "Quinn Mbeki",
+      "inbox": "https://relay.example/user/xu/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/Kltlm9aErhzH2gOjCd_sq",
+      "name": "Mika Mbeki",
+      "inbox": "https://microblog.example/user/rio/inbox"
+    }
+  ],
+  "cc": {
+    "type": "Service",
+    "id": "https://aggregator.example/user/dev/actor/127aab1b-a6e9-4149-aa66-9dda410f4cac",
+    "name": "Xu Dlamini",
+    "inbox": "https://photos.example/user/quinn/inbox"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://files.example/objects/ec0d435c-7c82-49a9-b026-325e49cf208f",
+    {
+      "type": "Document",
+      "id": "urn:uuid:a58c0275-a19c-437c-bd0a-46e58663e96a"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/nova/question/7845fe23-862e-4910-a1a9-8a6475d1439e",
+      "mediaType": "image/png"
+    }
+  ],
+  "duration": "PT11H50M34S",
+  "endTime": "2025-11-06T03:56:54Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:8129033f-2163-4a9b-8098-c44e98dc27e7",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/dc70958e-45b0-4b6b-b4af-02809ec17582",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/fdb46d11-4d5c-4a0d-8f2b-142c9b37a285",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "instrument": [
+    "did:key:zn0bKoY48sPtiBAoZG3RJ1",
+    "https://chat.example/question/3627",
+    "https://relay.example/user/sam/question/3627"
+  ],
+  "location": "https://calendar.example/place/3627",
+  "nameMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)"
+  },
+  "preview": "https://gateway.example/question/01HJNXSERDBWKBVB4YQXVW7XJT",
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/collection/3627"
+  },
+  "result": "https://social.example/question/3627",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    "tag:social.example,2026:hashtag/3627",
+    "did:web:calendar.example:users:mika"
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

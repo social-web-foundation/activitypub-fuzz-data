@@ -1,0 +1,112 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "https://gateway.example/user/xu/service/1188",
+  "type": "Service",
+  "altitude": -54.0526,
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/lin/note/769bca0e-e121-45ae-81f6-ba7e425c76b4",
+      "name": "gardening",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:3b96d0db-4ba8-43c2-8f15-422e07cb975b",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "duration": "PT10H27M48S",
+  "endTime": "2019-05-28T00:58:51Z",
+  "followers": "tag:calendar.example,2025:service/1188",
+  "following": "https://aggregator.example/user/dev/service/b9ed5ed7-acd4-4ca1-b242-de7be61edf62",
+  "generator": [
+    "https://files.example/user/ana/service/2c0c5f7c-7112-4e66-b56a-7ed2dd1ac575",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/rio/note/8392"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:aafec82b-4dce-4eb2-bb86-0c8dcfaf6cbd",
+      "mediaType": "image/png"
+    }
+  ],
+  "icon": [
+    "https://chat.example/media/ppqgaN1pIgeWRsJ1mSzmc.jpg",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/prBTZCT3Uoitgo00vFC0_.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/VzxfzvCysmXhDO7KuW6No.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/I19EJ0x8Mj8yFFz_J0v2m.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Page",
+    "id": "https://photos.example/note/6yrVHa38pzVJhzMfkzy1e",
+    "name": "perennials",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "inbox": "https://gateway.example/service/1188",
+  "likes": "https://calendar.example/service/0zL3xBf__5KUcL8sfH0m6",
+  "nameMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "outbox": "https://calendar.example/service/9_sx2upfw-NQ-uZqq9p0w",
+  "preferredUsername": "dev",
+  "preview": {
+    "type": "Document",
+    "id": "https://chat.example/user/dev/note/6007",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "published": "2020-08-11T23:12:47Z",
+  "replies": "https://photos.example/collection/01FSJ9GQ54C74HS02AN60D6FS8",
+  "shares": "did:plc:wgzf6b6lFwiOFQY8nHpBd",
+  "streams": "https://calendar.example/user/kai/service/f037baf8-ca71-4b54-9aa6-808dd8bf2829",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://photos.example/actor/7399",
+      "name": "Mika Balogun",
+      "inbox": "https://files.example/user/xu/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://chat.example/objects/a007aa3e-84f9-4023-b7d4-a513f241b001",
+      "name": "Sam Mbeki",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Group",
+      "id": "did:plc:iYA5V2hWQ0EEUac379jqq",
+      "name": "Dev Balogun",
+      "preferredUsername": "xu",
+      "inbox": "https://objectstorage.example/user/xu/inbox"
+    }
+  ],
+  "updated": "2020-02-24T12:07:28Z",
+  "assertionMethod": [
+    {
+      "id": "https://gateway.example/user/xu/service/1188#assertion-key",
+      "type": "Multikey",
+      "controller": "https://gateway.example/user/xu/service/1188",
+      "publicKeyMultibase": "z6Mkp2uQYTmoBwpxsYooD766gQuT6QBPXJzjNuSvdXkcAXsq"
+    }
+  ]
+}

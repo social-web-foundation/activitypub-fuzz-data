@@ -1,0 +1,159 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://aggregator.example/user/dev/arrive/ef4df425-e12e-4988-9772-c8b01a617817",
+  "type": "Arrive",
+  "altitude": -44.6979,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://social.example/user/xu/note/3837"
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:10e6b027-87e7-4075-96bf-3b21c2ffb430",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/dev/note/4429",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Article",
+      "id": "did:plc:Tw0PL0hW0iCgRovWI61W5",
+      "name": "harvest"
+    }
+  ],
+  "attributedTo": "did:plc:nrwJrbVsa2ZCaHO7D5mGb",
+  "audience": [
+    "https://relay.example/actor/9869",
+    {
+      "type": "Group",
+      "id": "https://photos.example/user/quinn/actor/76b49696-aab3-446e-92c1-abc6ce908ff1",
+      "name": "Sam Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zseAk5iAsOsFVgmWXXcuDX",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "urn:uuid:1137019c-2b3f-4e97-ac96-6c4f8604531c",
+    "mediaType": "audio/mpeg",
+    "rel": "canonical"
+  },
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:c8e81e28-f929-4c37-aaa7-af8559c43757",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Article",
+      "id": "https://files.example/objects/852eecaf-8997-47ba-9add-3eacd34a7f6d"
+    }
+  ],
+  "endTime": "2022-02-18T22:01:39Z",
+  "generator": {
+    "type": "Page",
+    "id": "https://microblog.example/note/iEqbf_-oB3Sw7OdrTP36l",
+    "name": "apiary",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "icon": {
+    "type": "Image",
+    "url": "https://chat.example/media/rqpmiBxXoGTd7FMnjQWNf.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://files.example/note/1497"
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/user/rio/note/6564",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Article",
+      "id": "tag:objectstorage.example,2024:note/3395",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Note",
+      "id": "https://microblog.example/note/01H6NEA02J21GT8GBW4TTACXZX",
+      "name": "greenhouse"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:3d65db90-d154-4d2b-b199-f627bcdc24d6",
+      "name": "orchard"
+    },
+    {
+      "type": "Page",
+      "id": "https://social.example/note/tsxIoZ4HmYNPso7s8JBBZ",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "origin": [
+    "https://photos.example/objects/270a64dd-c903-4e8a-ad4d-c744e805bf97",
+    {
+      "type": "Document",
+      "id": "did:web:microblog.example:users:nova",
+      "name": "harvest",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:9095f78b-d9e4-4442-a3da-9ecaccb7a37f"
+  },
+  "result": {
+    "type": "Link",
+    "href": "did:plc:Wv8z3CzQc7Q8TyCwqSnwF",
+    "mediaType": "application/ld+json"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://files.example/actor/7357",
+      "name": "Dev Dlamini",
+      "attributedTo": {
+        "type": "Link",
+        "href": "https://gateway.example/user/sam/actor/1006cc4b-6cea-4e0a-917f-40a5eeb715a1"
+      },
+      "hreflang": "mi",
+      "mediaType": "text/plain",
+      "rel": "https://chat.example/mention/1774"
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/hashtag/JmLqJJ8vpXOUUEaj80xsR",
+      "name": "#gardening"
+    }
+  ],
+  "to": [
+    "https://social.example/user/nova/actor/3332",
+    {
+      "type": "Application",
+      "id": "urn:uuid:461ad57f-97e2-4de1-9b2a-76da5d77b040",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "quinn",
+      "inbox": "https://microblog.example/user/quinn/inbox"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2024-05-20T21:58:55Z"
+}

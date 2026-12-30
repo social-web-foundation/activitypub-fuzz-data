@@ -1,0 +1,148 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/e4de"
+  ],
+  "id": "urn:uuid:40fc995e-0d12-42f2-881b-99ae9fe65854",
+  "type": "Application",
+  "altitude": -11.4032,
+  "attachment": [
+    "https://files.example/application/6193",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/application/01KW73RCMTMKQJNAPC8R6VYWDB",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "audience": [
+    "urn:uuid:0b3f7fe6-ceb8-4959-be3f-6fa967347994",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/mika/actor/184",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/3MCf3a7PxYlO57lq9NpbU",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01F0149CVPHXA72KNS42E1MT4S"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:56cb111e-43b7-480f-9c87-e204c77a5cf6",
+      "name": "Kai Okafor",
+      "inbox": "https://photos.example/user/mika/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/user/xu/actor/3635",
+      "name": "Ana Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://files.example/user/lin/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/01J3QM8BDA3W1JJ8GBVZPY9R9P",
+      "name": "Dev Mbeki"
+    }
+  ],
+  "cc": [
+    "tag:aggregator.example,2024:actor/3970",
+    "tag:photos.example,2024:actor/9179",
+    "urn:uuid:a79b625c-b5f3-44de-a010-19dadc0b5d6f",
+    "https://files.example/actor/3893"
+  ],
+  "contentMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+  },
+  "duration": "PT11H56M30S",
+  "endTime": "2021-10-16T08:01:26Z",
+  "followers": "https://gateway.example/application/6193",
+  "following": "https://aggregator.example/application/S3KbIvIJvoKFEJC0YP1uO",
+  "generator": {
+    "type": "Document",
+    "id": "https://social.example/objects/a92c138a-f9ae-4ff4-94b0-044b2d707b76",
+    "name": "seedlings",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "icon": [
+    "https://gateway.example/media/8gxzl4sqsfictTaezcDrT.jpg",
+    "https://relay.example/media/lyaBlelv3gerFDa95Ctbk.jpg",
+    "https://social.example/media/7z11KSudWBrXZ58P3AiV1.jpg"
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/MHRsX60bgPEei5mpU6jAd.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/taGpzzt2RpxTher_BcCVX.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/kai/application/0b9c1055-cf48-4d8f-87e0-2fec6fbd09e2"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/application/2c4cdb56-05fd-49a6-b559-a4c4806c6952"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/application/6193",
+      "rel": "enclosure"
+    }
+  ],
+  "inbox": "https://gateway.example/user/nova/application/43a5c41c-b00f-479d-8f58-ccc18e7533a6",
+  "liked": "tag:microblog.example,2026:application/6193",
+  "likes": "urn:uuid:b8216f48-0bfe-443b-a3df-31be0b5909e1",
+  "location": [
+    "https://relay.example/place/01P86X34HBXQD1Y45NVR2FH9SY",
+    {
+      "type": "Link",
+      "href": "urn:uuid:6338a2d3-2e63-4402-b1a5-6a7dceb25657",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "outbox": "did:plc:BNSnWdhkjtcKrc0mQRaWN",
+  "preferredUsername": "lin",
+  "preview": {
+    "type": "Document",
+    "id": "urn:uuid:d19a71a8-0ee8-49e6-98e6-01f7853e2f5a",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "published": "2019-06-18T15:22:01Z",
+  "replies": "tag:calendar.example,2026:collection/6193",
+  "startTime": "2022-09-08T23:12:20Z",
+  "streams": "https://gateway.example/objects/7a0e97ad-a0fa-44c2-9aca-8d5bb66de4e3",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:microblog.example,2025:actor/3597",
+      "name": "Mika Dlamini",
+      "hreflang": "en",
+      "width": 7967
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/user/nova/hashtag/a4023a9f-c61a-4783-b5d3-73bf0ef9202c",
+      "name": "#apiary"
+    }
+  ],
+  "updated": "2025-08-08T02:08:37Z",
+  "unattendedSince": "2026-08-04T20:34:07Z"
+}

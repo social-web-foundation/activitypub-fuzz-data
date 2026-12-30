@@ -1,0 +1,207 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/user/quinn/remove/3579",
+  "type": [
+    "Remove",
+    "Action"
+  ],
+  "actor": [
+    "https://objectstorage.example/actor/xBlmp5yyaU0x75RYUxsN8",
+    "https://social.example/user/mika/actor/353c3864-a39c-49d5-a343-2ea0c5ac742a",
+    "https://photos.example/objects/54864086-fbe4-43e1-8748-8330bf87bee6",
+    "https://photos.example/actor/8238"
+  ],
+  "altitude": 43.2158,
+  "attachment": {
+    "type": "Link",
+    "href": "https://social.example/user/quinn/remove/3579",
+    "mediaType": "audio/mpeg"
+  },
+  "attributedTo": [
+    "https://microblog.example/actor/8546",
+    {
+      "type": "Person",
+      "id": "https://photos.example/actor/01NHZ7TXTPR1VQFKB6GRYB2PR3",
+      "name": "Nova Okafor",
+      "preferredUsername": "nova",
+      "inbox": "https://relay.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/1740"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://relay.example/user/dev/actor/9217",
+      "name": "Mika Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://calendar.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/4d970ea6-1b39-4605-820e-4983c7613da2",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bcc": [
+    "https://social.example/user/lin/actor/2175",
+    "https://aggregator.example/objects/6c4f6dc0-f74b-4384-88f1-00e696f8c498",
+    "https://aggregator.example/actor/c3bR9EYaFy48QyENs8Edr"
+  ],
+  "bto": {
+    "type": "Application",
+    "id": "https://social.example/user/lin/actor/3923",
+    "name": "Kai Okonkwo",
+    "preferredUsername": "ana"
+  },
+  "cc": {
+    "type": "Person",
+    "id": "https://chat.example/actor/1318",
+    "name": "Sam Okafor",
+    "preferredUsername": "lin"
+  },
+  "contentMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "context": [
+    "https://aggregator.example/remove/EjMMxH_B5rRGHkAFDfN16",
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/9165",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "endTime": "2025-11-25T16:38:42Z",
+  "image": [
+    "https://photos.example/media/7reNq18F7OeWFP-PHBAm_.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/WHseD8ruSxAD0Up-Fzec9.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/ttLVv20lh6TJhuJhUqF_k.jpg"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "https://gateway.example/user/mika/place/3579",
+    "mediaType": "image/jpeg",
+    "rel": "canonical"
+  },
+  "nameMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "object": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:da151a84-eddb-4568-a6e5-5277182b0831",
+      "name": "harvest",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/mika/note/af86afea-2ea1-4ba2-91bb-14eea4af7d0e"
+    },
+    {
+      "type": "Document",
+      "id": "tag:files.example,2025:note/8018",
+      "name": "perennials"
+    },
+    {
+      "type": "Note",
+      "id": "https://social.example/user/mika/note/2488"
+    }
+  ],
+  "preview": [
+    "https://chat.example/user/mika/remove/3579",
+    {
+      "type": "Article",
+      "id": "https://files.example/user/lin/note/97e4629b-a8f3-42bc-9950-55fefc83cc7d",
+      "name": "apiary",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:07008894-1c68-4c2d-b17e-adcd98afc912",
+      "rel": "alternate"
+    }
+  ],
+  "result": [
+    "https://files.example/objects/a6432e8b-2b87-405e-ab7a-437a007119a4",
+    {
+      "type": "Page",
+      "id": "https://gateway.example/user/sam/note/951d07ed-7059-4f74-b742-369c1ea1ad0a",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:qoKw9RpQnpndavF24FlzT",
+      "mediaType": "image/png"
+    }
+  ],
+  "startTime": "2025-08-06T07:09:40Z",
+  "tag": {
+    "type": "Mention",
+    "href": "tag:aggregator.example,2026:actor/7883",
+    "name": "Sam Balogun",
+    "attributedTo": [
+      "https://photos.example/actor/01GKVH3864DKR8S6GRXBDYWTCA",
+      {
+        "type": "Person",
+        "id": "https://aggregator.example/actor/01JVD2TDM33KWMY9V4GVS57FES",
+        "name": "Dev Mbeki",
+        "inbox": "https://calendar.example/user/nova/inbox"
+      },
+      {
+        "type": "Link",
+        "href": "tag:chat.example,2024:actor/7385",
+        "mediaType": "text/html"
+      }
+    ],
+    "hreflang": "de",
+    "mediaType": "video/mp4",
+    "preview": "https://microblog.example/user/dev/mention/3579",
+    "width": 9490
+  },
+  "target": {
+    "type": "Link",
+    "href": "urn:uuid:03ab9a35-b63b-4854-88bd-e6c88ff0a775",
+    "mediaType": "audio/mpeg"
+  },
+  "updated": "2020-01-19T14:12:10Z",
+  "url": [
+    "https://photos.example/remove/01GEQRSWCGQ63348HDM682KWGW",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/lin/remove/3579",
+      "attributedTo": [
+        "https://calendar.example/user/ana/actor/3eb33c3b-8f00-412f-9f96-d6c97eb48783",
+        {
+          "type": "Person",
+          "id": "https://aggregator.example/actor/2762",
+          "name": "Ana Mbeki",
+          "preferredUsername": "quinn",
+          "inbox": "https://gateway.example/user/sam/inbox"
+        }
+      ],
+      "height": 9137,
+      "hreflang": "ga"
+    }
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

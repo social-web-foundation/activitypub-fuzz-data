@@ -1,0 +1,123 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ArriveAction": "https://schema.org/ArriveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:photos.example,2024:arrive/2242",
+  "type": [
+    "Arrive",
+    "ArriveAction"
+  ],
+  "actor": "did:web:microblog.example:users:ana",
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://calendar.example/user/quinn/actor/2742",
+    "rel": "canonical"
+  },
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/12f20d23-7824-45d0-9969-fd5c306bb84a",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/69cd4230-d353-46a4-8aee-e7a733e6653b",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01P3AKASTNR7KYWCJXNXJPZ0W8"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/actor/630eead3-550e-46d2-bc32-f1a140e776d6",
+      "rel": "webmention"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://photos.example/objects/1a9b9817-1a7d-48a3-8bcc-01b5969c2991",
+    "mediaType": "text/html",
+    "rel": "preview"
+  },
+  "context": [
+    "did:key:zeFIufhxov6OwXspMsAxB5",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/09bf60b8-9abf-42f9-9048-ee8cef478d4e",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "duration": "PT2H47M5S",
+  "endTime": "2024-03-18T12:39:07Z",
+  "inReplyTo": [
+    "tag:relay.example,2024:arrive/2242",
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:arrive/2242",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "location": [
+    "https://calendar.example/place/pPTrklEOKv5sY2j_JPHrt",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/kai/place/e2470714-dbcb-4412-8601-16d023d5de18",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": {
+    "type": "Link",
+    "href": "https://relay.example/user/dev/arrive/2242",
+    "mediaType": "image/png",
+    "rel": "canonical"
+  },
+  "published": "2022-08-07T21:30:28Z",
+  "replies": "tag:files.example,2026:collection/2242",
+  "result": [
+    "https://gateway.example/arrive/01FFF1TMCBNZYSWABM8B9QBT2H",
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/4087",
+      "name": "perennials"
+    }
+  ],
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/bbcode"
+  },
+  "summaryMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "ga": "The collective votes on new plots every equinox. (ga)"
+  },
+  "tag": [
+    "did:plc:w2gOXj8MpDudk89DPJhMn",
+    {
+      "type": "Note",
+      "id": "urn:uuid:5320fab8-f081-4352-9b66-5cc552a05d6a",
+      "name": "#vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2025:hashtag/2242",
+      "mediaType": "text/plain"
+    }
+  ],
+  "target": "https://relay.example/user/ana/arrive/2242",
+  "to": [
+    "https://calendar.example/actor/4122",
+    "https://photos.example/actor/jruMt1uoCBV0UlBT1fvFF"
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

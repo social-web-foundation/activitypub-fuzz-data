@@ -1,0 +1,130 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "urn:uuid:0f5d5896-4a5c-44ea-be5e-0486bb339f1d",
+  "type": "Listen",
+  "actor": [
+    "https://relay.example/actor/01K6WVCHXE5PFTZFH7BE2FFMS2",
+    "urn:uuid:b41d7975-4eef-4b78-a8be-a039ba77d968",
+    "https://relay.example/objects/8375a602-7f82-4e1c-807d-6632a0fc5fbe"
+  ],
+  "attachment": {
+    "type": "Note",
+    "id": "tag:microblog.example,2024:note/7591"
+  },
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://photos.example/user/kai/actor/cfd680a5-e36a-47cf-a75c-ff769d698b3a",
+    "mediaType": "image/png",
+    "rel": "webmention"
+  },
+  "audience": [
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/01FKDBZ14BYFC37GYZW4ZZC6WZ",
+      "name": "Sam Dlamini",
+      "preferredUsername": "ana",
+      "inbox": "https://aggregator.example/user/sam/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/actor/01G8DF5K4NBA6PZBVQYKZJ60HX",
+      "name": "Mika Dlamini",
+      "preferredUsername": "nova",
+      "inbox": "https://photos.example/user/ana/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/01PTEDVH1SPN8GZA1BZA63R3PM",
+      "name": "Xu Okafor",
+      "preferredUsername": "xu"
+    }
+  ],
+  "bto": [
+    "https://files.example/user/rio/actor/88247b9f-63ff-4798-bc85-506db3e83554",
+    {
+      "type": "Link",
+      "href": "urn:uuid:1615d72c-d84a-406b-842b-ad3c84f75f97"
+    }
+  ],
+  "context": [
+    "https://chat.example/user/sam/listen/646c17f5-2dbc-47fc-840e-dca35a2d984a",
+    "https://chat.example/listen/01Q4060C477ZYF9CEZSTAVDPE8"
+  ],
+  "duration": "PT10H30M29S",
+  "endTime": "2023-11-08T13:29:04Z",
+  "image": {
+    "type": "Image",
+    "url": "https://social.example/media/lOq-0F1Nqp5-6vGxP022t.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://photos.example/listen/cjYfvg4PcXOpgth1nKVi8",
+    {
+      "type": "Page",
+      "id": "https://photos.example/user/kai/note/660"
+    }
+  ],
+  "location": [
+    "https://calendar.example/user/sam/place/32495b4e-e981-4d47-8e83-0355d2760f85",
+    "urn:uuid:51662132-c66e-4e7f-b86c-d94f6fb9824b"
+  ],
+  "mediaType": "application/ld+json",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/3759",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/listen/4395",
+      "rel": "alternate"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/9780"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/listen/aagqZV-tTAYpY8mDihtey",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "replies": "https://chat.example/user/nova/collection/4395",
+  "result": {
+    "type": "Link",
+    "href": "https://chat.example/objects/c9973991-26c0-485b-86de-b3ddbb6f6d47",
+    "mediaType": "audio/mpeg",
+    "rel": "enclosure"
+  },
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2020-11-11T16:27:26Z",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/hashtag/01GD7KQW42B8SZ7NZT6MG5B3P8",
+      "name": "#orchard"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2025:hashtag/4395",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "target": [
+    "https://gateway.example/listen/4395",
+    {
+      "type": "Note",
+      "id": "urn:uuid:ee25e21c-5089-446e-8ecd-02bfe7c8356b"
+    }
+  ],
+  "to": "https://gateway.example/objects/61f2a450-7bb0-4324-aa29-11fe4b7abf64",
+  "url": "https://relay.example/listen/01MWBWCWBZFJSDC16W1N5M0VR3"
+}

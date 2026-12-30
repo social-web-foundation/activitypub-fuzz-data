@@ -1,0 +1,161 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LeaveAction": "https://schema.org/LeaveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:social.example,2025:leave/6005",
+  "type": [
+    "Leave",
+    "LeaveAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "urn:uuid:72cdb823-039b-4b19-a0d5-a7f44fa1a839",
+    "mediaType": "text/html"
+  },
+  "altitude": -39.2925,
+  "attachment": [
+    "https://files.example/leave/2NcPfY5OwJOOKsFd2F_JI",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/leave/01PX1DZH226YXCRX9AY5Q5TYT0",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "attributedTo": [
+    "https://microblog.example/user/dev/actor/1372",
+    "https://microblog.example/actor/01EM5YCNXWGCZRCMV3TM61WANX"
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/nova/actor/8246",
+    "mediaType": "video/mp4",
+    "rel": "canonical"
+  },
+  "bcc": [
+    "https://social.example/user/lin/actor/e2ef2619-87f0-4f8c-be7d-b9629cf85363",
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/1977"
+    }
+  ],
+  "bto": [
+    "tag:photos.example,2025:actor/4525",
+    {
+      "type": "Organization",
+      "id": "did:web:objectstorage.example:users:xu",
+      "name": "Rio Okafor",
+      "preferredUsername": "sam"
+    }
+  ],
+  "cc": [
+    "https://aggregator.example/actor/8625",
+    "tag:calendar.example,2025:actor/4910"
+  ],
+  "context": {
+    "type": "Link",
+    "href": "urn:uuid:b8157677-fb9c-4e99-9503-c3e1dbdd765c",
+    "mediaType": "text/html"
+  },
+  "duration": "PT1H35M7S",
+  "endTime": "2025-10-06T03:55:18Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://social.example/user/sam/leave/2f345aa2-34df-4244-a787-bd0a4dc1dd79",
+    "mediaType": "image/jpeg",
+    "rel": "webmention"
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/QcCciWDcW_BDvQb6dzZUo.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/FGzd5eNNSeqIJAQmwtL1E.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/vmXu1f4Pp7y5hc6MubL1s.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    "https://objectstorage.example/media/FPSzsf7rjkJAua6r__3dS.jpg",
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/m0F7R03rPw69NxEBBBGn8.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/mXgq77ecdkcnrtfJQsI9E.jpg"
+    }
+  ],
+  "instrument": [
+    "https://gateway.example/user/sam/leave/896c9c31-119e-42f6-9ecb-c88fa9e5e68e",
+    {
+      "type": "Article",
+      "id": "https://chat.example/objects/0b202a6e-d2f3-47d4-a2e6-f9635de004bf",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:fprRna1idEbZtCW9nranQ",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "mediaType": "image/png",
+  "nameMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "object": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:1f00ecd3-286c-40c9-a4b3-1704d4a92c1b"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/leave/6005",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "replies": "did:key:zYzPAehCev32sAnwdDAS7U",
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/619121c7-2155-4ca7-a205-8c8bdd355761",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/leave/01PCX06HSF7TK4576TN650DFN5"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/leave/6005",
+      "rel": "canonical"
+    }
+  ],
+  "startTime": "2024-12-26T22:20:01Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "to": {
+    "type": "Person",
+    "id": "did:key:zJdGadS31tNWqEAt6kJPg3",
+    "name": "Xu Dlamini",
+    "preferredUsername": "nova"
+  },
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

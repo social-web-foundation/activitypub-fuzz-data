@@ -1,0 +1,140 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/fep/9091"
+  ],
+  "id": "https://relay.example/objects/bfd9f251-dcff-4a6b-8a19-96ca713907c1",
+  "type": "Person",
+  "altitude": 47.8853,
+  "audience": [
+    "https://photos.example/objects/100b994a-5300-4c8f-8abc-34e3b952e77b",
+    "https://chat.example/actor/97",
+    "https://microblog.example/user/xu/actor/94516f38-8f45-4337-b795-e5b6e17ca082",
+    "did:web:files.example:users:sam"
+  ],
+  "bcc": [
+    {
+      "type": "Organization",
+      "id": "https://photos.example/user/sam/actor/9aae03c1-ef3a-4b72-8cde-63bba487b8dc",
+      "name": "Nova Okonkwo",
+      "inbox": "https://chat.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/5c395815-b19b-4c9f-bad1-0bb721c0078d",
+      "mediaType": "text/plain"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT7H57M23S",
+  "endTime": "2024-03-27T21:13:10Z",
+  "followers": "https://relay.example/person/9760",
+  "following": "https://relay.example/person/01PEYNXY886W05430E6045P3EM",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/person/9760",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/person/5fb3bfc2-225e-4cbb-8dbf-beff67553d1f",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/person/yxE7uGsDhUPnOv-r-phCh",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:32a3c405-8672-43e6-bf0f-687bd2dd83e9"
+    }
+  ],
+  "icon": [
+    "https://calendar.example/media/nOfzLE9kTNIoX251CVWd8.jpg",
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/6Fxh-s0_NB9hNtkUsodPu.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": "https://calendar.example/person/9760",
+  "liked": "https://relay.example/user/mika/person/9760",
+  "likes": "https://objectstorage.example/person/qvUE3k7Agm500GGsTHcY3",
+  "location": [
+    {
+      "type": "Place",
+      "name": "Nova's allotment",
+      "latitude": -57.9384,
+      "longitude": -54.9444,
+      "radius": 283.07,
+      "units": "m"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2025:place/9760"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "en": "A rooftop garden feeds the office through the winter. (en)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "outbox": "urn:uuid:16bbf944-c910-41f0-a2f4-25379a6fac2a",
+  "published": "2026-10-16T14:21:09Z",
+  "shares": "https://aggregator.example/user/sam/person/9760",
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2021-09-08T05:00:48Z",
+  "streams": "did:web:social.example:users:dev",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    "did:web:photos.example:users:ana",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/mika/hashtag/9760",
+      "name": "#gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/mika/hashtag/2527b86c-3cab-4e15-a018-b2feaa37ed0b",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://relay.example/actor/ysGyQonBzZd4olobg4_Ro",
+    "mediaType": "text/html"
+  },
+  "url": [
+    "https://objectstorage.example/objects/ca0443fc-9906-457d-84c0-307a59e24e36",
+    {
+      "type": "Link",
+      "href": "tag:files.example,2025:person/9760",
+      "height": 1379,
+      "hreflang": "fr",
+      "preview": [
+        "tag:gateway.example,2025:link/9760",
+        {
+          "type": "Note",
+          "id": "https://gateway.example/note/IG4TnYDdt_Nwiq12GFPGd",
+          "name": "apiary"
+        }
+      ],
+      "rel": "https://microblog.example/user/rio/link/26dc6bbd-c936-40b6-8445-9f37edb99580"
+    }
+  ],
+  "vcard:hasEmail": "mailto:xu@social.example",
+  "service": {
+    "id": "https://objectstorage.example/services/JDJnWgrX0BVplJT2ufotg",
+    "type": "Export",
+    "serviceEndpoint": "https://aggregator.example/exports/1FyaLjYiAB48rr0z1otz1"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ArriveAction": "https://schema.org/ArriveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Arrive",
+    "ArriveAction"
+  ],
+  "altitude": -25.325,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/kai/arrive/291dba31-0544-4998-8f75-416ac4535d27",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/dev/arrive/7234",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/arrive/01FN64AZ1XDG9X36TPXYV2H97Z",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/b539a735-b09d-44c3-9f35-8e812fc6d093",
+      "mediaType": "text/html"
+    }
+  ],
+  "attributedTo": {
+    "type": "Application",
+    "id": "tag:microblog.example,2026:actor/2641",
+    "name": "Dev Dlamini",
+    "preferredUsername": "lin"
+  },
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/A4HphPuaNaRt6740FBq2l",
+      "name": "Rio Balogun",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/objects/184389ce-dacf-4df6-8421-b339878e2337",
+      "name": "Rio Mbeki",
+      "inbox": "https://relay.example/user/xu/inbox"
+    }
+  ],
+  "bto": "urn:uuid:45722635-e070-4f40-9546-72bad0822fde",
+  "cc": {
+    "type": "Link",
+    "href": "https://relay.example/actor/01KYMDRXXKB55WS4BZFRTE643R"
+  },
+  "contentMap": {
+    "fr": "Seedlings harden off in the cold frame until June. (fr)",
+    "en": "Seedlings harden off in the cold frame until June. (en)"
+  },
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://social.example/user/mika/note/6fa9ca1a-8404-4b13-8c6c-9e80ee00e76f",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:9ebb14e7-8356-4afb-b409-3cfc82c86e1d"
+    },
+    {
+      "type": "Article",
+      "id": "urn:uuid:c7956d17-3e5e-47ab-b8af-faddb80ffa1a",
+      "name": "polytunnel"
+    }
+  ],
+  "duration": "PT3H34M49S",
+  "endTime": "2022-12-03T18:52:11Z",
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/u9rMKvD_UwxhyVKB0ov0T.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/4-sL0JS-1weUz2ZhSzqWE.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/gPcF2KndEXEIu4Y_M9Wjg.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/zv4d2dQ2tTlug25A_6WE5.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/Z6ZXPCNXn9zsDLw8MfwJc.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/_NIRb4u0C9r3dQG_rWqbz.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "tag:social.example,2026:arrive/7234",
+    "mediaType": "image/jpeg"
+  },
+  "instrument": [
+    "https://files.example/arrive/7kK5_Bl4utQmNFaQtpy_M",
+    {
+      "type": "Link",
+      "href": "did:plc:223ZgDY9HBnVSMyDBrILQ",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "published": "2024-01-24T23:21:52Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:web:relay.example:users:xu"
+  },
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/arrive/01JH8C9ZCFBP3RNMMDFR219DCT"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/arrive/01GJG0E8N1XY0428JTX1E45M5T",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/arrive/01HRC7NW4CZTG1EN9QYDS5NM7S",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/arrive/7234",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/hashtag/7234",
+      "name": "#gardening"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:calendar.example:users:sam",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "target": [
+    "https://gateway.example/objects/b821e2b4-1956-4e4c-ac48-020f1cc078d3",
+    {
+      "type": "Link",
+      "href": "https://photos.example/arrive/7234",
+      "rel": "webmention"
+    }
+  ],
+  "to": {
+    "type": "Group",
+    "id": "https://aggregator.example/actor/7408",
+    "name": "Mika Balogun",
+    "preferredUsername": "ana"
+  },
+  "updated": "2020-03-07T16:04:05Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

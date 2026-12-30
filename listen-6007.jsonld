@@ -1,0 +1,227 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ListenAction": "https://schema.org/ListenAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:files.example,2026:listen/6007",
+  "type": [
+    "Listen",
+    "ListenAction"
+  ],
+  "actor": [
+    "https://photos.example/user/dev/actor/8513",
+    "https://microblog.example/objects/def1ec69-8763-4701-b9ff-c0a21759043a"
+  ],
+  "altitude": -1.4648,
+  "attachment": [
+    "https://microblog.example/listen/01N2VY838QQF5SG9Y2S6EGAPSS",
+    {
+      "type": "Note",
+      "id": "urn:uuid:0c6aaa2f-b344-4a22-9fa8-0836b10316ce",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/listen/01HRW7KSNPM779K5DWXH1X4WCR"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/9222",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/4dba1e1b-8e57-4f36-b1e8-8c3256d179ed",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01PC1NS8RCTF8526WVZNYFK9CR",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "bcc": [
+    "https://aggregator.example/actor/2589",
+    {
+      "type": "Group",
+      "id": "https://gateway.example/objects/d074a866-3bf2-4292-9cc1-65d0c9574e7f",
+      "name": "Nova Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/eTAEpqmAG6KYRFWfSdwcK",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/user/mika/actor/5216",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "ana",
+      "inbox": "https://relay.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/_o-Su1u9W2iULw1-PFpfZ",
+      "rel": "webmention"
+    }
+  ],
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": [
+    "tag:calendar.example,2026:listen/6007",
+    "did:web:photos.example:users:kai",
+    "https://relay.example/listen/01N8NAMSMJB9NFR4WX6XTTQAAR",
+    "did:key:z9n9DNdT3NzLv4McQkKwJp"
+  ],
+  "duration": "PT8H20M18S",
+  "endTime": "2020-04-25T17:21:21Z",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "tag:files.example,2024:note/4058"
+    },
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/01MFMSM2RGGD0AA18MS7XSMWFR"
+    }
+  ],
+  "icon": [
+    "https://microblog.example/media/uAqUGerNo7PyLADCBF_PH.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/jWxxUNgr3FehlkAqRM0fO.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://social.example/media/yyXahKRqYsei2z2NgvQ9l.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "did:web:calendar.example:users:sam",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "https://photos.example/user/dev/note/7671",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/user/lin/note/2fb0f396-592d-4f3a-8608-f6e249e460ca",
+      "name": "orchard"
+    }
+  ],
+  "instrument": {
+    "type": "Note",
+    "id": "https://relay.example/note/01H7M6P2YRJ21YHDQ1NTCNVE8T",
+    "name": "gardening"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Xu's bench"
+  },
+  "mediaType": "text/html",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "origin": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/user/ana/note/1e708d96-66d1-4aa2-8fef-99aae97cc238"
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/user/rio/note/f6d06a3b-3d25-422c-984c-4bf94e809b8f",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/pQ-Fs16Le5SVedWo-EsKw",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "https://chat.example/listen/01J6JBH3YEDZZR9HNE1P5D8T9R",
+    "mediaType": "image/jpeg"
+  },
+  "replies": "tag:files.example,2026:collection/6007",
+  "result": [
+    "https://social.example/listen/L37-8j31YKmTWn6TY7I7-",
+    {
+      "type": "Link",
+      "href": "did:plc:cOyTSzt8ccdu2Pn5st8I0",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2024-12-01T20:52:19Z",
+  "tag": [
+    "https://microblog.example/hashtag/r222DwyxF3JPh39i2wWKp",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/8e820843-5063-4baf-bf94-1f349b331a79",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "target": [
+    "urn:uuid:ee0d36b5-b3ca-49bd-bbf4-cef2200aa5ff",
+    {
+      "type": "Link",
+      "href": "urn:uuid:00156719-64b5-4321-bebc-fb9b2b1eeafd",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://relay.example/actor/9988",
+    "rel": "enclosure"
+  },
+  "updated": "2022-03-02T14:15:49Z",
+  "url": {
+    "type": "Link",
+    "href": "tag:photos.example,2026:listen/6007",
+    "attributedTo": [
+      {
+        "type": "Group",
+        "id": "https://gateway.example/objects/6bbd326b-19c5-4f44-8e56-e4dcf426356f",
+        "name": "Mika Balogun"
+      },
+      {
+        "type": "Link",
+        "href": "https://microblog.example/actor/L5S8RDRD8QtHrhCdJhlqE",
+        "mediaType": "text/html"
+      }
+    ],
+    "height": 1639,
+    "nameMap": {
+      "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+      "de": "Compost turning day falls on the first Saturday of May. (de)"
+    },
+    "preview": {
+      "type": "Link",
+      "href": "https://microblog.example/objects/84f5d8b8-15e1-44cc-9dca-b5f37aee0755",
+      "rel": "webmention"
+    },
+    "rel": "tag:microblog.example,2025:link/6007",
+    "width": 6364
+  },
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

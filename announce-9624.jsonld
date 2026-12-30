@@ -1,0 +1,160 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "urn:uuid:05da1c13-942f-4390-886f-d7a791057bcf",
+  "type": "Announce",
+  "actor": [
+    "https://aggregator.example/actor/4065",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/actor/5513",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "altitude": 83.6437,
+  "attachment": [
+    "urn:uuid:a5310b38-2f83-4c2a-b44f-a93bac58b09a",
+    {
+      "type": "Article",
+      "id": "did:plc:pWmv54aVjpTDXuVUafao2",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "audience": [
+    {
+      "type": "Application",
+      "id": "https://gateway.example/objects/d11de80d-f27d-4214-9ce4-7034c6f3757e",
+      "name": "Rio Okafor",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Group",
+      "id": "https://chat.example/user/rio/actor/0ed46b51-77d5-45d7-b262-cdb389cf25a7",
+      "name": "Sam Okafor",
+      "inbox": "https://relay.example/user/nova/inbox"
+    }
+  ],
+  "bcc": {
+    "type": "Person",
+    "id": "https://social.example/user/mika/actor/5079",
+    "name": "Ana Mbeki",
+    "preferredUsername": "xu",
+    "inbox": "https://calendar.example/user/kai/inbox"
+  },
+  "bto": [
+    "https://relay.example/actor/8466",
+    {
+      "type": "Group",
+      "id": "did:web:microblog.example:users:rio",
+      "name": "Mika Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01ERKAVRMPAK0RK5Y1ETK6PHST"
+    }
+  ],
+  "cc": {
+    "type": "Group",
+    "id": "tag:aggregator.example,2025:actor/776",
+    "name": "Dev Okonkwo",
+    "inbox": "https://calendar.example/user/dev/inbox"
+  },
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": "https://objectstorage.example/announce/01M2E6G7KNVJ4F6REAPVFCXDNG",
+  "duration": "PT7H12M23S",
+  "endTime": "2020-06-19T16:26:56Z",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "https://photos.example/user/ana/note/2759"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/announce/9624",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://photos.example/media/SWXNN5RcvLmRSFcQcqobq.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    "urn:uuid:bbec637d-443c-423d-a67e-bce4a4263ccc",
+    "https://objectstorage.example/announce/YRVAxxKgc6gPUyDPy5Z1m",
+    "https://aggregator.example/announce/1b7KOi-fEjt-0zsbBiun6",
+    "https://social.example/objects/acd2cd7b-43fe-44ce-b1be-16e32c15587a"
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Quinn's allotment",
+      "latitude": -33.0516,
+      "longitude": 104.4767,
+      "radius": 180.69,
+      "units": "km"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:Pi7bLd47dbJXE63DK0myv",
+      "mediaType": "text/plain"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://social.example/user/mika/announce/9624",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/announce/70e40508-8f81-4085-a6ae-067a49fffb29"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/announce/01MZW1JPFR81YXMREV1K5N7PBT",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:6d3b36d4-45fd-4fd4-8481-1e8307f2b98b",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Note",
+      "id": "tag:relay.example,2024:note/6613",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/objects/f1e73f76-e784-4b13-b8f3-47368a721292",
+      "name": "greenhouse",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/collection/01JAR8SBXP7QB0G3P5YEXS6AD1"
+  },
+  "result": {
+    "type": "Link",
+    "href": "https://photos.example/user/xu/announce/9624",
+    "mediaType": "video/mp4",
+    "rel": "preview"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://gateway.example/actor/6271",
+    "name": "Xu Okonkwo",
+    "mediaType": "image/png",
+    "width": 4804
+  },
+  "updated": "2019-12-18T12:14:21Z",
+  "to": "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+}

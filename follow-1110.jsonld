@@ -1,0 +1,205 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://relay.example/user/lin/follow/1110",
+  "type": [
+    "Follow",
+    "Activity"
+  ],
+  "actor": [
+    "https://social.example/user/mika/actor/5871",
+    "https://microblog.example/user/xu/actor/4746",
+    "tag:relay.example,2026:actor/2530"
+  ],
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "tag:gateway.example,2024:note/5750"
+    },
+    {
+      "type": "Page",
+      "id": "https://gateway.example/user/lin/note/8259",
+      "name": "perennials"
+    }
+  ],
+  "bto": {
+    "type": "Service",
+    "id": "https://files.example/objects/7e17e9e3-2684-4c59-b097-5e6079965102",
+    "name": "Xu Balogun",
+    "inbox": "https://chat.example/user/ana/inbox"
+  },
+  "cc": [
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/actor/4078",
+      "name": "Kai Okonkwo"
+    },
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/8136",
+      "name": "Lin Balogun"
+    },
+    {
+      "type": "Person",
+      "id": "https://chat.example/objects/9b2a60dc-662a-47d4-a52f-22bee65c9ded",
+      "name": "Xu Balogun"
+    }
+  ],
+  "contentMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "context": {
+    "type": "Note",
+    "id": "urn:uuid:2276bdde-7b77-433a-9330-a4094a0e8d47"
+  },
+  "duration": "PT6H10M1S",
+  "endTime": "2022-05-23T22:25:39Z",
+  "generator": [
+    "urn:uuid:b2045bfd-be64-49c7-bc18-beeb97ea557e",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/lin/follow/8a5b9c2b-12ee-41e9-9226-7eb42ac238e6",
+      "mediaType": "text/plain"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/o6XD-PQnkAMh5wSy2mxAx.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/pi25D_VbAEP-bd951sPHx.jpg"
+    }
+  ],
+  "image": "https://photos.example/media/x0nKdDXo5c4Iz9MDBwQhq.jpg",
+  "inReplyTo": "https://objectstorage.example/follow/01FETGQQJVM4XWSAGRPCHFZKD1",
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/follow/01G4JJB7WGQ8Z69XVS7TW760TX",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/follow/1110",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Rio's allotment",
+      "latitude": 56.0487,
+      "longitude": 105.2245
+    },
+    {
+      "type": "Place",
+      "name": "Quinn's allotment",
+      "latitude": -45.978,
+      "longitude": 135.9054
+    }
+  ],
+  "mediaType": "video/mp4",
+  "nameMap": {
+    "ga": "Seedlings harden off in the cold frame until June. (ga)",
+    "en": "Seedlings harden off in the cold frame until June. (en)"
+  },
+  "object": "https://gateway.example/user/kai/follow/1110",
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/e22fdda3-5c32-4b1f-aa99-46478650d51d"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/33f0c7a6-e667-4bc2-86d0-b00ff4226161",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:A4uF4AZIosxobEgGbGBqp",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "replies": "https://photos.example/collection/OmNuxp9u37L4e49-m5CHi",
+  "result": [
+    "https://files.example/objects/49c886a0-1148-41b4-86fd-38b9ceb3fcea",
+    {
+      "type": "Article",
+      "id": "https://social.example/note/01F31FA63GN6RFXMC3REHGM2DK",
+      "name": "orchard",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/follow/1110",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/hashtag/QaM-MKeHDJYTCnv-WRajq",
+      "name": "#compost"
+    },
+    {
+      "type": "Note",
+      "id": "did:key:zjfMqotEVfvvd4A4crwNXA",
+      "name": "#greenhouse"
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/hashtag/6rtwlspEiyc-HK8lVRHyd",
+      "name": "#harvest"
+    },
+    {
+      "type": "Note",
+      "id": "tag:calendar.example,2026:hashtag/1110",
+      "name": "#vermiculture"
+    }
+  ],
+  "to": [
+    "https://photos.example/user/rio/actor/644",
+    "https://objectstorage.example/actor/01JD97Z56NR5QTD5788AESGWHX",
+    "https://relay.example/user/mika/actor/b6dbcbf4-03fe-4d09-90c2-5d639226bbca",
+    "tag:aggregator.example,2025:actor/2251",
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2020-04-07T13:00:01Z",
+  "url": {
+    "type": "Link",
+    "href": "tag:relay.example,2025:follow/1110",
+    "attributedTo": {
+      "type": "Person",
+      "id": "https://relay.example/user/dev/actor/f44631da-9faa-442e-857d-279a0ce97f77",
+      "name": "Quinn Mbeki"
+    },
+    "height": 9772,
+    "preview": [
+      {
+        "type": "Note",
+        "id": "https://calendar.example/user/dev/note/60c83e27-d91c-4eb0-9c51-501322d14922",
+        "name": "gardening",
+        "content": "The collective votes on new plots every equinox."
+      },
+      {
+        "type": "Link",
+        "href": "https://photos.example/objects/79cb8240-133a-47a5-bbf4-dea364b8e7a4",
+        "rel": "preview"
+      }
+    ],
+    "width": 4643
+  }
+}

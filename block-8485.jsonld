@@ -1,0 +1,137 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "tag:gateway.example,2024:block/8485",
+  "type": "Block",
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/eKal6nU8erXgZtDL9T-lH",
+      "name": "Lin Balogun",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/actor/01M7BCKHDS302EKVNDKA16N61V",
+      "name": "Rio Balogun",
+      "inbox": "https://files.example/user/mika/inbox"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/1438",
+      "name": "Kai Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/quinn/actor/589f2d6b-b541-487f-8708-aa5068475071",
+      "rel": "webmention"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/XHMbaZdspIwGEqgraAc-n",
+      "name": "Ana Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:4504a65a-1220-426b-8d79-6cb69bd7112a",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bcc": [
+    "urn:uuid:e2c2bf1b-ecef-450d-86a9-8f0cab6f847f",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/actor/1c35c447-5597-412d-b3d3-96a7920e5569"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/lin/actor/6949",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/nova/actor/233285b9-994e-40ee-886c-00c8a7b6e8cd",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01J5B4TH69HT56T89MEQ56QPAB",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/7734",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "contentMap": {
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "context": [
+    "https://relay.example/block/01JP2H1WTSNPTFEEQYTTVA6Z10",
+    "https://chat.example/user/xu/block/8485"
+  ],
+  "duration": "PT10H34M22S",
+  "endTime": "2026-10-09T21:00:03Z",
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/Lpn18ABqwMYoP3LqmQFjy.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/_Cg-gCgAnxLUi25-opGeO.jpg"
+    }
+  ],
+  "location": [
+    "https://files.example/objects/5fb727f3-792a-488b-9702-dc467c2ad0bb",
+    "did:web:objectstorage.example:users:sam",
+    "tag:files.example,2025:place/8485",
+    "https://social.example/place/8485"
+  ],
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://chat.example/user/sam/note/cd37cc78-4a55-48b6-976d-ec802b7ce415"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/5498",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/af031a67-545d-4e1f-8bef-c6b5a82c1121",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/5WOzuiBAHiQvuW7YjjQSL",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "replies": "https://relay.example/user/nova/collection/8485",
+  "startTime": "2019-05-09T22:23:59Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "to": [
+    "did:web:aggregator.example:users:kai",
+    {
+      "type": "Application",
+      "id": "urn:uuid:a53f021b-c0a7-4c7d-b321-9736edb56f4e",
+      "name": "Nova Okafor",
+      "inbox": "https://objectstorage.example/user/ana/inbox"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2023-04-13T07:27:04Z"
+}

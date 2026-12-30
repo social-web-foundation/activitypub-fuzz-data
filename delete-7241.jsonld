@@ -1,0 +1,133 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DeleteAction": "https://schema.org/DeleteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Delete",
+    "DeleteAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/dceb1380-20e5-4d6c-98f7-864c51a9c00e"
+  },
+  "altitude": 8.3166,
+  "attributedTo": [
+    "https://social.example/actor/01HPJ16GR59V2CHYF4V5JC9F54",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/actor/5336",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "audience": "tag:chat.example,2026:actor/1445",
+  "bcc": "as:Public",
+  "bto": [
+    "tag:objectstorage.example,2025:actor/8396",
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:actor/3089",
+      "mediaType": "text/html"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "tag:calendar.example,2024:actor/5137",
+      "name": "Xu Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/22dHVi8m1XGnvabdrJh89"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    "https://files.example/delete/7241",
+    {
+      "type": "Link",
+      "href": "urn:uuid:af328cf5-4b3d-4b26-97ec-869de7d5bf09",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "generator": [
+    "did:web:relay.example:users:kai",
+    {
+      "type": "Link",
+      "href": "urn:uuid:85f27385-1019-4bd4-bf80-a8d23dd854b2",
+      "rel": "canonical"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/ana/note/9d443a27-e711-49bb-9ed7-689dbc682b83",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/xu/note/bab7d2f9-50c7-40f6-a347-5e9bd2f7e98c",
+      "name": "apiary",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "instrument": [
+    "did:key:znPFLP6oqH5qAKehJHBmbB",
+    {
+      "type": "Note",
+      "id": "urn:uuid:c357e23a-152d-4448-8e74-c988f6d33ad8",
+      "name": "compost",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e792eca2-fac5-485d-aab2-672f6bf5695a"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Quinn's allotment"
+  },
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)"
+  },
+  "object": [
+    "https://microblog.example/delete/8tgHB9IRb6WXCkzV9NIvR",
+    {
+      "type": "Note",
+      "id": "urn:uuid:aa8b2186-73af-4bcb-bb4c-3901fffb1fa9",
+      "name": "perennials"
+    }
+  ],
+  "origin": {
+    "type": "Note",
+    "id": "https://social.example/note/01KG9NRA478J33DQGW9MS7V3JR"
+  },
+  "preview": [
+    "https://microblog.example/delete/L1Wal42UJkA50c9PNgPJj",
+    "https://microblog.example/user/kai/delete/7241"
+  ],
+  "published": "2023-08-03T14:10:23Z",
+  "replies": "urn:uuid:7b70f3e3-72c1-43a0-928b-1561b6336576",
+  "result": [
+    "tag:photos.example,2024:delete/7241",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/lin/delete/7241",
+      "rel": "alternate"
+    }
+  ],
+  "startTime": "2024-01-07T07:04:17Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

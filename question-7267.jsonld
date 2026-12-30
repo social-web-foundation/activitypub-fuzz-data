@@ -1,0 +1,207 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AskAction": "https://schema.org/AskAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/user/ana/question/7267",
+  "type": [
+    "Question",
+    "AskAction"
+  ],
+  "oneOf": [
+    "https://aggregator.example/user/mika/question/7267",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/01JJKD06VXQ9FJX57Z3MGGSYGQ",
+      "name": "perennials"
+    }
+  ],
+  "actor": {
+    "type": "Organization",
+    "id": "urn:uuid:8dd893a8-a2e7-4bc3-a1f0-082d1ed1fc2c",
+    "name": "Kai Balogun",
+    "preferredUsername": "lin"
+  },
+  "altitude": 2.7426,
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/01MMSHDYY98WHNE3WDKQPPJ8PY",
+      "name": "Xu Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c6a9da4a-908c-4abd-b789-e528b1bd4f75",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/7010",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:actor/3723",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01J8KT1MW3TP44MJQC801ZJ4EQ",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "did:plc:c2GPwAVjvxev4xgr0mz2O",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/1015e510-727b-48f8-a652-85f8c20e123e",
+      "rel": "alternate"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "did:plc:x7mo5N37ZJJb9O54HAHhz",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/question/ruUn1xnL2HItINsZJ-Zsk"
+    }
+  ],
+  "endTime": "2025-10-28T07:47:53Z",
+  "generator": [
+    "https://objectstorage.example/user/kai/question/7267",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/kai/question/7267",
+      "mediaType": "image/png"
+    }
+  ],
+  "icon": [
+    "https://photos.example/media/XIPj1-wmYZ_OVX4kYVEtS.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/AIiPawQak49yoxD2y-Lzv.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    "https://microblog.example/media/eyD0nkup1PoD1U0Nlnc40.jpg",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/CkFvy2lJ4AvxRxJ8Twt_A.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://relay.example/user/rio/question/7267",
+    "https://calendar.example/question/7267",
+    "urn:uuid:8e22f8e6-072f-49b2-abb0-2fb95800d7cc",
+    "https://microblog.example/question/01FGJKHDPWJDM3SBXNS1QK4PRW"
+  ],
+  "instrument": [
+    "urn:uuid:3aebf817-c42a-4155-af21-12c120561bed",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/BiG9ZbdaaHuYy31KVyAwj",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/question/7267"
+    }
+  ],
+  "location": [
+    "https://calendar.example/place/01H0Q5P4ZQ1KGW5STA0Y4ANGD2",
+    {
+      "type": "Place",
+      "name": "Rio's allotment",
+      "latitude": 14.4614,
+      "longitude": 17.1894
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/ee6d6431-0c15-456e-83ea-165279b98323",
+      "mediaType": "text/plain"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "origin": [
+    "https://aggregator.example/question/7267",
+    "https://microblog.example/user/rio/question/7267",
+    "https://photos.example/user/mika/question/97a4f736-1f4b-4a40-afd0-a656d5ad99ee"
+  ],
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/3487"
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/user/nova/note/2254",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Document",
+      "id": "tag:files.example,2026:note/7827",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "published": "2023-03-14T14:35:00Z",
+  "replies": "https://photos.example/user/quinn/collection/7267",
+  "result": [
+    "https://aggregator.example/question/01PH669PY3A32FCSZ3V5B8E3Z2",
+    {
+      "type": "Link",
+      "href": "tag:social.example,2024:question/7267",
+      "mediaType": "image/png"
+    }
+  ],
+  "startTime": "2020-09-08T16:02:21Z",
+  "summaryMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "target": [
+    {
+      "type": "Note",
+      "id": "did:key:zEmFsmXsAwlLGusJeJmwYm",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/question/7267",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "tag:relay.example,2024:actor/7218",
+    "mediaType": "image/jpeg"
+  },
+  "updated": "2025-08-11T17:26:55Z",
+  "url": {
+    "type": "Link",
+    "href": "https://microblog.example/user/mika/question/7267",
+    "height": 5656,
+    "preview": {
+      "type": "Link",
+      "href": "https://relay.example/link/nJ9d93skcEZy5fEx7Xnwu",
+      "rel": "enclosure"
+    },
+    "rel": "https://relay.example/objects/964f60bc-38e7-4521-a648-bf059499cd9a"
+  },
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

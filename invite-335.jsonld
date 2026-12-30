@@ -1,0 +1,152 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "InviteAction": "https://schema.org/InviteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/invite/335",
+  "type": [
+    "Invite",
+    "InviteAction"
+  ],
+  "actor": {
+    "type": "Service",
+    "id": "https://calendar.example/actor/OGj44x21SbuFGgYkqQVK2",
+    "name": "Lin Mbeki"
+  },
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/9056",
+      "name": "Lin Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/b8120701-659a-4d9e-8308-1ee4445b9744",
+      "mediaType": "text/html"
+    }
+  ],
+  "bcc": [
+    "https://aggregator.example/user/lin/actor/24e9e6e8-97cb-495f-a8f8-a4da84c392f2",
+    {
+      "type": "Organization",
+      "id": "https://social.example/objects/9731f264-7ad9-401c-9a94-b78eb70fabd2",
+      "name": "Dev Balogun",
+      "inbox": "https://relay.example/user/lin/inbox"
+    }
+  ],
+  "cc": "https://objectstorage.example/user/ana/actor/6660",
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": "https://aggregator.example/invite/335",
+  "duration": "PT9H12M16S",
+  "endTime": "2022-10-25T07:09:26Z",
+  "generator": {
+    "type": "Page",
+    "id": "https://microblog.example/user/xu/note/5023",
+    "name": "gardening"
+  },
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/0555JV_EuZibe9Zvk8Rq9.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/CxycZRCsH4SMHG1IM6MJL.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/ia4daAwz4OzjbVvCdpgB1.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/mqLfOpqgn2IrKFVfJuR6X.jpg"
+    }
+  ],
+  "image": [
+    "https://microblog.example/media/oRZFOudGjD4W3H2fGhwdL.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/8mJ3lmi4WyLSp5l50qJJf.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    "https://social.example/objects/e57a5ac8-8f62-40eb-83a2-9b4fbaffc58f",
+    {
+      "type": "Article",
+      "id": "https://relay.example/user/ana/note/2cadbeb4-06ee-4836-a0fb-83fbf594cc53",
+      "name": "seedlings"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Quinn's bench",
+      "latitude": 2.2506,
+      "longitude": 42.9011
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/place/335",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "mediaType": "image/png",
+  "nameMap": {
+    "ga": "Seedlings harden off in the cold frame until June. (ga)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "object": [
+    "https://chat.example/objects/ff465909-418d-48dc-bd51-f3fa68a6360c",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/6864",
+      "name": "perennials"
+    }
+  ],
+  "origin": [
+    "https://files.example/objects/f34bb036-66b0-4549-b50f-5109d45005d3",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/4a67e367-7213-4b80-891a-9ab2369a84c1",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "preview": [
+    "https://aggregator.example/user/sam/invite/88e7dbc7-d85e-4f73-937a-3241aba309d4",
+    "https://photos.example/invite/335"
+  ],
+  "published": "2025-10-07T06:58:19Z",
+  "replies": "urn:uuid:0db17d6e-82ff-4f41-b778-49d9d2cb2220",
+  "result": {
+    "type": "Article",
+    "id": "https://objectstorage.example/note/1314",
+    "name": "perennials"
+  },
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2022-03-06T08:19:30Z",
+  "tag": [
+    "tag:relay.example,2025:hashtag/335",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/ana/hashtag/7d70def1-2311-4056-915d-109ce6e32ef3",
+      "name": "#orchard"
+    }
+  ],
+  "updated": "2023-09-25T09:03:38Z",
+  "url": [
+    "https://calendar.example/invite/335",
+    "https://gateway.example/user/quinn/invite/436558b7-7540-4dca-8998-290f88163bc4"
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

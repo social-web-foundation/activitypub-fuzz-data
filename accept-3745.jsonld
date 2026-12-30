@@ -1,0 +1,236 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AcceptAction": "https://schema.org/AcceptAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/objects/acc49752-7bdb-4529-887b-ea417e8826f7",
+  "type": [
+    "Accept",
+    "AcceptAction"
+  ],
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/user/quinn/actor/657",
+      "name": "Dev Mbeki",
+      "preferredUsername": "sam",
+      "inbox": "https://social.example/user/xu/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://calendar.example/objects/de6a3369-ce4d-4a22-a523-1c0c5f169fc7",
+      "name": "Lin Okafor"
+    },
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/actor/4846",
+      "name": "Kai Balogun",
+      "preferredUsername": "ana",
+      "inbox": "https://objectstorage.example/user/ana/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "did:key:zCIVYsMR17C05qTSi9805C",
+      "name": "Ana Okafor",
+      "preferredUsername": "xu",
+      "inbox": "https://objectstorage.example/user/lin/inbox"
+    }
+  ],
+  "altitude": -45.6234,
+  "attachment": [
+    "https://chat.example/accept/vkHy2umNO3nhT3y__cRKz",
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/01Q8YCMQQ62FXH8VP214425D62",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/bd3bfdaa-3d4f-4245-a53e-7c1aa071d469"
+    }
+  ],
+  "audience": [
+    "urn:uuid:6e666d95-3263-4dd0-9400-d9c2d2777b80",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/8ce797d4-f4a3-458f-ba20-dbbe6a65a4a5",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bcc": [
+    "https://chat.example/objects/e8512e76-a642-47c5-85d5-fa423cb69455",
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/3oU1fvuxk3PQB956-bulL",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://files.example/actor/URUvtUQbuup4t9WVUMfZP",
+    "mediaType": "audio/mpeg"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:5c35884f-84b4-4bdf-88b7-a7b55aad2fb9",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:53b2e081-689f-4ed3-a026-056a5b287a5d",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/eeaa7308-8db5-49f3-ad5f-e9a7a2b0baac",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/accept/3745"
+    }
+  ],
+  "duration": "PT5H1M32S",
+  "endTime": "2026-02-10T02:25:43Z",
+  "generator": [
+    "https://photos.example/accept/01K52VPYKVKYSR5DGVV4ZT42KE",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/ana/note/3445"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:075758f0-8ef0-4fa8-bf73-c3d94c70aada"
+    }
+  ],
+  "icon": [
+    "https://social.example/media/Th9LJV2xlz6RD-GMsiKjw.jpg",
+    "https://objectstorage.example/media/ayJhBYDOp2TK5mw9LpDwP.jpg",
+    "https://objectstorage.example/media/zLy8_YJaKG6g0Bvt-29eq.jpg"
+  ],
+  "image": [
+    "https://photos.example/media/aH71qoKXGvZEeCCVOj-CM.jpg",
+    {
+      "type": "Link",
+      "href": "https://social.example/media/TdpQG9sMjlbVOml9pTNlB.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "did:web:calendar.example:users:kai",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://microblog.example/objects/fc106b1e-e24c-4bfd-85a9-d4163f2d8b1c",
+      "name": "seedlings"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/lin/note/440",
+      "name": "gardening"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "urn:uuid:844d4637-8e96-4312-9368-ed04b82fa1d4",
+    "mediaType": "image/jpeg",
+    "rel": "canonical"
+  },
+  "nameMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "en": "The collective votes on new plots every equinox. (en)"
+  },
+  "object": [
+    "https://social.example/objects/3fbed2a4-80b3-4ea4-9d4a-e39cb4e9d019",
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/679",
+      "name": "harvest",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "origin": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:64115d29-5775-4c7c-ac70-32cf6a21984a"
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/9593",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://files.example/objects/6e1a38b6-f91a-44bf-bb69-0100762b9c5e",
+      "name": "compost"
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:a5ea9f4d-e7ae-45f8-8745-4a8023c32dc6",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/user/lin/note/73d61464-fff7-4ba3-94df-a22c1e99832d"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/ba94ec9e-2808-49fe-86d8-f040c665de02"
+    }
+  ],
+  "published": "2026-12-25T06:45:41Z",
+  "replies": "https://chat.example/collection/01FF59YTWVZ8YZ4KV4JV0SX5N3",
+  "result": [
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/9twUWCsNrXWORSHsRQBYQ",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/3518",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/6420",
+      "name": "seedlings"
+    }
+  ],
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/bbcode"
+  },
+  "summaryMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "tag": [
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2026:hashtag/3745",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/quinn/hashtag/f5e239af-15a0-4dae-b46b-09675481f5a3",
+      "rel": "webmention"
+    }
+  ],
+  "updated": "2022-02-15T05:08:49Z",
+  "url": "https://gateway.example/accept/3745",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

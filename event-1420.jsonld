@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/f12e"
+  ],
+  "id": "https://photos.example/event/1420",
+  "type": "Event",
+  "altitude": -82.7802,
+  "attachment": [
+    "https://gateway.example/user/quinn/event/8283c136-77ac-4f45-8b4c-b2d2ffae8b4c",
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/01GZ2WFHQTHHHEDH8ZJCMGET7V",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/event/pJP8T6IDBg0rHPYaasD3r",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Application",
+      "id": "urn:uuid:93abe64c-8131-4715-b200-fbe4653b4d46",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Application",
+      "id": "https://chat.example/actor/NYZBvZxvCZWw2UUkrtoXb",
+      "name": "Dev Balogun",
+      "inbox": "https://chat.example/user/kai/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "tag:relay.example,2026:actor/456",
+      "name": "Sam Okafor",
+      "preferredUsername": "ana",
+      "inbox": "https://aggregator.example/user/sam/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://calendar.example/objects/4e8b3709-7fdf-45b4-9919-4b4508a2428f",
+      "name": "Mika Dlamini",
+      "preferredUsername": "rio",
+      "inbox": "https://aggregator.example/user/nova/inbox"
+    }
+  ],
+  "bto": [
+    "https://files.example/actor/M1JDL4tLoX7AFlOVeqgzX",
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/objects/a0179a38-df46-4603-bd2b-fa58c774d70c",
+      "name": "Nova Okafor"
+    }
+  ],
+  "cc": [
+    "https://objectstorage.example/actor/4897",
+    "urn:uuid:a9358970-86f2-4c61-a5a9-d9496dd468be",
+    "https://gateway.example/actor/01FNHKQB08SQ34XD7WJF1PM8NW"
+  ],
+  "contentMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "context": {
+    "type": "Link",
+    "href": "urn:uuid:bc9445e5-c153-4ceb-a110-7e8c6adb1717",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "duration": "PT1H31M30S",
+  "endTime": "2021-07-06T20:59:02Z",
+  "generator": "https://photos.example/user/sam/event/1420",
+  "icon": [
+    "https://chat.example/media/Kbc5-8ZrvfZV3SZbg1M5J.jpg",
+    "https://relay.example/media/PJkIfWYD-MhwXsl91fKDi.jpg",
+    "https://files.example/media/Jd3d2ZO6ajAmIUXCYPt1A.jpg"
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/VZaVsQr-2z71UQ-cOXmPV.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/Mr1wwj0C41Xsl5WTRgq-W.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/g7SgRFgAWzdXI6Fv4sGX5.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "did:key:zzBmFO8nctkWyDpkWgJVtb"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/event/1420",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": "https://files.example/event/01KF71Q3AK6ZYCBM05J7JKQYXF",
+  "published": "2025-08-02T20:26:22Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/user/ana/collection/1420"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2023-06-24T05:46:37Z",
+  "to": [
+    {
+      "type": "Group",
+      "id": "https://chat.example/user/nova/actor/1280",
+      "name": "Nova Okafor",
+      "inbox": "https://files.example/user/mika/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "urn:uuid:bf864b32-a3f0-4eec-8006-df496f7189f1",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/01JWPZB7P1G429WG4D4X1S50R3",
+      "name": "Xu Balogun",
+      "preferredUsername": "quinn",
+      "inbox": "https://calendar.example/user/kai/inbox"
+    }
+  ],
+  "updated": "2024-03-08T17:40:51Z",
+  "attributions": {
+    "type": "Collection",
+    "items": {
+      "type": "Relationship",
+      "subject": "https://photos.example/event/1420",
+      "relationship": "https://schema.org/contributor",
+      "object": {
+        "type": "Link",
+        "href": "https://microblog.example/contributors/lG2Q-zZWKwYrMJaMuetEC"
+      }
+    },
+    "totalItems": 1
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://calendar.example/objects/8627b6d7-7cc3-443b-98fd-ad23cf133596",
+  "type": "OrderedCollection",
+  "orderedItems": [
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/8003",
+      "name": "seedlings",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/5428",
+      "name": "vermiculture",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "attributedTo": "did:web:relay.example:users:ana",
+  "audience": {
+    "type": "Link",
+    "href": "https://chat.example/user/mika/actor/27336255-72aa-455b-8944-f9193f12c334",
+    "rel": "preview"
+  },
+  "bcc": {
+    "type": "Group",
+    "id": "https://social.example/objects/3761a658-2123-464b-a735-6a4d268818bf",
+    "name": "Mika Balogun",
+    "preferredUsername": "sam"
+  },
+  "cc": "urn:uuid:98cec6e3-699c-4cd7-aba6-c3692e8ab422",
+  "contentMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "context": {
+    "type": "Note",
+    "id": "tag:calendar.example,2025:note/7100"
+  },
+  "current": "https://chat.example/user/sam/page/8e73b9ef-ff57-415a-ae36-0c394000930d",
+  "first": {
+    "type": "OrderedCollectionPage",
+    "id": "https://chat.example/page/WIGwc7e68WMCf8UmqvH3j",
+    "partOf": "https://photos.example/user/ana/collection/8560"
+  },
+  "icon": [
+    "https://gateway.example/media/D4epZO_SGmGv_bBirNJBC.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/gRfbmwRSpkk7jDMLr6_7D.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": "https://objectstorage.example/objects/d746f153-5ad0-4719-b4bb-b6988cbf1bd8",
+  "last": {
+    "type": "Link",
+    "href": "https://chat.example/user/lin/page/35ad6df3-fcd3-40ff-a2cb-0b3bb0ac3f8b"
+  },
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/markdown"
+  },
+  "summaryMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "tag:aggregator.example,2025:hashtag/8560",
+      "name": "#vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/c1431ec9-5877-4609-accc-04387264c1aa"
+    }
+  ],
+  "updated": "2025-07-07T06:15:25Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/orderedcollection/5ba51cf9-8364-4ec0-acac-d220e618cc18",
+      "height": 3855,
+      "hreflang": "fr",
+      "width": 9918
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:6d4c5699-a50e-4c1b-b77b-e4d1fece820a",
+      "attributedTo": "did:plc:slDIuAvKEDHj47banD1lp",
+      "height": 9779,
+      "preview": [
+        "urn:uuid:1ac23ea0-8678-42e3-ae1e-4685a38ef4e6",
+        "https://relay.example/user/kai/link/8560",
+        "https://gateway.example/link/01FE1TFVE9AKVECEQS9P505K7E",
+        "https://aggregator.example/link/8560"
+      ],
+      "rel": "tag:microblog.example,2024:link/8560",
+      "width": 9358
+    }
+  ]
+}

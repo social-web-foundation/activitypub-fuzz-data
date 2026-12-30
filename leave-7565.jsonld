@@ -1,0 +1,170 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LeaveAction": "https://schema.org/LeaveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/user/sam/leave/c1b78e6a-d3d5-4220-9ac2-6edf84c736cd",
+  "type": [
+    "Leave",
+    "LeaveAction"
+  ],
+  "altitude": 62.8212,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://social.example/user/lin/note/f70163f2-460d-4e0c-96d9-29aebb01b294",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:0bf396aa-8ad3-4d7e-a71b-422e1b3b60b6",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://chat.example/user/dev/actor/5b0ff6e3-fef4-40be-8037-e8b0e2c98d31",
+    "mediaType": "image/png",
+    "rel": "alternate"
+  },
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/5044",
+      "name": "Quinn Dlamini",
+      "inbox": "https://aggregator.example/user/mika/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://calendar.example/actor/YsS0AxpeZt4geW6iwRCi6",
+      "name": "Kai Balogun",
+      "preferredUsername": "ana",
+      "inbox": "https://files.example/user/xu/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://relay.example/actor/01Q33AG162DTY1CPSE8P6VFQDV",
+      "name": "Xu Balogun",
+      "preferredUsername": "rio"
+    }
+  ],
+  "duration": "PT7H4M32S",
+  "endTime": "2020-12-11T10:41:00Z",
+  "icon": {
+    "type": "Link",
+    "href": "https://relay.example/media/4GSSCerCuLsjfTLftbf2b.jpg"
+  },
+  "image": {
+    "type": "Link",
+    "href": "https://photos.example/media/o68IbVdtoN-GakB5IGSfZ.jpg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "tag:aggregator.example,2025:note/6492"
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/objects/57eef851-a925-4e40-803f-90c56d843050"
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/G0TD7LgKrMiSG-OMXfwP-",
+      "name": "vermiculture",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Article",
+      "id": "https://calendar.example/user/quinn/note/6269",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "did:web:social.example:users:mika",
+    "rel": "enclosure"
+  },
+  "origin": {
+    "type": "Link",
+    "href": "https://gateway.example/leave/AEsY11qSVFRnlppyOxEUM",
+    "mediaType": "video/mp4",
+    "rel": "alternate"
+  },
+  "preview": [
+    "https://social.example/leave/7565",
+    {
+      "type": "Article",
+      "id": "https://chat.example/objects/df67e83a-27d3-46de-bfe7-04ff0b1ff395",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/nova/leave/7d6b6070-d0c0-4c48-8a8e-3c4207a1de43",
+      "mediaType": "image/png"
+    }
+  ],
+  "published": "2020-01-02T07:36:04Z",
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/markdown"
+  },
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/ana/hashtag/7565",
+      "name": "#harvest"
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/nova/hashtag/445b0683-bbe1-4046-97ef-fc73b54a438b",
+      "name": "#gardening"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/mika/hashtag/33748647-51c3-4746-b26c-b2ea0cb53305",
+      "name": "#vermiculture"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/rio/hashtag/98d93663-80d5-41c8-acb3-128cfd79ca29",
+      "name": "#seedlings"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://files.example/leave/7565",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:leave/7565",
+      "rel": "canonical"
+    }
+  ],
+  "to": {
+    "type": "Group",
+    "id": "urn:uuid:4db502de-74f6-4613-b348-dfc4196183fe",
+    "name": "Nova Mbeki"
+  },
+  "url": [
+    "https://relay.example/leave/i1fI2f6UxcGMEthrJT6mC",
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:leave/7565",
+      "attributedTo": [
+        "tag:files.example,2024:actor/3187",
+        "urn:uuid:340e37dd-5f33-4130-9e46-b1e1017f5825"
+      ],
+      "hreflang": "de"
+    }
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

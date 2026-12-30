@@ -1,0 +1,176 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/2fa1"
+  ],
+  "id": "https://calendar.example/page/01HA51N5JSWHR51Z5Y00SE8BG9",
+  "type": "Page",
+  "altitude": -49.1879,
+  "attachment": [
+    "https://gateway.example/page/01PA3TSNCJ6ESVXYMN390RZ9HH",
+    {
+      "type": "Document",
+      "id": "https://relay.example/user/nova/note/ad91f198-c05c-4438-9993-b028ce7b806e",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/page/01MYX3CS0YAJ3G4GFYA7P3E7XX",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attributedTo": [
+    "urn:uuid:5d8e3900-7817-4823-b4a5-eca69653985c",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/3765"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/actor/01J599SHCXHEPRT4NEJ0K22TVV",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/user/dev/actor/40",
+      "name": "Kai Mbeki",
+      "preferredUsername": "xu",
+      "inbox": "https://social.example/user/nova/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://chat.example/actor/c-8qSca1uwVya0CesdtDf",
+      "name": "Ana Mbeki"
+    },
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/actor/8JseGGFilG9GEl83Gs5k2",
+      "name": "Dev Balogun"
+    }
+  ],
+  "bcc": [
+    "https://gateway.example/user/kai/actor/945285fc-7a04-4cbc-86b3-221024159977",
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/4052",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": "urn:uuid:e8ffa16a-ed4f-433f-b464-800d7689a543",
+  "duration": "PT7H24M32S",
+  "endTime": "2021-03-18T09:15:48Z",
+  "generator": [
+    "https://calendar.example/page/vmljSTJJE4PyNdzB1hxr0",
+    "https://chat.example/page/d8j64m9yeFQ0MS9TFMRvf",
+    "https://microblog.example/objects/2e79f511-d3eb-430f-bdaf-afb970f3f1d9",
+    "https://chat.example/page/fxk6NqzyXGkAo2jzdV0ua"
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://files.example/media/Zs3pFn5qRkG7bETrS26ic.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/0qTGY3ceIjJC6EktRBX_D.jpg"
+    }
+  ],
+  "image": [
+    "https://objectstorage.example/media/9FoEDok3zMxI5_gr_4586.jpg",
+    {
+      "type": "Image",
+      "url": "https://files.example/media/afiy59Z3NNEUofCAypeyf.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Note",
+    "id": "https://social.example/note/E2qUa1vzrKtVnutWaffFU"
+  },
+  "location": [
+    "https://social.example/user/ana/place/2167",
+    "https://social.example/user/nova/place/a7e1f160-b3fc-4ce8-8c94-061457177322"
+  ],
+  "mediaType": "video/mp4",
+  "preview": {
+    "type": "Link",
+    "href": "did:key:zkoFCSJYXLz4fapGgOu3td",
+    "mediaType": "application/ld+json",
+    "rel": "enclosure"
+  },
+  "published": "2026-01-06T21:58:37Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/collection/2167"
+  },
+  "startTime": "2026-12-27T21:26:26Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:photos.example,2026:actor/9519",
+      "name": "Lin Mbeki",
+      "attributedTo": "https://aggregator.example/actor/iVYfN6f1e-CLh3QPw1IDm",
+      "hreflang": "mi",
+      "rel": "https://relay.example/objects/286eef2c-b9e4-4a10-9ef5-f8f9efa75cda"
+    },
+    {
+      "type": "Mention",
+      "href": "did:web:relay.example:users:ana",
+      "name": "Nova Dlamini",
+      "height": 2842,
+      "hreflang": "mi",
+      "mediaType": "image/png",
+      "preview": [
+        "https://files.example/mention/2167",
+        {
+          "type": "Link",
+          "href": "tag:files.example,2024:mention/2167"
+        }
+      ],
+      "width": 747
+    },
+    {
+      "type": "Mention",
+      "href": "https://chat.example/user/mika/actor/965e9f03-eceb-4fff-b5b9-ff40f402d7eb",
+      "name": "Quinn Okafor",
+      "height": 9606,
+      "hreflang": "en",
+      "rel": "tag:calendar.example,2024:mention/2167",
+      "width": 4752
+    },
+    {
+      "type": "Category",
+      "id": "https://calendar.example/categories/gardening",
+      "name": "Gardening",
+      "inScheme": "https://w3id.org/fep/2fa1#Topic"
+    }
+  ],
+  "to": "tag:files.example,2024:actor/9962",
+  "url": [
+    "https://photos.example/page/nI4fbe08iKXtN-sBjyo1F",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/kai/page/9ebc1d8f-7d3f-45a2-9a1c-354d764e3eb2",
+      "attributedTo": [
+        "urn:uuid:58f87065-7b38-4d2c-b90e-6231ea9b4afd",
+        "urn:uuid:415ceaab-92ec-462d-9525-b0c790dfce94",
+        "https://social.example/user/quinn/actor/29ddc747-d740-4168-b0b1-f0f21ebe5b25",
+        "https://relay.example/objects/3c8583ac-2f40-4a3c-9d3b-15d1f850d730"
+      ],
+      "mediaType": "application/ld+json",
+      "preview": [
+        "https://aggregator.example/user/kai/link/9b2a5aff-fbb4-40c0-b292-3e92cf990356",
+        {
+          "type": "Link",
+          "href": "did:web:chat.example:users:quinn"
+        }
+      ],
+      "width": 8976
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/6757"
+  ],
+  "id": "https://gateway.example/organization/01FT2DCQNQQA51X54N0G4PCDRA",
+  "type": "Organization",
+  "attachment": [
+    "urn:uuid:932e2e99-d08f-48a8-9cd5-248d49386ee9",
+    {
+      "type": "Page",
+      "id": "tag:aggregator.example,2025:note/8472",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/organization/9290",
+      "mediaType": "image/png"
+    }
+  ],
+  "audience": [
+    "https://calendar.example/user/sam/actor/22bf44ac-7532-42d1-9e13-5efe31d5417d",
+    "https://objectstorage.example/objects/dd709222-4ae6-4bd1-9889-b171d18ebd05",
+    "https://chat.example/user/nova/actor/50330bdf-53d2-40dd-b3de-7ea6e43759ae",
+    "urn:uuid:d591c329-e2e1-49ea-8c1b-90b4af94b311"
+  ],
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://relay.example/actor/01NA289AZQJW3DWTRHNDBS5KZF",
+      "name": "Quinn Balogun",
+      "inbox": "https://microblog.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/c6b2f1b5-205d-44df-8342-ef48793cef25",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "cc": {
+    "type": "Service",
+    "id": "https://aggregator.example/user/lin/actor/95965d0f-1971-4c9c-94c0-845cdc6089f5",
+    "name": "Kai Mbeki"
+  },
+  "context": [
+    "https://microblog.example/organization/01FSJTHAMMCX65X7K0C0JQ8QXQ",
+    "tag:microblog.example,2026:organization/9290",
+    "https://social.example/objects/5215e71d-b246-4f9e-b1d8-20ee021eb29d"
+  ],
+  "followers": "tag:photos.example,2024:organization/9290",
+  "following": "https://microblog.example/organization/OHsK4hkDxnttuGtOI_KP1",
+  "generator": {
+    "type": "Link",
+    "href": "https://aggregator.example/organization/9290",
+    "mediaType": "text/html"
+  },
+  "image": "https://chat.example/media/wZLIhoyFmB-svoKMM4aIp.jpg",
+  "inReplyTo": {
+    "type": "Document",
+    "id": "tag:objectstorage.example,2025:note/7423",
+    "name": "greenhouse",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "inbox": "https://photos.example/organization/01G22KV34TJB57GAZZSTJGPMGF",
+  "liked": "https://gateway.example/objects/bdc9db74-750a-48ae-ace4-a4fa739b8103",
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/place/9290",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:PsJqQJs4NddcrjGpngBJB",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "image/png",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "outbox": "https://relay.example/user/lin/organization/9ce2a9ff-2cee-45a5-a683-63f595bd8f3a",
+  "preferredUsername": "lin",
+  "replies": "https://microblog.example/user/ana/collection/9290",
+  "shares": "https://photos.example/organization/OGHt-AHrU5_FFktVAa_TT",
+  "startTime": "2022-09-15T05:35:45Z",
+  "streams": "tag:photos.example,2024:organization/9290",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "updated": "2026-12-26T16:49:53Z",
+  "url": [
+    "https://gateway.example/objects/06c41a86-cdcd-4080-b8e2-dccc2a50fa54",
+    "https://objectstorage.example/user/xu/organization/10c6c634-ea12-43a3-bbeb-a7cd116ad6ed"
+  ],
+  "vcard:hasFN": "Lin Dlamini",
+  "vcard:hasEmail": "mailto:mika@calendar.example",
+  "vcard:hasTelephone": {
+    "type": [
+      "vcard:Work",
+      "vcard:Text"
+    ],
+    "vcard:hasValue": "tel:+1-555-0108"
+  },
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Work",
+      "vcard:Pref"
+    ],
+    "vcard:street-address": "1115 Larch Ave",
+    "vcard:locality": "Riverton",
+    "vcard:region": "NY",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "84887"
+  },
+  "preferredLicense": "https://creativecommons.org/licenses/by/4.0/"
+}

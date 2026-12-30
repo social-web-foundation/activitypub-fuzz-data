@@ -1,0 +1,150 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/socialweb/webfinger",
+    "https://purl.archive.org/miscellany"
+  ],
+  "id": "urn:uuid:1a1c01e6-70c4-4f57-8bc0-15874b50e3ce",
+  "type": "Organization",
+  "attachment": [
+    "https://files.example/user/mika/organization/1a555ae4-6dd4-45ab-bc4f-8b5e53e0fbca",
+    "tag:objectstorage.example,2024:organization/5546",
+    "https://objectstorage.example/user/kai/organization/5546"
+  ],
+  "attributedTo": {
+    "type": "Application",
+    "id": "urn:uuid:83889c4d-1852-497a-9b8d-33ef1823dd21",
+    "name": "Sam Okafor"
+  },
+  "audience": {
+    "type": "Link",
+    "href": "https://files.example/actor/RsTBQxdlyUut9XbCGOEOD",
+    "mediaType": "image/png",
+    "rel": "preview"
+  },
+  "bto": [
+    "https://social.example/user/rio/actor/4102",
+    "tag:photos.example,2026:actor/8808",
+    "did:key:z8x3tEJw9jYM0WebsJlSyQ"
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2026:actor/6581",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/4925"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "https://files.example/organization/5546",
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/5624"
+    }
+  ],
+  "duration": "PT4H12M24S",
+  "endTime": "2024-10-14T14:33:00Z",
+  "followers": "https://social.example/user/sam/organization/5546",
+  "following": "https://files.example/organization/5546",
+  "generator": [
+    "https://gateway.example/organization/6JXJaGJk6cKgw7hEn37Qj",
+    {
+      "type": "Note",
+      "id": "tag:files.example,2024:note/9132",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "https://gateway.example/note/HLeV9Zl_YitPerT7N1SZJ"
+  },
+  "inbox": "https://aggregator.example/user/rio/organization/0b17c5e6-ee5d-40b1-9d65-bf60a27bde86",
+  "liked": "urn:uuid:c87b618c-b8ba-4bc6-af10-3bf4f826f2de",
+  "likes": "https://aggregator.example/organization/01KNJX817Z2X3T90CVJQGGA1YJ",
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/sam/place/0990b3d5-8366-47a3-b722-9832fd879309",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/place/AzBSKPBJC9eFyMO_HtgEC",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/dev/place/5546",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "outbox": "did:key:z3JRIdS74mEQKFYJBamngd",
+  "preferredUsername": "rio",
+  "published": "2020-08-07T17:29:56Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://social.example/collection/i3-njN1qcmJJu9ykwnMkc"
+  },
+  "startTime": "2019-05-27T12:04:27Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    "https://objectstorage.example/objects/90e76f14-0c99-414c-bb45-0e3069da8446",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/nova/hashtag/b77c271b-9680-4195-a72e-76b88aa9a0b0",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2019-07-14T03:13:10Z",
+  "url": {
+    "type": "Link",
+    "href": "https://objectstorage.example/objects/a8c763fc-462b-4127-95fe-808e6760d6e5",
+    "height": 4950,
+    "hreflang": "ga",
+    "preview": [
+      {
+        "type": "Document",
+        "id": "tag:gateway.example,2024:note/5208"
+      },
+      {
+        "type": "Link",
+        "href": "https://calendar.example/link/5546",
+        "mediaType": "image/png",
+        "rel": "enclosure"
+      }
+    ]
+  },
+  "vcard:hasFN": "Kai Mbeki",
+  "vcard:hasTelephone": {
+    "type": [
+      "vcard:Home",
+      "vcard:Cell"
+    ],
+    "vcard:hasValue": "tel:+1-555-0102"
+  },
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Home",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "1550 Larch Ave",
+    "vcard:locality": "Riverton",
+    "vcard:region": "CA",
+    "vcard:country-name": "United States",
+    "vcard:postal-code": "30983"
+  },
+  "webfinger": "rio@files.example",
+  "manuallyApprovesFollowers": false,
+  "movedTo": "https://aggregator.example/actors/mA_1udJVBxzCF0M3bfvpr"
+}

@@ -1,0 +1,145 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "schema": "https://schema.org/",
+      "geo": "https://schema.org/geo",
+      "GeoCoordinates": "https://schema.org/GeoCoordinates"
+    }
+  ],
+  "id": "https://photos.example/objects/b35df574-4124-40be-8485-476a8c18b4fb",
+  "type": [
+    "Place",
+    "schema:Place"
+  ],
+  "accuracy": 46.38,
+  "attachment": "https://chat.example/user/lin/place/caf5d70d-a72e-4d68-8025-98d3e1d71690",
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/c5ThsDKo7JTwjZUNQvTiu",
+      "name": "Mika Mbeki",
+      "preferredUsername": "nova",
+      "inbox": "https://gateway.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:social.example:users:quinn",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": [
+    "https://objectstorage.example/user/kai/actor/7038",
+    {
+      "type": "Person",
+      "id": "https://microblog.example/user/xu/actor/2741",
+      "name": "Lin Okafor",
+      "inbox": "https://files.example/user/mika/inbox"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": "as:Public",
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://files.example/note/5393",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:ad0d3daa-a007-424e-b487-c01c3d72d7dc",
+      "name": "seedlings"
+    },
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/lin/note/6919",
+      "name": "greenhouse",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/objects/57284c67-979d-4ea2-ab15-14d959ab7c89"
+    }
+  ],
+  "duration": "PT7H50M49S",
+  "endTime": "2023-01-25T19:50:03Z",
+  "generator": [
+    "urn:uuid:5d6cc8c4-285e-45a2-8ab4-a9856d433376",
+    {
+      "type": "Note",
+      "id": "https://files.example/objects/1f4c641e-0927-44e0-be99-0004b3d459c5",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://photos.example/media/C5iyppBUcskTA5ccSIsAR.jpg"
+  },
+  "inReplyTo": [
+    "https://microblog.example/place/WVA-nutkjUlDiTpLxJ741",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/nova/place/6745",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "latitude": -40.9558,
+  "longitude": 58.2848,
+  "published": "2022-04-27T08:03:21Z",
+  "radius": 114.04,
+  "replies": "did:web:aggregator.example:users:xu",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    "https://aggregator.example/objects/9acb5870-9ad0-4c5d-bf6a-844bc95e8745",
+    "urn:uuid:9deb36d0-647d-4913-8536-6863fec15de8"
+  ],
+  "to": [
+    "https://files.example/user/nova/actor/84f375ba-9242-4568-8c80-be6e34e5ad7e",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/731fba93-f226-4328-a637-4aa0f405b18d",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "units": "km",
+  "url": [
+    "urn:uuid:afc6c2fe-a923-4603-a944-e8650b844a52",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/place/831a16d6-f621-4c4c-a59a-db5f23c70630",
+      "attributedTo": [
+        {
+          "type": "Organization",
+          "id": "https://calendar.example/user/sam/actor/5846ff74-6bf8-4fd1-aeb7-e55801b43db2",
+          "name": "Mika Okonkwo"
+        },
+        {
+          "type": "Link",
+          "href": "did:key:zERmaGN1PLRt90sk4NzBBM",
+          "mediaType": "image/png"
+        }
+      ],
+      "mediaType": "image/jpeg",
+      "nameMap": {
+        "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+        "mi": "Compost turning day falls on the first Saturday of May. (mi)"
+      },
+      "preview": [
+        "https://gateway.example/link/6745",
+        {
+          "type": "Document",
+          "id": "urn:uuid:14c86cff-fc96-4529-bf12-9a04c053eaf6"
+        }
+      ],
+      "rel": "https://calendar.example/link/6745",
+      "width": 5123
+    }
+  ],
+  "geo": {
+    "type": "GeoCoordinates",
+    "schema:latitude": -40.9558,
+    "schema:longitude": 58.2848
+  }
+}

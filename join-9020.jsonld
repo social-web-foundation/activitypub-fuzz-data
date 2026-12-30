@@ -1,0 +1,176 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "JoinAction": "https://schema.org/JoinAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/user/rio/join/adbfaa98-d941-4bac-9ffa-f7194ae4de54",
+  "type": [
+    "Join",
+    "JoinAction"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/1021"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01H20886S2MMB2XNM0RE9G7XMZ",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/actor/c91a938d-045a-4ba1-8f18-67f2189a8a60"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/e81be569-0f6b-4f02-bf42-cd14615dac6c",
+      "mediaType": "image/png"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://files.example/note/01MKRRVQH708MDJBYX5GV4J88M",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/rio/note/4885",
+      "name": "apiary"
+    }
+  ],
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://chat.example/user/mika/actor/34ffeb70-8b01-4cae-b58d-d31a909024e4",
+    "name": "Mika Okafor"
+  },
+  "bcc": [
+    "https://social.example/actor/4E4xTbijXGa8_U5a3C2AV",
+    "urn:uuid:77f8a85d-65b8-4bfd-8a33-31a255a1ab0b"
+  ],
+  "bto": [
+    "https://relay.example/actor/3252",
+    {
+      "type": "Organization",
+      "id": "did:web:calendar.example:users:rio",
+      "name": "Kai Okafor",
+      "inbox": "https://calendar.example/user/dev/inbox"
+    }
+  ],
+  "cc": [
+    "https://chat.example/objects/f5a43742-df33-4b3e-9e0c-507790284f2f",
+    {
+      "type": "Group",
+      "id": "https://relay.example/actor/1909",
+      "name": "Quinn Balogun",
+      "preferredUsername": "kai",
+      "inbox": "https://aggregator.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/-IBgjr2Gzfk_HpKfTH23Z",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": {
+    "type": "Link",
+    "href": "urn:uuid:ab9f2208-b8fa-4beb-91b4-3c3fd294690d",
+    "mediaType": "image/jpeg"
+  },
+  "duration": "PT4H29M39S",
+  "endTime": "2020-09-10T16:50:41Z",
+  "icon": [
+    "https://relay.example/media/DnvDtXT78mvf6MNWDPO8g.jpg",
+    {
+      "type": "Image",
+      "url": "https://files.example/media/pRKcOMgvfbiWPOHHjw2th.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/W3bzgh7UmgSDN9YvWOZhF.jpg"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://photos.example/media/bGuHjAP8kYIAKa2svGrz-.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/afa88e5a-897c-45f3-b804-c1999384deca",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/007c58c9-08d1-49d9-8096-48de93b27792",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/join/-vUjXnmhr5jeiIBsYmVJj"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "origin": [
+    "https://chat.example/user/mika/join/9020",
+    {
+      "type": "Article",
+      "id": "did:plc:GfozcapzTENyghDbH29JJ",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/dev/join/789fced7-366b-4f90-9d65-81aef4869636"
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "https://files.example/user/sam/join/9020",
+    "mediaType": "text/html"
+  },
+  "published": "2022-04-16T22:38:33Z",
+  "replies": "https://relay.example/collection/01EWEF5TX0599BZY7A33GC95S2",
+  "startTime": "2025-05-12T03:41:39Z",
+  "tag": [
+    "https://aggregator.example/objects/041a7fdf-f8ee-4091-ba4b-ae1be972b214",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/b84c4299-d24d-41bd-9aeb-503b6fd79ccd",
+      "name": "#perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/hashtag/9020",
+      "mediaType": "image/png"
+    }
+  ],
+  "target": [
+    "https://microblog.example/join/9020",
+    "tag:social.example,2025:join/9020",
+    "https://chat.example/user/quinn/join/9871d31f-ceb2-4f5b-8d35-3d574e665c0a",
+    "https://files.example/objects/3208bb3d-47f8-461b-b5d5-044a135da8e4"
+  ],
+  "to": [
+    "https://photos.example/actor/01M4MHF935Z341MK96TG2B4N1B",
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/01NZ3SVVFA245JJQ4G04QMBSK8",
+      "name": "Ana Dlamini"
+    }
+  ],
+  "updated": "2025-04-14T00:02:52Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

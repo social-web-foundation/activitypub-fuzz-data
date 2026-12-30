@@ -1,0 +1,174 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/6757"
+  ],
+  "id": "https://gateway.example/user/sam/audio/5f6cec12-e3a7-49f7-a808-8ce43ad9cb7a",
+  "type": [
+    "Audio",
+    "Document"
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "urn:uuid:e385af61-4943-4513-8400-6d84562cb2c5",
+    "mediaType": "application/ld+json"
+  },
+  "cc": "as:Public",
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "duration": "PT6H23M26S",
+  "endTime": "2025-12-13T11:33:31Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/c031950c-6dec-4715-b0c0-5bfbf5b607f1",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/xu/audio/401dd88e-9b62-4c08-af06-867d6fff9113",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/8c2f1316-d59c-4bbd-8404-c685cf0e74ea",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/3Hu4RW8AuwW--bFTTpozO.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/_-dGR6SiQPja1-im1cwFf.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/kai/note/9315"
+    },
+    {
+      "type": "Note",
+      "id": "did:key:zqxAo9TOpVGfxsASkFY7o4",
+      "name": "compost"
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/user/sam/note/34dfed2a-882c-45d4-be23-b450d8f86d44",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "location": [
+    "https://chat.example/objects/c35aa471-15ff-4534-855f-9132888efb1a",
+    {
+      "type": "Place",
+      "name": "Ana's allotment",
+      "latitude": 46.7709,
+      "longitude": 146.3952
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "published": "2021-07-08T08:02:15Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/objects/5c50f07a-7400-41ae-baab-ec906d735d92"
+  },
+  "startTime": "2021-08-10T16:19:34Z",
+  "summaryMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "en": "The collective votes on new plots every equinox. (en)"
+  },
+  "tag": {
+    "type": "Note",
+    "id": "tag:calendar.example,2025:hashtag/4428",
+    "name": "#polytunnel"
+  },
+  "to": {
+    "type": "Link",
+    "href": "https://relay.example/actor/2443",
+    "mediaType": "text/plain"
+  },
+  "updated": "2020-03-08T18:48:24Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/audio/pimrkty-rYB8xMll3GaDm",
+      "mediaType": "video/mp4",
+      "preview": [
+        "https://microblog.example/link/ZnssaV_xbrb72FRukTN-m",
+        {
+          "type": "Note",
+          "id": "urn:uuid:03b4b27d-ced8-418a-9ad3-666e2d066ae4",
+          "name": "compost",
+          "content": "A rooftop garden feeds the office through the winter."
+        },
+        {
+          "type": "Link",
+          "href": "https://chat.example/link/4428",
+          "mediaType": "text/html",
+          "rel": "canonical"
+        }
+      ],
+      "width": 1939
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/audio/rOU_Dq09ChwI6it7e85Qb",
+      "attributedTo": [
+        "https://microblog.example/actor/01J654EJB79S1AW02RX40EVZ5C",
+        "https://aggregator.example/actor/6671",
+        "https://calendar.example/user/dev/actor/ca7abb08-aa97-4b49-85df-a1271801ac57"
+      ],
+      "rel": "https://chat.example/user/rio/link/4428",
+      "width": 8718
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/audio/Ti4gw5ZMip54r4MwJa5Co",
+      "attributedTo": [
+        {
+          "type": "Application",
+          "id": "https://chat.example/objects/8ac1e534-827a-46f9-9a72-ada7d96d3ded",
+          "name": "Quinn Dlamini",
+          "preferredUsername": "rio",
+          "inbox": "https://relay.example/user/nova/inbox"
+        },
+        {
+          "type": "Organization",
+          "id": "https://chat.example/objects/6e447a67-5042-4391-9742-2cc6a990ba6f",
+          "name": "Sam Dlamini",
+          "preferredUsername": "quinn",
+          "inbox": "https://photos.example/user/lin/inbox"
+        },
+        {
+          "type": "Service",
+          "id": "urn:uuid:bd5fbb7f-4c40-4442-9ba7-e6d21b5a0efc",
+          "name": "Mika Okonkwo",
+          "preferredUsername": "dev",
+          "inbox": "https://gateway.example/user/rio/inbox"
+        },
+        {
+          "type": "Application",
+          "id": "https://files.example/actor/01G873CMPJ65D6TTQW71SPXPH6",
+          "name": "Mika Balogun"
+        }
+      ],
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/dev/audio/4428",
+      "height": 4509,
+      "mediaType": "image/jpeg",
+      "name": "Compost turning day falls on the first Saturday of May.",
+      "preview": "https://files.example/link/01JR4CNKPX56P96GSYW7J27HQW",
+      "rel": "https://objectstorage.example/user/quinn/link/4428"
+    }
+  ],
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+}

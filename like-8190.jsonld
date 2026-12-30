@@ -1,0 +1,192 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LikeAction": "https://schema.org/LikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:gateway.example,2024:like/8190",
+  "type": [
+    "Like",
+    "LikeAction"
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/rio/actor/5738",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/da741023-f9bc-4c86-9aa5-a193070b0a9e",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bto": {
+    "type": "Application",
+    "id": "urn:uuid:01d1ed75-ed94-4a6f-b86a-04e47d35cdd9",
+    "name": "Mika Dlamini",
+    "preferredUsername": "rio"
+  },
+  "cc": [
+    "https://photos.example/objects/842fbf74-b066-4282-9452-e5ce0a008e59",
+    {
+      "type": "Service",
+      "id": "https://chat.example/user/kai/actor/13e45448-06ca-4b77-bbf9-8dfeffc0406c",
+      "name": "Nova Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/315"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "duration": "PT2H52M28S",
+  "endTime": "2025-12-14T17:22:20Z",
+  "generator": [
+    "urn:uuid:4be6fd26-84f8-44ec-bf3d-763f944936a4",
+    {
+      "type": "Note",
+      "id": "urn:uuid:eff6b5f4-64ad-4c44-a3e3-9598794a5b55"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/like/01GGCBYTRGCB0GCVGXRE9KNV8D"
+    }
+  ],
+  "image": [
+    "https://gateway.example/media/fGR7MYsb_hVa7KHijr-0G.jpg",
+    {
+      "type": "Link",
+      "href": "https://social.example/media/y4kvS9V43F0PZd-eEm6db.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/01PER85KMQR0WF0C1416ZCXCJV"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/like/8190",
+      "mediaType": "image/png"
+    }
+  ],
+  "instrument": [
+    "https://gateway.example/like/IUnL4tG0bGQ0I5HBbTAHE",
+    {
+      "type": "Article",
+      "id": "https://calendar.example/user/kai/note/9053",
+      "name": "orchard",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "location": [
+    "did:web:files.example:users:nova",
+    {
+      "type": "Place",
+      "name": "Quinn's greenhouse"
+    }
+  ],
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "object": [
+    "https://files.example/like/8190",
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/1951",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:like/8190",
+      "rel": "canonical"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://calendar.example/objects/7598c667-964f-46c8-bc65-801e8a9707d2",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2025:like/8190",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "published": "2025-05-03T21:05:42Z",
+  "replies": "https://chat.example/user/xu/collection/cfd60049-4aa4-4adc-b19e-cd462657babf",
+  "result": {
+    "type": "Link",
+    "href": "https://aggregator.example/like/ztuEj_dJfwU7_sj0Yvmj0",
+    "mediaType": "text/html"
+  },
+  "startTime": "2020-02-02T15:25:10Z",
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": "https://files.example/hashtag/01J211XC376HVGXBTN7S47ER5S",
+  "to": {
+    "type": "Group",
+    "id": "did:web:chat.example:users:dev",
+    "name": "Xu Mbeki",
+    "preferredUsername": "kai"
+  },
+  "updated": "2023-12-09T17:19:49Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/like/8190",
+      "attributedTo": "tag:aggregator.example,2025:actor/9099",
+      "height": 4429,
+      "hreflang": "fr",
+      "mediaType": "text/plain",
+      "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+      "rel": "https://aggregator.example/link/7ejvtN-SdsQtpwNXjt-SH",
+      "width": 2728
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/rio/like/8190",
+      "height": 5780,
+      "hreflang": "ga",
+      "mediaType": "text/plain",
+      "nameMap": {
+        "ga": "Seedlings harden off in the cold frame until June. (ga)",
+        "de": "Seedlings harden off in the cold frame until June. (de)"
+      },
+      "width": 1385
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/1ff0905e-18e2-4d85-a10e-b74344bf8530",
+      "attributedTo": {
+        "type": "Group",
+        "id": "did:web:calendar.example:users:lin",
+        "name": "Ana Balogun",
+        "preferredUsername": "xu",
+        "inbox": "https://social.example/user/kai/inbox"
+      },
+      "height": 2920,
+      "mediaType": "audio/mpeg",
+      "width": 1317
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:like/8190",
+      "attributedTo": {
+        "type": "Link",
+        "href": "tag:microblog.example,2026:actor/126",
+        "mediaType": "text/html",
+        "rel": "enclosure"
+      },
+      "mediaType": "audio/mpeg",
+      "rel": "https://social.example/link/01P3HN4P2C4V6ZWN2SBX7TGMJ0",
+      "width": 8504
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

@@ -1,0 +1,129 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/user/rio/move/5852",
+  "type": [
+    "Move",
+    "Action"
+  ],
+  "actor": [
+    "https://objectstorage.example/user/kai/actor/6651",
+    {
+      "type": "Application",
+      "id": "https://photos.example/actor/01MFWC37XWXY52J6DKMWQXYXAG",
+      "name": "Xu Balogun",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01KDV3KB9T5QZVVPSWRM4W9PEA"
+    }
+  ],
+  "altitude": -78.9179,
+  "audience": {
+    "type": "Organization",
+    "id": "tag:objectstorage.example,2025:actor/9815",
+    "name": "Mika Okafor",
+    "preferredUsername": "sam"
+  },
+  "bcc": [
+    "https://calendar.example/user/dev/actor/b4b3b445-b6d5-4ff3-99df-d3b8352bd8a0",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/actor/8077",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bto": [
+    "did:key:zG8oHeww3ww8chauhsD111",
+    {
+      "type": "Organization",
+      "id": "https://chat.example/actor/9230",
+      "name": "Kai Mbeki",
+      "inbox": "https://files.example/user/mika/inbox"
+    }
+  ],
+  "contentMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)"
+  },
+  "context": {
+    "type": "Page",
+    "id": "https://social.example/objects/7fe0f3ed-601a-4e2e-aed3-060a3910a6dc",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "endTime": "2026-02-12T10:21:31Z",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/4E6hzaaOvA3uKyzW33aFR"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/kai/move/e3267850-8ae9-40e9-8ed3-753fdfcb4482",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "icon": [
+    "https://photos.example/media/6_a8IA1-eO739CK0-5doV.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/31XFDzX6lNL3QAPyQeNO0.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/_3C7anPjeBSmdQ8CHo9H3.jpg"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/move/01MAM7PSASVXCTJ58RGEQ1Y6XV",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/move/5JfYeZEpkaN8v312BYBn3"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://social.example/user/rio/collection/5852"
+  },
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2024-06-12T05:25:09Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "target": {
+    "type": "Document",
+    "id": "https://objectstorage.example/note/LGMyW-ZDSXPh8LMIqN2bz"
+  },
+  "to": [
+    {
+      "type": "Application",
+      "id": "tag:calendar.example,2025:actor/5455",
+      "name": "Sam Dlamini",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:zt5vBzxsIGEbaqeGlM4Km",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "updated": "2022-10-08T21:23:24Z",
+  "url": "tag:aggregator.example,2026:move/5852",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

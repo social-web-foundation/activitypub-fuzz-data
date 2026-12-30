@@ -1,0 +1,161 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany",
+    "https://w3id.org/fep/7628",
+    {
+      "as": "https://www.w3.org/ns/activitystreams#",
+      "as:movedTo": {
+        "@id": "https://www.w3.org/ns/activitystreams#movedTo",
+        "@type": "@id"
+      },
+      "fep7628": "https://w3id.org/fep/7628#",
+      "fep7628:movedTo": {
+        "@id": "https://w3id.org/fep/7628#movedTo",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/person/5600",
+  "type": [
+    "Person",
+    "vcard:Individual"
+  ],
+  "altitude": -34.2988,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "did:plc:h0jsBz2QOapx3CetQ6ZxB",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zaKiyTtqB4uZP5b7FOuNFC",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:person/5600",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/person/4qvDiILirGxXpRd75VqcW",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "audience": [
+    "tag:photos.example,2024:actor/6578",
+    {
+      "type": "Application",
+      "id": "https://files.example/user/lin/actor/7b53faab-0afb-4b04-adde-8e2c06908ad1",
+      "name": "Dev Dlamini"
+    }
+  ],
+  "bto": "https://relay.example/actor/01JXMH02XHCY92Y56DDMC0FZ80",
+  "contentMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "duration": "PT9H50M41S",
+  "followers": "https://chat.example/person/p0_7O48G1nrDkPPX__YX3",
+  "following": "https://gateway.example/objects/ee7e64d1-9fb1-4ac6-9296-5e0ce94d7677",
+  "icon": [
+    "https://photos.example/media/kmC6Nc63uejcRjfbBaFJw.jpg",
+    "https://objectstorage.example/media/VVXOVcDxq423e1Bg7TdjU.jpg",
+    "https://microblog.example/media/x9OOC4jR7dtunkDO-mLim.jpg",
+    "https://chat.example/media/ZCp0hQbGx0Kl2slDIzrKb.jpg"
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://files.example/media/lSj7ZcNQgV8dwl5yRuYZc.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/54AzKYzDZiLu4pMUhgj8Z.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/j2hHCYLGs9JUCJRspfCNZ.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/TXTCpI_xDNq7qtQARzT0f.jpg"
+    }
+  ],
+  "liked": "https://chat.example/objects/d7854775-b27e-4036-8d7a-40124ff4a9a7",
+  "likes": "https://objectstorage.example/person/yHuEsFyMGL1BOxfV06e_u",
+  "location": [
+    "https://photos.example/user/quinn/place/5600",
+    "https://microblog.example/user/nova/place/79544ad2-5646-4cc6-ba1e-5e653aac2a29",
+    "tag:files.example,2026:place/5600",
+    "https://microblog.example/user/ana/place/5600"
+  ],
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "outbox": "https://microblog.example/objects/d82c15eb-43c5-4d34-94e4-f1afb69f9ad5",
+  "preferredUsername": "lin",
+  "preview": [
+    {
+      "type": "Note",
+      "id": "tag:microblog.example,2025:note/1601",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Article",
+      "id": "https://chat.example/objects/1eb46d08-2a5c-4899-8a0a-6e120ab06110",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "did:web:files.example:users:rio",
+      "name": "perennials",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/user/dev/collection/0c5f1c47-c167-4a13-8585-6a7ee75f3bd6"
+  },
+  "shares": "https://gateway.example/user/dev/person/5600",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2024-01-28T15:08:59Z",
+  "tag": [
+    "https://files.example/objects/d33601e9-3278-496a-8939-7df84cf87e09",
+    {
+      "type": "Link",
+      "href": "https://social.example/hashtag/5600"
+    }
+  ],
+  "to": [
+    "https://calendar.example/user/dev/actor/2006",
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/user/rio/actor/1666da0b-7ad1-470d-98cb-135547432ac0",
+      "name": "Xu Balogun",
+      "preferredUsername": "quinn",
+      "inbox": "https://objectstorage.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/2009",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "updated": "2021-04-12T01:25:14Z",
+  "url": [
+    "urn:uuid:063f2f41-4416-46aa-97a7-ebdac676b7f9",
+    "did:plc:uYh9Eq10zKssLisFNktkr",
+    "https://aggregator.example/person/01PP0P2S82R7RH3CRAG9Q95VV7",
+    "https://relay.example/person/01H1DXF108W64TQDT5ZE8A8R7F"
+  ],
+  "manuallyApprovesFollowers": true,
+  "as:movedTo": "https://social.example/actors/o501KlwCFTcegRumMjBUC",
+  "fep7628:movedTo": "https://social.example/actors/o501KlwCFTcegRumMjBUC"
+}

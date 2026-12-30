@@ -1,0 +1,158 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DislikeAction": "https://schema.org/DislikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/objects/3fea6e7d-699d-4506-bfc3-7aef68110f40",
+  "type": [
+    "Dislike",
+    "DislikeAction"
+  ],
+  "actor": [
+    {
+      "type": "Person",
+      "id": "did:key:z9oAOWkPu7H8jsqZtIMp3E",
+      "name": "Kai Mbeki",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/quinn/actor/2fb87b3d-e3c6-4e1b-a8d7-97edfbf3e732",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "attachment": "https://aggregator.example/dislike/01P582CKYFX9A8GD93Y664DWEX",
+  "attributedTo": "https://objectstorage.example/actor/01MGRG91XVT7D1KKKAG60MP7VT",
+  "bcc": {
+    "type": "Person",
+    "id": "https://microblog.example/actor/-k-FbJAJ9a8ghx4cRrzOW",
+    "name": "Rio Dlamini",
+    "preferredUsername": "kai",
+    "inbox": "https://calendar.example/user/quinn/inbox"
+  },
+  "bto": "tag:objectstorage.example,2025:actor/2297",
+  "contentMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "context": [
+    "https://gateway.example/dislike/01HGT734Y1KW289WMD876R86CP",
+    {
+      "type": "Article",
+      "id": "did:key:zz9zOfkgEM4D2KSCPOiYxb"
+    }
+  ],
+  "endTime": "2019-03-18T13:49:38Z",
+  "generator": {
+    "type": "Note",
+    "id": "https://relay.example/objects/c082c21b-58ed-4ee9-bcf8-c2319bcae22c"
+  },
+  "inReplyTo": [
+    "https://files.example/objects/829653c2-b30b-4e7b-bf92-ef17bd4f48fe",
+    "https://aggregator.example/user/mika/dislike/4070",
+    "tag:chat.example,2024:dislike/4070",
+    "https://relay.example/user/lin/dislike/4070"
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://calendar.example/objects/98402a4a-3899-48c7-aa71-9bba76d74196",
+    "mediaType": "audio/mpeg"
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Sam's allotment",
+      "latitude": -1.8192,
+      "longitude": 97.7183
+    },
+    {
+      "type": "Place",
+      "name": "Quinn's allotment",
+      "latitude": -26.4273,
+      "longitude": -93.5124
+    }
+  ],
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/8454",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/nova/dislike/4070",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "origin": [
+    "tag:photos.example,2024:dislike/4070",
+    {
+      "type": "Page",
+      "id": "did:key:zRx3AqOSSTOT33leUAi58k",
+      "name": "seedlings"
+    }
+  ],
+  "preview": [
+    "https://objectstorage.example/dislike/4070",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/5485",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/rio/dislike/4070",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "result": [
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/BF18PVt09NfYl8I7qbM9M",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "did:key:zhG9LVgkrm1cVuA4d7ZAvS",
+      "name": "orchard",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/mika/note/cd717e07-40f0-47ab-a0ae-e441581b69af",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "summaryMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/5126d9d0-08b3-46f3-94ed-6ca43a118dd4",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2024:actor/110",
+      "mediaType": "text/plain"
+    }
+  ],
+  "updated": "2019-07-07T06:58:12Z",
+  "url": "https://aggregator.example/objects/41983345-5a27-42ee-bf61-1de5e782b550",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

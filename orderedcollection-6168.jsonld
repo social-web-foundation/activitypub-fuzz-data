@@ -1,0 +1,114 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/5711"
+  ],
+  "id": "https://gateway.example/user/rio/orderedcollection/2f31a6cb-1459-4c27-9e88-ecf3e25ccd2a",
+  "type": [
+    "OrderedCollection",
+    "Collection"
+  ],
+  "orderedItems": [
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/01NZD73NB6ES1VEWCPC5PFNCV0"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:3257bc73-1d77-46c6-97a5-b5d1f1f3d659",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "totalItems": 2,
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://files.example/objects/8a3a550b-3871-41eb-be3d-8156416b10ed",
+    "mediaType": "text/html"
+  },
+  "audience": [
+    "tag:files.example,2025:actor/1268",
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/NPlO7kn_5nuFMkNhAz1y0",
+      "name": "Ana Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/1a693e90-30ab-4b30-8162-9c4fcb028d09",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bto": [
+    "https://chat.example/user/sam/actor/6022",
+    {
+      "type": "Service",
+      "id": "did:web:social.example:users:quinn",
+      "name": "Rio Mbeki",
+      "preferredUsername": "ana",
+      "inbox": "https://microblog.example/user/quinn/inbox"
+    }
+  ],
+  "cc": [
+    "https://objectstorage.example/actor/lJQQqPWI2V8xMdBswpbBm",
+    "https://relay.example/user/mika/actor/2792"
+  ],
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "current": {
+    "type": "Link",
+    "href": "https://files.example/user/lin/page/d0213b2d-d922-4101-98a5-e5a9fa6d134b",
+    "mediaType": "text/plain",
+    "rel": "alternate"
+  },
+  "first": {
+    "type": "OrderedCollectionPage",
+    "id": "https://files.example/user/lin/page/6168",
+    "partOf": "https://aggregator.example/user/mika/collection/42fcb18d-ff9e-4d60-8fd0-5da66b5697b0"
+  },
+  "icon": {
+    "type": "Link",
+    "href": "https://calendar.example/media/rHeqG5jfktNE-aGowEdUr.jpg"
+  },
+  "inReplyTo": "urn:uuid:b315491a-92c5-46c1-a717-a67f867d0a92",
+  "last": {
+    "type": "Link",
+    "href": "https://chat.example/user/lin/page/82f42738-c1d8-4085-8f9b-b20215be4343",
+    "mediaType": "image/png"
+  },
+  "location": [
+    "tag:chat.example,2026:place/6168",
+    {
+      "type": "Place",
+      "name": "Sam's bench",
+      "latitude": -30.4855,
+      "longitude": -36.6884
+    }
+  ],
+  "name": "A rooftop garden feeds the office through the winter.",
+  "preview": {
+    "type": "Article",
+    "id": "https://gateway.example/user/sam/note/2666",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "replies": "https://calendar.example/user/lin/collection/793c58a3-14ca-4912-9e29-2b45fe903c81",
+  "startTime": "2021-11-23T10:50:22Z",
+  "tag": [
+    "did:key:zqoKRySWKpDTHPDJ7AiqEl",
+    {
+      "type": "Note",
+      "id": "urn:uuid:fa7f7c59-3f5e-4915-888c-67d4ff3c1017",
+      "name": "#perennials"
+    }
+  ],
+  "to": {
+    "type": "Service",
+    "id": "tag:photos.example,2026:actor/6593",
+    "name": "Xu Okafor"
+  },
+  "updated": "2023-11-17T08:12:45Z",
+  "url": [
+    "urn:uuid:1e10e891-76c0-41a1-82dd-fb2bad61d3f9",
+    "urn:uuid:24c096b7-4c49-4d7e-9354-2bb0cdccdf84"
+  ],
+  "followingOf": "https://calendar.example/actors/zqtj_w4rJX2rtxKfkxGEO"
+}

@@ -1,0 +1,146 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://photos.example/follow/7350",
+  "type": "Follow",
+  "audience": {
+    "type": "Organization",
+    "id": "https://aggregator.example/actor/AqtThS5i-mlw8ILS-Kwyo",
+    "name": "Dev Balogun",
+    "preferredUsername": "dev"
+  },
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:a615b4e9-4b63-4dfa-a883-d1ee9b7877b7",
+      "name": "Ana Okafor"
+    },
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/NIugOwKMa0hyVCUsiYt4j",
+      "name": "Sam Mbeki",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Person",
+      "id": "https://files.example/user/nova/actor/4415",
+      "name": "Xu Dlamini",
+      "preferredUsername": "kai"
+    }
+  ],
+  "bto": [
+    "tag:files.example,2026:actor/5411",
+    {
+      "type": "Application",
+      "id": "did:key:zFQ7ABTSjY4lvSAm9evKBN",
+      "name": "Xu Okonkwo",
+      "inbox": "https://files.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/2ef72f10-ea4e-4a91-84e8-041b8660f534",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "cc": "tag:photos.example,2025:actor/8805",
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://social.example/user/lin/follow/f8f599bc-80e3-4f96-ac01-d09cac50ed1a",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/follow/7350",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/follow/08c38a74-8c21-4a30-b22c-8aa91d98953c",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:69a03491-613c-427f-b3bb-7d27d8401207",
+      "mediaType": "text/plain"
+    }
+  ],
+  "generator": [
+    "did:key:zsMi4iTO1W9mwAEVvX9T4F",
+    "urn:uuid:ca7a80ee-f4cb-4cf1-bd34-e492abb0f6cf",
+    "https://gateway.example/follow/fjBZ0Mg26LRwd5BkHyUOH",
+    "https://relay.example/follow/Bn3-HqmTEF7WhdsYgnUNc"
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/aAn7jueq4dpOC2OgtT0GP.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/jBA9rAhq9hlBgQsql6bwk.jpg"
+    }
+  ],
+  "image": "https://chat.example/media/wK3crkZYODzFRJRMJwrTX.jpg",
+  "instrument": [
+    "https://files.example/follow/aioa_4oQbLteBivQWo6yL",
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:follow/7350",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "mediaType": "image/png",
+  "nameMap": {
+    "ga": "Seedlings harden off in the cold frame until June. (ga)",
+    "de": "Seedlings harden off in the cold frame until June. (de)"
+  },
+  "object": {
+    "type": "Link",
+    "href": "https://calendar.example/user/ana/follow/7350",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "preview": [
+    "https://relay.example/follow/01KYBE8HZ49GNV1B76N2XWAJM4",
+    {
+      "type": "Article",
+      "id": "https://social.example/user/ana/note/6624",
+      "name": "perennials"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-11-15T02:45:08Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "target": [
+    "did:web:chat.example:users:sam",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/619b5d6f-53ff-48ae-a049-2eb69058debb",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://microblog.example/user/rio/actor/7998",
+      "name": "Dev Mbeki",
+      "preferredUsername": "lin",
+      "inbox": "https://social.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:Ts8MObhgPa8dbkWwDvHc2"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ]
+}

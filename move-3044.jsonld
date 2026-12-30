@@ -1,0 +1,152 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:chat.example,2026:move/3044",
+  "type": [
+    "Move",
+    "Activity",
+    "Action"
+  ],
+  "attachment": [
+    "tag:chat.example,2024:move/3044",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/move/3044",
+      "mediaType": "image/png"
+    }
+  ],
+  "audience": {
+    "type": "Group",
+    "id": "urn:uuid:f6a43e57-6d11-499c-80e6-001b8d9be260",
+    "name": "Ana Okafor"
+  },
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/nIaMlqXFUeERbV-YGYUds",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/0cf1a914-5b50-4fea-96d6-4b83d074788e"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:d42578ec-0e8f-4e1e-aacb-495a448a00aa",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/8d668cb1-3bb7-4f53-868d-be924187c23a",
+      "rel": "webmention"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": [
+    "https://files.example/actor/PPEdXO0nHqhsZlOAQTFOC",
+    "https://objectstorage.example/user/rio/actor/2190",
+    "https://photos.example/user/mika/actor/f8cc011c-e939-4e03-858d-7b0013bc13a9"
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": "tag:relay.example,2024:move/3044",
+  "duration": "PT8H8M32S",
+  "endTime": "2024-04-25T15:25:19Z",
+  "icon": [
+    "https://objectstorage.example/media/rYurpvlHbPOaIc2Mqrf8b.jpg",
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/R0FCP1e_Rp59bigkVRYUW.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    "https://gateway.example/media/ghW5De6eIl1-M60gSEgB8.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/XQ0MN5D4uQR70q7J0QFp7.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/1Q6kHWn4HN_YE8JzK0HbS.jpg"
+    }
+  ],
+  "inReplyTo": "https://files.example/move/DK0WU719aX4FgEsvMeOfV",
+  "instrument": [
+    "https://calendar.example/user/ana/move/3044",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/user/rio/note/05fb3c02-d682-49d3-b854-134ad0051226",
+      "name": "compost"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Quinn's greenhouse",
+    "latitude": -5.2252,
+    "longitude": 172.3358
+  },
+  "mediaType": "image/jpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": "https://calendar.example/user/mika/move/6af80795-1f09-407d-9def-14c4db5f4599",
+  "origin": [
+    {
+      "type": "Article",
+      "id": "did:key:zN0M08jKuG2uXe7aMTs8lt",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "https://relay.example/objects/f5f3dfde-279a-4d4f-b77b-7013a98278a1",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "did:key:zbYBJ99QaV7wHvT1QpvBfw",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/objects/c2ca9f71-f58c-4536-8898-0ba36418cd9a"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e769fa8c-ed17-4507-832e-3cbf17b5c8cd",
+      "rel": "alternate"
+    }
+  ],
+  "replies": "https://relay.example/user/quinn/collection/3044",
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://files.example/note/1297",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/move/01MFY6DBH0GR2WHAR8T5SMTQ66"
+    }
+  ],
+  "startTime": "2020-07-23T22:20:49Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "to": {
+    "type": "Person",
+    "id": "did:key:zAZIMBTTfv3GG9etaKbWl0",
+    "name": "Nova Okafor",
+    "preferredUsername": "mika"
+  },
+  "updated": "2026-01-13T00:50:58Z",
+  "url": "https://aggregator.example/move/CklcQBDPwmVNzQApm2scc",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

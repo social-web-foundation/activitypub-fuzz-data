@@ -1,0 +1,165 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://chat.example/create/01ET961KJ8MA94HNQD3NB24DP8",
+  "type": "Create",
+  "actor": [
+    "https://gateway.example/actor/CcrShKX2CAyLKWY6Sh59b",
+    "https://social.example/actor/01KKHT85PZCJY797Q832HJR4Y2",
+    "did:plc:HfYjA6N3bbsJPxRd6z0yU"
+  ],
+  "altitude": 86.6991,
+  "attachment": [
+    "https://files.example/objects/3707c03a-15c6-480b-af56-7b158c1e4d13",
+    {
+      "type": "Document",
+      "id": "https://chat.example/objects/31299a9f-c396-497b-941b-28fc40a09091"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/create/01KJ83GPYGRP6D4KBMS9CGXC55",
+      "rel": "webmention"
+    }
+  ],
+  "attributedTo": [
+    "did:plc:d0gARPiaQJxiQlqtRyDBm",
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/uU5Fldh7PR7PUKmPHxdrp",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "bcc": [
+    "https://objectstorage.example/actor/4201",
+    "https://photos.example/user/sam/actor/684644cb-7f90-4123-b52b-76d243004672"
+  ],
+  "cc": [
+    {
+      "type": "Group",
+      "id": "https://gateway.example/user/lin/actor/9399",
+      "name": "Kai Okafor",
+      "inbox": "https://aggregator.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/01KCAT79B192T5PCD6DT9JNGSC",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "endTime": "2026-05-26T17:53:24Z",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/KoYQtss-5TtBuCLT6E4tG.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://files.example/media/yg3GKaINYB3kpijMKiXuo.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/kf9-Ydsc5S1ic-T-TA85c.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/w56q2R5fRG_-HO6MvoRXR.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": "https://gateway.example/media/Ij8InYnaqL4QKB5sICtYN.jpg",
+  "instrument": [
+    "https://social.example/create/01NSC180GHA3NKTVE0DZXWM68W",
+    {
+      "type": "Note",
+      "id": "urn:uuid:f4b8864b-1220-43d3-ac85-62dd68efc1e8",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/create/1364",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/quinn/place/1364"
+  },
+  "mediaType": "text/plain",
+  "name": "The collective votes on new plots every equinox.",
+  "object": {
+    "type": "Article",
+    "id": "urn:uuid:5a840ae2-4fe6-4159-9983-030810048f10",
+    "name": "seedlings",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "preview": "tag:files.example,2026:create/1364",
+  "replies": "https://photos.example/user/xu/collection/6e82f079-a9e5-4946-9465-143a3b6620da",
+  "result": [
+    "did:web:chat.example:users:ana",
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/2003",
+      "name": "greenhouse"
+    }
+  ],
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2021-01-11T16:13:52Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "urn:uuid:839a43f1-4d69-4f0d-add8-3d4ac63ead25",
+    "name": "Lin Okonkwo",
+    "preview": [
+      "https://files.example/user/ana/mention/1364",
+      {
+        "type": "Link",
+        "href": "https://relay.example/mention/01K8E0D2FN2YHE14BYHRFP08Q4",
+        "mediaType": "image/jpeg"
+      }
+    ],
+    "rel": "urn:uuid:958ef257-320e-41d0-addc-bf5b6d3fee5c"
+  },
+  "target": "https://gateway.example/user/kai/create/1364",
+  "to": [
+    {
+      "type": "Organization",
+      "id": "https://files.example/user/ana/actor/27d0d6c0-f95a-4ef1-a41f-890ecde8eb26",
+      "name": "Mika Dlamini"
+    },
+    {
+      "type": "Group",
+      "id": "tag:chat.example,2026:actor/1344",
+      "name": "Rio Mbeki",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Application",
+      "id": "https://photos.example/actor/21l4E0R3Lcd5qQ0PgIbsD",
+      "name": "Ana Dlamini"
+    },
+    {
+      "type": "Service",
+      "id": "https://calendar.example/user/quinn/actor/c091ec0d-e165-44ee-9cfc-6943ca690899",
+      "name": "Rio Okafor",
+      "preferredUsername": "sam"
+    }
+  ],
+  "updated": "2019-04-23T05:04:48Z",
+  "url": [
+    "https://files.example/user/ana/create/34385cad-b633-4c08-8bb7-5002f3bdc036",
+    "tag:gateway.example,2026:create/1364",
+    "tag:social.example,2026:create/1364"
+  ],
+  "undoActivity": "https://calendar.example/undo/TI469cwFvc9_0hGO-Xols"
+}

@@ -1,0 +1,150 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://gotosocial.org/ns"
+  ],
+  "id": "did:web:photos.example:users:lin",
+  "type": "Note",
+  "altitude": 76.8764,
+  "attachment": {
+    "type": "Link",
+    "href": "tag:photos.example,2026:note/9181",
+    "mediaType": "image/jpeg"
+  },
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/9109",
+      "name": "Rio Okafor",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/dev/actor/a9645b63-bd34-4ba3-a3bf-9b31b60b4c93",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "bcc": {
+    "type": "Person",
+    "id": "https://aggregator.example/objects/fba4cd9d-f776-4598-bd61-53b495240786",
+    "name": "Ana Balogun",
+    "preferredUsername": "xu",
+    "inbox": "https://social.example/user/dev/inbox"
+  },
+  "bto": [
+    "https://files.example/user/mika/actor/7902",
+    {
+      "type": "Service",
+      "id": "https://social.example/user/lin/actor/02f6eac7-bddd-4fdf-a82a-8f1617f635ae",
+      "name": "Xu Okonkwo",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/2b1a4847-8af5-444b-a421-46d9e7063609",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Application",
+      "id": "https://gateway.example/user/quinn/actor/2781",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "xu",
+      "inbox": "https://chat.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01J518VMT7TEW3S8A85Y6W00DC",
+      "mediaType": "text/html"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    "tag:microblog.example,2026:note/9181",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/01K8HGQERDJCPD2N4KB4YRXFYF",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "duration": "PT5H12M25S",
+  "endTime": "2024-09-20T21:31:23Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/xu/note/3f86e6df-e589-4b53-8518-8dcfdfaa08ef",
+    "mediaType": "image/png"
+  },
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://social.example/media/-11G2Vi-MYHA0E0k_u8AF.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/FxxCXP6tpnJqjJFzJNv9G.jpg"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Dev's allotment",
+      "latitude": -37.8625,
+      "longitude": 139.8619,
+      "radius": 486.52,
+      "units": "m"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c8d28bc5-852a-444e-8cb3-8ee0db2f8553",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "mediaType": "text/html",
+  "preview": [
+    "https://microblog.example/note/01HAHN2R83C1TW1T4V5KRPSA63",
+    "https://gateway.example/user/xu/note/9dc1a497-cace-4e4a-817d-668271a88dd4",
+    "https://chat.example/objects/6af0213c-ecb2-487b-ba24-e334c04dbc96",
+    "urn:uuid:0cc71dd0-41e9-42ff-93c6-3c75dcbe03b3"
+  ],
+  "published": "2021-11-16T11:14:31Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/user/nova/collection/9181"
+  },
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2022-04-08T03:55:18Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    "did:key:z1UNoYjCBBtF8WmAoBwE0E",
+    {
+      "type": "Note",
+      "id": "https://relay.example/hashtag/01G6A3MHJ3MT4TTMWSHCSKGQ3Y",
+      "name": "#seedlings"
+    }
+  ],
+  "to": {
+    "type": "Organization",
+    "id": "https://calendar.example/actor/FIRMpKveH3V3dVKoYKysr",
+    "name": "Sam Okafor"
+  },
+  "updated": "2025-05-17T14:45:09Z",
+  "url": [
+    "did:key:zkUvA7sO4uIaeEkrSJuBZ6",
+    "https://aggregator.example/note/s3dD6MBrV7u_KYodQpPnb"
+  ],
+  "interactionPolicy": {
+    "canReply": {
+      "automaticApproval": "https://chat.example/followers/DU91ZTvsIZKXC8i7srq4D",
+      "manualApproval": "as:Public"
+    },
+    "canLike": {
+      "automaticApproval": "as:Public"
+    }
+  }
+}

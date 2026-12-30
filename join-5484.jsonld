@@ -1,0 +1,182 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://files.example/join/01MSPBR06W6X6BW8T7XE73A23E",
+  "type": "Join",
+  "altitude": -17.3947,
+  "attachment": [
+    "did:web:social.example:users:rio",
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/3344",
+      "name": "compost"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/actor/pqqh3jgijshH6GEpCWioX",
+      "name": "Mika Okafor",
+      "preferredUsername": "quinn",
+      "inbox": "https://gateway.example/user/kai/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/8Lt-jOaes9DcA0Hr46OQH",
+      "name": "Lin Mbeki"
+    },
+    {
+      "type": "Application",
+      "id": "https://files.example/user/sam/actor/3970",
+      "name": "Mika Okafor",
+      "inbox": "https://relay.example/user/nova/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "did:key:z3fwi8RKOckLAjQG2b0S7n",
+      "name": "Mika Balogun",
+      "preferredUsername": "rio",
+      "inbox": "https://aggregator.example/user/lin/inbox"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:7b28b335-a291-42c4-babc-ca4205527712"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/01GXTPR2D94Q6W8DX70KE7K8BR"
+    }
+  ],
+  "bto": {
+    "type": "Person",
+    "id": "urn:uuid:af271e41-d9e0-40cb-99fb-69cc8db137b8",
+    "name": "Rio Mbeki"
+  },
+  "cc": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:2d3568ea-f405-46a9-9b71-178982088395",
+      "name": "Nova Okafor",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Person",
+      "id": "did:web:files.example:users:kai",
+      "name": "Quinn Balogun"
+    },
+    {
+      "type": "Organization",
+      "id": "https://files.example/user/mika/actor/4308b878-c4dd-42d2-94f7-01e552798e45",
+      "name": "Rio Mbeki"
+    },
+    {
+      "type": "Service",
+      "id": "https://chat.example/user/kai/actor/ee777bec-da3f-4fc3-9593-892ef8ac0c82",
+      "name": "Quinn Okonkwo",
+      "inbox": "https://relay.example/user/quinn/inbox"
+    }
+  ],
+  "icon": [
+    "https://calendar.example/media/1z9XAG3_NOW8K1HWyaYac.jpg",
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/IDb6Qm_pS8GefoBGY79gy.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/ZmOt1H52SzCmi9SWyzj2o.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/69xn5HAzCYT9Qbj2dS9os.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/3JFtty5t34CojXyOm41Uy.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/aGE5uV50XUrG-va4--9Ro.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/v-DEKcji4poettCb3Nmix.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Note",
+    "id": "did:key:zibIKL44Cf2agej8JhmiP3",
+    "name": "compost"
+  },
+  "location": "tag:microblog.example,2026:place/5484",
+  "object": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/56qAYDTJwTGK1F74w7L_9",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/join/75806f14-790c-4f1a-b6ae-05b79e24de72",
+      "rel": "enclosure"
+    }
+  ],
+  "preview": [
+    "did:web:chat.example:users:mika",
+    "urn:uuid:1bf55f58-bfd9-4a95-bc29-f68bfdbb4c28",
+    "https://photos.example/join/5484"
+  ],
+  "replies": "https://files.example/collection/01MTG192XGAKYV4XXKECVRJSJ8",
+  "result": [
+    "https://photos.example/objects/3b71e6d1-bb39-4a71-91cf-1829705405d6",
+    {
+      "type": "Link",
+      "href": "https://photos.example/join/01G86WZAWZPXX9TZP8AE7VMT3K"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2022-11-18T15:02:32Z",
+  "summaryMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "target": [
+    "did:web:microblog.example:users:kai",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/join/5484",
+      "mediaType": "text/plain"
+    }
+  ],
+  "to": [
+    "did:plc:KmtPozcQt2BVjWM28cNaB",
+    {
+      "type": "Application",
+      "id": "did:plc:n7esezpg0WmhF9XDQFwUJ",
+      "name": "Xu Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:myPgJxDkSwNVapHPIk5WO",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "updated": "2021-10-16T06:47:09Z",
+  "url": "urn:uuid:00f2a96a-1576-4a82-b677-426c1d37d738",
+  "undoActivity": "https://aggregator.example/undo/gM43m4g5G0z-1W2L0XDXV"
+}

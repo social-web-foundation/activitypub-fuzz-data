@@ -1,0 +1,116 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ShareAction": "https://schema.org/ShareAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/objects/2b2b7579-404f-4164-a9aa-5fe28cd1ed24",
+  "type": [
+    "Announce",
+    "ShareAction"
+  ],
+  "actor": [
+    "https://chat.example/actor/fFzDJhue1UlwU9iuXwfbJ",
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/objects/0ac5a331-9037-454c-a2a8-f00b2f427057",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "lin"
+    }
+  ],
+  "attachment": "https://photos.example/objects/e5a117c4-03dc-4c1f-ab2f-8b3b09b5d25c",
+  "audience": {
+    "type": "Group",
+    "id": "https://files.example/user/rio/actor/fd2a4d49-a5e1-404f-866e-de7f28a9dbc0",
+    "name": "Ana Dlamini",
+    "preferredUsername": "sam"
+  },
+  "bto": [
+    "did:plc:ClXMVxqKMjovaD1tmb7ax",
+    "https://files.example/objects/519bb62b-89c6-45b2-87b3-d538ff8cc95c",
+    "tag:files.example,2026:actor/6101"
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/wA3ynOQizFnmdxEw65DyR.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/Yv2rkdh9dBscefrcQhYEw.jpg"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/v3DmWwldO1MyAC2LcoOFO.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/O7XKeY520u_YIdvtxpyGM.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://microblog.example/user/ana/announce/e4e61410-0393-4702-bf66-d654f76ad3de",
+    "https://gateway.example/announce/01HF1DN29M2Q6674E1JYR241TF",
+    "https://aggregator.example/user/quinn/announce/ff4547ed-3137-45e2-a9c9-1ed0545e94b6",
+    "urn:uuid:e5a9b925-dee1-44b3-bf31-300195f00753"
+  ],
+  "instrument": [
+    "https://aggregator.example/announce/KOpKbyfRr-HAu6VzPo7Fh",
+    "https://relay.example/announce/01F51KQY0MG0JVDWPMMFZ9GANG",
+    "https://gateway.example/announce/e_C22M6_LGB6Mva9ApR4i"
+  ],
+  "object": [
+    "https://microblog.example/announce/8896",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/1032",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:announce/8896",
+      "mediaType": "text/html"
+    }
+  ],
+  "preview": "urn:uuid:03c33a32-bb20-47b2-bb35-72e59bb90805",
+  "replies": {
+    "type": "Collection",
+    "id": "https://photos.example/user/ana/collection/8896"
+  },
+  "result": [
+    "urn:uuid:15703645-9e1f-4e44-82db-d804ca859a02",
+    {
+      "type": "Document",
+      "id": "did:key:z5gwICH6vTwACEKtYXzIap",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "summaryMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "target": "https://gateway.example/objects/1791f4a2-7dd7-41fe-8e2c-a623ee470c74",
+  "to": [
+    "https://gateway.example/actor/01JDYK4S67PN058TKV87BQN06T",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/dev/actor/80642ce9-bd78-4f0f-96fa-7be11bfcb153",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "url": [
+    "https://social.example/objects/ce0c62ff-9e14-4d88-9c60-434c1786fd2c",
+    "https://chat.example/user/dev/announce/8896"
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

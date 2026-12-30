@@ -1,0 +1,211 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/user/sam/undo/232bf1d6-cbad-4a86-a0b7-a3824263d6c8",
+  "type": [
+    "Undo",
+    "Action"
+  ],
+  "actor": [
+    "urn:uuid:be47c922-f686-4c4a-a21f-b1ede28810e1",
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:actor/1328",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "altitude": 70.3501,
+  "attachment": {
+    "type": "Link",
+    "href": "https://photos.example/objects/88bec860-ec65-4467-8d4b-5d4f1556d701"
+  },
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/user/lin/actor/2506",
+      "name": "Ana Okafor",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/user/rio/actor/309022da-901c-4356-9239-caf294c8f469",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "mika"
+    }
+  ],
+  "audience": [
+    "https://chat.example/user/kai/actor/c406a3cb-7d45-44f8-8d33-4706faa0070c",
+    {
+      "type": "Organization",
+      "id": "https://chat.example/objects/c53c6acb-0c04-4f37-b28e-6234657155e2",
+      "name": "Xu Mbeki",
+      "inbox": "https://aggregator.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zCk6DygVFrPz50zfrEJAuy",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "bcc": [
+    "https://chat.example/actor/01KTRTGC1MAYRDV0CTV69F3HJE",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/7353",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bto": [
+    "https://gateway.example/user/sam/actor/a3a6b45f-2848-4f47-86be-54a346637ec4",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01GFGJZS1XB1YFPDKFBW9FWCVZ"
+    }
+  ],
+  "cc": {
+    "type": "Group",
+    "id": "https://microblog.example/actor/01MWM42Y23BP4K5AZQXMR3NSZW",
+    "name": "Kai Okafor",
+    "preferredUsername": "rio"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://files.example/user/lin/undo/72e4278d-2cdb-4ffe-8920-afc96551919d",
+    "did:plc:SfHaNHkagwRa6NcaPbcKO",
+    "https://files.example/user/ana/undo/5353"
+  ],
+  "duration": "PT9H46M31S",
+  "endTime": "2020-02-20T08:53:14Z",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/ljbvLJ0c7P0XajlB6wOhG.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/LenjALHTVXo9N5E2QyNIc.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://calendar.example/user/ana/undo/5353",
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01KR5J51YY6BMM3FPCTWQKEWBM",
+      "name": "seedlings",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "instrument": {
+    "type": "Note",
+    "id": "https://calendar.example/user/lin/note/dcf27f09-ff98-4895-8214-d41cb9e993be",
+    "name": "apiary",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "location": [
+    "did:web:relay.example:users:mika",
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/4fb6bd5a-353e-406c-a7da-72639c66de87"
+    }
+  ],
+  "mediaType": "image/png",
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/238a9477-e654-440e-aee5-7bb3d79cc577",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:24825793-6167-4426-9bd7-ec36249a1381",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/undo/67S90x_-6fRj3tQ3QzEni",
+      "mediaType": "image/png"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:undo/5353",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:ilRPX59xfjhgjvamFmct5",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/65f9f04e-8935-448a-bfee-6c910c573990",
+      "rel": "preview"
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "https://photos.example/undo/01FCS878H57EHK7T1JFAT1CBWM",
+    "mediaType": "text/html",
+    "rel": "webmention"
+  },
+  "published": "2020-11-15T16:56:18Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/user/xu/collection/5353"
+  },
+  "result": [
+    "https://photos.example/undo/46us5D99bio4OD9DM7JG-",
+    {
+      "type": "Article",
+      "id": "tag:files.example,2025:note/7910",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "startTime": "2023-01-06T15:36:51Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "target": {
+    "type": "Link",
+    "href": "urn:uuid:6b943c3e-d26f-493a-ae25-11351d70b3bb",
+    "mediaType": "image/jpeg"
+  },
+  "to": [
+    "https://photos.example/actor/01H0F0PRMMH5CPZ89M07DKEYVY",
+    {
+      "type": "Group",
+      "id": "https://files.example/user/quinn/actor/88da086a-133d-4ad1-88a9-4a804f40e925",
+      "name": "Mika Mbeki"
+    }
+  ],
+  "updated": "2025-10-06T00:21:19Z",
+  "url": {
+    "type": "Link",
+    "href": "https://files.example/user/dev/undo/9c72c896-f2ca-4f2e-97d2-a8b509418054",
+    "hreflang": "de",
+    "mediaType": "application/ld+json",
+    "preview": [
+      "https://calendar.example/user/rio/link/5353",
+      {
+        "type": "Note",
+        "id": "https://objectstorage.example/note/HFj2huhHbEgyHPZexWIFG",
+        "name": "compost",
+        "content": "A rooftop garden feeds the office through the winter."
+      }
+    ],
+    "rel": "https://relay.example/link/5353"
+  },
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

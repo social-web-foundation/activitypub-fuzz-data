@@ -1,0 +1,185 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/a427",
+    {
+      "source": "as:source",
+      "target": {
+        "@id": "as:target",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://aggregator.example/user/quinn/announce/1980",
+  "type": "Announce",
+  "actor": [
+    "https://gateway.example/user/lin/actor/45d986c6-2723-4436-a3f5-fb74aa144a0f",
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01KVBX7QQ19KY550Z8FVSNPYR4"
+    }
+  ],
+  "altitude": 50.1698,
+  "attachment": [
+    "tag:calendar.example,2025:announce/1980",
+    {
+      "type": "Link",
+      "href": "https://chat.example/announce/1980",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "https://calendar.example/user/nova/actor/3fdf7a3b-1f98-45f5-9adf-da107ef3d22e",
+      "name": "Sam Okafor",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/sXBDWf2uotyhmtYw5yop4",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    "https://gateway.example/actor/8167",
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/i3b2g4VNQCD-Pn_XG57VF",
+      "name": "Quinn Okonkwo",
+      "preferredUsername": "rio",
+      "inbox": "https://relay.example/user/nova/inbox"
+    }
+  ],
+  "bcc": "as:Public",
+  "bto": {
+    "type": "Link",
+    "href": "https://relay.example/actor/9712",
+    "mediaType": "audio/mpeg"
+  },
+  "cc": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/01KW1NWA8ANFN2RK20M5PE0D3G",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/mika/actor/b0191c9a-643c-48db-aa9d-534a0c2604fd",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT10H8M57S",
+  "endTime": "2021-09-04T09:25:05Z",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/bDRhu0zj8pov7jPQAsf8D.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/AW313g9cagIQBqeQuA1lA.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/d942Or5TQjy7L3XEapJEc.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/Hft1z11mw0EzpvIvn61Ek.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": "https://chat.example/user/quinn/announce/378695c0-2599-490d-ac70-00277d1db872",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "object": {
+    "type": "ServerMove",
+    "actor": "https://origin.example/actor",
+    "object": "https://origin.example/.well-known/server-migration/1"
+  },
+  "origin": [
+    "https://objectstorage.example/announce/UaIA2wlgAN-6hTHC63so0",
+    {
+      "type": "Document",
+      "id": "urn:uuid:f64676ce-7044-4009-8a92-4940c0df78de",
+      "name": "orchard",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/announce/Tq60AJ2DX592TXmnRCYS_",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/01N46NMT5JN8R76N4YZRP5YRKR",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:fa73d8f4-2268-4d9c-9134-3b90c314600f",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "published": "2023-09-07T17:22:40Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:files.example,2026:collection/1980"
+  },
+  "result": [
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/sam/note/5094",
+      "name": "perennials"
+    },
+    {
+      "type": "Article",
+      "id": "https://calendar.example/user/sam/note/2fc758d2-7057-4b46-ac25-6ca5ab588345",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/01HJSE4HP3Y4M06R6YMAAG3JPA"
+    }
+  ],
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://files.example/actor/309xfjtMHDvBlu-8hUIsj",
+      "name": "Sam Okonkwo",
+      "hreflang": "en",
+      "rel": "https://social.example/mention/1980",
+      "width": 578
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/hashtag/1980",
+      "name": "#compost"
+    }
+  ],
+  "target": [
+    "https://relay.example/announce/dPcZ8P9LnHJ7e56A-bY7K",
+    {
+      "type": "Document",
+      "id": "https://files.example/objects/09554e89-80f8-4603-8681-2678fbbb12e8"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/5a8fb434-c094-462d-ac09-8e4110351552",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "to": "https://photos.example/user/quinn/actor/9751",
+  "url": [
+    "https://calendar.example/objects/1162b751-a62f-4967-8b02-c92307120716",
+    "https://files.example/user/mika/announce/9dd96947-643e-479f-a240-51336d24870d"
+  ]
+}

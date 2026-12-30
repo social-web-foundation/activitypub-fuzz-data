@@ -1,0 +1,154 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/f12e"
+  ],
+  "id": "https://aggregator.example/user/lin/image/1477",
+  "type": "Image",
+  "attachment": [
+    "https://gateway.example/image/1477",
+    {
+      "type": "Article",
+      "id": "https://calendar.example/note/6873"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2026:image/1477",
+      "mediaType": "image/png"
+    }
+  ],
+  "attributedTo": "https://objectstorage.example/user/quinn/actor/1deb9850-b00a-4c73-b6f8-90161a5717bb",
+  "audience": [
+    "https://relay.example/actor/3441",
+    "https://social.example/objects/83c6e692-fd76-4d60-8226-bd0cbd57ad77",
+    "https://chat.example/actor/IqJrhacZ5enHhpj6CkzN9",
+    "https://objectstorage.example/objects/caf03b6f-c4a6-4ebb-ba7a-e26e5ffeea1f"
+  ],
+  "bto": [
+    "did:key:zINMmC0QWlTBFoG6SY51Jw",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/3249rzntk7qFxORxen1_K",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "cc": [
+    "https://chat.example/actor/01Q5ABBX2V75YQPJMNTNS21A40",
+    {
+      "type": "Group",
+      "id": "https://microblog.example/user/kai/actor/c4bf5294-dc5f-4112-962e-e8e3819dd57d",
+      "name": "Sam Mbeki",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/5415",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "duration": "PT4H56M57S",
+  "endTime": "2023-10-13T06:24:15Z",
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/lmOztEgL-9KEb5bSlTrYv"
+    },
+    {
+      "type": "Page",
+      "id": "https://chat.example/user/ana/note/4519",
+      "name": "polytunnel",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "https://gateway.example/objects/5b9701e0-0366-4288-98c1-54db6ae34fbd",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "mediaType": "text/html",
+  "preview": [
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:image/1477",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/image/1477",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/46f2c3e9-a486-49a4-9b6c-14ed17e8a785",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "replies": "tag:chat.example,2024:collection/1477",
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-09-02T17:40:56Z",
+  "summaryMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "mi": "A rooftop garden feeds the office through the winter. (mi)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "did:web:microblog.example:users:dev",
+      "name": "Ana Mbeki",
+      "attributedTo": [
+        {
+          "type": "Person",
+          "id": "https://gateway.example/actor/7870",
+          "name": "Xu Dlamini"
+        },
+        {
+          "type": "Link",
+          "href": "https://objectstorage.example/objects/6cf58763-43c2-4ee3-a6c9-a162bb34b35b",
+          "mediaType": "application/ld+json"
+        }
+      ],
+      "height": 2927,
+      "hreflang": "fr",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/objects/06b5a5a8-e97a-46f4-bf1b-c5cc2a7e68ff",
+      "name": "Nova Mbeki",
+      "height": 766,
+      "mediaType": "video/mp4",
+      "rel": "https://gateway.example/mention/23-ANdtw81BGDtgE_6AyW",
+      "width": 6966
+    }
+  ],
+  "to": [
+    "did:web:chat.example:users:quinn",
+    {
+      "type": "Group",
+      "id": "did:web:social.example:users:quinn",
+      "name": "Xu Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/actor/2802c2da-53c0-46d5-ae4c-4fe4fae4712d"
+    }
+  ],
+  "attributions": {
+    "type": "Collection",
+    "items": {
+      "type": "Relationship",
+      "subject": "https://aggregator.example/user/lin/image/1477",
+      "relationship": "https://schema.org/contributor",
+      "object": {
+        "type": "Link",
+        "href": "https://objectstorage.example/contributors/-yVNHm0dRqY588XL1LJnW"
+      }
+    },
+    "totalItems": 1
+  }
+}

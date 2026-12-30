@@ -1,0 +1,148 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "did:web:gateway.example:users:rio",
+  "type": [
+    "Travel",
+    "IntransitiveActivity"
+  ],
+  "altitude": 42.1863,
+  "audience": {
+    "type": "Service",
+    "id": "https://files.example/user/rio/actor/1068",
+    "name": "Mika Dlamini"
+  },
+  "bcc": [
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/user/xu/actor/818f6650-25e7-4c04-87a1-d6909cd7f673",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "xu",
+      "inbox": "https://files.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01NHGYNX50AN6KSYMQYG0WSNWA"
+    }
+  ],
+  "bto": "tag:social.example,2026:actor/8026",
+  "cc": "as:Public",
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": {
+    "type": "Link",
+    "href": "https://calendar.example/user/ana/travel/2dba656e-9342-4d5b-af82-609a884f4c7e"
+  },
+  "duration": "PT4H17M22S",
+  "generator": [
+    "tag:photos.example,2025:travel/2596",
+    "https://objectstorage.example/user/lin/travel/a9ebfee8-735b-4f11-bc73-7f1c248e5d87",
+    "urn:uuid:ca7b6ec5-c2a1-4da8-88d9-fd2c36d101dc",
+    "did:key:zQ0aCgQDFA6qUYAk3Mo7Ql"
+  ],
+  "image": [
+    "https://photos.example/media/16ORXi0aG0ln48xk6DHBf.jpg",
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/7kEgari_Y-qpDeWLTmW4r.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "urn:uuid:743c04e1-2361-4c92-a932-b2e8f6660890",
+    "https://calendar.example/travel/2596",
+    "https://files.example/travel/2596",
+    "tag:microblog.example,2025:travel/2596"
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/travel/3ut0uBW4L-UVpshOVIZY4",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:nBSM89L9HpJP8EKq4egoH"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/travel/2596",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/travel/01K5VJWDMAQ5SJ2W0R0329SDFN",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Mika's garden",
+      "latitude": -30.1388,
+      "longitude": 166.8606
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/place/whulGOgvZpx8uttPFq3TM",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "mi": "Seedlings harden off in the cold frame until June. (mi)"
+  },
+  "origin": {
+    "type": "Document",
+    "id": "https://calendar.example/note/ti5GhxcRwTuXVoURnlyeK",
+    "name": "seedlings"
+  },
+  "preview": [
+    {
+      "type": "Document",
+      "id": "tag:gateway.example,2024:note/1692",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/travel/2596",
+      "mediaType": "text/plain"
+    }
+  ],
+  "published": "2021-04-07T05:42:06Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/collection/01NCRPMFXCM5M42KCT53MZNZZA"
+  },
+  "result": [
+    "https://social.example/travel/01NHQBJD1HQDTG8ARC78QASE0V",
+    {
+      "type": "Document",
+      "id": "https://photos.example/objects/724b545b-c590-43e0-8e20-6c50d43366c0",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/travel/01GVSJQ2EPMPP1MQ01X7BVGC2W"
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "summaryMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "target": [
+    "urn:uuid:d220c1d0-ed0f-40c5-9225-3aabd0de9e08",
+    "https://gateway.example/user/sam/travel/2596",
+    "tag:photos.example,2026:travel/2596",
+    "https://relay.example/user/sam/travel/2596"
+  ],
+  "undoActivity": "https://aggregator.example/undo/k2Af7N6vtDayBS8PB5qMg"
+}

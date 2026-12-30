@@ -1,0 +1,165 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ReadAction": "https://schema.org/ReadAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Read",
+    "Activity",
+    "ReadAction"
+  ],
+  "actor": [
+    "https://relay.example/actor/7126",
+    {
+      "type": "Service",
+      "id": "https://calendar.example/user/lin/actor/37699faf-2c96-4e11-9884-d2cb6462dece",
+      "name": "Xu Dlamini",
+      "preferredUsername": "ana",
+      "inbox": "https://photos.example/user/nova/inbox"
+    }
+  ],
+  "altitude": -52.6065,
+  "bto": [
+    "https://relay.example/actor/hkimuwcrfXeku0PUeLyTf",
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2024:actor/7180",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://files.example/read/KoiUaghjb10vH1m9lQ4LV",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/read/AZRmNpNKObqbMZWimcm5y",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/quinn/read/ef745261-01fd-4ebe-a309-16cde9ce4f6f",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:obX1fmLfBNON20nGr8cLa",
+      "rel": "canonical"
+    }
+  ],
+  "duration": "PT6H12M9S",
+  "endTime": "2019-08-25T13:41:00Z",
+  "generator": {
+    "type": "Document",
+    "id": "https://social.example/note/2348",
+    "name": "orchard"
+  },
+  "icon": [
+    "https://microblog.example/media/tGd4aKLtlLyjCiSyfU4d-.jpg",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/DUS4AKVQAVrSQeJaXoRgf.jpg"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://relay.example/media/JKicvGC1z1iLaZFfhCDv-.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "urn:uuid:5f2be78e-5c07-4b5f-a406-e4afcbd78d4e",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/5u14H2M0Q89dCNnYneb63",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "instrument": [
+    "tag:gateway.example,2025:read/4408",
+    "tag:files.example,2026:read/4408"
+  ],
+  "mediaType": "text/html",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "object": "https://photos.example/user/sam/read/faa43c95-f908-4ca0-b0cb-bc5ddcf21ab9",
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/read/01M8TXVGGC1DHD38K8F5DDNZYR",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/read/_rnjcIXxIC5EDGu-XhuLp"
+    }
+  ],
+  "preview": [
+    "did:web:aggregator.example:users:lin",
+    {
+      "type": "Page",
+      "id": "did:plc:zvHDLGzWIxlAZO5zWLXNH",
+      "name": "apiary"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2026:read/4408",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "published": "2022-06-16T17:17:37Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/objects/3e2cb405-4c17-49f6-af41-0c24d7369203"
+  },
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/sam/read/6ad1ea71-b94c-41db-8cd6-f4e16ac080b2",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/read/01P08P9GDTW21SEJY7W6CJTBJT",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/read/4408",
+      "mediaType": "image/png"
+    }
+  ],
+  "startTime": "2019-08-26T09:41:53Z",
+  "tag": {
+    "type": "Link",
+    "href": "tag:files.example,2025:hashtag/4408",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "target": "tag:social.example,2024:read/4408",
+  "to": [
+    "urn:uuid:88c33d3b-5429-4c70-9838-3b005497b736",
+    {
+      "type": "Application",
+      "id": "https://microblog.example/actor/EMP6B0sV2X6rUU8K3dyL8",
+      "name": "Lin Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01G0SY3A5MQ08QB1T5R0VMFE1Y"
+    }
+  ],
+  "url": [
+    "tag:microblog.example,2024:read/4408",
+    "https://social.example/user/mika/read/2d85c228-8f3b-43f6-b854-1605a98c3649"
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

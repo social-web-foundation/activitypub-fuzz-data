@@ -1,0 +1,172 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://gateway.example/objects/3035be73-fb70-45f6-bfa3-865b92719595",
+  "type": [
+    "TentativeAccept",
+    "Accept",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "https://chat.example/actor/3874",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "ana",
+      "inbox": "https://photos.example/user/mika/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://gateway.example/objects/0e67a380-972a-4eaa-b7da-8a6da37581d0",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "quinn",
+      "inbox": "https://calendar.example/user/nova/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/actor/01HNF1VQRNYFNAEC9CGJXVFHXN",
+      "name": "Sam Okafor",
+      "inbox": "https://files.example/user/ana/inbox"
+    }
+  ],
+  "attachment": [
+    "https://chat.example/user/lin/tentativeaccept/efecd60d-ddbd-4c90-b202-e58d2daa4f7b",
+    {
+      "type": "Link",
+      "href": "https://relay.example/tentativeaccept/7949",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "audience": [
+    "https://calendar.example/actor/4443",
+    "https://gateway.example/objects/af5146a9-7e74-44db-bf31-f8bff53be8ae",
+    "https://photos.example/user/xu/actor/4398"
+  ],
+  "bcc": "urn:uuid:504e1958-00d7-43ae-94a4-d1139aa72c98",
+  "bto": [
+    "https://files.example/user/quinn/actor/845bbaaf-62a4-4193-bfda-a69c7e857a5e",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/5469",
+      "mediaType": "image/png"
+    }
+  ],
+  "cc": "https://chat.example/objects/57e3e406-6e44-427e-9be3-df8592f24eb3",
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "duration": "PT9H4M19S",
+  "generator": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/9553",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:tentativeaccept/7949"
+    }
+  ],
+  "icon": [
+    "https://objectstorage.example/media/8pLnWetTKLdGmZrw-JodZ.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/c1GigSbr5NL-U8t7_tatz.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/WbVRp9--kyVPPWkrrixFr.jpg"
+    }
+  ],
+  "instrument": [
+    "https://relay.example/user/rio/tentativeaccept/7ddff034-1a10-48dc-985e-c10ecdc53c9c",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/01PDF1YCS29CDH42WEDTHDJBK2",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "object": [
+    "https://objectstorage.example/objects/6276e9f9-0acd-4c51-90eb-2834bcb06dd9",
+    {
+      "type": "Page",
+      "id": "tag:files.example,2026:note/3499",
+      "name": "apiary",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "did:plc:q4YeAOp0LBeWWxdu6wsRx",
+    "rel": "canonical"
+  },
+  "preview": [
+    "https://objectstorage.example/user/lin/tentativeaccept/20c65fac-b0f9-49d7-b944-080319ade828",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/tentativeaccept/01PT5967WRGDNBPKR7AMME7SH1"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "tag:files.example,2025:collection/7949"
+  },
+  "result": {
+    "type": "Article",
+    "id": "https://files.example/user/nova/note/64879507-60bc-46d5-a063-e6703bc711f3",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    "https://microblog.example/hashtag/01K7S4XRW2GKT9W3RZNB2878CQ",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/xu/hashtag/2af44400-da32-488e-b807-2a3bb9c7d34f",
+      "name": "#vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/hashtag/7949",
+      "rel": "alternate"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/mika/tentativeaccept/51bf30d2-4317-4948-a629-227d0f9fec94",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:nova",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/nova/tentativeaccept/7949",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/kai/tentativeaccept/928b2427-6a61-4ea6-bf73-cbd9108677dc",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "updated": "2019-11-22T21:15:31Z",
+  "url": "urn:uuid:f216eb22-e5eb-44a0-b615-4dfb7cbd869f",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

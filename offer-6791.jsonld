@@ -1,0 +1,154 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://photos.example/user/kai/offer/6791",
+  "type": "Offer",
+  "attachment": {
+    "type": "Link",
+    "href": "https://microblog.example/offer/01H3HA7274J3ZY01FCD8FR2RNK",
+    "mediaType": "application/ld+json",
+    "rel": "alternate"
+  },
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01PQBSZTWH726NG938S50FB807",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/kai/actor/9f35470d-c86c-47ec-ad94-42577724a110",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:6ea83e3a-87cf-42eb-b838-072cd9a9c500"
+    }
+  ],
+  "bcc": "as:Public",
+  "bto": "as:Public",
+  "endTime": "2024-10-23T08:59:54Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://calendar.example/offer/01GTC2X7CTB1CWP3CQWGKV7Q71",
+    "mediaType": "video/mp4",
+    "rel": "alternate"
+  },
+  "image": [
+    "https://relay.example/media/22o6WBGAMVGAkdD7JZ_tQ.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/hUdSqCnS79mPl_3VMybVX.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://relay.example/user/lin/offer/08b1b5fa-849d-48d4-986c-bb1bba2b6b2e",
+    "mediaType": "audio/mpeg"
+  },
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:9d772c9d-67be-4f86-b967-597363de7301",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/offer/6791",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/d1cb44bd-153a-40eb-b16d-3ace5b817569",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/offer/hPUij8iyjOo7ZvT-fkXIR",
+      "mediaType": "text/html"
+    }
+  ],
+  "location": [
+    "https://relay.example/user/dev/place/b99f24c8-7546-4195-86f7-4f59ac4d06f7",
+    "https://microblog.example/user/mika/place/6791",
+    "https://relay.example/place/smV4ttF77bpONwekVle3J",
+    "https://objectstorage.example/place/E39P3edlgUUEWYLV5Lo9i"
+  ],
+  "mediaType": "audio/mpeg",
+  "object": {
+    "type": "Link",
+    "href": "https://objectstorage.example/objects/362549fb-58c0-4da9-ac4f-eb046aa1574b"
+  },
+  "origin": "tag:aggregator.example,2026:offer/6791",
+  "preview": {
+    "type": "Article",
+    "id": "tag:photos.example,2024:note/1012",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/collection/6791"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2021-11-03T20:31:07Z",
+  "summaryMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)"
+  },
+  "target": {
+    "type": "Note",
+    "id": "did:key:z9i8deZDAE88f6ywHzkXRi",
+    "name": "vermiculture"
+  },
+  "to": [
+    "https://social.example/user/dev/actor/80292ad3-6e6e-44f7-8749-4456dd290a22",
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/user/lin/actor/653015d7-7e27-4c41-9e45-3e6a319bd233",
+      "name": "Xu Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01MQBM2XCKZQJ54HV0XH0GZETW",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "updated": "2020-09-15T10:09:16Z",
+  "url": [
+    "urn:uuid:8065f0d3-3a84-46ed-863a-6f88e3b4fdde",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/kai/offer/6791",
+      "attributedTo": [
+        {
+          "type": "Application",
+          "id": "https://aggregator.example/actor/01PRZ3RBJXTX8YTDWKANRRQB5G",
+          "name": "Nova Okonkwo",
+          "preferredUsername": "lin"
+        },
+        {
+          "type": "Service",
+          "id": "https://calendar.example/actor/KxMrHc5NLYGLNTVlEQtMq",
+          "name": "Sam Balogun"
+        },
+        {
+          "type": "Application",
+          "id": "https://relay.example/actor/01HQ79SRBN4V00SQQ6R6H4E729",
+          "name": "Mika Mbeki",
+          "preferredUsername": "kai",
+          "inbox": "https://aggregator.example/user/xu/inbox"
+        }
+      ],
+      "height": 5298,
+      "width": 1352
+    }
+  ],
+  "undoActivity": "https://objectstorage.example/undo/3K3qgzlatywmD84Yh_t-C"
+}

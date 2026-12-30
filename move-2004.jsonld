@@ -1,0 +1,112 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://aggregator.example/user/nova/move/2004",
+  "type": "Move",
+  "altitude": -82.8683,
+  "attachment": [
+    "https://chat.example/user/dev/move/2004",
+    "did:key:zJPPtneKtrzaTlgeco0K0p"
+  ],
+  "attributedTo": [
+    "https://photos.example/actor/460",
+    {
+      "type": "Group",
+      "id": "https://calendar.example/objects/becf9b44-b624-48a6-8dc0-5c9397425e77",
+      "name": "Nova Balogun",
+      "inbox": "https://aggregator.example/user/mika/inbox"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://calendar.example/actor/S90YL01l0zfu6Hhx83cZR",
+    "mediaType": "application/ld+json"
+  },
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "https://microblog.example/user/quinn/actor/2861",
+      "name": "Nova Mbeki",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Application",
+      "id": "tag:chat.example,2024:actor/1354",
+      "name": "Ana Mbeki",
+      "preferredUsername": "mika",
+      "inbox": "https://gateway.example/user/rio/inbox"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://social.example/objects/61aa56d1-dda9-40f7-b816-9cc3e196b4cc"
+  },
+  "cc": [
+    "https://photos.example/user/mika/actor/c0eb467b-928f-4496-8eb1-a479aa2e4261",
+    {
+      "type": "Application",
+      "id": "urn:uuid:8f370768-462d-4951-abae-d402c17c1f42",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "lin",
+      "inbox": "https://microblog.example/user/rio/inbox"
+    }
+  ],
+  "context": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/da115f95-4b60-4a4d-906f-9b48283c7ea0",
+    "mediaType": "text/plain"
+  },
+  "endTime": "2024-10-14T22:26:24Z",
+  "generator": {
+    "type": "Note",
+    "id": "https://files.example/note/5253"
+  },
+  "icon": {
+    "type": "Link",
+    "href": "https://chat.example/media/35AYX7JbjYTgJF-dPpOSw.jpg"
+  },
+  "inReplyTo": [
+    "https://calendar.example/objects/8d4e7e5a-15d9-4301-9f4c-7789f11539e5",
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/ICSKQl5qE1hdh7fcsIJ8L",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "instrument": {
+    "type": "Document",
+    "id": "https://calendar.example/user/mika/note/8037",
+    "name": "harvest"
+  },
+  "mediaType": "image/png",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    "urn:uuid:e406be5f-dbab-4332-aa2d-b27971505239",
+    {
+      "type": "Note",
+      "id": "https://social.example/note/01GZ06SJTSVE2G2GCMHENHRZHR",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:6c473b06-6c7d-4f45-9c2a-ed4b48c91403",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://relay.example/collection/2004"
+  },
+  "startTime": "2025-12-02T23:01:56Z",
+  "tag": {
+    "type": "Note",
+    "id": "urn:uuid:6494fe6b-2f39-40f7-8763-f00dd9a82666",
+    "name": "#orchard"
+  },
+  "to": "as:Public",
+  "updated": "2025-11-10T00:29:04Z",
+  "undoActivity": "https://relay.example/undo/TBVfPkI26KHWEWEF2dJMm"
+}

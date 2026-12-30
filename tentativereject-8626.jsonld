@@ -1,0 +1,135 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/tentativereject/r0SlO7-_Lsnn0GkM1fCSD",
+  "type": [
+    "TentativeReject",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Application",
+      "id": "tag:gateway.example,2024:actor/9595",
+      "name": "Kai Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c10338d3-183b-42a1-8a75-a1c0492d53c9",
+      "mediaType": "text/plain"
+    }
+  ],
+  "altitude": 43.1035,
+  "attachment": {
+    "type": "Document",
+    "id": "https://gateway.example/user/quinn/note/8de13704-48dc-43b2-b399-5c1fcc584e29"
+  },
+  "attributedTo": "https://files.example/objects/06754d77-b394-4403-99af-fd47113192fd",
+  "audience": "tag:objectstorage.example,2024:actor/8509",
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "https://social.example/user/quinn/actor/8487",
+      "name": "Ana Okafor",
+      "inbox": "https://files.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/kai/actor/ffd0a520-9ac2-4441-936c-1cd9047107be",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "tag:social.example,2026:actor/8510",
+    "mediaType": "image/png",
+    "rel": "canonical"
+  },
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    {
+      "type": "Article",
+      "id": "https://chat.example/objects/51235fa1-58db-4e72-95b6-72926690ec68",
+      "name": "apiary",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:92853b39-5b8f-4e58-a2de-35262292558d",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "duration": "PT10H34M23S",
+  "endTime": "2021-04-24T15:22:55Z",
+  "generator": "https://objectstorage.example/user/sam/tentativereject/7e93374e-f924-4322-9a0c-a3fb5ec6c29b",
+  "icon": {
+    "type": "Image",
+    "url": "https://social.example/media/gc_D_TfP_maFg4MIIQ7wY.jpg",
+    "mediaType": "image/png"
+  },
+  "image": [
+    "https://aggregator.example/media/nhPeiYIAsXZRq_SUXrQgN.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/DPUjsZy2LX7vb0XUwVTQA.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "location": [
+    "https://gateway.example/place/8626",
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2026:place/8626",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "preview": {
+    "type": "Link",
+    "href": "https://relay.example/objects/0cb538e1-b9d2-47e5-a658-5d83bddf1982",
+    "mediaType": "application/ld+json"
+  },
+  "replies": "https://social.example/user/quinn/collection/0f09647f-b990-4608-92d2-7067e8b22ec7",
+  "result": {
+    "type": "Document",
+    "id": "did:web:objectstorage.example:users:xu",
+    "name": "apiary"
+  },
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2025-05-23T15:58:48Z",
+  "summaryMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/ef84372d-4d75-4ca3-9865-c3394f36a0ff",
+      "name": "#harvest"
+    },
+    {
+      "type": "Note",
+      "id": "did:key:z9BKBXBzOKGh2zrryDRZWq",
+      "name": "#apiary"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2026-10-28T09:57:36Z",
+  "url": [
+    "https://microblog.example/objects/ab608932-138e-463d-8604-0e546ab9263c",
+    "https://gateway.example/user/kai/tentativereject/8626",
+    "https://calendar.example/tentativereject/8626"
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

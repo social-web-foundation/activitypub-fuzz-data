@@ -1,0 +1,219 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "urn:uuid:eea4ff68-7914-4b6c-b11a-ecc59f929b75",
+  "type": "Remove",
+  "actor": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/a1e98a33-0025-4e26-b1aa-dea640967a9a",
+    "rel": "alternate"
+  },
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/YU4quyG3Y8T3giYBqESlz",
+      "name": "greenhouse",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "tag:objectstorage.example,2024:note/7258"
+    },
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/objects/d00f0f0b-3099-4389-95d1-0ef1177da2f5"
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/5514",
+      "name": "orchard"
+    }
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://relay.example/user/xu/actor/8ae01334-b297-45a6-a578-cd07ddb13d30",
+    "mediaType": "application/ld+json"
+  },
+  "bcc": {
+    "type": "Link",
+    "href": "https://photos.example/actor/7981",
+    "mediaType": "image/jpeg",
+    "rel": "preview"
+  },
+  "bto": [
+    "did:web:objectstorage.example:users:xu",
+    {
+      "type": "Person",
+      "id": "https://files.example/actor/7MT_LlQn-TDqpgVz2lV-m",
+      "name": "Sam Okafor",
+      "preferredUsername": "nova"
+    }
+  ],
+  "cc": [
+    "https://chat.example/actor/-jWn0y4kjN1cjhIBKW4-7",
+    {
+      "type": "Application",
+      "id": "https://photos.example/user/xu/actor/1c5921f6-e3ee-425a-8351-a0d53d9cb88d",
+      "name": "Xu Balogun",
+      "preferredUsername": "kai"
+    }
+  ],
+  "contentMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+  },
+  "context": [
+    {
+      "type": "Note",
+      "id": "tag:objectstorage.example,2026:note/2638",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "tag:relay.example,2024:note/8602",
+      "name": "apiary",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/01PFE607195DWYS9NTF9GCYKDZ",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Article",
+      "id": "https://social.example/objects/01cc9cf7-4ee1-4185-80f2-464e17ce780f",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "duration": "PT1H46M21S",
+  "endTime": "2025-07-08T13:07:22Z",
+  "generator": [
+    "tag:relay.example,2025:remove/3475",
+    "urn:uuid:415ac0e6-7e55-4858-9031-bec68f5c6f08",
+    "https://social.example/remove/01GRY0GBBPEHTGHVKWY01KTZWN",
+    "https://aggregator.example/remove/01FHGRV5BT4N6ESN2XTS8QVRPX"
+  ],
+  "icon": [
+    "https://social.example/media/IBqVLVV0SzkEkvPssX3-m.jpg",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/4Q3cHzfDboTTexV2RUY6W.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://microblog.example/user/lin/remove/3475",
+    "https://relay.example/user/kai/remove/621488e8-046d-44fa-83c1-b498c545b86e",
+    "https://photos.example/remove/3475",
+    "https://calendar.example/user/quinn/remove/3475"
+  ],
+  "instrument": [
+    "https://social.example/objects/e7a0c520-8fad-4fd7-aadb-83a5046b1cee",
+    {
+      "type": "Article",
+      "id": "tag:relay.example,2025:note/3319",
+      "name": "apiary",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "location": [
+    "https://relay.example/user/ana/place/5fba364a-29bb-4d75-97a3-5b822924fb4b",
+    {
+      "type": "Place",
+      "name": "Nova's allotment",
+      "latitude": -25.7404,
+      "longitude": 77.3803
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/place/3475",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "mediaType": "image/png",
+  "object": {
+    "type": "Page",
+    "id": "https://files.example/user/dev/note/79038d63-0f7e-4b5d-bd1d-834057f55e53",
+    "name": "gardening",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "published": "2024-06-02T05:25:07Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:chat.example,2026:collection/3475"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2025-05-01T11:07:21Z",
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "target": [
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/9E59IiXX-2NNVmGmqewKe"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2024:remove/3475",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "updated": "2025-01-19T11:21:43Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/remove/3475",
+      "attributedTo": [
+        "https://microblog.example/objects/72c457ae-735c-4a02-8953-19cd3136f0b8",
+        {
+          "type": "Organization",
+          "id": "https://calendar.example/objects/00a8d14d-a8c6-4375-99a4-061765509234",
+          "name": "Nova Okonkwo",
+          "preferredUsername": "lin"
+        },
+        {
+          "type": "Link",
+          "href": "https://relay.example/user/mika/actor/3c720187-f0ad-438d-9d94-47e7bc4962ea",
+          "mediaType": "image/png",
+          "rel": "enclosure"
+        }
+      ],
+      "hreflang": "en",
+      "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://gateway.example/link/3475"
+        },
+        {
+          "type": "Link",
+          "href": "https://aggregator.example/link/1WZVFLHpFnWLHzs5sTXyq",
+          "mediaType": "image/jpeg",
+          "rel": "webmention"
+        },
+        {
+          "type": "Link",
+          "href": "https://microblog.example/link/3475",
+          "rel": "canonical"
+        },
+        {
+          "type": "Link",
+          "href": "https://chat.example/user/dev/link/3475",
+          "mediaType": "audio/mpeg",
+          "rel": "canonical"
+        }
+      ],
+      "rel": "tag:photos.example,2025:link/3475"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/remove/nEJmZqTBOPKR74n66DeWc",
+      "hreflang": "ga",
+      "mediaType": "image/jpeg",
+      "rel": "https://objectstorage.example/user/quinn/link/557801ae-4f16-40f5-9382-0cd68ab60af2"
+    }
+  ],
+  "undoActivity": "https://objectstorage.example/undo/h63rIqbek5z7m8OdIYcK8"
+}

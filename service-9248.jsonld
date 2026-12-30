@@ -1,0 +1,174 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/6757"
+  ],
+  "type": "Service",
+  "altitude": -30.5643,
+  "attachment": "https://photos.example/objects/22c1a11f-aa28-4dc3-9071-86748f2c17aa",
+  "attributedTo": [
+    "https://relay.example/actor/5zEHgdNbpX9_NI3jSjWqD",
+    "https://gateway.example/user/lin/actor/5279"
+  ],
+  "audience": [
+    "https://chat.example/objects/d4f1b715-e8aa-433b-a0f3-ed4f43021830",
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/actor/01MMVEE4BK759XNDBYDXCEM3T1",
+      "name": "Quinn Okonkwo",
+      "inbox": "https://chat.example/user/sam/inbox"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "did:key:z8KE4Vyu8jXHXWTamdkLKG",
+    "mediaType": "text/html"
+  },
+  "bto": [
+    {
+      "type": "Group",
+      "id": "https://gateway.example/user/kai/actor/f68f8583-29e1-4acd-9994-fffeca5fc3de",
+      "name": "Xu Dlamini",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Group",
+      "id": "https://files.example/actor/01JESXS6D4CHGJ6D38FKWNP8Z9",
+      "name": "Ana Dlamini",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/6391",
+      "name": "Lin Balogun",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Person",
+      "id": "did:key:z3kezvrLAToshto1MUbTRq",
+      "name": "Kai Mbeki"
+    }
+  ],
+  "context": {
+    "type": "Document",
+    "id": "https://microblog.example/note/T85Vyy5CD1GwHm7R94l8S",
+    "name": "compost",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "duration": "PT3H2M52S",
+  "endTime": "2025-07-06T01:50:42Z",
+  "followers": "https://relay.example/user/ana/service/9248",
+  "following": "https://photos.example/user/xu/service/b24b1828-0b20-4374-a4b1-7a7463ccbb49",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/kai/service/9248"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/cdb888a6-4843-470e-b8ec-6470950655ee",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:kai",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/r5XE-n82RZ9wHPdYyXiqT.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/IusQQTr6l_oQ8kCER95SG.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/TOMJUMrxhUWkid6HIHMgH.jpg"
+    }
+  ],
+  "image": [
+    "https://photos.example/media/kZJd6015hRpJavuvs3tag.jpg",
+    {
+      "type": "Image",
+      "url": "https://files.example/media/ZDyqV85ZYnivMFLR7ibW1.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/HYYrGWPNAuJ6HZEKfNSA5.jpg"
+    }
+  ],
+  "inbox": "did:plc:bZpbGEoS21FmLriOmyj95",
+  "liked": "did:web:objectstorage.example:users:xu",
+  "location": [
+    {
+      "type": "Place",
+      "name": "Quinn's bench"
+    },
+    {
+      "type": "Place",
+      "name": "Rio's greenhouse",
+      "radius": 449.88,
+      "units": "feet"
+    },
+    {
+      "type": "Place",
+      "name": "Rio's bench",
+      "latitude": 47.172,
+      "longitude": 155.6194,
+      "radius": 210.3,
+      "units": "km"
+    },
+    {
+      "type": "Place",
+      "name": "Quinn's greenhouse",
+      "latitude": 28.635,
+      "longitude": 67.0894
+    }
+  ],
+  "outbox": "https://files.example/service/9248",
+  "preferredUsername": "ana",
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/sam/note/4453",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/f505228f-1c94-4da1-ab38-0be215d7500a"
+    }
+  ],
+  "published": "2023-04-22T11:34:21Z",
+  "replies": "https://files.example/collection/51T5G5hHGs1CuBDrFTl__",
+  "shares": "tag:aggregator.example,2025:service/9248",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "streams": "https://gateway.example/objects/4ce07b02-430c-4c7c-a243-88a7b4748305",
+  "summaryMap": {
+    "fr": "Seedlings harden off in the cold frame until June. (fr)",
+    "en": "Seedlings harden off in the cold frame until June. (en)"
+  },
+  "tag": {
+    "type": "Note",
+    "id": "https://chat.example/hashtag/UuxKKy5HPfpoJhpnY3EQR",
+    "name": "#greenhouse"
+  },
+  "to": [
+    "https://aggregator.example/actor/iX4EY5OzVhsDW1CXqc8lL",
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:actor/9244",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "id": "https://relay.example/actors/re0y12XzwlHDxuFWhTMxb",
+  "preferredLicense": "https://creativecommons.org/publicdomain/zero/1.0/"
+}

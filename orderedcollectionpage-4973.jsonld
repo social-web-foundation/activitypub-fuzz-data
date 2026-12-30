@@ -1,0 +1,159 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://aggregator.example/orderedcollectionpage/4973",
+  "type": "OrderedCollectionPage",
+  "orderedItems": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/note/01MYF923JKKFTA81FJEQP73HS5",
+      "mediaType": "text/html",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/ce6f1029-f7fb-466a-85e0-29dec4c490d3",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:note/4973",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "totalItems": 3,
+  "partOf": {
+    "type": "Link",
+    "href": "https://chat.example/objects/6c93d3b7-b486-40b0-8f20-342fd39d53b5",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "startIndex": 8016,
+  "altitude": -1.7484,
+  "attributedTo": [
+    "https://objectstorage.example/user/mika/actor/4671",
+    {
+      "type": "Person",
+      "id": "https://microblog.example/objects/dc44b49f-f1ea-4e71-b65e-f4f0d19aca06",
+      "name": "Dev Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01HQDCWJZPM19ZB42AT4PCEG61",
+      "rel": "webmention"
+    }
+  ],
+  "audience": "https://aggregator.example/user/rio/actor/715",
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "https://social.example/user/quinn/actor/25459471-0c99-4373-9b2d-0a1f89825094",
+      "name": "Mika Dlamini",
+      "inbox": "https://objectstorage.example/user/xu/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/user/mika/actor/99ed13be-6c9d-42fa-a319-b832d39452e3",
+      "name": "Nova Okafor"
+    },
+    {
+      "type": "Group",
+      "id": "https://photos.example/actor/pbZ7WuoP8_qASEzzXMR5g",
+      "name": "Nova Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://files.example/user/sam/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/user/mika/actor/5403",
+      "name": "Ana Mbeki"
+    }
+  ],
+  "bto": [
+    "did:web:relay.example:users:dev",
+    {
+      "type": "Application",
+      "id": "https://relay.example/actor/01MYR01Y8C0PGMWQDJXQBHYC4D",
+      "name": "Kai Balogun",
+      "inbox": "https://chat.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01K1VG8MATZH7TT4S9KY4RBZQR",
+      "mediaType": "image/png"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/01F2M27N9BQT6FXPNE8WMQYWE3",
+    "mediaType": "text/html",
+    "rel": "webmention"
+  },
+  "content": "Seedlings harden off in the cold frame until June.",
+  "duration": "PT5H4M6S",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://files.example/orderedcollectionpage/4973",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/orderedcollectionpage/01J2B5CZENGRAFRB1B7HS3DVHT",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/mika/orderedcollectionpage/2012639f-eaec-4725-b91b-1662ec0604f8",
+      "rel": "webmention"
+    }
+  ],
+  "inReplyTo": [
+    "https://social.example/orderedcollectionpage/4973",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/01MA5VQEK7PY4AWTQZCP4WSC16",
+      "name": "vermiculture",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "last": {
+    "type": "OrderedCollectionPage",
+    "id": "https://chat.example/objects/18b29dd5-91c0-4b05-b6e4-b9eddf788905",
+    "partOf": "did:web:photos.example:users:dev"
+  },
+  "mediaType": "image/jpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "prev": {
+    "type": "Link",
+    "href": "https://photos.example/objects/e0839612-f135-4218-a674-78864c957104",
+    "mediaType": "image/png",
+    "rel": "enclosure"
+  },
+  "preview": {
+    "type": "Link",
+    "href": "https://calendar.example/user/xu/orderedcollectionpage/436a8a35-9d4c-4dfa-a0fa-157e9b17ad60",
+    "mediaType": "image/png"
+  },
+  "published": "2020-06-07T06:28:24Z",
+  "replies": {
+    "type": "OrderedCollection",
+    "id": "https://files.example/collection/4973"
+  },
+  "tag": {
+    "type": "Note",
+    "id": "urn:uuid:10d76838-6614-450d-b75f-a64944d78f47",
+    "name": "#greenhouse"
+  },
+  "to": {
+    "type": "Link",
+    "href": "https://calendar.example/actor/rgdux92v-SszT6yiwPqkg",
+    "mediaType": "image/jpeg"
+  },
+  "updated": "2024-09-16T15:00:05Z",
+  "networkTime": 12895320195934247090
+}

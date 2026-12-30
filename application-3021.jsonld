@@ -1,0 +1,159 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7aa9"
+  ],
+  "id": "https://gateway.example/user/mika/application/41345543-f7f3-454d-9e0b-c425622b4776",
+  "type": "Application",
+  "altitude": -4.6191,
+  "attachment": "https://relay.example/user/ana/application/885ade3f-6783-4fd7-9620-05f824872aca",
+  "attributedTo": "https://objectstorage.example/user/kai/actor/c45b8987-68c3-4b17-aef8-b36cee7fe707",
+  "bcc": [
+    "https://files.example/objects/b03900a5-e9fc-4f33-b1a5-2acae45b8f3a",
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/8757",
+      "name": "Sam Dlamini",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/e7b87573-f45b-4870-942c-cbe892ecc5a4",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "cc": "as:Public",
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": "https://microblog.example/objects/8c42a828-5c17-45de-8642-70b722f7d17e",
+  "duration": "PT3H16M34S",
+  "endTime": "2025-10-26T05:01:23Z",
+  "followers": "https://photos.example/user/kai/application/3021",
+  "following": "https://gateway.example/user/xu/application/3021",
+  "icon": {
+    "type": "Link",
+    "href": "https://relay.example/media/-sC4Fd5RdRSKbAed38tAm.jpg"
+  },
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/7Y9-cikPZdT6arc_Jlh74.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/ObG_-YpR3m8m_LanKo7BK.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/e9riDxSQiAeuSWyHw5jbw.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/cOFP4KtOW59sxP5h3xS33.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://objectstorage.example/application/3021",
+    {
+      "type": "Document",
+      "id": "urn:uuid:314ed021-5150-45f1-8ce7-ff3409713891",
+      "name": "greenhouse",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "inbox": "tag:objectstorage.example,2025:application/3021",
+  "liked": "https://chat.example/objects/836f9ee4-ec24-4b5a-a1c5-5d2500fff779",
+  "likes": "https://photos.example/user/lin/application/3021",
+  "mediaType": "text/html",
+  "nameMap": {
+    "ga": "Seedlings harden off in the cold frame until June. (ga)",
+    "en": "Seedlings harden off in the cold frame until June. (en)"
+  },
+  "outbox": "https://calendar.example/user/mika/application/3021",
+  "preferredUsername": "sam",
+  "preview": [
+    {
+      "type": "Link",
+      "href": "did:plc:4clo1srYV88xzWqZSadBg",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/application/01H6JD1EJ42AXRQ6AX8BHB5K5J",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:relay.example:users:nova",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/9ab8d376-d94c-4ff0-9d70-17eb7bdc5861",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "replies": "https://chat.example/user/lin/collection/ceebffc9-f8b6-424a-b1c0-1598b98ef72d",
+  "shares": "https://chat.example/application/01MSC1214BD6DXG574Y04MAKNH",
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "streams": "https://relay.example/application/01NM1RFXRB4YNGW053ZV067VTT",
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://photos.example/user/ana/actor/891",
+      "name": "Sam Okonkwo",
+      "hreflang": "mi"
+    },
+    {
+      "type": "Mention",
+      "href": "https://photos.example/user/nova/actor/72de4754-9899-4a27-b96e-6f32132af015",
+      "name": "Xu Balogun",
+      "height": 3898
+    },
+    {
+      "type": "Mention",
+      "href": "did:web:social.example:users:xu",
+      "name": "Nova Dlamini",
+      "attributedTo": [
+        "https://photos.example/actor/01FZ50Z7G5SS6P9W0DB84NS7YN",
+        {
+          "type": "Service",
+          "id": "https://gateway.example/user/xu/actor/742",
+          "name": "Lin Dlamini",
+          "inbox": "https://aggregator.example/user/mika/inbox"
+        }
+      ],
+      "height": 2127,
+      "hreflang": "mi",
+      "preview": {
+        "type": "Link",
+        "href": "https://aggregator.example/mention/01M8YH4DMKBNH1VX39QED8VMZP",
+        "mediaType": "application/ld+json"
+      },
+      "rel": "tag:chat.example,2024:mention/3021"
+    }
+  ],
+  "to": [
+    {
+      "type": "Application",
+      "id": "tag:photos.example,2024:actor/5027",
+      "name": "Lin Mbeki",
+      "preferredUsername": "xu",
+      "inbox": "https://aggregator.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/6160",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "url": "https://chat.example/objects/21a54543-43ca-4abc-acca-76a35654d20d",
+  "featuredCollections": "https://objectstorage.example/featured-collections/re4d6SqHFZetIBiQWF1o1"
+}

@@ -1,0 +1,221 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "urn:uuid:305ca4a6-f664-4589-a60c-2d1b31fd4b71",
+  "type": [
+    "Create",
+    "Activity"
+  ],
+  "actor": [
+    "https://microblog.example/user/nova/actor/4174a807-5f49-494c-9c64-d1a00e32b2ff",
+    {
+      "type": "Application",
+      "id": "did:web:microblog.example:users:ana",
+      "name": "Ana Mbeki",
+      "preferredUsername": "lin",
+      "inbox": "https://relay.example/user/mika/inbox"
+    }
+  ],
+  "attachment": [
+    "https://calendar.example/create/Xoqj-OPaRw-A2ZZNUuav9",
+    "https://aggregator.example/user/kai/create/324",
+    "urn:uuid:1278cf49-9c5f-43ac-ab56-3bfaf7c1cd4e"
+  ],
+  "attributedTo": [
+    "tag:calendar.example,2026:actor/9785",
+    {
+      "type": "Application",
+      "id": "tag:objectstorage.example,2024:actor/6917",
+      "name": "Quinn Okafor",
+      "preferredUsername": "mika",
+      "inbox": "https://objectstorage.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:a09d10cf-b5c7-4bab-a3ee-c7a976276bf3",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "audience": "tag:photos.example,2025:actor/2807",
+  "bto": {
+    "type": "Group",
+    "id": "https://calendar.example/actor/01PK05ME2QCW5JM7M6E2MSSTA4",
+    "name": "Mika Dlamini",
+    "preferredUsername": "ana"
+  },
+  "cc": [
+    {
+      "type": "Link",
+      "href": "did:plc:J5jn1NTSMmU0VYUMk8oPE",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/dev/actor/8470"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/8V7dNcywpF9ilhTFke8Ut",
+      "mediaType": "text/html"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": {
+    "type": "Document",
+    "id": "https://microblog.example/note/mlRZjU-I_0u_9fAf0ffjI",
+    "name": "seedlings",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "duration": "PT8H29M50S",
+  "generator": [
+    "https://gateway.example/user/sam/create/324",
+    "did:plc:6aoklMH7QKRsREYTnmZR6"
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/CPtIEpUOsCJ0FBUh3Xfqg.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/3vftaC7NEglXekOu6iX7Y.jpg"
+    }
+  ],
+  "instrument": "tag:calendar.example,2024:create/324",
+  "location": [
+    {
+      "type": "Place",
+      "name": "Rio's greenhouse",
+      "latitude": -56.6813,
+      "longitude": -177.1799,
+      "radius": 128.37,
+      "units": "feet"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/e1f9d14a-da80-46b4-a74b-7ee95b939856",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "mediaType": "text/html",
+  "object": {
+    "type": "Page",
+    "id": "tag:social.example,2026:note/8255",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "origin": {
+    "type": "Note",
+    "id": "urn:uuid:4faf0bb5-e9a6-4747-8c74-5291470edcbb",
+    "name": "polytunnel",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "preview": [
+    "https://calendar.example/create/324",
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/01J6ZJSD34QYAXACC0DHRNBD8A"
+    }
+  ],
+  "published": "2022-07-24T17:05:04Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/user/xu/collection/324"
+  },
+  "result": [
+    {
+      "type": "Link",
+      "href": "tag:social.example,2025:create/324",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2024:create/324",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/create/324"
+    }
+  ],
+  "startTime": "2022-07-24T21:25:00Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/user/dev/actor/9777ee19-5490-45ae-9bb7-94cdb4f9acb9",
+      "name": "Quinn Mbeki",
+      "attributedTo": [
+        "https://aggregator.example/actor/8244",
+        {
+          "type": "Group",
+          "id": "https://calendar.example/actor/7246",
+          "name": "Ana Okafor",
+          "preferredUsername": "nova"
+        }
+      ],
+      "height": 4444,
+      "width": 5
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/hashtag/Bw11WhEbPw27F4U8Eh_Dp",
+      "name": "#gardening"
+    }
+  ],
+  "target": [
+    "https://aggregator.example/create/V52X4UvU9JAzvrlL1SLrV",
+    "https://relay.example/create/01P7V8V6K09D8QHA2GT9E3R19V"
+  ],
+  "to": {
+    "type": "Link",
+    "href": "https://files.example/objects/18aa4011-016c-4f11-b3b6-0f8adaab4a22",
+    "rel": "canonical"
+  },
+  "updated": "2021-05-26T05:34:33Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://social.example/create/324",
+      "preview": [
+        "https://calendar.example/link/324",
+        {
+          "type": "Article",
+          "id": "did:plc:UX5dPFiGrdb5IapG8aK0x",
+          "name": "harvest"
+        },
+        {
+          "type": "Link",
+          "href": "urn:uuid:7a0047e4-a232-44c8-bc31-703759bcb159",
+          "mediaType": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/7aaa2dba-8125-405f-a09d-f2aac78d4e5c",
+      "hreflang": "de",
+      "rel": "https://files.example/user/dev/link/40f53eef-e52c-4866-8601-337fd422569b",
+      "width": 7928
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/d817f19d-3683-46ff-a6d8-8b70a830367d",
+      "attributedTo": {
+        "type": "Person",
+        "id": "https://calendar.example/objects/d8c11f5c-5910-48fa-b137-6f3561289281",
+        "name": "Nova Dlamini",
+        "preferredUsername": "rio",
+        "inbox": "https://gateway.example/user/lin/inbox"
+      },
+      "hreflang": "mi",
+      "mediaType": "text/html",
+      "rel": "tag:photos.example,2025:link/324"
+    }
+  ],
+  "networkTime": 2156855781501471538
+}

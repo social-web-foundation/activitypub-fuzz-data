@@ -1,0 +1,153 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "CreateAction": "https://schema.org/CreateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Create",
+    "CreateAction"
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/HV2Q2CvwWwQXGhlhmryFu",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/eO02pJEaAF3GFkXDXnEg4",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/nova/actor/7224",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:quinn",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bto": [
+    "https://microblog.example/actor/01H2SC6HRVC2RTEC6B7MEZNFA9",
+    {
+      "type": "Group",
+      "id": "did:plc:leMOXxJrYk4FgwZrdiZUl",
+      "name": "Lin Okafor",
+      "preferredUsername": "xu",
+      "inbox": "https://objectstorage.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/tPLkN9E7sK84GzNCcQBL9"
+    }
+  ],
+  "cc": {
+    "type": "Organization",
+    "id": "urn:uuid:3c5dc105-1905-490b-bd07-315014259967",
+    "name": "Sam Mbeki"
+  },
+  "contentMap": {
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "duration": "PT3H57M35S",
+  "endTime": "2024-02-28T20:56:03Z",
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/XzmWIESBMSA5L0k4zqNEK.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/iJ8GnWUx2n7K1cFfirKN0.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/7406"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/create/1780",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "instrument": [
+    "https://calendar.example/user/sam/create/f6018648-7300-400d-a9c9-007ccc48d33e",
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/6P_jKsgKtGP30i4QYSj3d",
+      "name": "greenhouse",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "name": "The collective votes on new plots every equinox.",
+  "object": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:c3efef6c-6ae0-4d47-a199-753b456feb70",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/ana/create/d1263a08-9b8a-4e0e-bec7-25de2cc53055",
+      "mediaType": "text/html"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/01M86GBJDHVM5XE61SD9BX5MP6"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/create/-MxFdhvUpy_1BKjY31bwB",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "preview": "https://gateway.example/create/DmetcF_tETYCMkO4l_2aE",
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:adeb29f8-1fa6-48f8-9545-c6c739b36c8b"
+  },
+  "result": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/kai/note/5318",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/-uEFjlXXQrTLMA7239RCV"
+    }
+  ],
+  "startTime": "2022-06-23T18:47:19Z",
+  "tag": {
+    "type": "Link",
+    "href": "https://social.example/objects/b5e13735-da8d-4f18-aec7-6ca2fe0fdf35",
+    "rel": "canonical"
+  },
+  "target": "https://objectstorage.example/user/dev/create/4ad8fdd0-3b9c-45fa-bd7a-b91c8dfffbdb",
+  "url": {
+    "type": "Link",
+    "href": "tag:aggregator.example,2026:create/1780",
+    "height": 8298,
+    "hreflang": "fr",
+    "preview": {
+      "type": "Note",
+      "id": "https://calendar.example/note/1089"
+    }
+  },
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

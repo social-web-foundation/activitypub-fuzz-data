@@ -1,0 +1,188 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://social.example/user/nova/activity/5202",
+  "type": [
+    "Activity",
+    "Action"
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://chat.example/actor/01H5ZR41RC9VFCWDYT11S7403G",
+    "rel": "webmention"
+  },
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/4120"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c42b473b-e4b5-43f3-b48d-8ccc85a5a979"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/dev/actor/7908",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://photos.example/user/dev/actor/b8568d0e-cb40-402a-b514-c14390e5bcef",
+    "mediaType": "text/html",
+    "rel": "alternate"
+  },
+  "cc": "as:Public",
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "duration": "PT7H50M21S",
+  "endTime": "2024-09-26T09:34:43Z",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "tag:files.example,2025:note/1210",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/activity/rWvEJ-YgTvI1K4eQH7aMc",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "icon": [
+    "https://objectstorage.example/media/ANBYt0ok_pqsoIdvaodHU.jpg",
+    "https://social.example/media/ckGE99QhhoVjtRXP517X4.jpg",
+    "https://calendar.example/media/vqd8_w_HSh30TvFwru3Wt.jpg",
+    "https://aggregator.example/media/-YbyEaSEuQEpVwcc3dRmH.jpg"
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/OCxiCn95sPD2aG0gacK4x.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/q3X7YrNbXvPdw3UvlPcTZ.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/b0ssvnWfcI8_v4S-Pnno2.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/vOGAjDCTeU2uDwiOV0ery.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/user/dev/note/3196ad2f-28b1-4469-90ea-81a2c822f543",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Article",
+      "id": "https://photos.example/user/quinn/note/1477"
+    }
+  ],
+  "instrument": [
+    "https://relay.example/activity/01Q3Q5XCZQ1WQBSKRNJ1EJ8M39",
+    {
+      "type": "Article",
+      "id": "https://social.example/objects/290e4e67-782f-4aaa-b754-ea66c315f699"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": {
+    "type": "Document",
+    "id": "did:key:zkEMkLYpUeTW0n9IAWh5Bd",
+    "name": "compost",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "origin": [
+    "tag:files.example,2026:activity/5202",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/ana/note/1229",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/activity/01H4PWQFZT7EACD4JCA1A83DBM",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:bf47bce9-ff4d-4de5-a130-c4964e215b64"
+  },
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2022-11-05T23:40:46Z",
+  "tag": [
+    "urn:uuid:adcbd20e-fcb4-4878-876b-c9854b036aeb",
+    "https://social.example/user/ana/hashtag/0ab124b3-e880-43f2-860f-dfc6d0c7a16a",
+    "tag:aggregator.example,2025:hashtag/5202",
+    "urn:uuid:a99bcf7f-ce5e-4cbf-aef5-0de22d445fc7"
+  ],
+  "target": [
+    "https://files.example/activity/qWflts1sFpkSzJrjtUmox",
+    {
+      "type": "Page",
+      "id": "tag:files.example,2025:note/4605"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zyTpxM7J7s47m2YWBz7gmq"
+    }
+  ],
+  "to": [
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/322",
+      "name": "Lin Mbeki"
+    },
+    {
+      "type": "Application",
+      "id": "https://relay.example/actor/7523",
+      "name": "Quinn Okafor",
+      "inbox": "https://photos.example/user/lin/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/2725",
+      "name": "Xu Dlamini"
+    },
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/user/quinn/actor/ccd59377-53cc-43e7-b83f-bac309163a5d",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "xu"
+    }
+  ],
+  "updated": "2022-02-21T04:37:37Z",
+  "url": [
+    "https://photos.example/user/xu/activity/bfa5979c-1397-49dc-9563-a3daed7e1770",
+    {
+      "type": "Link",
+      "href": "did:key:zX3aBHFlMzbd1o3lxI2682",
+      "height": 7938,
+      "hreflang": "de"
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

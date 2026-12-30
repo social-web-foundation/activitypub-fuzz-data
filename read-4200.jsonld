@@ -1,0 +1,203 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "tag:relay.example,2026:read/4200",
+  "type": "Read",
+  "actor": {
+    "type": "Person",
+    "id": "https://chat.example/user/dev/actor/ad8f0f66-c098-4cbe-b21e-7e433495c57f",
+    "name": "Lin Okonkwo",
+    "preferredUsername": "dev"
+  },
+  "attachment": "urn:uuid:3d1cad3f-89b6-4bc2-aa51-d4a42e6a3cfd",
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/3031",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/sam/actor/1812",
+      "mediaType": "text/plain"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Application",
+      "id": "https://gateway.example/actor/01GEDXRZ4A1V4NAQPTAPCMZ5CK",
+      "name": "Dev Dlamini",
+      "preferredUsername": "lin",
+      "inbox": "https://objectstorage.example/user/kai/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/objects/8f5c5279-e73d-4c92-9a37-34563ed54f07",
+      "name": "Xu Mbeki",
+      "preferredUsername": "quinn",
+      "inbox": "https://calendar.example/user/nova/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "did:key:zkh3heasgf0zNJDZOEaSe9",
+      "name": "Dev Okafor"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://social.example/read/01GF5FNW8XYTM4WPKQ5H07WSVP",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/read/cmUM2cM4G0SLZ434ytjfo",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/nova/read/edba7351-c16f-4ff1-a54a-22eaeb5f20c8",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:b5a10534-266b-4cd4-8c57-42939e1401a1",
+      "rel": "preview"
+    }
+  ],
+  "duration": "PT11H17M5S",
+  "endTime": "2021-03-27T11:54:52Z",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "https://files.example/note/01NYTDN9FMDDZ8AKS3JSVT06GN",
+      "name": "orchard"
+    },
+    {
+      "type": "Article",
+      "id": "https://relay.example/user/kai/note/6276"
+    }
+  ],
+  "inReplyTo": [
+    "https://photos.example/read/4200",
+    {
+      "type": "Page",
+      "id": "https://files.example/note/SLncEm3lIEuveij-PTJc8",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:JYorCEgarKrDpmdmYVc9n"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:read/4200",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:ee4b0a7b-84bd-41ac-9960-63c07edb410a",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "location": [
+    "https://gateway.example/place/lcs7ayOApoK2v-xwbcJ8u",
+    "https://photos.example/place/4200",
+    "did:plc:rJEmqnqadjUaaMjEVwHoh"
+  ],
+  "mediaType": "application/ld+json",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    "tag:chat.example,2025:read/4200",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/nova/note/0d9b814c-2178-4dc4-8640-0ba93ad77340",
+      "name": "gardening"
+    }
+  ],
+  "origin": [
+    "https://calendar.example/read/50odFJYT3oEr1BHubgWRw",
+    "https://relay.example/read/01ESWJ57A2YGBSXWDNDT33F44E",
+    "https://aggregator.example/user/ana/read/fb3a14f3-68c3-4016-bacd-7eacf6410cc8"
+  ],
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/bU8ldZ8FfdHmD14kfsDiw",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/43fa1aa5-199a-4ac8-896b-f2d25d1b7a99",
+      "name": "harvest",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "result": {
+    "type": "Link",
+    "href": "urn:uuid:0be257ea-fb4e-47a4-aae1-d0b264dd2517",
+    "mediaType": "video/mp4",
+    "rel": "enclosure"
+  },
+  "startTime": "2023-04-02T16:58:10Z",
+  "summaryMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "ga": "The collective votes on new plots every equinox. (ga)"
+  },
+  "tag": "https://photos.example/user/mika/hashtag/4200",
+  "to": {
+    "type": "Group",
+    "id": "https://chat.example/actor/9024",
+    "name": "Lin Mbeki"
+  },
+  "updated": "2024-07-03T03:41:23Z",
+  "url": [
+    "https://gateway.example/read/4200",
+    {
+      "type": "Link",
+      "href": "https://chat.example/read/4200",
+      "attributedTo": [
+        "urn:uuid:9b08c886-0baf-4fcf-a3d3-d95a5c5d6567",
+        {
+          "type": "Organization",
+          "id": "https://gateway.example/user/mika/actor/25cd1d2c-d904-454d-b1f0-c4059ed0b344",
+          "name": "Lin Mbeki",
+          "preferredUsername": "nova"
+        },
+        {
+          "type": "Link",
+          "href": "tag:objectstorage.example,2024:actor/1196",
+          "mediaType": "text/html",
+          "rel": "webmention"
+        }
+      ],
+      "mediaType": "text/html",
+      "nameMap": {
+        "fr": "Rainwater barrels line the north fence by the tool shed. (fr)",
+        "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+      },
+      "preview": [
+        "urn:uuid:4317acaa-ac59-46ca-a0ab-ccafadf11d44",
+        {
+          "type": "Page",
+          "id": "https://objectstorage.example/note/01PS7S4MAP2FJ29BDEZ3Q302SA",
+          "name": "harvest"
+        },
+        {
+          "type": "Link",
+          "href": "https://aggregator.example/link/01HM54H7RB0ZW75X5ZGYMV5D5A",
+          "mediaType": "application/ld+json",
+          "rel": "alternate"
+        }
+      ],
+      "rel": "https://social.example/link/4200"
+    }
+  ],
+  "networkTime": 8332371599674714257
+}

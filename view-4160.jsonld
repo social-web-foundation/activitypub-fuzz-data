@@ -1,0 +1,142 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://microblog.example/view/01PADVZZ9F42BB3GT8YSEV1R2T",
+  "type": "View",
+  "actor": [
+    "https://photos.example/user/xu/actor/6958",
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/1570",
+      "name": "Quinn Okafor",
+      "preferredUsername": "mika"
+    }
+  ],
+  "altitude": -79.7981,
+  "attributedTo": [
+    "https://relay.example/actor/01H8RMK6AG46V73QTPHK97BAYA",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/quinn/actor/6290",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2025:actor/7826",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:g7i4zKYBOlrvMZo3bv2ry",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "cc": {
+    "type": "Person",
+    "id": "https://gateway.example/actor/512",
+    "name": "Mika Okafor",
+    "preferredUsername": "nova"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://calendar.example/view/4160",
+    "https://microblog.example/user/ana/view/4160",
+    "https://microblog.example/objects/7e6f6d0f-3fe7-42e4-8f9a-caced339a9fb",
+    "https://calendar.example/view/4160"
+  ],
+  "generator": {
+    "type": "Note",
+    "id": "https://social.example/note/01FHSK61N39NHZZ145R4EDF7BE",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/0WSFIdE_yEd1b0iSWpvji.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/PODOiDk9FI1Pn-nCRhSzc.jpg"
+    }
+  ],
+  "image": [
+    "https://chat.example/media/2-UYu3sBN5sLg4ziNCZjq.jpg",
+    "https://objectstorage.example/media/yzhMHCLJXNQmmxtMUFYiS.jpg",
+    "https://microblog.example/media/txOL-EzL18VK8G5ir_tJa.jpg",
+    "https://calendar.example/media/MbEF3s0G5dFdeK0UCJQx0.jpg"
+  ],
+  "inReplyTo": [
+    "https://photos.example/view/4160",
+    "did:web:calendar.example:users:nova"
+  ],
+  "instrument": [
+    "https://calendar.example/view/ZLTxV8yevYv3MfG0znN44",
+    {
+      "type": "Document",
+      "id": "urn:uuid:311ad208-9bb5-4ec0-bb58-6a51582cb055",
+      "name": "compost",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "nameMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "object": {
+    "type": "Page",
+    "id": "https://relay.example/user/ana/note/90f413e7-0df6-4082-879f-0f42ee18607f",
+    "name": "gardening"
+  },
+  "origin": [
+    {
+      "type": "Document",
+      "id": "did:key:z8MN9SCZWqNUP1cZmGJSfA",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Note",
+      "id": "https://social.example/objects/9057082c-472a-4326-a11a-1e09d9c83dde",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "preview": [
+    "did:key:zVK5O2p5EwIHTLuFljStpB",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/objects/45fa113f-e531-42c3-b589-c774da16f9ca",
+      "name": "vermiculture",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "published": "2025-08-28T08:06:37Z",
+  "replies": "https://calendar.example/collection/4160",
+  "result": {
+    "type": "Page",
+    "id": "https://social.example/note/1267",
+    "name": "compost"
+  },
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "target": [
+    "did:web:microblog.example:users:ana",
+    "https://aggregator.example/view/It2EHwd6ZKonM6ffs-ygD",
+    "urn:uuid:6b60d152-043b-4684-90f0-5aa516ef3efd"
+  ],
+  "to": [
+    "https://microblog.example/user/quinn/actor/1127",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/actor/6bd0604d-52a7-4b50-9193-1b5aa2825e1b",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/5e53"
+  ],
+  "id": "urn:uuid:96760c01-8827-4346-bc6b-1834434caa86",
+  "type": "Video",
+  "attachment": {
+    "type": "Document",
+    "id": "urn:uuid:1b6aded7-3dac-4ebe-8e75-5f5754519dbf",
+    "name": "seedlings",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "attributedTo": {
+    "type": "Service",
+    "id": "https://objectstorage.example/user/nova/actor/411",
+    "name": "Lin Okonkwo",
+    "preferredUsername": "dev"
+  },
+  "audience": [
+    "https://photos.example/actor/hvId1VQN6i4yRh2KXftui",
+    {
+      "type": "Group",
+      "id": "https://chat.example/user/quinn/actor/6137",
+      "name": "Ana Okafor"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "did:web:chat.example:users:rio",
+    "mediaType": "image/png",
+    "rel": "webmention"
+  },
+  "cc": [
+    {
+      "type": "Person",
+      "id": "https://social.example/user/lin/actor/2563",
+      "name": "Quinn Balogun",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Service",
+      "id": "tag:aggregator.example,2024:actor/8516",
+      "name": "Ana Okafor"
+    }
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/c47e7442-701f-4ba5-9c7d-0e4135b6489b",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/video/6655"
+    }
+  ],
+  "duration": "PT5H9M42S",
+  "endTime": "2024-01-08T14:14:18Z",
+  "icon": [
+    "https://calendar.example/media/PwPRAi3k0apRe9YgcKUD7.jpg",
+    "https://aggregator.example/media/v2P02123Gmps_KBCXmahH.jpg"
+  ],
+  "inReplyTo": [
+    "https://microblog.example/user/quinn/video/6655",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/nova/video/6655",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "location": "https://files.example/place/6655",
+  "mediaType": "video/mp4",
+  "preview": {
+    "type": "Link",
+    "href": "https://chat.example/user/dev/video/6655",
+    "mediaType": "video/mp4",
+    "rel": "webmention"
+  },
+  "published": "2025-08-11T05:51:56Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:web:files.example:users:lin"
+  },
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": {
+    "type": "Link",
+    "href": "urn:uuid:a983c5c6-7246-41da-871f-7d507d7284f7",
+    "mediaType": "image/png"
+  },
+  "updated": "2021-09-05T19:51:58Z",
+  "url": "https://files.example/video/dWk8Dxy2dUop1jeNOvS7L",
+  "xRobotsTag": [
+    "noai",
+    "noimageai"
+  ],
+  "SPC": [
+    1
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://photos.example/user/sam/activity/3798",
+  "type": "Activity",
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "did:web:relay.example:users:nova",
+      "name": "Nova Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:H05FYGcQafhMaJyVsNQUP",
+      "mediaType": "image/png"
+    }
+  ],
+  "altitude": 9.9962,
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/8106",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:calendar.example:users:dev"
+    }
+  ],
+  "audience": [
+    "urn:uuid:63fa5dc9-ec33-4fea-9280-feb7dbce87cf",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/dev/actor/74fbbdb0-58fc-424d-aef7-04f0b2927a18",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://calendar.example/user/quinn/actor/07d23092-1b4d-4793-9e68-3d9c46487fa6",
+    "mediaType": "text/plain",
+    "rel": "webmention"
+  },
+  "cc": "https://photos.example/actor/3560",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://chat.example/objects/6caf6873-d780-46f7-a142-4c5a63535240",
+    "urn:uuid:325de5ad-f7b7-451f-ae7f-64e98f468d4e"
+  ],
+  "duration": "PT6H18M27S",
+  "endTime": "2020-04-02T22:32:56Z",
+  "generator": {
+    "type": "Article",
+    "id": "https://aggregator.example/note/7502"
+  },
+  "icon": {
+    "type": "Image",
+    "url": "https://social.example/media/0-qhfdvHJmlIQhSUGYujn.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/dev/activity/c4716c59-e6e7-4659-ae7a-1ea34314d0c0",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/dev/activity/8789a585-afcd-4ec1-916f-07563d7c762f",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/activity/Pu1AJTDL0G_wnrP5Svjlq",
+      "mediaType": "text/html",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/xu/activity/51b8f3a6-b2e9-48c0-8e9b-94a1fe78a38b",
+      "mediaType": "text/html"
+    }
+  ],
+  "instrument": [
+    "tag:chat.example,2024:activity/3798",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/sam/note/5890",
+      "name": "seedlings"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Ana's garden",
+      "latitude": 50.1579,
+      "longitude": 156.853,
+      "radius": 8.31,
+      "units": "feet"
+    },
+    {
+      "type": "Place",
+      "name": "Quinn's allotment",
+      "latitude": 37.8915,
+      "longitude": -53.8166
+    },
+    {
+      "type": "Place",
+      "name": "Quinn's bench"
+    }
+  ],
+  "mediaType": "image/png",
+  "object": [
+    "tag:files.example,2025:activity/3798",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/activity/01JEPHJ9XG4H5B18MEVDZ9FCGQ",
+      "mediaType": "text/html"
+    }
+  ],
+  "preview": [
+    "did:web:chat.example:users:xu",
+    "did:web:gateway.example:users:lin",
+    "https://photos.example/activity/6S7UtiDOz2u6MCFnheoEv"
+  ],
+  "published": "2024-02-13T02:04:13Z",
+  "replies": "https://microblog.example/objects/7b130520-851a-4022-b73b-2b0262826aec",
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/user/rio/note/9497",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:ce058dd0-f13b-49bd-be8d-0c4d67cd0dd4",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-03-11T08:29:09Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "target": [
+    "https://photos.example/user/sam/activity/5717f612-2f2f-459f-8f12-1583c6605bdc",
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:activity/3798",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "updated": "2021-12-24T23:47:57Z",
+  "url": "tag:microblog.example,2024:activity/3798",
+  "to": "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+}

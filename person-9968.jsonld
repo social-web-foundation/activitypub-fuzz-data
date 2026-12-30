@@ -1,0 +1,137 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/de8d"
+  ],
+  "id": "https://relay.example/user/quinn/person/9968",
+  "type": "Person",
+  "altitude": -50.0201,
+  "attachment": {
+    "type": "Document",
+    "id": "https://relay.example/note/9JIcGg178SS3JXjKEZ2TN",
+    "name": "greenhouse",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "attributedTo": [
+    "https://chat.example/user/quinn/actor/301",
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01K4RJX29C0S9W9KZESR9JQ39M",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/01KKR23E0JNXSQQRJ07ACG7QA2",
+      "name": "Xu Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/2583",
+      "mediaType": "image/png"
+    }
+  ],
+  "bcc": "as:Public",
+  "cc": {
+    "type": "Group",
+    "id": "https://gateway.example/actor/3152",
+    "name": "Quinn Okonkwo",
+    "preferredUsername": "sam",
+    "inbox": "https://relay.example/user/nova/inbox"
+  },
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": "https://calendar.example/user/mika/person/9968",
+  "duration": "PT11H6M16S",
+  "endTime": "2020-11-22T21:26:00Z",
+  "following": "did:web:photos.example:users:mika",
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/QSC3xS7AJS9BUAkcY56YY.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/A2WsL3fESjOh5Xkf8UdiT.jpg"
+    }
+  ],
+  "image": [
+    "https://microblog.example/media/zeHLhlp3Nw0ZMdnsCbV1v.jpg",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/km-Fzi9CTA59FYkHzAPYH.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2024:person/9968",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:d53e9362-4691-437f-89b5-77fda54e677a",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/84724834-a5b3-4966-828b-ab8598b14d32",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/person/73975f60-b88b-41e4-a19a-fd1d856ebac9",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "liked": "https://photos.example/objects/82f95865-a12e-43c7-85aa-e13e4c801604",
+  "likes": "tag:calendar.example,2024:person/9968",
+  "location": [
+    "https://gateway.example/place/9968",
+    "https://calendar.example/place/9968",
+    "https://aggregator.example/place/01K4NVYX48VDZAH650BKH01EPG",
+    "https://calendar.example/objects/d785a388-0925-4d6f-ac98-4d2bf4cdd62d"
+  ],
+  "mediaType": "text/html",
+  "outbox": "urn:uuid:74067154-b2ff-487c-99c3-7beb663a078f",
+  "preview": {
+    "type": "Note",
+    "id": "tag:photos.example,2024:note/9042",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/collection/SkusQudEo1TgwSD0__XoH"
+  },
+  "shares": "tag:social.example,2025:person/9968",
+  "startTime": "2026-01-28T22:51:48Z",
+  "summaryMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "updated": "2021-08-01T04:05:43Z",
+  "vcard:hasFN": "Dev Mbeki",
+  "vcard:hasEmail": "mailto:rio@chat.example",
+  "vcard:hasTelephone": {
+    "type": "vcard:Home",
+    "vcard:hasValue": "tel:+1-555-0101"
+  },
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Work",
+      "vcard:Pref"
+    ],
+    "vcard:street-address": "6468 Maple Ave",
+    "vcard:locality": "Fairview",
+    "vcard:region": "NY",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "55586"
+  },
+  "vcard:hasNickname": "rio",
+  "endpoints": {
+    "emojiCatalog": "https://aggregator.example/emoji/LErEyc5Pdpi2MNjjKee-t"
+  }
+}

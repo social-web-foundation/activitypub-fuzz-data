@@ -1,0 +1,246 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "tag:gateway.example,2025:listen/8399",
+  "type": "Listen",
+  "attachment": [
+    "https://photos.example/user/quinn/listen/8399",
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:ana",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/objects/33665b4c-8331-4d55-b10a-f45be88c42f9",
+      "name": "Kai Dlamini",
+      "preferredUsername": "nova",
+      "inbox": "https://photos.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/kai/actor/812",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "bcc": [
+    "https://objectstorage.example/actor/01HY2RWJD35YWWYQNR461G3RJ1",
+    {
+      "type": "Link",
+      "href": "urn:uuid:7afc7cd6-1d3e-4837-826a-833ab3ba8dbb"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/c7c46c9f-6ce0-448f-984a-3310190dcdb4"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/K42qnDotkGkbc7DZDWrzF",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:actor/5740",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01EYT5PV1YDPWGW6HPBSHV4AX7",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "contentMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "en": "The collective votes on new plots every equinox. (en)"
+  },
+  "duration": "PT10H30M54S",
+  "generator": [
+    "https://aggregator.example/listen/01FY40E4RR0JZCKNNDQASTDPMM",
+    "https://microblog.example/listen/8399",
+    "https://aggregator.example/user/nova/listen/8399",
+    "tag:chat.example,2025:listen/8399"
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/_l1eXrxgKtSnBggPChEpp.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/gyVTi82Ql5Hdc0gF0bvtb.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "tag:microblog.example,2025:note/4401",
+    "name": "seedlings",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "instrument": [
+    "https://gateway.example/user/mika/listen/ebc18ce8-346e-41c9-95b9-f525c8329cc3",
+    "https://files.example/listen/FhOMxdyyB1OBnCUIsKp3O",
+    "https://calendar.example/listen/XMVjP4V9R07YtPpBLlcqI"
+  ],
+  "location": {
+    "type": "Link",
+    "href": "urn:uuid:db0ad5c8-5ec6-4998-9088-dee2452cc759",
+    "mediaType": "image/jpeg"
+  },
+  "name": "The collective votes on new plots every equinox.",
+  "origin": [
+    {
+      "type": "Document",
+      "id": "https://social.example/objects/89754e15-b4bf-4f3b-beed-7b41b78b7ef9"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/ana/listen/8399"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/1393",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/33e96c91-c427-499c-8409-8338f921c9da",
+      "rel": "canonical"
+    }
+  ],
+  "replies": "https://photos.example/collection/yOPsyn7fy8XRP6T-PAt9a",
+  "result": [
+    "https://social.example/listen/8399",
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/719",
+      "name": "apiary",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/listen/8399",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "startTime": "2023-11-09T04:30:45Z",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:4ccb9d6b-0fa7-46cf-b985-07ffa89eb94e",
+      "name": "#compost"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/objects/3a28c4ee-1ad7-45c6-adf5-9af6292b4e62",
+      "name": "#apiary"
+    },
+    {
+      "type": "Note",
+      "id": "did:key:zBqspL5AsbsDEa0x7mrtZe",
+      "name": "#polytunnel"
+    },
+    {
+      "type": "Note",
+      "id": "https://social.example/hashtag/_RG8HxhPuOsaywVCZAoQS",
+      "name": "#seedlings"
+    }
+  ],
+  "target": [
+    "https://photos.example/objects/4a4be7a2-7e8b-4f4a-8e35-01e012470040",
+    {
+      "type": "Link",
+      "href": "https://files.example/listen/01Q520Z0HE2CV1XA6QXC1SW5B5",
+      "rel": "enclosure"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2022-05-09T12:51:34Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/listen/8399",
+      "height": 606,
+      "hreflang": "en",
+      "mediaType": "image/jpeg",
+      "preview": [
+        "https://aggregator.example/link/8399",
+        {
+          "type": "Article",
+          "id": "https://calendar.example/note/cq6iQgld5MSv_0Yl3IQfD",
+          "content": "The collective votes on new plots every equinox."
+        }
+      ],
+      "rel": "tag:files.example,2025:link/8399",
+      "width": 3118
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/listen/UDcjKbkdZSMCtmfGo53qD",
+      "height": 5714,
+      "preview": [
+        "https://chat.example/user/rio/link/fe2da465-8e41-44be-a8bc-c8eefb58d457",
+        {
+          "type": "Link",
+          "href": "https://files.example/link/8399"
+        }
+      ],
+      "rel": "https://aggregator.example/link/8399"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:wHeCdUR2iFlYKBPz2ZQ5V",
+      "attributedTo": [
+        {
+          "type": "Person",
+          "id": "tag:calendar.example,2025:actor/6275",
+          "name": "Ana Okafor",
+          "preferredUsername": "sam"
+        },
+        {
+          "type": "Link",
+          "href": "did:plc:RRo7YhhyMmGExWfLsidyA",
+          "mediaType": "image/jpeg",
+          "rel": "enclosure"
+        }
+      ],
+      "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+      "rel": "https://chat.example/link/5M1-1ziGP-SASnd4ghW1J"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:JQIMvtkIJYK7dNQ0LwA6z",
+      "attributedTo": [
+        "https://social.example/user/quinn/actor/82460821-d320-4e5d-bfa0-c700818c2272",
+        {
+          "type": "Organization",
+          "id": "https://photos.example/actor/7510",
+          "name": "Rio Okafor",
+          "preferredUsername": "ana"
+        },
+        {
+          "type": "Link",
+          "href": "did:key:zzz9JGeB1S6W6WeWKxXQAD",
+          "mediaType": "audio/mpeg"
+        }
+      ],
+      "height": 2210,
+      "mediaType": "text/plain",
+      "rel": "https://objectstorage.example/user/nova/link/8399",
+      "width": 7517
+    }
+  ],
+  "undoActivity": "https://objectstorage.example/undo/b0G1lozT-Ygewj3CX0Ao3"
+}

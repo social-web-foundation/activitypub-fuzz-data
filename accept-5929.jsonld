@@ -1,0 +1,161 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AcceptAction": "https://schema.org/AcceptAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/accept/01F1FEJ74255R9E4HHCDXKQEK0",
+  "type": [
+    "Accept",
+    "AcceptAction"
+  ],
+  "actor": [
+    {
+      "type": "Group",
+      "id": "urn:uuid:c62a861a-2a15-477d-b453-449f81d45587",
+      "name": "Kai Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/04Dw7Ot04cVOjHnd3FfH3",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "https://microblog.example/actor/Xu7_A6Rsd1hvmiD6VmcSD",
+      "name": "Ana Okafor",
+      "preferredUsername": "dev",
+      "inbox": "https://gateway.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zj7m51aXyLztBzg0dD7cDs",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    "https://calendar.example/actor/bqUbEY7cfKMvp4UNaP7fy",
+    "urn:uuid:257d71c3-25c5-43ce-a1b0-c452308cf8de",
+    "urn:uuid:7b503bbd-8c52-440c-bfc1-720f5035f06d",
+    "https://gateway.example/objects/8c8f8d44-b1b7-449b-980d-54920c456f3a"
+  ],
+  "cc": [
+    {
+      "type": "Application",
+      "id": "tag:photos.example,2025:actor/9781",
+      "name": "Lin Balogun",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Group",
+      "id": "https://photos.example/user/sam/actor/45ca7890-2fa4-4e58-b29d-ce788ceb3f92",
+      "name": "Nova Mbeki",
+      "preferredUsername": "kai",
+      "inbox": "https://files.example/user/ana/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/actor/3968",
+      "name": "Sam Balogun",
+      "preferredUsername": "lin",
+      "inbox": "https://files.example/user/rio/inbox"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/ana/accept/29fa8b74-8420-4b43-a076-f658f167d258",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:accept/5929",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zhF5AIsRHyROrID2jyTBdh",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:6V4YWVXm0hEFZ3H88CYOm",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "duration": "PT10H36M53S",
+  "endTime": "2022-04-19T18:26:14Z",
+  "icon": {
+    "type": "Link",
+    "href": "https://chat.example/media/gI70QL76ahu_cRIolxMyb.jpg"
+  },
+  "image": "https://microblog.example/media/gOn3pRZNGgmZVPfN7gelq.jpg",
+  "inReplyTo": {
+    "type": "Page",
+    "id": "https://calendar.example/user/sam/note/5900",
+    "name": "harvest",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "instrument": [
+    "https://microblog.example/accept/5929",
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/3Ztad5kKSo_sfJC1MgIC4"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/sam/accept/f1c87b66-fb87-4a04-8260-368dca0a18cf",
+      "mediaType": "text/plain"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Mika's bench",
+      "latitude": -8.9018,
+      "longitude": -93.0309
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:0306a854-ef41-4cb3-a869-769ed8c7ad9c",
+      "rel": "webmention"
+    }
+  ],
+  "published": "2020-06-06T10:05:04Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/objects/3e401392-999f-42a6-a0cb-b1a345c64928"
+  },
+  "result": {
+    "type": "Note",
+    "id": "did:plc:2jkauFwWPbeaoygzaobbR",
+    "name": "greenhouse",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "summaryMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)"
+  },
+  "target": [
+    "https://aggregator.example/user/rio/accept/5929",
+    "tag:photos.example,2024:accept/5929",
+    "https://chat.example/accept/qTVeSc5fKR2prkD30TjOu",
+    "urn:uuid:5ca95412-1f26-4ae5-b2c4-959533f02a26"
+  ],
+  "to": {
+    "type": "Link",
+    "href": "tag:social.example,2026:actor/7481"
+  },
+  "updated": "2022-08-16T19:29:17Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

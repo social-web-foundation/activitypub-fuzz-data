@@ -1,0 +1,194 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ListenAction": "https://schema.org/ListenAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/user/dev/listen/e62cada2-2bea-4895-8587-23371646b266",
+  "type": [
+    "Listen",
+    "Activity",
+    "ListenAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "urn:uuid:1bf021cd-0f86-4da3-8b2b-7405ba1dc201",
+    "mediaType": "video/mp4"
+  },
+  "altitude": 39.7369,
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/XHK7bQdAt4zoQQb0_qvlB",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "tag:microblog.example,2024:note/4797",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/user/mika/note/d77a0a0c-332f-4146-bcbd-a302d9453176",
+      "name": "compost"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:f60dc567-e593-48cd-bc5c-6ec03b16adab"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://gateway.example/user/lin/actor/cd57ba18-58c2-4693-b337-30592310b1a2",
+      "name": "Dev Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zAasLrw9iBBtqLiyaAEVnC",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bcc": [
+    "https://photos.example/user/dev/actor/4256",
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/3171",
+      "name": "Kai Okafor",
+      "preferredUsername": "quinn",
+      "inbox": "https://aggregator.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/2217",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ],
+  "bto": {
+    "type": "Application",
+    "id": "https://gateway.example/user/quinn/actor/4549",
+    "name": "Lin Balogun"
+  },
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/1158",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2024:actor/6134"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/1414708b-a1d7-44bd-8661-da627a002b70",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/438fa8e0-6876-4eeb-a99d-e84aafbf6ce9",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/G-XihE6kg6srEbpCrpwyu.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/ThSkyd449IjDcGTXR9Orq.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/qFuKyJ42g4Un7DYqi27Rc.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    "https://relay.example/media/WgkvtcyXs68NTv5yC7w6b.jpg",
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/6oCLKYEqfah1YaxdYikwh.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": [
+    "https://social.example/listen/01MZ8QXE24PK0Z5RY814166R4N",
+    "https://calendar.example/user/quinn/listen/8827020e-9a11-4620-939b-489ec5962b55",
+    "https://files.example/listen/5071"
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Kai's greenhouse",
+      "latitude": -56.1359,
+      "longitude": 157.7094
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:place/5071",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "mediaType": "image/png",
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://files.example/listen/5071",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/listen/5071",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "origin": "https://microblog.example/user/mika/listen/5071",
+  "result": [
+    "https://photos.example/listen/kWMVo6CBKdtJINmigBgjP",
+    "https://social.example/objects/d854b9d5-851c-4b84-a202-12e24c637972",
+    "https://calendar.example/objects/1670424f-64c8-4678-aa0e-b87a62c55491",
+    "https://social.example/listen/E1iqq9t47Rghk0intJ_U0"
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/markdown"
+  },
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    "https://social.example/hashtag/cczfTkkH3LBHP3TydDlCR",
+    "did:plc:5NUlzj47Pvry0BzXKRg1a",
+    "did:plc:XUCN6j6izNKWlRWdXX1E3",
+    "tag:objectstorage.example,2024:hashtag/5071"
+  ],
+  "target": [
+    "https://microblog.example/listen/5071",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/caa7a7ec-b5db-4e39-8c25-581e2af2fe62",
+      "name": "greenhouse"
+    }
+  ],
+  "to": [
+    "https://photos.example/actor/01J7RABND2B70HGFTC1DNWA9S6",
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/objects/ac4f370b-811f-4a0d-9e71-f40facfcbb84",
+      "name": "Nova Okafor"
+    }
+  ],
+  "updated": "2020-06-18T10:41:56Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

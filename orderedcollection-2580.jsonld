@@ -1,0 +1,144 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/1985"
+  ],
+  "id": "https://social.example/user/mika/orderedcollection/a54e4726-a635-4f63-ae3b-9a842eb9cca7",
+  "type": "OrderedCollection",
+  "orderedItems": [
+    "https://relay.example/note/2580",
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/01PCYMF0PHPY2XSKBTVVX1F5NG",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:935e430d-60c2-4980-8d2a-477273cfbae4",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "totalItems": 3,
+  "attachment": [
+    "https://photos.example/orderedcollection/2580",
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/ZVqn2XsnBfwPK4T1JR572",
+      "name": "perennials"
+    }
+  ],
+  "audience": [
+    "urn:uuid:a3a2c093-f987-4b7c-8097-77265a3cb9bb",
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/xm4iQOxw7AuR86A4vgLVU",
+      "name": "Mika Dlamini"
+    }
+  ],
+  "bcc": [
+    "tag:calendar.example,2026:actor/3044",
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/CptIyQLKbbk1o8R48GnlK",
+      "name": "Lin Dlamini",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "bto": [
+    "https://calendar.example/actor/7BLDJ5w2T-2Nysi4ZSYcM",
+    {
+      "type": "Person",
+      "id": "https://files.example/user/dev/actor/538",
+      "name": "Quinn Okafor",
+      "preferredUsername": "mika",
+      "inbox": "https://social.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:actor/9793",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "cc": {
+    "type": "Service",
+    "id": "https://gateway.example/objects/f862b99f-0709-409c-89ec-2a92970cbe3e",
+    "name": "Lin Mbeki",
+    "preferredUsername": "lin"
+  },
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": "https://relay.example/orderedcollection/2580",
+  "duration": "PT11H42M48S",
+  "endTime": "2023-02-27T09:11:18Z",
+  "first": {
+    "type": "Link",
+    "href": "tag:microblog.example,2026:page/2580",
+    "mediaType": "text/html",
+    "rel": "webmention"
+  },
+  "generator": [
+    "https://chat.example/orderedcollection/yePy2hUKzl7GdCfAn_42e",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/objects/76c0074b-9c33-44e4-8937-d4e22e925620",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/orderedcollection/2580",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://files.example/media/c5nsXWBcLMwbf_qJ4i48-.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": {
+    "type": "Link",
+    "href": "https://relay.example/media/S0sZ21jun1z57e6Jb6xix.jpg"
+  },
+  "inReplyTo": {
+    "type": "Note",
+    "id": "https://objectstorage.example/user/sam/note/6815"
+  },
+  "last": "did:plc:JTHlPTraV2BL1mpsr3qOI",
+  "mediaType": "image/jpeg",
+  "preview": [
+    "tag:microblog.example,2025:orderedcollection/2580",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/Vi8FDxNrwcOodj48i_csB",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/orderedcollection/2580",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "published": "2020-05-12T21:53:44Z",
+  "replies": {
+    "type": "OrderedCollection",
+    "id": "tag:relay.example,2024:collection/2580"
+  },
+  "startTime": "2024-01-05T06:37:36Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "tag": [
+    "https://calendar.example/hashtag/r3BbRkrcuqBXmYVIc1-wY",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/hashtag/b7e2e970-32c2-4d61-94c9-f0dea6af0aff",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "to": {
+    "type": "Group",
+    "id": "did:key:zCIaEYbXkcA1hXuBM1D3EG",
+    "name": "Quinn Mbeki"
+  },
+  "updated": "2023-08-02T06:46:05Z",
+  "orderType": "ReverseChronological"
+}

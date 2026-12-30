@@ -1,0 +1,136 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://photos.example/delete/4641",
+  "type": "Delete",
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/afcb4e0d-40c2-4d56-8df5-243eb5b2888a",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/mika/actor/6462",
+      "rel": "preview"
+    }
+  ],
+  "altitude": 13.2824,
+  "attachment": {
+    "type": "Link",
+    "href": "https://photos.example/delete/4641",
+    "mediaType": "image/jpeg",
+    "rel": "preview"
+  },
+  "attributedTo": [
+    "https://gateway.example/objects/b1c16de2-a2b1-4318-8898-d23cbcf1df0e",
+    "https://chat.example/actor/01G8JY0WN3B7JJ37WGAVF2KFY9",
+    "https://social.example/actor/01FGPKSZ90M2F57BHRHE3T0NZB",
+    "tag:microblog.example,2024:actor/7721"
+  ],
+  "bcc": [
+    "https://social.example/user/mika/actor/16db6aa3-fa2f-4bfe-966e-add8e5ee3a40",
+    "https://gateway.example/actor/01GATDDBNGK90MENXDC077DXKZ"
+  ],
+  "bto": [
+    "did:key:zh0bpqDE3jeBARiA9UCA2E",
+    {
+      "type": "Person",
+      "id": "https://microblog.example/actor/01Q2F8SEC17PNTF1MV48DZBNET",
+      "name": "Kai Balogun",
+      "preferredUsername": "sam"
+    }
+  ],
+  "cc": "as:Public",
+  "endTime": "2019-10-17T10:05:06Z",
+  "generator": [
+    "https://gateway.example/delete/4641",
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:delete/4641"
+    }
+  ],
+  "inReplyTo": [
+    "https://chat.example/delete/01M5R6G3YX7S9XXVDVQ9RVYWC9",
+    "https://objectstorage.example/objects/89597122-37d0-4409-af75-a03ecfddd1d1"
+  ],
+  "location": [
+    "tag:gateway.example,2025:place/4641",
+    "tag:social.example,2026:place/4641",
+    "https://aggregator.example/place/4641",
+    "https://microblog.example/user/xu/place/cd1785ef-1d32-4f31-883e-446f548f8eec"
+  ],
+  "mediaType": "application/ld+json",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "preview": {
+    "type": "Link",
+    "href": "tag:gateway.example,2024:delete/4641"
+  },
+  "published": "2019-12-04T02:11:49Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/user/lin/collection/4641"
+  },
+  "result": [
+    "https://gateway.example/objects/6bb1f5fe-35f2-4436-ba29-0601db020fb7",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/lin/delete/4641",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2023-12-25T00:10:58Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://calendar.example/user/quinn/actor/847cee65-c45f-483d-8bfc-87e44d381d6b",
+      "name": "Nova Dlamini",
+      "mediaType": "text/html",
+      "preview": "tag:photos.example,2024:mention/4641",
+      "rel": "https://microblog.example/mention/4641"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:e5ca99e0-8da1-4b66-93e8-996e9656a4ae",
+      "name": "#perennials"
+    }
+  ],
+  "to": {
+    "type": "Organization",
+    "id": "https://microblog.example/actor/01N457TF2MEC0D16RETQZCG3E0",
+    "name": "Sam Okonkwo",
+    "inbox": "https://photos.example/user/xu/inbox"
+  },
+  "updated": "2020-02-01T11:58:34Z",
+  "url": {
+    "type": "Link",
+    "href": "did:plc:EKYqcN0CR3adLkYshH5CU",
+    "attributedTo": [
+      {
+        "type": "Group",
+        "id": "urn:uuid:dd4bb323-31ad-4976-b05d-d6e3ebce61eb",
+        "name": "Rio Okonkwo",
+        "inbox": "https://files.example/user/nova/inbox"
+      },
+      {
+        "type": "Link",
+        "href": "urn:uuid:98be0e6d-0b01-4093-840e-cef82039aca6",
+        "mediaType": "text/plain"
+      }
+    ],
+    "hreflang": "en",
+    "nameMap": {
+      "fr": "A rooftop garden feeds the office through the winter. (fr)",
+      "ga": "A rooftop garden feeds the office through the winter. (ga)"
+    },
+    "rel": "https://calendar.example/objects/68fa3736-6d6a-4eed-99ba-f9db98a30990"
+  },
+  "undoActivity": "https://chat.example/undo/OCQtwPOw5g8B78EdLYzqz"
+}

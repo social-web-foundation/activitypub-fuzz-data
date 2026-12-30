@@ -1,0 +1,147 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "InviteAction": "https://schema.org/InviteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "Invite",
+    "InviteAction"
+  ],
+  "actor": "urn:uuid:fa71311d-209d-4005-9805-a025e5021844",
+  "attributedTo": [
+    "https://microblog.example/objects/6ece8077-c481-40ac-9f42-573eb188fe3c",
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/2250",
+      "name": "Kai Okonkwo"
+    }
+  ],
+  "audience": [
+    "urn:uuid:31fa7613-da8c-4d6b-8383-eb3e1ef92aa5",
+    "https://aggregator.example/user/mika/actor/4e8aac56-22db-41a8-82d0-f74fe02315d3",
+    "https://aggregator.example/user/dev/actor/9520043e-ff53-4f79-afdf-abc93d17a659"
+  ],
+  "bcc": "https://relay.example/actor/5752",
+  "bto": [
+    {
+      "type": "Group",
+      "id": "tag:chat.example,2024:actor/8023",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "sam",
+      "inbox": "https://objectstorage.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/CVoCLw0jO4wQUejCHBkSM",
+      "rel": "preview"
+    }
+  ],
+  "cc": [
+    "https://calendar.example/actor/01K4NCNPPC8CADGRMXJYWFAGS0",
+    {
+      "type": "Organization",
+      "id": "did:key:zoAj7sbX6Nx8BlXv8c1nrz",
+      "name": "Ana Mbeki",
+      "preferredUsername": "kai",
+      "inbox": "https://gateway.example/user/rio/inbox"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": {
+    "type": "Article",
+    "id": "tag:calendar.example,2024:note/4375",
+    "name": "seedlings"
+  },
+  "endTime": "2023-03-08T20:15:46Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://microblog.example/invite/sDIltwVZhaMl8B0WFmSsS",
+    "mediaType": "text/html",
+    "rel": "webmention"
+  },
+  "icon": {
+    "type": "Image",
+    "url": "https://aggregator.example/media/P-Xs3SiDVL1EseqhXX9PP.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": [
+    "https://calendar.example/media/aOaV5ho91lsWi8iT7dQdS.jpg",
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/IUm4t7VKj8uQgzkNYdf8U.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/AxZCzz3yMDhbB3V5aOZ8O.jpg"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/invite/6263",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/invite/0fbb6bfc-3b2c-4db4-a3d4-b23a65ce3b2e",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/nova/place/ff088bf7-a2b2-433e-aacc-4818e48c170f",
+    "mediaType": "text/html"
+  },
+  "mediaType": "application/ld+json",
+  "object": {
+    "type": "Link",
+    "href": "https://social.example/invite/4INPG1AQzawAoZ0R5uLGl",
+    "mediaType": "text/plain"
+  },
+  "result": [
+    "https://photos.example/invite/6263",
+    {
+      "type": "Page",
+      "id": "did:plc:E6tRlVNk8St1qMmtvFaY3",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:5c5a8517-cf54-4c39-a233-b450dddfcbb1",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    }
+  ],
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-04-12T03:04:27Z",
+  "tag": {
+    "type": "Mention",
+    "href": "https://social.example/actor/pkbK_VrU_R85n1bJ_EdS_",
+    "name": "Mika Dlamini",
+    "mediaType": "video/mp4",
+    "width": 5462
+  },
+  "to": [
+    "https://objectstorage.example/actor/8464",
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/objects/c2043aa6-9c37-4ea5-984b-530212a1fa4e",
+      "name": "Mika Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/5072"
+    }
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

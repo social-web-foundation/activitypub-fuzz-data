@@ -1,0 +1,158 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ItemList": "https://schema.org/ItemList",
+      "numberOfItems": "https://schema.org/numberOfItems"
+    }
+  ],
+  "id": "https://aggregator.example/orderedcollection/344",
+  "type": [
+    "OrderedCollection",
+    "ItemList"
+  ],
+  "orderedItems": [
+    "https://relay.example/user/sam/note/3ea0133f-311e-46cf-88ac-4023e02c0b6f",
+    {
+      "type": "Note",
+      "id": "https://chat.example/objects/ecc0e621-2d58-47aa-909e-0576040893cf"
+    }
+  ],
+  "altitude": -35.6536,
+  "attachment": [
+    "https://aggregator.example/user/dev/orderedcollection/44078a58-2e28-4278-a234-52fb77d5f10e",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/orderedcollection/2737fc44-9f84-4da4-8938-6722d6c82b0c",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "attributedTo": [
+    "https://microblog.example/actor/7537",
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/2262",
+      "name": "Mika Dlamini",
+      "preferredUsername": "rio",
+      "inbox": "https://calendar.example/user/rio/inbox"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://objectstorage.example/actor/01JG5R55TY5V67PH0AM6DM61RD",
+    "mediaType": "image/jpeg"
+  },
+  "bcc": {
+    "type": "Link",
+    "href": "https://relay.example/user/ana/actor/57ef7b82-83bc-4752-abd5-cc406758c14e"
+  },
+  "bto": [
+    "did:web:calendar.example:users:quinn",
+    {
+      "type": "Person",
+      "id": "https://calendar.example/objects/982f0f78-ab7e-460b-adb5-44e6451ea97f",
+      "name": "Ana Okafor"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Group",
+      "id": "tag:calendar.example,2026:actor/9350",
+      "name": "Lin Okafor",
+      "inbox": "https://aggregator.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/c7061b3d-e804-46ea-94de-9a8d179400f3",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "context": [
+    {
+      "type": "Document",
+      "id": "tag:calendar.example,2024:note/6307"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:4c65f8b1-55d4-44b8-9fb1-0f5a16e85ffa",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "current": "https://files.example/user/sam/page/344",
+  "duration": "PT10H26M4S",
+  "endTime": "2026-05-21T00:34:34Z",
+  "first": {
+    "type": "Link",
+    "href": "https://relay.example/page/344",
+    "rel": "preview"
+  },
+  "generator": [
+    "urn:uuid:2698fb9f-dbf4-40a0-9263-ecb0dc24059f",
+    {
+      "type": "Link",
+      "href": "https://chat.example/orderedcollection/XpuC10PrTGXm8t6hY_115",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "icon": [
+    "https://objectstorage.example/media/aWwi1gAHmXgteayno83Fd.jpg",
+    "https://relay.example/media/AobMBK8mg_4-siK_eKwkt.jpg"
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://relay.example/media/0m76oxg7yTNmtdvn_FwY5.jpg"
+  },
+  "last": {
+    "type": "Link",
+    "href": "https://chat.example/objects/2e615380-5ac3-4d7d-93a5-794eb1bbed64"
+  },
+  "location": [
+    "https://social.example/user/ana/place/d5a2a4d5-560c-426b-8b81-910359eed51f",
+    {
+      "type": "Place",
+      "name": "Lin's garden",
+      "latitude": -59.166,
+      "longitude": 43.8976
+    }
+  ],
+  "mediaType": "image/png",
+  "nameMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "preview": {
+    "type": "Note",
+    "id": "https://relay.example/objects/c92f821a-7c23-4fd5-94ca-098357010d19",
+    "name": "orchard",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "published": "2025-12-18T10:49:08Z",
+  "replies": "tag:chat.example,2026:collection/344",
+  "summaryMap": {
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/lin/actor/f6afea62-b366-48e6-9ef5-4c4660e21635",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/SijyFQY0Y2AXBZB_YIjJR",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/8e92f066-dbdf-45b5-82f3-9ed58212a2a5",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "updated": "2019-12-27T12:16:28Z",
+  "numberOfItems": 2
+}

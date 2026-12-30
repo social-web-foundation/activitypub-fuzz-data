@@ -1,0 +1,207 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/ef61"
+  ],
+  "id": "urn:uuid:97e291cc-1dd4-49f9-a99b-c039aa2febb1",
+  "type": "Article",
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/article/1671",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Document",
+      "mediaType": "text/plain",
+      "url": "data:text/plain;base64,U2VlZGxpbmdzIGhhcmRlbiBvZmYgaW4gdGhlIGNvbGQgZnJhbWUgdW50aWwgSnVuZS4=",
+      "digestMultibase": "uEiAD9j3P01YAIqpdX2hQONmgqeofes8Z9_OkXe-7LLtAiQ"
+    }
+  ],
+  "attributedTo": [
+    "urn:uuid:526418e1-8075-4e5c-9b5c-a07f08d77c34",
+    {
+      "type": "Service",
+      "id": "urn:uuid:f07d3507-1fc6-4b1d-a20a-ac1feaa85fee",
+      "name": "Xu Okonkwo",
+      "preferredUsername": "lin",
+      "inbox": "https://microblog.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/6098",
+      "rel": "webmention"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:d0086566-433c-40f2-b0fb-522960caa108",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "quinn",
+      "inbox": "https://chat.example/user/rio/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/user/dev/actor/572",
+      "name": "Dev Okafor"
+    },
+    {
+      "type": "Person",
+      "id": "https://files.example/objects/da572d11-0188-4a9b-b09b-195d223ad918",
+      "name": "Mika Mbeki",
+      "preferredUsername": "kai",
+      "inbox": "https://social.example/user/nova/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/user/dev/actor/5ad297d1-a76d-4389-819b-15d78a3229df",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "quinn",
+      "inbox": "https://photos.example/user/nova/inbox"
+    }
+  ],
+  "bcc": {
+    "type": "Person",
+    "id": "https://photos.example/user/kai/actor/31a2b160-b233-4c9b-ae1c-b6b91c77299c",
+    "name": "Lin Balogun",
+    "preferredUsername": "ana",
+    "inbox": "https://files.example/user/nova/inbox"
+  },
+  "bto": [
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:actor/2681",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zIH1cjbjXxbQ9XdgVpDyV1"
+    }
+  ],
+  "cc": "https://objectstorage.example/user/lin/actor/7012",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://files.example/user/mika/article/bef79e0f-1c9c-47a9-a86b-f0d5ce5bb531",
+    {
+      "type": "Article",
+      "id": "https://relay.example/note/426",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "endTime": "2024-01-09T23:53:49Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "did:key:zzk6kb6olXd7s5THy8DF8k",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/article/1671",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/article/AKc9PAtp70IdSywWACYyx",
+      "mediaType": "text/html",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:0870e7e6-a107-4964-9d71-2130f9cdbe0a",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://files.example/media/S7bLpNLmRlZaj6Au0PT7U.jpg"
+  },
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/xu/article/a9fba253-ae62-41cc-8be0-c1c6ce8a4ada"
+  },
+  "location": [
+    "https://gateway.example/place/1671",
+    {
+      "type": "Place",
+      "name": "Nova's allotment",
+      "latitude": -39.2202,
+      "longitude": -134.8142
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zctflKHXSte3Tca1nl8lpC",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "preview": [
+    "https://calendar.example/user/lin/article/1671",
+    {
+      "type": "Document",
+      "id": "did:web:relay.example:users:nova",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "published": "2020-10-23T13:28:34Z",
+  "replies": "https://photos.example/objects/e826764c-8a32-4e3c-8556-aa91e3d4f078",
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2020-06-18T21:46:17Z",
+  "summaryMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "to": "as:Public",
+  "updated": "2021-07-17T09:08:41Z",
+  "url": [
+    "https://microblog.example/article/01N0VDV3M8J1TXZRR5F58YRM3N",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/article/BRZ3llUu5dtCQS78XRajm",
+      "attributedTo": [
+        "urn:uuid:d0d603f1-cc9e-44d7-9dc6-82822c8aeb1c",
+        {
+          "type": "Link",
+          "href": "https://aggregator.example/user/quinn/actor/7fd96610-3a92-4b07-b80b-37ed17428a2e",
+          "mediaType": "image/png",
+          "rel": "alternate"
+        }
+      ],
+      "preview": [
+        {
+          "type": "Link",
+          "href": "https://calendar.example/objects/c14d9dd8-8b07-4714-80c5-77a8e1df5f77",
+          "mediaType": "video/mp4",
+          "rel": "alternate"
+        },
+        {
+          "type": "Link",
+          "href": "https://gateway.example/link/ZTyDPq0PMSEDhNk7xGpOL",
+          "mediaType": "application/ld+json",
+          "rel": "canonical"
+        },
+        {
+          "type": "Link",
+          "href": "tag:calendar.example,2024:link/1671",
+          "mediaType": "application/ld+json"
+        },
+        {
+          "type": "Link",
+          "href": "https://relay.example/user/quinn/link/b7ec3eec-3635-49d8-89f4-da484602718c",
+          "mediaType": "text/plain"
+        }
+      ],
+      "rel": "https://social.example/user/nova/link/1671"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://social.example/block/01PPZXV182KZBD1Y7E3C12120R",
+  "type": [
+    "Block",
+    "Ignore"
+  ],
+  "actor": {
+    "type": "Person",
+    "id": "https://photos.example/actor/01PE714938PE05DTVKS576TAGG",
+    "name": "Kai Dlamini",
+    "preferredUsername": "xu"
+  },
+  "attachment": {
+    "type": "Note",
+    "id": "urn:uuid:2abce941-c798-4070-b14d-84d6e992a180",
+    "name": "greenhouse"
+  },
+  "bcc": [
+    "https://chat.example/actor/01HR80P9ZPT8AJTHXWGD4312SZ",
+    {
+      "type": "Application",
+      "id": "https://relay.example/user/sam/actor/1076",
+      "name": "Xu Okonkwo"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://social.example/user/nova/actor/4115"
+  },
+  "cc": "https://calendar.example/actor/FLkHrd8P0uAfkCC_Naipq",
+  "contentMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "duration": "PT4H24M54S",
+  "generator": {
+    "type": "Page",
+    "id": "https://objectstorage.example/note/uqlchrwcOi_q4AezK9ISE"
+  },
+  "image": [
+    "https://photos.example/media/wXD-6zxB4adc87T16kdHV.jpg",
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/8EO2o0qddJcsgQgJS1uPt.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "did:plc:Jeg8Dwb9JDUjkGGWTCVr1",
+    {
+      "type": "Page",
+      "id": "tag:relay.example,2026:note/6542"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:block/8797",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Ana's greenhouse"
+  },
+  "mediaType": "video/mp4",
+  "nameMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "preview": [
+    "https://aggregator.example/objects/584eddff-171a-4041-b70a-62d9f6b66862",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/d631a5dd-47d2-4743-99dd-37c27bce7ec5",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "replies": "https://files.example/collection/8797",
+  "result": [
+    "https://aggregator.example/block/01FXS4ZYPP4ZCWF268RWBR1WRY",
+    "tag:chat.example,2025:block/8797"
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "tag": {
+    "type": "Link",
+    "href": "https://photos.example/hashtag/_Pq7gMeEQWLnt2h7M1d-O",
+    "mediaType": "image/png"
+  },
+  "target": [
+    {
+      "type": "Article",
+      "id": "https://calendar.example/user/nova/note/2250",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2026:block/8797",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "to": [
+    {
+      "type": "Application",
+      "id": "https://social.example/user/nova/actor/345d514a-4597-47a5-a06e-ee2abe7b74de",
+      "name": "Nova Okafor",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2024:actor/2217",
+      "mediaType": "video/mp4"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ]
+}

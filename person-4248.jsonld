@@ -1,0 +1,133 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "tag:social.example,2025:person/4248",
+  "type": "Person",
+  "altitude": 41.2226,
+  "attachment": [
+    "did:plc:5x8wD2BAL5ZaEE4VVNR2F",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/4bd9652c-b953-42b5-bd0c-b9900137f72f",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://calendar.example/actor/5893",
+    "name": "Mika Okafor",
+    "preferredUsername": "mika"
+  },
+  "bcc": [
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/actor/01KP87AFREV3VBSXJX78ZJV5M1",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:actor/7574"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/688e4753-8a16-4484-90e9-03f806160054",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/8576",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2026:actor/8235",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "cc": [
+    "urn:uuid:591cdcd6-ff32-4286-a01d-7d7795bd537a",
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/actor/5034",
+      "name": "Rio Okafor",
+      "inbox": "https://chat.example/user/kai/inbox"
+    }
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": [
+    "did:web:photos.example:users:nova",
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/SopjqlOi814BH_UrCaHbi"
+    }
+  ],
+  "endTime": "2023-07-18T23:40:42Z",
+  "followers": "https://chat.example/objects/4359f741-1938-458b-b84e-8ba629436e0e",
+  "following": "did:web:photos.example:users:lin",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/person/01HQ3HPRTMHNF91MF84WPEFP8J",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/f7e9ae69-0dda-455b-9999-6109996fe238"
+    }
+  ],
+  "liked": "https://objectstorage.example/objects/a48c7c6b-ad83-4c11-96c4-615a154a7d0f",
+  "likes": "https://objectstorage.example/user/rio/person/7cef7dda-d06a-4bda-ae76-7ed4325ae5e0",
+  "mediaType": "application/ld+json",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "outbox": "https://aggregator.example/person/4248",
+  "preferredUsername": "xu",
+  "published": "2023-11-03T20:17:25Z",
+  "replies": "https://gateway.example/user/sam/collection/4248",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-01-12T02:18:42Z",
+  "streams": "did:web:files.example:users:mika",
+  "tag": "https://objectstorage.example/objects/b360f7c9-f518-4097-92bf-b4f527c4525f",
+  "updated": "2025-08-12T14:34:46Z",
+  "vcard:hasFN": "Rio Balogun",
+  "vcard:hasEmail": "mailto:nova@social.example",
+  "vcard:hasTelephone": {
+    "type": [
+      "vcard:Fax",
+      "vcard:Work"
+    ],
+    "vcard:hasValue": "tel:+1-555-0105"
+  },
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "3730 Maple Ave",
+    "vcard:locality": "Milford",
+    "vcard:region": "BC",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "71032"
+  },
+  "vcard:hasNickname": "nova",
+  "assertionMethod": [
+    {
+      "id": "tag:social.example,2025:person/4248#assertion-key",
+      "type": "Multikey",
+      "controller": "tag:social.example,2025:person/4248",
+      "publicKeyMultibase": "z6Mkp2uQYTmoBwpxsYooD766gQuT6QBPXJzjNuSvdXkcAXsq"
+    }
+  ]
+}

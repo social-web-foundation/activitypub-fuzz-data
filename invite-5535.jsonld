@@ -1,0 +1,204 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://files.example/invite/01NZJWEK66M5KH7MVSQQXZR6K5",
+  "type": "Invite",
+  "actor": {
+    "type": "Link",
+    "href": "https://relay.example/actor/01PZG05N7W8Q4THTRVPZ6NBFCD",
+    "mediaType": "image/png"
+  },
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "did:plc:GomGtiKafulZPiacI7XBl",
+      "name": "polytunnel",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/01JCG694YAW86YHC46DE81BGK4",
+      "name": "compost"
+    }
+  ],
+  "audience": [
+    "tag:relay.example,2025:actor/1255",
+    "tag:social.example,2024:actor/490",
+    "https://objectstorage.example/actor/8335"
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/sam/actor/e00a1315-3d93-4abd-94f0-3a0fb4e6b10a",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/xu/actor/5394",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "cc": "as:Public",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/mika/invite/aac24e37-a217-44f2-898d-edcf310560b4",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/invite/5535",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:invite/5535"
+    }
+  ],
+  "generator": "https://photos.example/invite/JtzZPAe_bqTR5JluoIxMa",
+  "image": [
+    "https://aggregator.example/media/IXlNDehSfhXWJkgO2d7-b.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/A_uMrsAxiUFne0n1no040.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    "did:web:objectstorage.example:users:lin",
+    "https://relay.example/invite/FEifwoN6eo8n1s6fTQBqJ"
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/place/5535",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:ana",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/quinn/place/5535",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:place/5535",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "origin": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/invite/01KHG0892KEX2BHTAVWRK9Q8W2",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/invite/W3r1C278O65nrETtzVLJZ",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/invite/5535",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "published": "2023-08-11T14:44:31Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:web:chat.example:users:ana"
+  },
+  "result": [
+    {
+      "type": "Page",
+      "id": "https://social.example/user/nova/note/5532",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/rio/note/5639",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://files.example/user/ana/note/91",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/objects/9bd76c55-60e5-440a-932f-e19badbdc0bc",
+      "name": "harvest",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2022-08-06T07:09:42Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://photos.example/actor/7365",
+      "name": "Lin Okafor",
+      "height": 5558,
+      "hreflang": "mi",
+      "preview": {
+        "type": "Page",
+        "id": "https://gateway.example/objects/40312520-aaaa-4c7a-81b0-a205357e547a"
+      },
+      "rel": "https://social.example/user/nova/mention/ec2405b6-6c58-46cb-bc7c-6ca58a2348a5"
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:4jz3BNUIVexnE0VroBf5q",
+      "name": "#greenhouse"
+    }
+  ],
+  "to": [
+    "urn:uuid:a8af8845-79cf-4f65-ba53-bf1747374ba7",
+    "https://relay.example/actor/3851",
+    "https://gateway.example/actor/8134",
+    "did:plc:hoVTg4t6Pcn6EaFqsBraq"
+  ],
+  "updated": "2023-03-27T17:02:13Z",
+  "url": {
+    "type": "Link",
+    "href": "tag:photos.example,2026:invite/5535",
+    "attributedTo": [
+      {
+        "type": "Group",
+        "id": "https://files.example/actor/1731",
+        "name": "Nova Okafor"
+      },
+      {
+        "type": "Person",
+        "id": "did:plc:FAnCAYJc9ZftSQxG2woUR",
+        "name": "Mika Dlamini"
+      }
+    ],
+    "height": 4141,
+    "hreflang": "de",
+    "nameMap": {
+      "de": "The collective votes on new plots every equinox. (de)",
+      "mi": "The collective votes on new plots every equinox. (mi)"
+    },
+    "rel": "https://photos.example/user/ana/link/51532465-ba6a-4aca-9fb0-0d6a80d6e9fe",
+    "width": 9580
+  },
+  "undoActivity": "https://objectstorage.example/undo/YA5Ec18KJjJZutEg-a2vm"
+}

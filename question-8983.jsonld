@@ -1,0 +1,253 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany"
+  ],
+  "id": "https://files.example/question/8983",
+  "type": "Question",
+  "oneOf": [
+    "https://objectstorage.example/question/8983",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/question/8983"
+    }
+  ],
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://photos.example/objects/0f5f0cf7-de9b-416c-a4e3-ce9320f11019",
+      "name": "Quinn Okafor",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/dev/actor/742",
+      "rel": "canonical"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/8073"
+    },
+    {
+      "type": "Document",
+      "id": "did:key:zQt6tjASZMgMIBnsq7YGlL",
+      "name": "gardening"
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/xu/note/55b0d60f-b2dd-44ed-bd15-4c910db75509",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:ana",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:cba8f2ef-4b17-4310-9f39-0b70d0f7a1d1"
+    }
+  ],
+  "audience": [
+    "https://gateway.example/user/mika/actor/4509",
+    {
+      "type": "Person",
+      "id": "tag:chat.example,2025:actor/1096",
+      "name": "Nova Dlamini"
+    }
+  ],
+  "bcc": [
+    "https://chat.example/objects/542ee30e-d2e8-4a44-8ec5-0fe9394d094e",
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/MKEnlCiAmaPrT__0tLjVo",
+      "name": "Dev Balogun"
+    }
+  ],
+  "contentMap": {
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "context": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:d346d7f3-315a-4254-9b57-bfde1548c4d6",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:question/8983",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/gTa804F4XnihTe3bNLieF.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/ahzfouGi3uGnakfJR1fBw.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://files.example/media/_MLQWmRMAUABRr_Z3XG9S.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/AbzzPfxjVAlG5nBvm9-W1.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/UFXuk-rQ7NXcoE17AcNQ1.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/kai/note/99557da2-afc9-4ac8-9004-1c4362075b3f",
+      "name": "vermiculture",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/question/8983",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://social.example/question/8983",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zFcwCtlEchko3qHFrpP6PB",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2026:question/8983",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/question/01FCCH4HDENWJ74T9QZ8KJR23H",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    "https://photos.example/user/sam/place/8983",
+    {
+      "type": "Place",
+      "name": "Ana's allotment"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/place/01KAJ3CBQ5GFNVW29ZMBWK9WG0"
+    }
+  ],
+  "nameMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "origin": {
+    "type": "Page",
+    "id": "urn:uuid:2707177e-094d-4e92-a631-98b02e44c67a",
+    "name": "vermiculture",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/quinn/note/3388",
+      "name": "seedlings",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/63ef2574-96ce-4ff0-b3e9-89860285da11"
+    }
+  ],
+  "published": "2019-12-08T06:47:51Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/collection/8983"
+  },
+  "result": [
+    {
+      "type": "Link",
+      "href": "did:key:z20A7hIfktoulWAeGSABSi",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/question/72E1nf9PMEm1xq23llpNm",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2025:question/8983",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/lin/question/f93fa46e-cd0a-4492-924e-a380dfbab18f"
+    }
+  ],
+  "startTime": "2019-11-13T01:30:27Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/lin/question/44b1b559-7dbe-4058-a663-4fea7a2cce4b",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/mika/question/8983",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/question/t7ykA1RDW-SF4F2k4dIca",
+      "rel": "enclosure"
+    }
+  ],
+  "to": {
+    "type": "Person",
+    "id": "https://gateway.example/user/xu/actor/5756c3b0-3db8-43a7-a513-1754eee9abf4",
+    "name": "Rio Mbeki",
+    "inbox": "https://chat.example/user/quinn/inbox"
+  },
+  "updated": "2022-03-20T02:19:53Z",
+  "url": {
+    "type": "Link",
+    "href": "https://social.example/question/01FMH6XB6QQNM7N20P7GPM6KRK",
+    "attributedTo": [
+      "did:plc:QykwKztWPHsOn4sQr5bgb",
+      "https://microblog.example/objects/caca099e-7da7-421f-84c2-2861f2f0a568",
+      "tag:calendar.example,2026:actor/2236",
+      "urn:uuid:0b7132e9-85d7-4b23-9314-d4a4f7092004"
+    ],
+    "mediaType": "application/ld+json",
+    "name": "The collective votes on new plots every equinox.",
+    "rel": "https://calendar.example/user/dev/link/8983"
+  },
+  "sensitive": false
+}

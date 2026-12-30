@@ -1,0 +1,201 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "CreateAction": "https://schema.org/CreateAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:photos.example,2026:create/3964",
+  "type": [
+    "Create",
+    "Activity",
+    "CreateAction"
+  ],
+  "actor": [
+    {
+      "type": "Group",
+      "id": "https://photos.example/actor/9732",
+      "name": "Mika Okafor",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/7498",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "attachment": [
+    "did:web:social.example:users:dev",
+    {
+      "type": "Page",
+      "id": "tag:gateway.example,2025:note/8548"
+    }
+  ],
+  "attributedTo": "https://calendar.example/actor/01F0YVZ668WDZX32G3B8Y2TBNS",
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/actor/176a0156-4dd2-40a2-bc2c-a12af956a5a8",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01JRB5R667N3MJ9DPB5DVEJ0CT",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/mika/actor/614ce850-890e-4be6-b3ca-4a9bf24cba49",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/00n4-QW56BjzOhGiBT5rm",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:8a359b10-882d-49fd-b555-9cb9122c649f",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/vSiPg0Nt1Zbn0RpoBL_7g",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/9YFIhkQvnAe4tVJVdbI0v",
+      "mediaType": "text/html"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "duration": "PT1H52M25S",
+  "endTime": "2025-02-04T11:49:34Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/mika/create/a99558fa-3230-40e3-9b70-a1e461b87c68"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/rio/create/bcd78b92-e322-41ac-87da-bfbba0c151a9"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/create/mXs-cblKx9GU7-n4RVeVY"
+    }
+  ],
+  "icon": "https://relay.example/media/n8EjA0zKc_L2SnzybeiAs.jpg",
+  "image": [
+    "https://objectstorage.example/media/v5z6H_aSCnadU9-eyFo34.jpg",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/Aa-4efND-LJeqkweKWnqe.jpg"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/note/4781"
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/objects/a29a41a0-92c4-484b-b321-26742018b1ca",
+      "name": "vermiculture",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/user/lin/note/32bb41b8-0651-4bb2-957f-5af74f73dc1f"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    "https://relay.example/create/3964",
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/dIyzN_eamys4O7FeONM26",
+      "name": "harvest"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "did:plc:482l1B6YJzYL8ScWXKRtu",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/55baf4f9-4b62-4fd0-9828-1afc740e8000",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/create/3964"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:9fc11de8-b470-40cd-87ee-8b5d95dc1b41"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2026-05-21T08:02:29Z",
+  "tag": [
+    "https://chat.example/user/nova/hashtag/777a0fe3-8326-4cf9-8e20-86e0ecfdb694",
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/39eefff0-e24b-4cd0-8316-4f7a883161c8",
+      "name": "#harvest"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/hashtag/01NXCDZ567N070T1G6N02YR40Z"
+    }
+  ],
+  "target": [
+    "tag:social.example,2024:create/3964",
+    {
+      "type": "Document",
+      "id": "https://microblog.example/user/kai/note/3607",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2025:actor/6558",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/61713720-1aec-4ecf-82d5-98fd222283dd",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:actor/7752"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01FM426DY24XN3NCCK1E119HCM",
+      "mediaType": "image/png"
+    }
+  ],
+  "updated": "2023-01-17T01:43:04Z",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

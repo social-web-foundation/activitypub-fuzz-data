@@ -1,0 +1,142 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "InviteAction": "https://schema.org/InviteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "did:key:zB79NmA0xtV4uGfqA3FKGp",
+  "type": [
+    "Invite",
+    "InviteAction"
+  ],
+  "bcc": {
+    "type": "Group",
+    "id": "did:web:calendar.example:users:sam",
+    "name": "Dev Balogun",
+    "preferredUsername": "rio",
+    "inbox": "https://relay.example/user/kai/inbox"
+  },
+  "bto": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:02c85b27-7964-4ee6-8512-11e7a9bf4ee2",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/k7ThhaRx9r3N1E9DNB8y2",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "cc": [
+    "https://gateway.example/objects/364317c3-4bde-44c1-8d66-dbbc975d106a",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/cbdaac07-aa8a-4644-8bc2-0f8baaa44237"
+    }
+  ],
+  "contentMap": {
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "duration": "PT8H39M19S",
+  "endTime": "2019-07-16T20:13:41Z",
+  "generator": [
+    "https://objectstorage.example/invite/7199",
+    {
+      "type": "Article",
+      "id": "tag:social.example,2024:note/9689",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "icon": [
+    "https://chat.example/media/O3yrAybLb4IE2zQo8GxVo.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/DCdkyJBODy5GnE1kFJWvu.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/zjUm18Cp0-6vaCNNa2WcY.jpg"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "tag:calendar.example,2025:note/2346",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/invite/01PQ3HJKEYGGT30W42KGB4H6Y0",
+      "mediaType": "image/png"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": {
+    "type": "Note",
+    "id": "https://files.example/objects/c96b06d7-5fdb-4ca8-b259-8a2baf1b7e9e"
+  },
+  "origin": "https://calendar.example/user/dev/invite/7199",
+  "published": "2025-01-02T00:28:55Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/collection/7199"
+  },
+  "result": "https://gateway.example/invite/mpF8UbU8j2Qwl6Da4ZZXb",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/hashtag/01Q8YQSK9ZFZFJ9D0T63VVR01K",
+      "name": "#orchard"
+    },
+    {
+      "type": "Note",
+      "id": "tag:photos.example,2025:hashtag/7199",
+      "name": "#gardening"
+    }
+  ],
+  "to": [
+    {
+      "type": "Organization",
+      "id": "did:plc:oIY2cDg3M5m8bgbrfM45a",
+      "name": "Rio Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/kai/actor/d4bf71ac-71c4-4a2a-b86d-fe36af61d6ae",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "updated": "2023-07-15T06:22:26Z",
+  "url": [
+    "https://chat.example/invite/bX1rgL9EBRUy2wloUeIYX",
+    {
+      "type": "Link",
+      "href": "https://relay.example/invite/7199",
+      "nameMap": {
+        "mi": "Seedlings harden off in the cold frame until June. (mi)",
+        "en": "Seedlings harden off in the cold frame until June. (en)"
+      },
+      "preview": [
+        "urn:uuid:54f33dcb-5902-4eb2-9b0b-872a4d7930b0",
+        {
+          "type": "Note",
+          "id": "https://photos.example/note/3382",
+          "content": "Compost turning day falls on the first Saturday of May."
+        }
+      ]
+    }
+  ],
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

@@ -1,0 +1,153 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ListenAction": "https://schema.org/ListenAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/user/lin/listen/2263",
+  "type": [
+    "Listen",
+    "ListenAction"
+  ],
+  "actor": [
+    "https://relay.example/objects/b745229f-a66f-4127-9c4b-c74446ccc974",
+    {
+      "type": "Person",
+      "id": "https://microblog.example/objects/3bf347b3-0f0a-4a9d-b4ad-24e9f4d3f302",
+      "name": "Dev Okafor",
+      "preferredUsername": "mika",
+      "inbox": "https://gateway.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01GYNNZA6ADDY56807CSQGA8SA",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/listen/01NDT2HK83BX8BB31XHT180K6V",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/e8363697-4f2e-47d5-9a47-2b1e938b1daa",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "tag:photos.example,2025:actor/320",
+    "rel": "alternate"
+  },
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/_A-GwmSeUbWDtCFBrKGvn",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/4b202409-4908-4324-94fb-e416633a2d3f"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/98cb7d6a-139a-4e9a-a44f-3b98623f4112",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "cc": "as:Public",
+  "content": "The collective votes on new plots every equinox.",
+  "duration": "PT3H12M2S",
+  "generator": "https://objectstorage.example/objects/9396114e-50f7-4869-b64c-3c470597efda",
+  "icon": {
+    "type": "Link",
+    "href": "https://chat.example/media/qX69iP9uS0HWcsIH4IQaE.jpg"
+  },
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/mhzqCgs97AYXl3dl0f8f3.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/xOrBQ4d-xfT9ABcoZNbbU.jpg"
+    }
+  ],
+  "inReplyTo": "tag:files.example,2026:listen/2263",
+  "instrument": [
+    {
+      "type": "Note",
+      "id": "https://social.example/user/quinn/note/2395",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/listen/b0k5AshWD_Z8Zv1dhN8Zx",
+      "mediaType": "text/plain"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Ana's garden",
+    "latitude": 6.3723,
+    "longitude": -147.2422
+  },
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": [
+    "https://chat.example/user/lin/listen/406d773d-91cd-4b69-97d0-da520174a520",
+    "https://files.example/user/nova/listen/2263"
+  ],
+  "origin": [
+    "tag:gateway.example,2024:listen/2263",
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/01GT98P8WP4C5NF6KSXT3V8PC9",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "published": "2019-12-10T08:05:19Z",
+  "replies": "https://gateway.example/collection/NMu9Pkj-4F9R1JjQyTm6Z",
+  "result": {
+    "type": "Link",
+    "href": "https://calendar.example/user/ana/listen/5b930069-e44b-42d7-934e-b59b936b4b52",
+    "mediaType": "text/plain"
+  },
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-03-06T08:00:12Z",
+  "summaryMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "tag": "https://files.example/objects/343e5d80-6be1-4ab5-892b-ae944119c60b",
+  "target": [
+    "https://files.example/user/mika/listen/2263",
+    "tag:relay.example,2026:listen/2263",
+    "https://photos.example/listen/HfNufnWFUIAACHMwpFQ17",
+    "https://microblog.example/listen/1i29VfJObSv7cXffHUbT_"
+  ],
+  "to": [
+    "tag:relay.example,2025:actor/8096",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/actor/1b326367-5e26-4928-8f18-9ea3dc6e2dcf",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "url": "https://photos.example/listen/01P3W5YSVF8TPGNBBNBMS6T8CS",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

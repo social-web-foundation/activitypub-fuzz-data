@@ -1,0 +1,104 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/f12e"
+  ],
+  "id": "did:web:relay.example:users:mika",
+  "type": "Article",
+  "attachment": {
+    "type": "Link",
+    "href": "https://social.example/article/Eca3hjYEa-FmDISz8f7Ls",
+    "mediaType": "text/plain"
+  },
+  "audience": {
+    "type": "Service",
+    "id": "https://photos.example/user/dev/actor/7951",
+    "name": "Quinn Okonkwo"
+  },
+  "bcc": [
+    "https://gateway.example/user/mika/actor/5384",
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/quinn/actor/fd0db83f-5c9e-47a1-93e3-c1a026fdbf71",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "bto": [
+    "https://photos.example/actor/AXX3Cu7lQ0n4h7jphxbvi",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/2c46dbe4-0325-47a2-8937-631edb6f4e8d",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "cc": [
+    "https://photos.example/objects/ee2162cd-189b-4b4d-9cb7-b1605fa4476b",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/4070",
+      "name": "Rio Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/xu/actor/1552"
+    }
+  ],
+  "contentMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "context": {
+    "type": "Note",
+    "id": "https://objectstorage.example/user/dev/note/20691b76-4d2a-4d39-ab34-c5937a086a3c"
+  },
+  "duration": "PT1H41M20S",
+  "endTime": "2026-11-02T22:18:17Z",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "did:key:z1sBAgvPlTXxpift1djBLB"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/article/01K8YWFPBCF5SJ3D8GGX4FGGGC"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/eF10w8b842afNs1XJ8SOW.jpg"
+  },
+  "inReplyTo": "https://relay.example/user/nova/article/5519",
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "published": "2020-12-11T11:00:18Z",
+  "replies": "https://relay.example/user/dev/collection/5519",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": {
+    "type": "Link",
+    "href": "did:key:zV7eI0FFTeM809SZeY6szZ",
+    "mediaType": "text/html"
+  },
+  "to": {
+    "type": "Link",
+    "href": "did:web:social.example:users:quinn",
+    "mediaType": "application/ld+json"
+  },
+  "attributions": {
+    "type": "Collection",
+    "items": {
+      "type": "Relationship",
+      "subject": "did:web:relay.example:users:mika",
+      "relationship": "https://schema.org/contributor",
+      "object": {
+        "type": "Link",
+        "href": "https://photos.example/contributors/4EtZjX3_f9nYzDrtTiqgE"
+      }
+    },
+    "totalItems": 1
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "did:web:objectstorage.example:users:kai",
+  "type": "Activity",
+  "actor": [
+    "https://gateway.example/actor/IizSVxBoZTxa6lrhEpl6E",
+    {
+      "type": "Application",
+      "id": "did:plc:Sj6oZhEmXON4nLrvutwys",
+      "name": "Xu Okafor",
+      "preferredUsername": "nova",
+      "inbox": "https://relay.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/773",
+      "rel": "webmention"
+    }
+  ],
+  "altitude": -81.8025,
+  "attachment": [
+    "https://files.example/user/sam/activity/030bcca6-7aec-4de8-8c7e-1720561bf7e0",
+    {
+      "type": "Page",
+      "id": "https://microblog.example/user/rio/note/b01c0a76-7245-4b0b-872c-6b4e02ae78e4",
+      "name": "seedlings",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/a90b35f3-f428-4938-ad13-8b1bedaab19b",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "attributedTo": [
+    "https://calendar.example/actor/gw0NjU7dGuOaCHJjVuOJy",
+    {
+      "type": "Person",
+      "id": "urn:uuid:bdac2d68-6394-4ae6-8486-a3a24a5e5966",
+      "name": "Kai Mbeki"
+    }
+  ],
+  "audience": [
+    "https://microblog.example/user/kai/actor/9272",
+    "tag:aggregator.example,2024:actor/8958"
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/ana/actor/6995",
+    "mediaType": "video/mp4",
+    "rel": "alternate"
+  },
+  "cc": [
+    "https://objectstorage.example/actor/01FTD0D1KK0V2719DEX7E00M3H",
+    "https://photos.example/actor/01KQ71VA1HC12EP7XQX4JSWGG9"
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/mika/activity/3850"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/nova/activity/3850"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2024:activity/3850",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    }
+  ],
+  "duration": "PT1H8M40S",
+  "generator": [
+    "https://microblog.example/activity/01HRWMBTPJKRJY4D0H9E3GDJKF",
+    "tag:photos.example,2026:activity/3850",
+    "https://social.example/activity/koZpClibgycVVx41hmlrr"
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/RlbMfvJTPXMkE53qwmnSB.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/j9o_Zb_Or0YS6Y7xiYpW1.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/j-8htPk2fTe2Cp8Q1ZpCG.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/tDwOSuNO_AAs1xbwbHJKj.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://relay.example/media/2-iLqabKboKcZ-YVSZtjr.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://files.example/activity/CMjTzg7AUOuMBVRhxkTlO",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zBWCtyQA29fFgSYIJ1iT0J"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/sam/activity/3850",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/activity/01EWY98BJ5QMJR60NXREASHM8M"
+    }
+  ],
+  "location": [
+    "https://gateway.example/place/3850",
+    {
+      "type": "Place",
+      "name": "Xu's greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/place/3850",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "name": "Seedlings harden off in the cold frame until June.",
+  "object": [
+    "https://photos.example/objects/d09976f4-ef78-4e84-9b2c-2915187d8fe2",
+    {
+      "type": "Article",
+      "id": "https://files.example/note/01KY5R18AW04RPB2GS0PZVW39N",
+      "name": "vermiculture",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "origin": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/objects/aa7dbd17-1dfe-446d-8a86-c00b37b42864"
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/01P10Z05KCSCFZ21RAWR9QRWZ0",
+      "name": "perennials",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "preview": [
+    "https://calendar.example/objects/8525f3a8-3e43-4a2b-b590-733cb13cbcf7",
+    {
+      "type": "Note",
+      "id": "did:plc:FnDp6az8GEZUF9bCZoZO7",
+      "name": "vermiculture",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/be6bfe13-cd3a-4fc3-87c1-860a60640027",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "result": [
+    "https://files.example/activity/01PKKN1MQ14SP3Z1EE2RYCJP4Q",
+    {
+      "type": "Link",
+      "href": "https://photos.example/activity/Q6Qodje4UL0iKoRJw6IoR",
+      "mediaType": "image/png"
+    }
+  ],
+  "startTime": "2024-05-16T13:04:46Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "target": [
+    "https://social.example/activity/3850",
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/01PKXZYTP2HHBDV7DRBPMXPMDT",
+      "name": "apiary"
+    }
+  ],
+  "to": [
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/4482",
+      "name": "Xu Balogun",
+      "preferredUsername": "quinn",
+      "inbox": "https://objectstorage.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:dev",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "updated": "2025-06-09T13:47:48Z",
+  "url": "https://files.example/activity/3850",
+  "undoActivity": "https://aggregator.example/undo/_aFncP1mk7f4_p0lS56bg"
+}

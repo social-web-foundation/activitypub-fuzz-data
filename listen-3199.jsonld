@@ -1,0 +1,180 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ListenAction": "https://schema.org/ListenAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/user/dev/listen/f8a264cd-1d42-4783-9fcd-b961c5944d4f",
+  "type": [
+    "Listen",
+    "ListenAction"
+  ],
+  "actor": {
+    "type": "Application",
+    "id": "https://files.example/actor/01MGN365ACT8A23MHGTJVBB2K1",
+    "name": "Lin Okafor",
+    "preferredUsername": "rio",
+    "inbox": "https://relay.example/user/lin/inbox"
+  },
+  "attachment": [
+    "https://gateway.example/user/ana/listen/3199",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/user/kai/note/ea1adedc-3b89-4673-ba37-f52be152bf3c",
+      "name": "harvest",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "attributedTo": "https://files.example/user/rio/actor/9014",
+  "bto": [
+    "https://files.example/objects/fd22becc-eebf-49f7-9d39-c1785fd83ced",
+    "did:web:objectstorage.example:users:kai",
+    "tag:relay.example,2026:actor/4392"
+  ],
+  "cc": [
+    "https://microblog.example/actor/mdBTVfULMcQQZanJZDQmn",
+    "https://chat.example/actor/7763",
+    "https://files.example/actor/01H82A088F2MW2G0529KC148YX",
+    "https://gateway.example/user/rio/actor/7539"
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": [
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/G1ZK9w0D1dzHhENgFlcwO",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/listen/3199",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "duration": "PT8H50M20S",
+  "endTime": "2019-11-26T08:27:47Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/xu/listen/3199",
+    "mediaType": "text/html",
+    "rel": "webmention"
+  },
+  "icon": {
+    "type": "Image",
+    "url": "https://aggregator.example/media/ikljRmKJLjF8kotNwbdc3.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "tag:objectstorage.example,2024:listen/3199",
+    "urn:uuid:90282d22-7574-4cf5-b9de-e0f56d3e723a",
+    "https://gateway.example/user/kai/listen/f4d2efe7-d6e0-42b7-8ede-8fda2bc0a985"
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/nova/listen/3199"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/f1998b44-9332-4ead-a437-dc44c19292bd",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/listen/3199",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "did:key:z5AdSXVPrR5qWNRO1as2Fp",
+    "mediaType": "text/html"
+  },
+  "nameMap": {
+    "mi": "A rooftop garden feeds the office through the winter. (mi)",
+    "de": "A rooftop garden feeds the office through the winter. (de)"
+  },
+  "object": [
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/objects/59429caf-10b7-4189-91ad-522c4ff3247d",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/sam/listen/3ce2a754-6205-489a-acfd-557967201beb",
+      "mediaType": "text/plain"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/01M3B1GQFF5R67GMP9ZDCZ4NQQ",
+      "name": "compost"
+    },
+    {
+      "type": "Page",
+      "id": "did:key:zXXprYL19mfjzBHc9mjB02",
+      "name": "perennials",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "published": "2025-04-17T22:04:48Z",
+  "replies": "tag:aggregator.example,2026:collection/3199",
+  "result": [
+    "https://calendar.example/listen/3199",
+    "https://aggregator.example/user/quinn/listen/3199",
+    "tag:files.example,2026:listen/3199"
+  ],
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2020-02-27T13:36:21Z",
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/listen/01K1NDT75C6XDHZYKNJXYSHGT6"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/listen/3199",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/quinn/listen/3199",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/listen/3199",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "to": [
+    "https://chat.example/user/kai/actor/f45b08cb-dc6b-4263-b54b-42f4cefd7026",
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/1257",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "updated": "2019-10-06T00:51:36Z",
+  "url": {
+    "type": "Link",
+    "href": "https://gateway.example/user/nova/listen/3199",
+    "height": 2482,
+    "mediaType": "text/plain"
+  },
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

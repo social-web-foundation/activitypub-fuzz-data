@@ -1,0 +1,179 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "did:web:aggregator.example:users:quinn",
+  "type": "Like",
+  "altitude": -68.2765,
+  "attachment": [
+    "https://gateway.example/like/scINtJGiHDNXl8uE_1WN9",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/like/8970",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://photos.example/user/mika/actor/75",
+      "name": "Mika Balogun"
+    },
+    {
+      "type": "Group",
+      "id": "did:key:z06lychsavtD6CmSkkCUgw",
+      "name": "Kai Mbeki"
+    },
+    {
+      "type": "Group",
+      "id": "https://gateway.example/actor/8801",
+      "name": "Kai Mbeki"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/LuRwnQ7-6HT7KL9GbsA9D",
+      "name": "Kai Balogun",
+      "inbox": "https://aggregator.example/user/quinn/inbox"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:e5c0d6f2-3488-42ec-a2c5-82758f6837d2",
+      "name": "Dev Balogun",
+      "preferredUsername": "kai",
+      "inbox": "https://chat.example/user/quinn/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:2eeda761-4726-4148-bb0b-1e54f2eb164e",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://microblog.example/actor/01N61V7SD0GJDHK9AZ0STJ3Z3J",
+    "mediaType": "image/png"
+  },
+  "context": [
+    "tag:gateway.example,2025:like/8970",
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/01N5TKYDQPZJK24FFFZ6JK8R0D"
+    }
+  ],
+  "endTime": "2019-06-07T08:11:06Z",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/g1hD0mz4Mt-pKq9SwBCx4.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://social.example/media/uLKHKZMVH7Q4Mk39bvctx.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Note",
+    "id": "tag:aggregator.example,2024:note/2875"
+  },
+  "instrument": {
+    "type": "Note",
+    "id": "https://microblog.example/note/QHEQsN7NsOFiZXcyOIiLl",
+    "name": "orchard",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "mediaType": "video/mp4",
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/68ab24ad-af6b-42cc-b46e-883b58130dd1",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:like/8970"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:like/8970",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/mika/like/8970",
+      "rel": "preview"
+    }
+  ],
+  "origin": [
+    "did:plc:NvtasPUXpaolONiOrPqwu",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/c22203d1-34ed-4dbe-8435-c141fc5dd507",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/like/01JY212PJBFA099TNB8Z47WTAG",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/nova/like/8970",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/like/e6ef6b01-d1ae-4b12-a338-6290eb12f8bf",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/like/tVMKWK9S4mIGc2xdxvP_E",
+      "rel": "preview"
+    }
+  ],
+  "published": "2024-10-18T16:20:01Z",
+  "result": {
+    "type": "Article",
+    "id": "did:key:zizKIc1CF3vbR6YhApxVWI"
+  },
+  "startTime": "2020-03-14T06:40:13Z",
+  "tag": {
+    "type": "Link",
+    "href": "https://aggregator.example/hashtag/8970",
+    "mediaType": "text/plain",
+    "rel": "canonical"
+  },
+  "target": {
+    "type": "Link",
+    "href": "https://photos.example/like/8970"
+  },
+  "to": [
+    {
+      "type": "Person",
+      "id": "tag:relay.example,2025:actor/6778",
+      "name": "Rio Balogun",
+      "preferredUsername": "kai"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "url": {
+    "type": "Link",
+    "href": "https://microblog.example/like/hzc0thPjM4JFVObOhhn7b",
+    "attributedTo": {
+      "type": "Group",
+      "id": "https://social.example/actor/NgWc5_HOB9AoGObG7bEIA",
+      "name": "Kai Okafor"
+    },
+    "height": 7235
+  }
+}

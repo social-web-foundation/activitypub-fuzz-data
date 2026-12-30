@@ -1,0 +1,180 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "LeaveAction": "https://schema.org/LeaveAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "did:web:microblog.example:users:sam",
+  "type": [
+    "Leave",
+    "LeaveAction"
+  ],
+  "altitude": 57.4677,
+  "attachment": {
+    "type": "Link",
+    "href": "https://relay.example/leave/K1a8-jZo_qXSdsh6VlcHe",
+    "mediaType": "text/plain"
+  },
+  "attributedTo": [
+    "tag:gateway.example,2024:actor/4857",
+    {
+      "type": "Application",
+      "id": "tag:social.example,2026:actor/7021",
+      "name": "Kai Balogun",
+      "preferredUsername": "nova"
+    }
+  ],
+  "audience": [
+    "https://calendar.example/actor/01K9GQYX5Y9Q0CP8BNMJCN23PZ",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/actor/b0a42e54-4672-405d-8c3a-91cbe7778574",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bto": "https://aggregator.example/actor/1272",
+  "cc": [
+    "https://microblog.example/user/xu/actor/6126",
+    "did:key:zHZBBRr5mG1qcuCbork1eN",
+    "did:web:aggregator.example:users:xu",
+    "tag:aggregator.example,2025:actor/15"
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    "urn:uuid:2b38afea-a903-41db-8bbc-89ef0ea2bff5",
+    {
+      "type": "Link",
+      "href": "urn:uuid:2466fa6b-1fbb-41ab-81c9-1de0a67b3781"
+    }
+  ],
+  "duration": "PT2H27M10S",
+  "generator": [
+    "https://gateway.example/user/ana/leave/b06da729-38eb-445f-b51c-e66089aa1b70",
+    "https://files.example/user/rio/leave/68ac9954-9d69-4d8b-9874-036270a8430b"
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/IzBUy_2YULZt1A879Tzeq.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://files.example/media/NY4u2-jrdewE1-Do7-uQI.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/fhW8RjlTI4icTGX6EomSp.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/Mufz-4exXdisFwUAmUXg7.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": {
+    "type": "Page",
+    "id": "did:plc:Wls2IXq3YRhzHIFv18quW",
+    "name": "polytunnel"
+  },
+  "location": [
+    "https://microblog.example/user/rio/place/5069",
+    {
+      "type": "Place",
+      "name": "Lin's allotment",
+      "latitude": 45.6053,
+      "longitude": 76.8128
+    }
+  ],
+  "preview": "https://gateway.example/user/kai/leave/5069",
+  "published": "2023-07-28T14:25:29Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/collection/06a7YnR6wzs3JBVzfdXAy"
+  },
+  "result": {
+    "type": "Page",
+    "id": "did:key:zrFTer0yMBO62FSyq9t8jt"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2022-02-10T16:29:34Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": {
+    "type": "Link",
+    "href": "urn:uuid:3d96add1-9348-44c4-bdf2-156c11e0e942",
+    "mediaType": "audio/mpeg"
+  },
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://social.example/leave/5069",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/nova/leave/5069",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/leave/5069",
+      "mediaType": "text/plain"
+    }
+  ],
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/actor/4493",
+      "name": "Dev Okonkwo",
+      "inbox": "https://aggregator.example/user/kai/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "urn:uuid:ecca42ad-505f-4997-8ba2-d53ae2d61431",
+      "name": "Dev Okafor",
+      "inbox": "https://objectstorage.example/user/quinn/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "urn:uuid:2aa5722c-f16c-4760-92e9-bbb94a5d8f92",
+      "name": "Quinn Okonkwo",
+      "preferredUsername": "mika",
+      "inbox": "https://social.example/user/xu/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "tag:microblog.example,2025:actor/4559",
+      "name": "Quinn Okonkwo",
+      "inbox": "https://relay.example/user/kai/inbox"
+    }
+  ],
+  "updated": "2023-06-27T21:49:48Z",
+  "url": {
+    "type": "Link",
+    "href": "urn:uuid:12d3b55d-ff87-49a4-a2b9-1edb855c0cbd",
+    "height": 140,
+    "preview": [
+      {
+        "type": "Note",
+        "id": "tag:relay.example,2025:note/8886"
+      },
+      {
+        "type": "Link",
+        "href": "https://objectstorage.example/user/quinn/link/4c699c61-b16d-4758-9676-4e7f8f07eab6",
+        "mediaType": "audio/mpeg"
+      }
+    ],
+    "width": 6482
+  },
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

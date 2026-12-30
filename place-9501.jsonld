@@ -1,0 +1,158 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://microblog.example/user/ana/place/9501",
+  "type": "Place",
+  "accuracy": 99.84,
+  "altitude": -48.1256,
+  "attachment": {
+    "type": "Link",
+    "href": "https://photos.example/place/9501",
+    "mediaType": "text/plain",
+    "rel": "alternate"
+  },
+  "attributedTo": [
+    {
+      "type": "Application",
+      "id": "urn:uuid:d1fea273-a4e6-434c-9755-9084565a0bf4",
+      "name": "Rio Mbeki"
+    },
+    {
+      "type": "Group",
+      "id": "https://relay.example/actor/7091",
+      "name": "Mika Okafor",
+      "preferredUsername": "dev",
+      "inbox": "https://social.example/user/rio/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "did:key:z00sAiQVlTpwHWOK0pWfl4",
+      "name": "Dev Balogun"
+    }
+  ],
+  "bto": [
+    "urn:uuid:7fe91f81-2a65-4f94-a04c-54721676d318",
+    "https://files.example/actor/9740",
+    "did:web:objectstorage.example:users:dev"
+  ],
+  "cc": [
+    "https://gateway.example/objects/4deeffbd-3d85-4a66-a6ee-fa76d81a9443",
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2025:actor/6725"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": {
+    "type": "Article",
+    "id": "tag:microblog.example,2025:note/2912",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "duration": "PT6H23M54S",
+  "icon": {
+    "type": "Image",
+    "url": "https://chat.example/media/PYOvhR6VQZVGluD3S4dSQ.jpg",
+    "mediaType": "image/png"
+  },
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/eqL0Lx9sSKjnTU3Jfkreq.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/eqnhQ2KaPcZ7zx6RBDrb4.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/01H1BZ4Q6R18Q5QMS6D7ATGHXQ"
+    },
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/oybQh0t6MJSimJUK8HmSD",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "tag:microblog.example,2024:note/3891"
+    }
+  ],
+  "location": "https://photos.example/objects/add30fea-d78d-4e46-ab5d-3c37f00de207",
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/01NS9KN4RGN2K8DGX1C1WYP8NK",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "tag:social.example,2026:note/44",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "did:plc:R52aqmeY2lfyG4XTBUcoP",
+      "name": "polytunnel",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "published": "2019-07-06T04:44:52Z",
+  "radius": 172.7,
+  "startTime": "2022-11-14T09:04:43Z",
+  "to": [
+    "https://aggregator.example/objects/3b69e68f-3df5-4527-9cfe-22a1d7857261",
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/WE_2s0QmoieOZUluUKNeY",
+      "name": "Lin Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/lin/actor/071b5592-12f6-4484-a229-432a9ae73fa3",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "units": "miles",
+  "updated": "2022-10-27T21:01:04Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "did:key:zScNzks5bjNCNDSMFe6rC1",
+      "attributedTo": "https://objectstorage.example/actor/01J22RMYJ5E7NKCNVCF4CXJV1X",
+      "height": 8176,
+      "name": "Seedlings harden off in the cold frame until June.",
+      "rel": "https://chat.example/user/kai/link/9501"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c53e0a94-9ebf-4bf9-8ce9-61e2df42f864",
+      "height": 7365,
+      "mediaType": "image/png",
+      "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+      "rel": "https://objectstorage.example/user/dev/link/9501",
+      "width": 3209
+    }
+  ],
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "6978 Larch Ave",
+    "vcard:locality": "Milford",
+    "vcard:region": "NY",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "37066"
+  },
+  "networkTime": 15878189568963456122
+}

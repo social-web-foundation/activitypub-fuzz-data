@@ -1,0 +1,156 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "type": [
+    "View",
+    "Activity"
+  ],
+  "actor": [
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01J7HHQMHJ17B41Y8X5B41QYSD",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/YuTmDOyDS58M7o-DUId3u"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01G27QYR4M51HCD49P90JW2789",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "audience": [
+    "https://microblog.example/actor/4927",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/decc33f2-7127-41b9-9525-21d08275e1c5",
+      "mediaType": "image/png"
+    }
+  ],
+  "bcc": "did:key:zfR4Od4JrYlt8hE7LeLMbg",
+  "bto": [
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/actor/01FFFTE6E5GT7FDTD6WP8H2YJF",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "rio",
+      "inbox": "https://social.example/user/quinn/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://social.example/actor/01HP8VHBQPMXPK94VMNYVP78J9",
+      "name": "Xu Okafor"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/user/xu/actor/4880a25e-8c37-43f1-9188-fe54f0c5b30e",
+      "name": "Ana Okonkwo",
+      "inbox": "https://gateway.example/user/kai/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "tag:photos.example,2024:actor/1325",
+      "name": "Xu Dlamini",
+      "preferredUsername": "dev",
+      "inbox": "https://social.example/user/dev/inbox"
+    }
+  ],
+  "cc": [
+    "https://gateway.example/actor/qY_QawRrLAtDSu0_Gklvu",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01FYW8KMFZKZGH25Y2XMR12549",
+      "rel": "canonical"
+    }
+  ],
+  "endTime": "2023-02-21T12:24:36Z",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/Yxe3aQYkTkzpIT9sDXaSC.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/7AsCDEINyualM8aqqu6LY.jpg"
+    }
+  ],
+  "instrument": [
+    "https://photos.example/view/01EJS1V04N8JDB4DMFBYE9TGW5",
+    {
+      "type": "Page",
+      "id": "tag:gateway.example,2024:note/4828",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:504d36e9-fd87-4ef9-8166-f2dd8fb09209",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    {
+      "type": "Note",
+      "id": "tag:relay.example,2026:note/5760",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Note",
+      "id": "did:web:aggregator.example:users:ana",
+      "name": "greenhouse",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "preview": [
+    {
+      "type": "Article",
+      "id": "did:key:z4GBF5QdpSaP8EOXShy5Kk",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/lin/view/156"
+    }
+  ],
+  "published": "2022-05-13T17:47:35Z",
+  "replies": "https://calendar.example/objects/05c83b25-5f69-4a89-b2f9-59b8d58f110a",
+  "result": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/lin/note/3871",
+      "name": "seedlings"
+    },
+    {
+      "type": "Note",
+      "id": "https://files.example/user/nova/note/3f4c091f-8469-4ea6-b34c-c296d5a80a0c"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/01FGEZVYZ64S48QERFQ6WKC0R7",
+      "name": "compost",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "startTime": "2021-05-15T11:26:55Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    "https://aggregator.example/objects/1eb02b51-d5ec-4db9-9a3c-685d756328d1",
+    "urn:uuid:cc0ab349-4cee-4417-a3bd-db4a784f6874",
+    "did:web:aggregator.example:users:ana"
+  ],
+  "target": {
+    "type": "Link",
+    "href": "tag:relay.example,2025:view/156",
+    "mediaType": "application/ld+json"
+  },
+  "updated": "2023-04-25T05:42:21Z",
+  "url": "https://aggregator.example/view/156",
+  "undoActivity": "https://aggregator.example/undo/5nE5boYgBCp04T2d5GWCM"
+}

@@ -1,0 +1,112 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany"
+  ],
+  "id": "https://relay.example/objects/f1e48baf-648e-4b49-a333-d3a6546218c5",
+  "type": "Event",
+  "attributedTo": [
+    {
+      "type": "Organization",
+      "id": "https://social.example/user/xu/actor/8021",
+      "name": "Xu Balogun",
+      "inbox": "https://social.example/user/ana/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://relay.example/actor/6794",
+      "name": "Sam Balogun"
+    },
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/actor/uxShyUqZ4ArRykd-W0YyK",
+      "name": "Mika Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://chat.example/user/xu/inbox"
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "https://social.example/actor/5743"
+  },
+  "bto": "as:Public",
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/FAu5CXlSgZXxdz3pEiXc1",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/ZH213zgZurYQBq097kZWv",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:actor/4363",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "duration": "PT9H18M28S",
+  "endTime": "2021-06-23T18:56:10Z",
+  "image": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/dxLRRvDYucGrLlHocH0V_.jpg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "did:web:relay.example:users:ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/639542c5-b648-42d5-affe-263af2c2ca95",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Lin's bench",
+      "latitude": -19.9596,
+      "longitude": 108.3393
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/place/7712",
+      "mediaType": "text/html"
+    }
+  ],
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/kai/event/7712",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:event/7712",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2024:event/7712",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:ef1dbba2-f9af-43a8-82b9-c2e1bab873f3"
+  },
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/html"
+  },
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "sensitive": true
+}

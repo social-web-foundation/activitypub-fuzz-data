@@ -1,0 +1,167 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "type": [
+    "IntransitiveActivity",
+    "Action"
+  ],
+  "actor": [
+    "https://social.example/actor/aEF73cAeazXKagBHS6USt",
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2025:actor/6921",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "did:plc:hocyEaRJl3Bvp7x3fC2kH"
+    },
+    {
+      "type": "Document",
+      "id": "tag:gateway.example,2025:note/4775",
+      "name": "harvest"
+    }
+  ],
+  "attributedTo": "https://aggregator.example/user/quinn/actor/4575",
+  "audience": {
+    "type": "Person",
+    "id": "https://objectstorage.example/actor/01GD3X6V720YEAGGPPDPZQ2TGH",
+    "name": "Sam Dlamini",
+    "preferredUsername": "ana"
+  },
+  "bcc": "as:Public",
+  "bto": [
+    "https://microblog.example/actor/2542",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:1fd365db-a167-4617-83ec-db9736575b5c",
+      "name": "Rio Dlamini",
+      "preferredUsername": "sam"
+    }
+  ],
+  "cc": "did:plc:OjCeaECGQvWKK1VClg5BA",
+  "contentMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)"
+  },
+  "context": "https://calendar.example/intransitiveactivity/2050",
+  "endTime": "2026-07-21T17:14:26Z",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/9681",
+      "name": "compost"
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/809171b4-a570-460f-99c0-d18989d1ddbd",
+      "name": "gardening"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/8_vQoQIFNdbxnPcIL9ELt.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/YSEojT7oTU-QVhQtgAcPl.jpg"
+    }
+  ],
+  "image": "https://files.example/media/kUWxLzvl7CEW2V5xcceko.jpg",
+  "instrument": [
+    "https://relay.example/user/mika/intransitiveactivity/2050",
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/lin/note/e8bf2907-b647-486e-9999-cd181b63e69b"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/6656d705-a996-43d5-8226-9510cc4572ad"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Rio's bench",
+    "radius": 121.96,
+    "units": "cm"
+  },
+  "mediaType": "text/plain",
+  "origin": [
+    "urn:uuid:e18447a0-a79e-4f06-b5a6-009e83b10dc6",
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/1684",
+      "name": "harvest"
+    }
+  ],
+  "preview": [
+    "https://social.example/intransitiveactivity/2050",
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/mika/intransitiveactivity/0f1c8580-6ee0-451b-b47a-f2248dae2183"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://chat.example/collection/2050"
+  },
+  "result": [
+    "https://photos.example/objects/5be1bc0e-330f-4368-a120-d5502acf8f1c",
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/01KV6QSC104ER5V8PB5QY2QBVQ",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/rio/intransitiveactivity/2050",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2025-06-17T05:26:47Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": {
+    "type": "Link",
+    "href": "urn:uuid:1c2eb3a9-5d89-471f-a09c-5792b2531c4a",
+    "mediaType": "application/ld+json",
+    "rel": "alternate"
+  },
+  "target": {
+    "type": "Note",
+    "id": "did:plc:JwZVT6UhAxIWXXqEML2to",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "updated": "2022-02-04T12:10:52Z",
+  "url": {
+    "type": "Link",
+    "href": "https://gateway.example/user/sam/intransitiveactivity/21c56352-30e7-4779-ab69-219919e7e004",
+    "attributedTo": {
+      "type": "Service",
+      "id": "https://microblog.example/user/dev/actor/9d6ebd69-a7e1-403e-8472-d2644a193987",
+      "name": "Sam Dlamini",
+      "inbox": "https://calendar.example/user/xu/inbox"
+    },
+    "mediaType": "video/mp4",
+    "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "preview": "tag:photos.example,2026:link/2050",
+    "width": 573
+  },
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

@@ -1,0 +1,178 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/171b",
+    "https://gotosocial.org/ns",
+    {
+      "gts": "https://gotosocial.org/ns#",
+      "gts:canReply": {
+        "@id": "https://gotosocial.org/ns#canReply",
+        "@type": "@id"
+      },
+      "fep171b": "https://w3id.org/fep/171b/",
+      "fep171b:canReply": {
+        "@id": "https://w3id.org/fep/171b/canReply",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/user/dev/article/163",
+  "type": "Article",
+  "altitude": 17.2526,
+  "attachment": {
+    "type": "Link",
+    "href": "did:web:chat.example:users:nova",
+    "mediaType": "image/png"
+  },
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/3311",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/74feb476-34c6-441f-97ba-bb9a3132d71b",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/sam/actor/1101",
+      "rel": "canonical"
+    }
+  ],
+  "audience": {
+    "type": "Application",
+    "id": "https://gateway.example/user/ana/actor/4214",
+    "name": "Nova Balogun",
+    "preferredUsername": "sam"
+  },
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "did:plc:uMwYRkQ26nIlz7SXUNji9",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/nova/actor/3213"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/E_BKZoudl-WXn_bWZ-_RL",
+      "mediaType": "image/png"
+    }
+  ],
+  "bto": "as:Public",
+  "context": "https://microblog.example/article/RTj1qpnQoeV96fOuoyy4K",
+  "duration": "PT2H21M19S",
+  "endTime": "2026-08-12T00:43:09Z",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/kai/note/31777976-1d8d-4c6d-8778-cf3f0063f87a",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e3531fae-58bb-4baf-994e-ce2d1db0f79a"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://calendar.example/media/9zc_rbJHeZ_egSQ504Zju.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    "https://chat.example/article/163",
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/HFjBQaO1cZl-jLQcYiQ-Y",
+      "name": "orchard",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/nova/article/163",
+      "rel": "webmention"
+    }
+  ],
+  "location": [
+    "https://social.example/place/163",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/place/01HDANE21PF8TFA6789TTYJJ7R",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "preview": [
+    {
+      "type": "Article",
+      "id": "tag:photos.example,2025:note/8403",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/lin/note/7e6f1ac9-51c2-4628-a56f-f74ba00e65f6",
+      "name": "harvest"
+    },
+    {
+      "type": "Document",
+      "id": "https://files.example/note/01PHERCJHRTHVTJCKBHBPC7BCK"
+    }
+  ],
+  "replies": "did:plc:53Tpl8GQf6CGfg6Um0Q6g",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "https://aggregator.example/user/kai/actor/8458",
+    "name": "Mika Okafor",
+    "attributedTo": [
+      "did:key:zmNNMV0gsozLSC8R6k0BzZ",
+      {
+        "type": "Person",
+        "id": "https://chat.example/actor/2020",
+        "name": "Quinn Balogun",
+        "preferredUsername": "nova"
+      },
+      {
+        "type": "Link",
+        "href": "did:key:zil2PpzhNFWh3miIyQpvB8"
+      }
+    ],
+    "height": 2048,
+    "preview": [
+      "https://relay.example/user/xu/mention/163",
+      {
+        "type": "Document",
+        "id": "https://calendar.example/objects/1a56305c-69b1-4a0a-af90-ba13ae359ca0"
+      }
+    ],
+    "rel": "https://social.example/mention/3KozQ1frUOu8w2SZ4jLge",
+    "width": 5309
+  },
+  "url": "https://aggregator.example/article/01J5K4Q5HT9KZX7HQQ8WECHKVN",
+  "contextHistory": "https://aggregator.example/conversations/GP0hJ1wqm2PJAYrOOqvmH",
+  "interactionPolicy": {
+    "canLike": {
+      "automaticApproval": "as:Public"
+    },
+    "gts:canReply": {
+      "automaticApproval": "https://objectstorage.example/followers/UuAseMqMTSt_L2ESH_8wx",
+      "manualApproval": "as:Public"
+    }
+  },
+  "fep171b:canReply": [
+    "https://microblog.example/followers/MmQTo75CNNd3ZQy_1eQ6j",
+    "https://relay.example/actors/2aSjg15mAbMDx4jAhLee1"
+  ]
+}

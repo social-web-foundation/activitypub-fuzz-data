@@ -1,0 +1,178 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DeleteAction": "https://schema.org/DeleteAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "urn:uuid:8088e9dc-d119-465a-af5c-b554a057ccfa",
+  "type": [
+    "Delete",
+    "DeleteAction"
+  ],
+  "attachment": "https://microblog.example/user/rio/delete/3497",
+  "attributedTo": "https://calendar.example/actor/01NWMXH6FG6EQR5YZ3GGN5K5WX",
+  "bcc": [
+    "https://calendar.example/user/rio/actor/2f88528f-d897-4933-8033-18147616a871",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/Ct9F3JgQ1A5JpFzbCRoxy"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "urn:uuid:41de6d06-c561-452b-b3a1-fc2889aa814f",
+    "rel": "enclosure"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "https://gateway.example/objects/505b8ad8-8a63-47cc-bf86-7c8fa0b22a09",
+    {
+      "type": "Note",
+      "id": "did:web:photos.example:users:xu"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:6c9861aa-6619-4e88-9e49-d41a11315e4a",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "duration": "PT1H31M46S",
+  "endTime": "2021-11-14T03:28:46Z",
+  "generator": [
+    "https://microblog.example/delete/3497",
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/c8b0jd2RE4zcLZJLQcBEi"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2025:delete/3497",
+      "mediaType": "text/html"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://social.example/objects/9b303a0a-83ba-44bb-9f51-0ad1183ac77e"
+  },
+  "instrument": [
+    "https://photos.example/delete/3497",
+    {
+      "type": "Page",
+      "id": "tag:social.example,2024:note/3020",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/place/01K4CJBN2K62DN12AZQBQVY3YZ",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/place/3497",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/ada2f50a-dcd1-454f-891f-0b85db304be0",
+      "rel": "preview"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": {
+    "type": "Link",
+    "href": "https://social.example/user/lin/delete/0cea2bd5-9b68-4fe9-a4b0-8cd65ca29214",
+    "rel": "preview"
+  },
+  "preview": [
+    "https://social.example/user/sam/delete/de28263d-618c-4c4f-9192-5887ca2d3faa",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/objects/0fbb7b94-a8d7-4ec6-bfb3-7e62ff8fb7f6",
+      "name": "vermiculture"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/user/mika/collection/3497"
+  },
+  "result": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:af9b563c-6891-4679-a0be-59d73b2766eb",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/delete/3497",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2026:delete/3497",
+      "mediaType": "text/html"
+    }
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2024-02-22T18:41:52Z",
+  "summaryMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "target": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:35656de7-efbf-4e37-a667-969e8e1f68b1",
+      "name": "orchard",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:MF0VhKHFaODYrLeu0BBgt",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "to": [
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/user/rio/actor/3964",
+      "name": "Ana Mbeki",
+      "preferredUsername": "ana",
+      "inbox": "https://microblog.example/user/quinn/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/user/mika/actor/1042",
+      "name": "Kai Balogun",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/t8J11eD6TrREfNTMCDxfP",
+      "name": "Mika Mbeki",
+      "preferredUsername": "quinn",
+      "inbox": "https://files.example/user/dev/inbox"
+    }
+  ],
+  "updated": "2020-09-22T21:03:30Z",
+  "url": [
+    "tag:objectstorage.example,2026:delete/3497",
+    "https://files.example/user/dev/delete/3497",
+    "tag:social.example,2025:delete/3497",
+    "https://aggregator.example/delete/01GTVAFKTSTYT8S4D6JPZZ4S5P"
+  ],
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

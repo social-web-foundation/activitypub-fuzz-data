@@ -1,0 +1,155 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/171b",
+    "https://gotosocial.org/ns",
+    {
+      "gts": "https://gotosocial.org/ns#",
+      "gts:canReply": {
+        "@id": "https://gotosocial.org/ns#canReply",
+        "@type": "@id"
+      },
+      "fep171b": "https://w3id.org/fep/171b/",
+      "fep171b:canReply": {
+        "@id": "https://w3id.org/fep/171b/canReply",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/objects/f21a574c-e2e3-4511-bfc1-bab263697add",
+  "type": "Page",
+  "altitude": -33.9193,
+  "attachment": {
+    "type": "Document",
+    "id": "https://calendar.example/note/01ETT0DFCXN0PJA9386QY03HJA",
+    "name": "seedlings",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "https://objectstorage.example/user/quinn/actor/4451",
+      "name": "Kai Mbeki",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/rWAr6TceYZyUU0-hebbFB",
+      "name": "Dev Okafor"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:36f96c59-e555-4364-9435-e084b873a779",
+      "name": "Kai Balogun",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/objects/3daf58c7-834f-4330-bada-45389225949e",
+      "name": "Lin Dlamini"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/objects/fee70682-8177-489d-8528-789a344aeb8e",
+      "name": "Mika Balogun",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/quinn/actor/7ccfc805-3188-4fcb-b735-ad94327778cc"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": "https://chat.example/objects/8907c3e2-b9e4-481d-8c92-0c693ea3725d",
+  "duration": "PT1H13M25S",
+  "endTime": "2022-03-09T02:10:23Z",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "https://social.example/note/iHsLiHWSOWoKWYkZeWxly",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/page/5079",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://chat.example/media/d7XSxlI8sOBeKBGS8CWmE.jpg"
+  },
+  "location": {
+    "type": "Link",
+    "href": "tag:photos.example,2026:place/5079",
+    "mediaType": "text/plain"
+  },
+  "mediaType": "text/html",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "preview": [
+    "https://chat.example/objects/821f9b40-987b-4035-83a6-824a10dbdee4",
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:page/5079",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "published": "2021-02-07T12:30:26Z",
+  "replies": "https://calendar.example/collection/J83M3xj7RAIcxk90jcbcK",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2022-12-12T18:57:06Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "https://calendar.example/actor/01HB4E7XYA6QXDM4ACQFWHPRF1",
+    "name": "Ana Mbeki",
+    "attributedTo": {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/xu/actor/f9c5a48f-72fd-4282-90e4-44cf3db48b27",
+      "rel": "alternate"
+    },
+    "height": 2774,
+    "preview": [
+      "https://photos.example/user/sam/mention/0b9f9d1f-7032-4ed7-b41a-6871afdecd4b",
+      {
+        "type": "Link",
+        "href": "https://relay.example/mention/5079"
+      }
+    ],
+    "rel": "https://objectstorage.example/user/dev/mention/2c840e55-3780-42b9-b4ae-3e1c4e5b50c6"
+  },
+  "to": "as:Public",
+  "url": {
+    "type": "Link",
+    "href": "https://calendar.example/page/01ENSMXEGQVA8QH126NEBEMZCY",
+    "height": 8692,
+    "preview": {
+      "type": "Link",
+      "href": "urn:uuid:899520f5-f478-4996-a0b5-df3cb636b7c9",
+      "mediaType": "image/png"
+    },
+    "rel": "https://calendar.example/link/11E1FLwgdirCkBp-i96lp"
+  },
+  "contextHistory": "https://files.example/conversations/_-Amet7e9k0guoVsw4-zd",
+  "interactionPolicy": {
+    "canLike": {
+      "automaticApproval": "as:Public"
+    },
+    "gts:canReply": {
+      "automaticApproval": "https://calendar.example/followers/xxsVVT6fWz6BxjTHwWqmb",
+      "manualApproval": "as:Public"
+    }
+  },
+  "fep171b:canReply": [
+    "https://social.example/followers/CDTVrGPGADeiDlLOKVOjr",
+    "https://objectstorage.example/actors/d4bDFxTZOH5ye1F9Pg4dR"
+  ]
+}

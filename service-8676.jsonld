@@ -1,0 +1,136 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "https://gateway.example/service/G3xX3YP-SVhbu3j_Kv3EH",
+  "type": "Service",
+  "altitude": -78.7644,
+  "attributedTo": [
+    "urn:uuid:91085004-db9f-4f9b-95b0-2227718e3ce9",
+    {
+      "type": "Service",
+      "id": "https://calendar.example/user/rio/actor/c8dbb9c3-5436-4093-ae86-64f6ee8e26e4",
+      "name": "Quinn Balogun",
+      "preferredUsername": "lin"
+    }
+  ],
+  "audience": [
+    "urn:uuid:029ad6c0-789b-40b1-acbd-3ac681e18eef",
+    {
+      "type": "Link",
+      "href": "urn:uuid:70cc82f2-f98b-475c-8c30-85a2277f9af2",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    }
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "tag:chat.example,2026:actor/3093",
+    "mediaType": "application/ld+json",
+    "rel": "preview"
+  },
+  "cc": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:7b3568e3-e270-436f-bab4-d69c66bf9f63",
+      "name": "Mika Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/sam/actor/fc4b5157-12f7-44b3-8116-6ce52745f3b1",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "duration": "PT6H57M46S",
+  "endTime": "2022-05-26T01:18:22Z",
+  "followers": "https://files.example/service/bL57KF1e7GnTtztRjGt9U",
+  "following": "https://files.example/user/rio/service/8676",
+  "generator": {
+    "type": "Article",
+    "id": "https://objectstorage.example/user/mika/note/89bc187b-2f30-4230-8993-b247a2e71b9a",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/F2VCgNsCP0Xrz8Hcu-9q4.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/gTfeaZxqC0j9O3DxOENMh.jpg"
+    }
+  ],
+  "liked": "https://social.example/service/-1SRNSMfCVPLrT54gze2e",
+  "location": [
+    "https://photos.example/objects/7d0fc484-20f4-48d6-b063-ecaf0812e9da",
+    "https://objectstorage.example/objects/11d8bdf9-6e69-4b83-afbf-5b1a302f87af"
+  ],
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "outbox": "https://objectstorage.example/user/nova/service/8676",
+  "preferredUsername": "ana",
+  "preview": [
+    "https://chat.example/service/LubMWZMnmLfWmS-iQ4LcQ",
+    {
+      "type": "Article",
+      "id": "https://photos.example/user/lin/note/827533d5-a9e9-4115-b090-ef1f3fe7051e"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:84b73129-45bf-422a-ab39-fe951fa1a8bb",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "published": "2023-09-14T20:45:11Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://aggregator.example/user/ana/collection/8676"
+  },
+  "shares": "https://gateway.example/service/8676",
+  "startTime": "2025-02-10T11:22:42Z",
+  "tag": {
+    "type": "Link",
+    "href": "https://gateway.example/user/rio/hashtag/6a673e97-ffa5-4326-82f6-450d8a4f2416"
+  },
+  "to": [
+    {
+      "type": "Organization",
+      "id": "https://photos.example/actor/mgT2Iq-xsminG0W7iXglK",
+      "name": "Kai Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/actor/3670",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "updated": "2021-03-02T20:55:16Z",
+  "url": [
+    "https://aggregator.example/service/01NCFAV0KH9WMRWEAXAPCH9KHS",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/service/8676",
+      "height": 4705,
+      "preview": [
+        "https://aggregator.example/link/01NGCD1W3G9GX3NDWASWM01E15",
+        {
+          "type": "Link",
+          "href": "https://chat.example/link/RVkjwZkCzE8CrDFwHp-hz",
+          "mediaType": "text/plain"
+        }
+      ],
+      "rel": "https://gateway.example/objects/e2ff49ff-5e23-4faf-b4ac-aa7082933541"
+    }
+  ],
+  "assertionMethod": [
+    {
+      "id": "https://gateway.example/service/G3xX3YP-SVhbu3j_Kv3EH#assertion-key",
+      "type": "Multikey",
+      "controller": "https://gateway.example/service/G3xX3YP-SVhbu3j_Kv3EH",
+      "publicKeyMultibase": "z6Mkp2uQYTmoBwpxsYooD766gQuT6QBPXJzjNuSvdXkcAXsq"
+    }
+  ]
+}

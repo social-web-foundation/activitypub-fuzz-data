@@ -1,0 +1,162 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://chat.example/user/dev/remove/6699",
+  "type": [
+    "Remove",
+    "Action"
+  ],
+  "actor": [
+    "urn:uuid:c6b7fc80-1b84-482b-bd6d-5d1eba2e79ac",
+    {
+      "type": "Organization",
+      "id": "https://photos.example/objects/c4a74a7d-77b9-43c7-a1a7-44c87a757002",
+      "name": "Rio Okonkwo",
+      "inbox": "https://gateway.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/actor/f49d4a82-f349-411a-be19-a74512dce5fe",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "altitude": 21.4107,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/ana/note/3bbc96e9-878a-4bae-b777-d3a5ee71d29d"
+    },
+    {
+      "type": "Document",
+      "id": "https://social.example/user/ana/note/e19e4ce1-b070-4548-bd3d-8f3c727341a5",
+      "name": "seedlings",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/7YTsvUrjZfpRdDyv4JgYt",
+      "name": "Kai Okafor"
+    },
+    {
+      "type": "Service",
+      "id": "urn:uuid:f6c38d64-e6d8-45eb-bcd4-1e1b56864ae5",
+      "name": "Rio Okafor",
+      "inbox": "https://files.example/user/nova/inbox"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "did:key:znEcFebqSk0vQBALrGo5ak",
+      "name": "Rio Dlamini"
+    },
+    {
+      "type": "Organization",
+      "id": "urn:uuid:4778f113-c958-44f8-8c7f-0f81baa27b0c",
+      "name": "Nova Mbeki",
+      "preferredUsername": "nova"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://gateway.example/remove/nCktTkG8P4zxyEWrzWxIh",
+    {
+      "type": "Document",
+      "id": "urn:uuid:362e6cd4-b89a-425a-962b-1750b3e79a65",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:remove/6699",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "duration": "PT3H47M23S",
+  "endTime": "2024-06-09T10:15:54Z",
+  "icon": [
+    "https://gateway.example/media/0rN8Isrb2bAZBjRbMsjUK.jpg",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/65iWIX6f-y4T2eYpKWJGo.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "did:key:zAZtw0hbTc3CcHoBBgVVjW",
+    "https://relay.example/user/rio/remove/d1695de6-5a9e-421f-a986-aac07c1e7a3b"
+  ],
+  "instrument": {
+    "type": "Document",
+    "id": "https://files.example/note/apIfm7Kp7oiKTewVJp_9P",
+    "name": "seedlings",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "object": "urn:uuid:7fab622c-d385-4772-8af1-6142f15c8301",
+  "preview": [
+    "urn:uuid:bc66a9e7-4d87-47c9-901b-f4384200abc1",
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/bvr5ksGJlFDDFno9675E-",
+      "name": "compost",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "published": "2020-01-19T22:41:48Z",
+  "startTime": "2024-02-20T19:16:41Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://social.example/hashtag/01H5KFDB6PVDF0R1FZDC6JPEA6",
+      "name": "#compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/6c1d4d62-394f-4cef-963d-280983a8c498",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:dbe90092-0719-4862-89d2-da5e9edad818",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/quinn/remove/6699",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2024:actor/8267",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/8215",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "updated": "2020-01-17T19:00:52Z",
+  "url": "tag:photos.example,2026:remove/6699",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

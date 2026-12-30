@@ -1,0 +1,136 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://social.example/user/rio/ignore/c8babb4e-6b39-484d-9db4-e1d8e9bea252",
+  "type": [
+    "Ignore",
+    "Activity"
+  ],
+  "actor": [
+    "https://objectstorage.example/actor/01FWKF88DAAPCFX068H0V7Q46B",
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/01MGSD81MKACM1F65DS2M9R1KN",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "attachment": [
+    "did:web:objectstorage.example:users:sam",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/lin/note/3356f028-b003-4e00-ad0a-eac65363d684",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:44fcbfd2-98d4-4f07-bec7-a48a82bb196a",
+      "rel": "preview"
+    }
+  ],
+  "attributedTo": [
+    "https://photos.example/actor/01H61QKWMC785K48CAPMGWAV5S",
+    {
+      "type": "Group",
+      "id": "https://photos.example/actor/01FE35P3XMERATHV4V2D1XVE5Y",
+      "name": "Sam Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/8246"
+    }
+  ],
+  "audience": [
+    "urn:uuid:b123a0c1-5376-489d-85c7-baa72e34e9dc",
+    {
+      "type": "Group",
+      "id": "https://aggregator.example/actor/01P3THTBQHYRDVA4DG6GT071ZC",
+      "name": "Sam Okafor"
+    }
+  ],
+  "bto": {
+    "type": "Application",
+    "id": "https://objectstorage.example/actor/8528",
+    "name": "Kai Mbeki",
+    "preferredUsername": "nova"
+  },
+  "cc": [
+    "https://objectstorage.example/user/mika/actor/1dfba3c1-c75b-4e71-a331-30295b05a952",
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/4480",
+      "name": "Lin Dlamini",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zWVaHyCBkrDOb5teatlhos",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "duration": "PT10H36M40S",
+  "endTime": "2022-10-12T03:42:47Z",
+  "image": [
+    "https://files.example/media/MfDPWfIFeNaDScQFz0B2J.jpg",
+    "https://social.example/media/Bc8Omziiov8A8BgX_FR-b.jpg",
+    "https://relay.example/media/Kp6KFYHwSsfBMpvveH9Lv.jpg",
+    "https://photos.example/media/5nt2aOYiuyv6X-az7Z_L5.jpg"
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "tag:calendar.example,2025:ignore/5740",
+    "rel": "preview"
+  },
+  "instrument": "urn:uuid:0256913f-6822-440b-acf6-9154cbf34680",
+  "location": {
+    "type": "Link",
+    "href": "https://social.example/place/Q-X5Huc7AJxbpcbd_A80Z",
+    "mediaType": "text/html",
+    "rel": "enclosure"
+  },
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "published": "2023-10-13T03:04:08Z",
+  "result": "https://files.example/user/mika/ignore/3e60aef3-4eab-47e3-b506-7cc126214e28",
+  "startTime": "2020-04-04T18:57:47Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "target": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/CswrgmLjnMD7fHLKc1eMv"
+    },
+    {
+      "type": "Article",
+      "id": "https://files.example/user/quinn/note/fb39701b-8fce-4236-aca0-f860d3c8e427",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "to": {
+    "type": "Organization",
+    "id": "https://files.example/user/quinn/actor/4150",
+    "name": "Ana Okonkwo",
+    "preferredUsername": "dev"
+  },
+  "url": [
+    "https://aggregator.example/ignore/01PVKWQ0H9VZH70J6VT44PRNW5",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/ignore/KkdRwd_06FprtJftp-50P",
+      "height": 3671,
+      "hreflang": "en",
+      "mediaType": "application/ld+json",
+      "name": "Seedlings harden off in the cold frame until June.",
+      "preview": [
+        "https://gateway.example/link/5740",
+        "https://photos.example/link/MiGGOSI1-_sXi7GDWk36i"
+      ],
+      "rel": "urn:uuid:37af2a4a-7028-4045-84e5-5e5eacfff4bd"
+    }
+  ],
+  "undoActivity": "https://photos.example/undo/9wNVE_lOp336g0rsl3Ien"
+}

@@ -1,0 +1,155 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Block",
+  "actor": [
+    "https://objectstorage.example/user/sam/actor/1deebefe-954c-4106-84e3-bc8d5549bcb9",
+    {
+      "type": "Person",
+      "id": "urn:uuid:f5be1e06-d6b1-4dc6-8fc1-e92e1664e81d",
+      "name": "Sam Balogun"
+    }
+  ],
+  "audience": {
+    "type": "Group",
+    "id": "https://calendar.example/objects/56f8aeeb-b4cc-4ea2-ab03-f6203af67780",
+    "name": "Ana Dlamini"
+  },
+  "bto": {
+    "type": "Link",
+    "href": "https://aggregator.example/actor/5_BXFdM-fCdFbm9bkO1zy",
+    "mediaType": "text/plain"
+  },
+  "cc": [
+    {
+      "type": "Organization",
+      "id": "tag:photos.example,2024:actor/8547",
+      "name": "Mika Okonkwo",
+      "inbox": "https://calendar.example/user/ana/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/01GR3ASCX2M1FF3J6VD8F11JE0",
+      "name": "Rio Okafor",
+      "inbox": "https://aggregator.example/user/mika/inbox"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT3H34M17S",
+  "endTime": "2019-11-01T06:15:32Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "did:plc:dG5kG0DnMek0FoOubstiu",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/94aca6d8-7d7e-4567-8414-a74dc0677f65",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:dev",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:98383a44-8188-4eca-b092-fba0addee975",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    "https://gateway.example/media/AD-W28CEJM160qIXDXrff.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/pvScWeoEsXolV1e99d-ka.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": "tag:objectstorage.example,2024:block/9837",
+  "location": "https://calendar.example/place/01J7QFY58R576D05JPJY3CH0JB",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "object": "https://calendar.example/user/quinn/block/9837",
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/block/9837",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/block/01FQCXRWEP9T6G3Z0Y3SRP2WFV",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/block/9837"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/xu/block/9837",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://photos.example/user/ana/collection/9837"
+  },
+  "result": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:05f58ace-404c-4e9a-97d9-2de45adaa795",
+      "name": "apiary"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:f3b8ca97-ec51-49b9-8f17-7bb10b28d427",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "tag": [
+    "https://microblog.example/user/dev/hashtag/9837",
+    {
+      "type": "Note",
+      "id": "https://photos.example/hashtag/9837",
+      "name": "#harvest"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:social.example:users:xu",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "target": {
+    "type": "Link",
+    "href": "https://relay.example/objects/a88fc289-12ff-4363-8a4f-f250e0a460b7",
+    "rel": "preview"
+  },
+  "to": [
+    "https://relay.example/user/ana/actor/736edd58-7235-40b5-87f8-d97635d8ffd4",
+    "did:key:zxHX3IBOUcTdlz53nAZJRV"
+  ],
+  "updated": "2024-09-19T12:56:22Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/block/9837",
+      "height": 0,
+      "hreflang": "de",
+      "rel": "urn:uuid:e9871da1-e2d3-4f64-a69e-cabb8bcd6390"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/68ee4c14-f3cd-41cf-be65-a6e6f56c8edb",
+      "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+      "preview": "https://gateway.example/user/lin/link/9837",
+      "rel": "https://calendar.example/user/dev/link/ffe67e3e-25c1-4a6c-be8a-34c1511218d7"
+    }
+  ]
+}

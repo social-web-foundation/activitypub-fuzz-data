@@ -1,0 +1,182 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://files.example/objects/24477566-eb7a-4346-bfd9-a9eb8cd13c7f",
+  "type": [
+    "Flag",
+    "Activity",
+    "Action"
+  ],
+  "audience": [
+    {
+      "type": "Person",
+      "id": "https://social.example/actor/01MXM372YMCGZBA6ZRESH0AN13",
+      "name": "Sam Mbeki",
+      "preferredUsername": "nova",
+      "inbox": "https://calendar.example/user/xu/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "did:key:zLcUdlUG2BAEaDcjBiEs4p",
+      "name": "Quinn Okafor",
+      "inbox": "https://microblog.example/user/kai/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://microblog.example/actor/iWLe7A5wxeGwfscIax38Y",
+      "name": "Kai Dlamini",
+      "preferredUsername": "mika",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    }
+  ],
+  "bcc": [
+    "https://files.example/actor/01GGWCSD23Q3R7DFSFJVHMRDMH",
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/1400",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/2c605745-3f3a-4f07-bf7d-39c80f0dc9de",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2026:actor/2851"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT1H27M54S",
+  "generator": [
+    "tag:objectstorage.example,2024:flag/6985",
+    {
+      "type": "Article",
+      "id": "did:web:calendar.example:users:quinn"
+    }
+  ],
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/046HOLi_s0yrQJp1-tGlp.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/tL6qPI1HIMvF26ieJZG7Q.jpg"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/QmdjGewz_f2oHKyMSbafA",
+      "name": "apiary",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/7e2382a8-a2c6-4f67-afef-31b8bb828d83",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "origin": [
+    "https://gateway.example/user/ana/flag/b0226b2d-5806-484a-bd84-1d9c384f0835",
+    {
+      "type": "Link",
+      "href": "did:plc:M4WPasNjQbqpl1cNSFFen",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "preview": {
+    "type": "Document",
+    "id": "did:plc:8Amn8HJQrzoz7ta0pLQOf",
+    "name": "polytunnel"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "did:key:zv88wsz8uAyMhmuqXAYxd9"
+  },
+  "startTime": "2021-10-12T15:30:42Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:chat.example,2026:actor/1669",
+      "name": "Kai Mbeki",
+      "height": 332,
+      "hreflang": "de",
+      "preview": [
+        {
+          "type": "Article",
+          "id": "https://aggregator.example/user/dev/note/ec12d419-4f96-4193-9c01-5a9938bfee75",
+          "content": "The collective votes on new plots every equinox."
+        },
+        {
+          "type": "Link",
+          "href": "https://objectstorage.example/user/kai/mention/c24d048d-ca2d-4bd8-a5c5-67fe3003b6d7",
+          "mediaType": "text/html"
+        }
+      ],
+      "rel": "did:plc:mFc0LJby4EUH987jUjb8g"
+    },
+    {
+      "type": "Mention",
+      "href": "https://objectstorage.example/actor/01MYQQGRX3C0GKNDVBBVTJ5J3W",
+      "name": "Xu Mbeki",
+      "hreflang": "fr",
+      "mediaType": "image/png",
+      "preview": [
+        "https://calendar.example/mention/6985",
+        {
+          "type": "Page",
+          "id": "tag:relay.example,2025:note/101"
+        },
+        {
+          "type": "Link",
+          "href": "https://social.example/mention/01G9H85WQR6NNYB3QJDNV0VMNR",
+          "mediaType": "video/mp4",
+          "rel": "alternate"
+        }
+      ]
+    },
+    {
+      "type": "Mention",
+      "href": "did:key:zzGWeWrGk0Wj2BU1VPA0Dh",
+      "name": "Nova Mbeki",
+      "attributedTo": {
+        "type": "Person",
+        "id": "tag:objectstorage.example,2024:actor/7707",
+        "name": "Nova Balogun"
+      },
+      "height": 9318,
+      "hreflang": "ga",
+      "mediaType": "audio/mpeg",
+      "rel": "tag:files.example,2026:mention/6985",
+      "width": 521
+    }
+  ],
+  "target": {
+    "type": "Link",
+    "href": "https://calendar.example/user/rio/flag/6985"
+  },
+  "to": {
+    "type": "Organization",
+    "id": "https://social.example/actor/2151",
+    "name": "Rio Mbeki"
+  },
+  "updated": "2023-08-26T01:46:42Z",
+  "url": "urn:uuid:313116e8-afa8-4450-ac53-cd9ec524c83b",
+  "actionStatus": "https://schema.org/ActiveActionStatus"
+}

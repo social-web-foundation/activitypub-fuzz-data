@@ -1,0 +1,144 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/user/quinn/read/b4b397a7-c379-4cd1-a7bb-693046123102",
+  "type": "Read",
+  "actor": [
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/user/rio/actor/feb3bff9-5781-40fb-a3d7-377fb3127761",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "quinn",
+      "inbox": "https://relay.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2026:actor/3392",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "attachment": [
+    "https://objectstorage.example/user/dev/read/8100",
+    "did:web:gateway.example:users:kai"
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://chat.example/actor/9-deDgLz5jEExQV09PwA9",
+    "mediaType": "text/plain"
+  },
+  "audience": [
+    {
+      "type": "Application",
+      "id": "tag:chat.example,2025:actor/7336",
+      "name": "Nova Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/83efc92b-895e-4a07-a38e-81ba700d8922"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://gateway.example/user/nova/actor/29a11cc6-4b05-4f23-83b3-89aea66235f2",
+      "name": "Lin Mbeki"
+    },
+    {
+      "type": "Application",
+      "id": "https://gateway.example/user/mika/actor/0a65a10f-41e3-4c83-9535-4f75c09effab",
+      "name": "Lin Mbeki"
+    }
+  ],
+  "bto": "https://social.example/objects/5227c6a6-4654-44f5-acf0-4f6a2a02c440",
+  "endTime": "2020-10-17T11:16:07Z",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "tag:gateway.example,2024:note/8696",
+      "name": "vermiculture",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/8393"
+    }
+  ],
+  "image": "https://microblog.example/media/zZlowdXlGmu547ApbYGq3.jpg",
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/kai/note/985e9e02-30d4-4bfc-8165-ad440b6a0b1c",
+      "name": "gardening",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:read/8100",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "instrument": "https://files.example/user/rio/read/b6708eb7-3d17-4174-8aac-72b1d5062957",
+  "location": [
+    "https://calendar.example/user/mika/place/6df0e4f1-7a78-420d-b365-c4f9459572f0",
+    {
+      "type": "Place",
+      "name": "Nova's bench"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/place/zDn5SnvZa4WIxR_oty2F3",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "origin": [
+    "https://chat.example/read/01KNY6P9G70XN355Y5JMKEQG3T",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/f8b735aa-eb8a-4146-8b49-eb9c323db692",
+      "rel": "preview"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "did:key:zl0u6oxoC4mGqAR6t1cJVQ"
+  },
+  "result": {
+    "type": "Link",
+    "href": "https://calendar.example/user/sam/read/8100",
+    "mediaType": "audio/mpeg",
+    "rel": "canonical"
+  },
+  "startTime": "2020-09-03T00:52:14Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "target": [
+    {
+      "type": "Note",
+      "id": "https://files.example/objects/f257c324-63aa-41c1-b14b-2bfb08721a58"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:11dc722d-5e66-4bc3-be05-3f87ccdb3833",
+      "rel": "preview"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/actor/5959",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/715",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/7053",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "url": "https://gateway.example/user/ana/read/8100"
+}

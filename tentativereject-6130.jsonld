@@ -1,0 +1,155 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://photos.example/objects/32ab7676-1fa8-4037-993f-f1515ed7dcd3",
+  "type": [
+    "TentativeReject",
+    "Action"
+  ],
+  "actor": [
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/4180",
+      "name": "Sam Balogun",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/2579",
+      "mediaType": "text/html"
+    }
+  ],
+  "altitude": -85.2803,
+  "attachment": [
+    "https://gateway.example/user/sam/tentativereject/14364269-4dbc-430f-b73a-8d683b6bb846",
+    {
+      "type": "Page",
+      "id": "https://gateway.example/user/xu/note/6050",
+      "name": "vermiculture",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/xu/tentativereject/7121e327-4f1d-4725-bb36-d99bacdac8e2",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": [
+    "https://files.example/user/rio/actor/3e291931-5948-4d6e-b80d-6ece882d6913",
+    "https://social.example/actor/01KFJPK0N12JHFYSFB40JCZ249",
+    "https://gateway.example/user/xu/actor/a566b103-f3f4-4e7d-8f39-7422959f1c2b"
+  ],
+  "bcc": "tag:photos.example,2024:actor/5389",
+  "bto": [
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:lin",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/lin/actor/6198"
+    }
+  ],
+  "cc": "as:Public",
+  "context": [
+    "tag:chat.example,2024:tentativereject/6130",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/mika/tentativereject/f167309d-1d2c-4b75-8377-d01cf57b38b1",
+      "mediaType": "image/png"
+    }
+  ],
+  "duration": "PT9H20M29S",
+  "endTime": "2026-01-11T08:03:09Z",
+  "icon": [
+    "https://gateway.example/media/3hX8gh5Od6UplOMggNN1X.jpg",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/cLzqtt4DPpIiVidNJNmwS.jpg"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://gateway.example/media/T06fVRbic6oWDJRDu4o91.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://microblog.example/objects/b218f010-9146-4906-8224-e4f9b4566c75",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/tentativereject/WfOf8M-1PCOE3z8PwdfI0"
+    }
+  ],
+  "location": [
+    "tag:microblog.example,2025:place/6130",
+    {
+      "type": "Place",
+      "name": "Nova's garden"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/ana/place/6130",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": {
+    "type": "Link",
+    "href": "did:plc:1BqRR4M5eqO9HV0jwhdak",
+    "mediaType": "image/jpeg"
+  },
+  "preview": {
+    "type": "Link",
+    "href": "https://calendar.example/tentativereject/6130",
+    "mediaType": "image/jpeg",
+    "rel": "preview"
+  },
+  "replies": "https://photos.example/collection/6130",
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/nova/hashtag/f3bf6660-ee27-461a-bab6-67f4240e3c69"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/hashtag/6130",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/hashtag/6130",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/lin/hashtag/6130",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "target": [
+    "tag:photos.example,2024:tentativereject/6130",
+    {
+      "type": "Article",
+      "id": "https://photos.example/user/quinn/note/7d737c44-21dd-4f88-909e-75831be96774"
+    }
+  ],
+  "to": "tag:chat.example,2026:actor/6262",
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

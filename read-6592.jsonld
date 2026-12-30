@@ -1,0 +1,181 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ReadAction": "https://schema.org/ReadAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/read/E-mTQUFNIgwSJG4t-lkR9",
+  "type": [
+    "Read",
+    "ReadAction"
+  ],
+  "actor": {
+    "type": "Service",
+    "id": "https://microblog.example/actor/Ut_yxbNvo-0-GkpKtfaQY",
+    "name": "Kai Okafor"
+  },
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/1dea2dd6-5621-4262-bcdc-7c97d638e1f5"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/read/KQ-DyeEzD31BDvke3Dw3-",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": [
+    "https://chat.example/actor/NihXK-kDfK8SqD-dEzzul",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/dev/actor/e4e58070-a306-467c-8562-ee7eb0d3af73",
+      "mediaType": "image/png"
+    }
+  ],
+  "bcc": {
+    "type": "Group",
+    "id": "https://calendar.example/actor/5HtE9b2ZT4qHy-BU-ROGN",
+    "name": "Kai Balogun"
+  },
+  "bto": [
+    "https://microblog.example/actor/8ctDnjsI5hRxlagkEcdyO",
+    {
+      "type": "Application",
+      "id": "https://gateway.example/user/xu/actor/5833",
+      "name": "Xu Mbeki"
+    }
+  ],
+  "duration": "PT8H55M36S",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/k6eJmdkxC4nBPBEPeRN3d.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/j85H_Fb3wEMro8ZyVi6uq.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/mika/read/6c6da4a9-d422-4c70-9471-b976bdc62be3",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/dev/read/e7b224ce-ace3-4830-8d93-7b48af5530f0",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Article",
+      "id": "https://relay.example/note/1fAvvuqdOwLeEZwFLf8ZO"
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2025:read/6592"
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:f9cb0468-9614-4984-949e-1e3059e23808",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/place/D0FFdwQTRiv4gXkPDXqaZ",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:14a21b27-8152-499f-a9b1-9bbdfb8f287d"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:af035c2e-087d-4b64-bad5-67933911505a"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/xu/read/6592",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "origin": [
+    "https://calendar.example/objects/5931e397-e72b-4d80-897c-aae9199ba0eb",
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:quinn"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://files.example/user/mika/note/81071de6-becd-4f45-94e7-227b0f3b04bf",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:read/6592"
+    }
+  ],
+  "published": "2021-09-28T19:37:52Z",
+  "replies": "https://objectstorage.example/user/dev/collection/6592",
+  "result": "https://chat.example/read/6592",
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2025-03-22T07:52:46Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    "tag:gateway.example,2026:hashtag/6592",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/objects/ff2931ed-7fbc-4fc5-a99c-1e48968d9e75",
+      "name": "#vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2024:hashtag/6592",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "target": "https://objectstorage.example/user/ana/read/6592",
+  "to": [
+    "https://objectstorage.example/actor/KCgpQ7xCW7zFWPq_smqbu",
+    {
+      "type": "Service",
+      "id": "did:web:files.example:users:kai",
+      "name": "Mika Okafor",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:11e2cb6b-64ec-4f98-8fef-d744e671da3c",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "updated": "2022-04-05T03:43:49Z",
+  "url": [
+    "https://microblog.example/read/BWdBFCmam2Hw3XFprsDdl",
+    "https://microblog.example/read/ysmp8kLYvscxGR_IPQUgq",
+    "urn:uuid:3c9f7908-c203-4f5f-b754-1be03dc02789"
+  ],
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

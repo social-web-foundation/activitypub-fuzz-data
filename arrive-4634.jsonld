@@ -1,0 +1,180 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://social.example/objects/2d0537cb-e85e-4f1c-a67e-13587ea2a71d",
+  "type": "Arrive",
+  "actor": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:d7fc3bc0-0783-4436-968f-d52f522e5d18",
+      "name": "Xu Dlamini"
+    },
+    {
+      "type": "Application",
+      "id": "https://calendar.example/actor/uzVE_9IkRZaOjubTErvYz",
+      "name": "Mika Okonkwo"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/YsUW0M8XjZ9-fjA4vJM9S",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "dev",
+      "inbox": "https://objectstorage.example/user/lin/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://chat.example/user/dev/actor/961c33a4-d4c3-4a98-8e7b-f2df265d79d4",
+      "name": "Ana Dlamini",
+      "preferredUsername": "sam"
+    }
+  ],
+  "attachment": [
+    "did:plc:3H3l9UgJSJLA5Mu5ej9Fu",
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/dev/note/fb0a7e92-cf79-45c8-8eb3-a55d4f974783"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:5abadd89-c8b6-45ef-af28-fe1d9ecfa75c",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attributedTo": [
+    "urn:uuid:4642f89b-6dcb-457d-873e-cd873506bb8a",
+    {
+      "type": "Application",
+      "id": "https://social.example/user/quinn/actor/9843",
+      "name": "Rio Mbeki"
+    }
+  ],
+  "audience": [
+    "https://social.example/objects/3b935b3d-b888-4875-868b-7db56bdeb395",
+    {
+      "type": "Service",
+      "id": "https://microblog.example/user/nova/actor/d93f6e64-826c-45b2-8b7b-f96b3c91582b",
+      "name": "Kai Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:c7719eec-eabd-4912-a913-cb4b3cf791b4",
+      "mediaType": "image/png"
+    }
+  ],
+  "bcc": [
+    "https://aggregator.example/user/xu/actor/3021",
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/1693",
+      "name": "Dev Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/kai/actor/2966",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "bto": {
+    "type": "Service",
+    "id": "https://files.example/user/rio/actor/0522c0e3-6780-48f8-b82e-a56d97f57543",
+    "name": "Kai Okafor",
+    "preferredUsername": "mika"
+  },
+  "cc": [
+    "did:key:zKfI6X2gj6L1RgGmwkeQPS",
+    {
+      "type": "Service",
+      "id": "urn:uuid:265a6379-59a8-47dd-a8f9-502570add0a8",
+      "name": "Ana Balogun",
+      "inbox": "https://photos.example/user/ana/inbox"
+    }
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": [
+    {
+      "type": "Link",
+      "href": "did:key:zCQBsMNeN19MIWxI05iAla",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/rio/arrive/4634",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/xu/arrive/3c5271e2-2654-4314-b529-2c3dc79773d5",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/ana/arrive/c9f68b66-a09d-4b27-a431-2ae4e796a821",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "endTime": "2019-02-03T18:52:44Z",
+  "generator": "https://photos.example/arrive/4634",
+  "icon": [
+    "https://aggregator.example/media/3zQzvJAzTDhT85jWhdmkO.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/6DcWIFCrhWCKSpcAhIPPc.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": "https://microblog.example/media/XrSgQg5CSMWQ8JBIfNG61.jpg",
+  "inReplyTo": [
+    "urn:uuid:8ba0a859-604e-4101-aca0-ec1903de052f",
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/01HBG0D25SR94Q97T0S5SWJD43",
+      "name": "seedlings",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "mediaType": "text/html",
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://files.example/objects/afa14b43-3cce-4fe9-83de-db9e1f16f316",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/arrive/ba1ff8d5-4c28-46f0-8af1-4d9a526291b2"
+    }
+  ],
+  "result": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/dev/note/8281",
+      "name": "gardening"
+    },
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/eQxs4Wfcgu7L5HgrLRd4E",
+      "name": "greenhouse",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:3208f0f7-2c0e-47bf-990d-d3e065271060",
+      "name": "perennials"
+    }
+  ],
+  "startTime": "2020-03-20T03:32:42Z",
+  "to": [
+    "https://social.example/actor/01J05W9TN6FFGDN40BH9HS595S",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:ffc4205f-a36c-47a1-804e-ddaffb3c7953",
+      "name": "Rio Dlamini",
+      "preferredUsername": "nova"
+    }
+  ],
+  "undoActivity": "https://chat.example/undo/EUsxTuKc_V6E896tE-Ffk"
+}

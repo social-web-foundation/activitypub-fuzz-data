@@ -1,0 +1,147 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://objectstorage.example/move/KCCBTP0Kc8SK4wKGOPhKh",
+  "type": [
+    "Move",
+    "Action"
+  ],
+  "actor": "https://calendar.example/user/lin/actor/7340",
+  "altitude": -82.2135,
+  "attachment": [
+    "did:key:zo9CCpOkf0W5YYgqyN8H33",
+    {
+      "type": "Note",
+      "id": "urn:uuid:bb6465f4-e526-4a7d-b403-e5c038eca766"
+    }
+  ],
+  "audience": "https://chat.example/objects/2180a1fb-c157-4a94-a8bc-54d067337b10",
+  "cc": [
+    "https://chat.example/user/lin/actor/d91bba95-2445-4836-bc63-8c439480e3db",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/actor/dd40d516-0f4d-421c-8cf1-aa435be524cb"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "icon": [
+    "https://gateway.example/media/bpasCVXd1OdZrYvS4wPqs.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/a54Y8rlObMbkn7gr-jpMv.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": [
+    "https://gateway.example/media/I9egogfx9suP86TJO75Js.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/cYLAMQDroCmPHhvONPnMO.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": "https://photos.example/move/01Q0XA8Z4X7DCCRWNQN83QVHD7",
+  "instrument": "tag:photos.example,2026:move/5228",
+  "location": [
+    {
+      "type": "Place",
+      "name": "Mika's bench",
+      "latitude": 24.6097,
+      "longitude": 47.041
+    },
+    {
+      "type": "Place",
+      "name": "Xu's allotment"
+    },
+    {
+      "type": "Place",
+      "name": "Kai's allotment",
+      "radius": 48.7,
+      "units": "feet"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "object": {
+    "type": "Link",
+    "href": "tag:objectstorage.example,2024:move/5228",
+    "mediaType": "image/jpeg"
+  },
+  "result": [
+    "did:web:gateway.example:users:sam",
+    {
+      "type": "Note",
+      "id": "https://files.example/note/odCNoj5cMSzENfukVyYpv",
+      "name": "greenhouse",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://objectstorage.example/actor/4GBdfGFmSmYYlZQCbl8pd",
+      "name": "Nova Mbeki",
+      "attributedTo": [
+        {
+          "type": "Group",
+          "id": "https://gateway.example/user/mika/actor/3698",
+          "name": "Quinn Okafor",
+          "preferredUsername": "rio"
+        },
+        {
+          "type": "Link",
+          "href": "https://objectstorage.example/objects/7797a0d5-f581-45b6-bf97-fff4748f8b4d"
+        }
+      ],
+      "mediaType": "text/plain",
+      "preview": [
+        "https://gateway.example/objects/c0e4195f-5bbd-4a72-b6e9-af22548f8d01",
+        {
+          "type": "Document",
+          "id": "https://photos.example/objects/9c81257e-2a0d-4ce3-9d04-4dad022b0f30"
+        }
+      ]
+    },
+    {
+      "type": "Mention",
+      "href": "https://chat.example/actor/VbVCtPrxZrmR3vL8YlCiA",
+      "name": "Dev Dlamini",
+      "mediaType": "text/plain"
+    }
+  ],
+  "target": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/4347",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2026:move/5228",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "to": [
+    "https://aggregator.example/actor/01KRTY4ZS2HWV3NHREX37D1KV5",
+    {
+      "type": "Group",
+      "id": "https://relay.example/objects/db1eea6b-cabd-4114-aa9e-2ee0314e4851",
+      "name": "Ana Okafor"
+    }
+  ],
+  "updated": "2024-11-24T14:05:45Z",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

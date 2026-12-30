@@ -1,0 +1,174 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://chat.example/application/01HXESCR0K8YNFEH05PG82VBBN",
+  "type": "Application",
+  "attachment": [
+    "https://microblog.example/application/8169",
+    {
+      "type": "Document",
+      "id": "did:web:social.example:users:quinn",
+      "name": "apiary"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/sam/application/236ca63f-55c1-44ef-85e0-497764ee08f6",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    "https://calendar.example/actor/6989",
+    {
+      "type": "Application",
+      "id": "tag:photos.example,2026:actor/5428",
+      "name": "Ana Dlamini",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/xu/actor/bc26aa78-ddae-4db8-94db-443d457937df"
+    }
+  ],
+  "bcc": {
+    "type": "Link",
+    "href": "https://chat.example/actor/6444",
+    "rel": "canonical"
+  },
+  "bto": [
+    "https://calendar.example/actor/01Q02HPPRB39H1FBX1S1EBAQ5N",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01HAA9HD3432YG430CF99HPCQC",
+      "mediaType": "image/png"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/uCj61GRQguOVFH0Sivxt4",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01GFYGHBHR43V8ET4PA44R1397",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/sam/application/8169",
+      "mediaType": "video/mp4",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:YYFsaL5hkHaA7H4Q3pRut"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/9299ed3e-5b14-41a8-b5b1-3ddaf0e468a1",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:application/8169"
+    }
+  ],
+  "endTime": "2022-04-07T05:20:27Z",
+  "following": "https://relay.example/user/nova/application/8169",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://social.example/media/92F6HVVCxKQKvge1hcYxq.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/6eourH0yRh4zl34lXCcuh.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/CjxN2948PyAldBMKKbU_O.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/MjbfYEiKJ2WlS2q2b9dJv.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "did:web:objectstorage.example:users:xu",
+    "https://calendar.example/application/8169",
+    "https://calendar.example/user/dev/application/8169",
+    "https://calendar.example/application/8169"
+  ],
+  "liked": "https://relay.example/application/GIRVxCcihDiFiNzAXE87C",
+  "likes": "https://photos.example/application/8169",
+  "location": {
+    "type": "Place",
+    "name": "Mika's bench",
+    "latitude": 49.4563,
+    "longitude": 35.2906
+  },
+  "mediaType": "video/mp4",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "outbox": "https://relay.example/application/z4bJJMzte87MM__JYYa4S",
+  "preferredUsername": "nova",
+  "preview": [
+    "https://aggregator.example/application/01GTG26BXGP5JBGAMZX240G1TC",
+    "https://photos.example/application/Z9uH4VXuX4xfJJ3CIneYc"
+  ],
+  "published": "2024-11-17T10:29:16Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/collection/52FuyqLQgb4iA3TsaaiLC"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2020-05-16T23:37:57Z",
+  "streams": "https://gateway.example/application/8169",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "did:key:z6mHR4joQnGjct3bNMnXaZ",
+      "name": "Dev Mbeki",
+      "mediaType": "video/mp4",
+      "rel": "https://aggregator.example/mention/8169"
+    },
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/actor/552",
+      "name": "Sam Okonkwo",
+      "attributedTo": [
+        "https://chat.example/user/sam/actor/1784",
+        "urn:uuid:a15af5a1-b5c9-4d2b-b098-f1bead83378e"
+      ],
+      "height": 5857,
+      "preview": {
+        "type": "Link",
+        "href": "https://files.example/user/xu/mention/8169",
+        "rel": "alternate"
+      }
+    }
+  ],
+  "to": [
+    "https://files.example/actor/01MB0T2TZ26VE965X4QETFF7PF",
+    {
+      "type": "Link",
+      "href": "https://chat.example/actor/01K6QA1YD6WZ70GVPPJN3WVB8D",
+      "mediaType": "text/html"
+    }
+  ],
+  "updated": "2022-12-25T07:13:52Z",
+  "url": [
+    "https://relay.example/application/8169",
+    "https://social.example/application/UJbNaoY8qmIyAvpl6T3Nz"
+  ]
+}

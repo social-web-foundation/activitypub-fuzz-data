@@ -1,0 +1,165 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://microblog.example/join/3300",
+  "type": "Join",
+  "altitude": -22.3309,
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/vmLySQHc1OhVO_NcCImdO",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/join/W9NC0ER3J7zBtYs6kFxbA",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "urn:uuid:f83768d1-c824-4ba1-8855-3c13104e527b",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "ana",
+      "inbox": "https://objectstorage.example/user/ana/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/lin/actor/e237fe92-6c64-456a-9634-cb9f9190f690",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/01GS75ND8P3G67FMAP5AM9WK9K",
+      "name": "Mika Okafor",
+      "preferredUsername": "sam",
+      "inbox": "https://chat.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/05d20ef1-dfbc-4077-aa5b-ece21ad8cfb3",
+      "mediaType": "text/plain"
+    }
+  ],
+  "cc": [
+    "tag:aggregator.example,2025:actor/5564",
+    {
+      "type": "Service",
+      "id": "urn:uuid:e11f562f-d7dd-4d25-a45e-b8501973cc37",
+      "name": "Sam Dlamini",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01PAMN5D8HT0CTKWWZTYX4GT1N",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "duration": "PT2H42M56S",
+  "icon": {
+    "type": "Link",
+    "href": "https://gateway.example/media/do4N0SB7W8ziat6znOCJI.jpg"
+  },
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/lRP5-EJNtAMBVnXprqkt2.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/ALLndT03_9tiL5gSeXNox.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:db538740-1885-4ff9-9547-22f835ac1309"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:10fde824-2328-4167-8c1b-f6e2dcd791b3",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "instrument": [
+    "https://gateway.example/join/01PP6ZG42Z7H0RT1G3CVV1ESFD",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/uzbW4nOCZU7y9HFRvhFMk",
+      "name": "seedlings",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/join/3300",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": [
+    "https://files.example/user/ana/join/3300",
+    {
+      "type": "Document",
+      "id": "https://files.example/note/890",
+      "name": "harvest"
+    }
+  ],
+  "origin": {
+    "type": "Note",
+    "id": "https://calendar.example/note/796",
+    "name": "greenhouse",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/01M54HKV5T5PJ7PRJ3HJX4YPHS",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/join/3300"
+    }
+  ],
+  "result": [
+    {
+      "type": "Document",
+      "id": "did:web:files.example:users:quinn"
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/01GTV8FF65BS0ETP48E9EW5KE3",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/234",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-08-10T08:13:26Z",
+  "target": [
+    "did:plc:gIGIjhY6acvyYFa1aSRIS",
+    "tag:objectstorage.example,2024:join/3300",
+    "https://chat.example/objects/fce39262-834a-4a7f-becb-b20a3e71b019",
+    "https://calendar.example/user/nova/join/3300"
+  ],
+  "undoActivity": "https://microblog.example/undo/KSizqSDECwBFrGNHXgRpO"
+}

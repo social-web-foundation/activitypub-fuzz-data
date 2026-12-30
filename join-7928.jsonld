@@ -1,0 +1,143 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://objectstorage.example/join/7928",
+  "type": "Join",
+  "actor": [
+    {
+      "type": "Link",
+      "href": "did:web:microblog.example:users:lin",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/7931",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/c9d463db-4c26-4a8d-bd6f-4b32b2ac2cfe",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attachment": [
+    "https://objectstorage.example/user/dev/join/432f6642-5418-426d-87d7-e48130b982a7",
+    "https://photos.example/user/xu/join/cf103c99-5c19-4a2b-80d3-6d38d686dd87",
+    "https://social.example/join/7928",
+    "https://photos.example/user/nova/join/7928"
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://files.example/actor/5491"
+  },
+  "audience": {
+    "type": "Organization",
+    "id": "urn:uuid:b3ea3e75-642c-4686-b1c2-80d6779aed56",
+    "name": "Kai Dlamini",
+    "preferredUsername": "rio",
+    "inbox": "https://microblog.example/user/xu/inbox"
+  },
+  "bcc": [
+    "https://relay.example/objects/c81438b2-02a6-48c1-a9d0-7e2ffcf57b9e",
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/qUlszUUfQe4fNzK2MAc0Y",
+      "name": "Mika Balogun",
+      "preferredUsername": "kai"
+    }
+  ],
+  "bto": "urn:uuid:ad62cb45-4bb0-4e53-9c58-50c8f59e1e73",
+  "cc": [
+    "https://calendar.example/objects/acd12aa9-36e6-4a6d-b5f6-44930f36fb6b",
+    {
+      "type": "Person",
+      "id": "did:plc:WV9V7Mj7lWsaSZuaU5fPp",
+      "name": "Dev Okonkwo"
+    }
+  ],
+  "context": [
+    "https://gateway.example/join/-jIK1qfiwH1w7Q4FMDFnb",
+    "https://relay.example/objects/6076619a-b5d5-4f9b-9da7-1ce9c651f5bc"
+  ],
+  "duration": "PT6H57M12S",
+  "endTime": "2026-11-19T19:21:21Z",
+  "generator": [
+    "https://social.example/join/7928",
+    "urn:uuid:df9d7ea6-5928-4848-8860-b499c4c1bf28"
+  ],
+  "image": [
+    "https://aggregator.example/media/EC_6MnMd7u5_ezEep_WBF.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/Jn3pRLsDZjSt4w_4_GM3U.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "instrument": "https://calendar.example/join/01KKBNEBWBDNDEXBGSTMDQ682J",
+  "mediaType": "image/jpeg",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": [
+    "did:web:relay.example:users:rio",
+    {
+      "type": "Page",
+      "id": "https://files.example/note/m7YNpEFBi-TfRCm5z2NmD"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/c08ffd28-9f19-4a2f-9607-724c5309726c",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "preview": [
+    "https://files.example/objects/a21fecb6-984b-4f58-89c6-1290cadb6a38",
+    {
+      "type": "Note",
+      "id": "https://files.example/note/3184",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/join/EuBr2KqUsAM3Ni1ioO072",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "published": "2019-11-25T13:39:23Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/user/xu/collection/e66b6364-46d2-4ddb-b061-d74cdaeffc64"
+  },
+  "result": [
+    "https://aggregator.example/user/xu/join/ddae8af6-7aad-4a7e-b18d-3f8b36afbd5e",
+    "tag:files.example,2026:join/7928"
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2021-11-21T23:58:45Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/a0b96a6e-d29e-4a4c-9183-b1a3cabaff07",
+      "name": "#apiary"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/hashtag/_tiuJaLQJLFMVGaxNeKMC",
+      "mediaType": "image/png"
+    }
+  ],
+  "target": "https://calendar.example/user/lin/join/7928",
+  "url": [
+    "https://files.example/user/rio/join/78296f2f-3167-4bd3-b04f-c6fc60843be0",
+    "https://aggregator.example/join/7928",
+    "https://chat.example/user/mika/join/f8d1c9b9-efb9-4e1e-a385-2da67478c2d2",
+    "https://calendar.example/join/01Q4PH6HXP9NGQZKT1GW7KKGTW"
+  ],
+  "to": "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+}

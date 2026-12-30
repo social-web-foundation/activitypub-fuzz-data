@@ -1,0 +1,137 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "JoinAction": "https://schema.org/JoinAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "did:web:social.example:users:sam",
+  "type": [
+    "Join",
+    "Activity",
+    "JoinAction"
+  ],
+  "altitude": 72.2909,
+  "attributedTo": [
+    "https://gateway.example/actor/01GCNA292YH1FRPJNFZJ1C3YNZ",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:3e7ba2f1-4f9a-497c-97f0-059bb2276c82",
+      "name": "Rio Balogun",
+      "preferredUsername": "xu"
+    }
+  ],
+  "bcc": "did:plc:bNhyblUmt7a4Z2hYA1dKQ",
+  "cc": {
+    "type": "Organization",
+    "id": "https://aggregator.example/user/ana/actor/2402",
+    "name": "Xu Mbeki"
+  },
+  "content": "The collective votes on new plots every equinox.",
+  "context": "https://calendar.example/objects/63685ef3-e7fa-4be9-b7bf-f6ad912941cf",
+  "duration": "PT6H28M37S",
+  "endTime": "2026-03-08T01:31:26Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/join/1220",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/sam/join/772f4d40-3303-40cd-a597-0640128a428a",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/ana/join/1220",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/29709564-36ed-4a1f-a2de-304905417de4",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://objectstorage.example/media/XKG0kOaHMcAKYs9q3TxdE.jpg"
+  },
+  "image": [
+    "https://gateway.example/media/8YAbMoBLaw1Bs1VIw2EUk.jpg",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/z0uyoFvl4PRLVBXCCJywe.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "tag:photos.example,2024:join/1220",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/kai/note/bbc8685e-e260-4802-959d-50152c609293"
+    }
+  ],
+  "instrument": [
+    "tag:chat.example,2025:join/1220",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/5598",
+      "name": "polytunnel",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/kai/join/8c3f3f92-bedd-400b-a331-4a6ed0118d91",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": "https://photos.example/user/mika/join/7124e611-9a48-40bc-a430-8fc85897f079",
+  "origin": [
+    "urn:uuid:ecceda95-fc57-4152-a145-4ad982967004",
+    "https://social.example/user/dev/join/a90797c9-4473-4e98-a5fa-f469118374f6",
+    "https://microblog.example/join/01H2N0T3JGWXPJ8CA5C7DVWAW9"
+  ],
+  "preview": {
+    "type": "Page",
+    "id": "https://calendar.example/objects/d07316e0-dcbc-401b-8a87-5000e57b4736",
+    "name": "harvest"
+  },
+  "published": "2025-01-27T04:01:53Z",
+  "replies": "https://calendar.example/collection/1220",
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-04-17T18:02:24Z",
+  "target": [
+    "https://objectstorage.example/objects/3353e747-7c08-4515-bbf0-d53f65937324",
+    {
+      "type": "Document",
+      "id": "tag:calendar.example,2026:note/5806",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/join/43efa9a6-b3a7-4430-b112-39aba8e24926",
+      "mediaType": "text/plain"
+    }
+  ],
+  "to": [
+    "https://chat.example/actor/5271",
+    {
+      "type": "Group",
+      "id": "https://chat.example/user/nova/actor/5890",
+      "name": "Kai Okafor"
+    }
+  ],
+  "updated": "2024-01-27T13:11:05Z",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

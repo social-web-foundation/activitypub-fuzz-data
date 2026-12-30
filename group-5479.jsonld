@@ -1,0 +1,104 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/8a8e"
+  ],
+  "id": "https://calendar.example/user/nova/group/e4806f6e-a2db-4296-a8af-265956b65464",
+  "type": "Group",
+  "altitude": 10.9106,
+  "audience": {
+    "type": "Organization",
+    "id": "https://relay.example/user/rio/actor/4344",
+    "name": "Mika Okonkwo",
+    "preferredUsername": "quinn",
+    "inbox": "https://aggregator.example/user/kai/inbox"
+  },
+  "bcc": {
+    "type": "Person",
+    "id": "https://files.example/user/rio/actor/6bf1f2f4-5d25-400a-b6f0-095029e1e985",
+    "name": "Lin Mbeki",
+    "preferredUsername": "ana"
+  },
+  "bto": [
+    "https://gateway.example/objects/b04c1cc6-dd86-4333-9d15-e8f3d98efc7c",
+    {
+      "type": "Link",
+      "href": "urn:uuid:1b51375b-bec0-43a5-a6d4-0168999c9713",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "duration": "PT1H54M8S",
+  "endTime": "2023-03-15T23:20:30Z",
+  "followers": "https://relay.example/group/WDAM6Ll9mOdIvUxswjaCK",
+  "icon": [
+    "https://social.example/media/ZXCat0D3eZQQCZyLkauvm.jpg",
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/DH3G05swp7wQOxQV5hPhd.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "https://calendar.example/group/5479",
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/xu/note/94f43d47-a3d3-43d6-a3b3-fab5837b62f8"
+    }
+  ],
+  "inbox": "did:web:relay.example:users:mika",
+  "liked": "https://relay.example/group/01MAPV618Y06X4JTNE1TECC6GK",
+  "location": [
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:place/5479",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/place/5479",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "outbox": "https://gateway.example/user/xu/group/7b25561b-affd-434f-93fe-5cf079b009c0",
+  "preferredUsername": "lin",
+  "preview": [
+    "https://social.example/group/5479",
+    {
+      "type": "Document",
+      "id": "urn:uuid:e2f4133c-390c-4253-9561-0d80a73aa6f4",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/group/5479",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "published": "2021-10-11T17:58:13Z",
+  "replies": "https://relay.example/collection/5479",
+  "streams": "did:web:photos.example:users:dev",
+  "tag": "tag:calendar.example,2025:hashtag/5479",
+  "updated": "2022-02-09T18:05:00Z",
+  "vcard:hasFN": "Mika Balogun",
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Work",
+      "vcard:Pref"
+    ],
+    "vcard:street-address": "8386 Cedar Ave",
+    "vcard:locality": "Milford",
+    "vcard:region": "NY",
+    "vcard:country-name": "United States",
+    "vcard:postal-code": "12753"
+  },
+  "vcard:hasURL": "https://files.example/users/rio",
+  "vcard:hasOrganizationName": "Example Co.",
+  "upcomingEvents": "https://microblog.example/events/afRb1oIYWMGir2Z6DCyKo"
+}

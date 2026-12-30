@@ -1,0 +1,154 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://photos.example/join/3456",
+  "type": "Join",
+  "attachment": [
+    "https://objectstorage.example/objects/732da509-7348-45bc-84e1-27c339522fa1",
+    {
+      "type": "Note",
+      "id": "did:web:chat.example:users:sam",
+      "name": "compost"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/join/3456",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bcc": "https://chat.example/actor/01MFYVWYYSHC4WD760QFPFPM8F",
+  "bto": {
+    "type": "Link",
+    "href": "https://aggregator.example/objects/61aee939-4427-46f9-906a-6970be3607a3",
+    "mediaType": "text/plain"
+  },
+  "cc": [
+    {
+      "type": "Organization",
+      "id": "did:key:zM0BSgCV4OzAmIvwN8xt6J",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "rio",
+      "inbox": "https://microblog.example/user/sam/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://photos.example/objects/5aaea765-4bf2-434f-a7cd-b95b5da59602",
+      "name": "Nova Okafor",
+      "preferredUsername": "sam"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    "https://chat.example/objects/5ca87664-154b-435c-a06a-36e3fcaf8fef",
+    {
+      "type": "Link",
+      "href": "did:web:social.example:users:kai",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "endTime": "2026-07-25T13:26:25Z",
+  "generator": [
+    "https://calendar.example/objects/2f9d911e-7480-4885-ba5b-ac8ad15506ef",
+    {
+      "type": "Note",
+      "id": "https://chat.example/user/kai/note/54ac2562-1b26-4662-8981-34b75392135e",
+      "name": "polytunnel",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "instrument": [
+    "https://relay.example/join/3456",
+    {
+      "type": "Link",
+      "href": "https://relay.example/join/01GBM6TWTPDBVFZK6ZHGXSSQWM",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Kai's greenhouse"
+    },
+    {
+      "type": "Place",
+      "name": "Sam's allotment",
+      "latitude": 50.0455,
+      "longitude": -11.696
+    },
+    {
+      "type": "Place",
+      "name": "Lin's allotment",
+      "latitude": 20.8915,
+      "longitude": -18.0286,
+      "radius": 173.32,
+      "units": "miles"
+    },
+    {
+      "type": "Place",
+      "name": "Xu's allotment",
+      "latitude": 10.6486,
+      "longitude": 129.3668
+    }
+  ],
+  "mediaType": "text/plain",
+  "object": [
+    "https://photos.example/objects/b921767d-02e0-4f09-86b1-a25d347aac23",
+    "urn:uuid:99a760a1-d62a-4893-b6e7-a26c52a8065f"
+  ],
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://social.example/note/01GHACR4C578AECHG48DQYQT1X",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/objects/60fceb07-4aa7-4bae-8657-9bb10d3bb341",
+      "name": "greenhouse",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "result": [
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/2501",
+      "name": "greenhouse",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/join/3456",
+      "mediaType": "image/png"
+    }
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2024-05-09T05:16:01Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "target": {
+    "type": "Link",
+    "href": "https://aggregator.example/join/3456"
+  },
+  "updated": "2021-06-05T17:19:38Z",
+  "url": [
+    "https://chat.example/user/sam/join/3456",
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/1555daf6-fe41-44c3-9d84-937e65924f5a",
+      "attributedTo": {
+        "type": "Person",
+        "id": "tag:aggregator.example,2026:actor/9775",
+        "name": "Lin Mbeki",
+        "preferredUsername": "mika",
+        "inbox": "https://chat.example/user/mika/inbox"
+      },
+      "height": 1461,
+      "hreflang": "fr",
+      "mediaType": "video/mp4",
+      "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+      "width": 2313
+    }
+  ]
+}

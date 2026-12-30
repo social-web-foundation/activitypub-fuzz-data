@@ -1,0 +1,202 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://photos.example/relationship/2434",
+  "type": "Relationship",
+  "subject": {
+    "type": "Service",
+    "id": "https://social.example/actor/01PR8Q00P2QFKABBSPDGHABEY5",
+    "name": "Lin Mbeki",
+    "preferredUsername": "lin"
+  },
+  "relationship": "http://purl.org/vocab/relationship/friendOf",
+  "object": [
+    "urn:uuid:2aa75252-f07c-4a1f-851f-38fc73abf663",
+    {
+      "type": "Group",
+      "id": "https://calendar.example/user/sam/actor/2146",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "mika",
+      "inbox": "https://aggregator.example/user/quinn/inbox"
+    }
+  ],
+  "altitude": 32.8788,
+  "attachment": {
+    "type": "Link",
+    "href": "https://calendar.example/relationship/pJwIVEznbZYeLVDhQGL8Z",
+    "mediaType": "video/mp4",
+    "rel": "preview"
+  },
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://files.example/user/dev/actor/516a5b62-c2f8-440f-b9dd-96454799b3e5",
+      "name": "Nova Okafor",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:52a40978-03d3-4c13-ac04-72aa942e1a98",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:790cd1e5-6ab3-4587-89a0-658e9bfbf366",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:files.example:users:rio",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Organization",
+      "id": "did:web:calendar.example:users:kai",
+      "name": "Rio Balogun",
+      "preferredUsername": "sam",
+      "inbox": "https://photos.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/fdcf37c8-d96d-4f6d-a8dc-a70ab9df9209",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    }
+  ],
+  "contentMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "context": "did:plc:hh0q18DfrGvfszd8f1Vns",
+  "duration": "PT7H43M42S",
+  "generator": [
+    "https://photos.example/relationship/2434",
+    "https://relay.example/user/sam/relationship/7815a95b-07e0-431d-b5ec-87dd8c09acaf"
+  ],
+  "icon": [
+    "https://relay.example/media/yKw9CmrahusKB4P6VOdM1.jpg",
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/-r5jxuQ3Z2qDHZ4ZltTI0.jpg"
+    }
+  ],
+  "image": [
+    "https://social.example/media/Y9S29xD_M0teMy1CgqhC0.jpg",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/jSWlsECs9PtnNzOkYZqpw.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://chat.example/relationship/01KJ8F4WYYKE17W18G7A7ZSRN3",
+    "urn:uuid:73b49624-2d77-4a4c-9726-e74bf8cac92d",
+    "https://calendar.example/relationship/01GMW3NAWS8SSZ96YFBCP9NZ20"
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Dev's greenhouse"
+  },
+  "mediaType": "video/mp4",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "preview": [
+    "https://aggregator.example/user/kai/relationship/aca2ac20-63bf-4ebb-8e8c-a82ed613f675",
+    "https://relay.example/relationship/Q1fjfIwVzk40X3IfYm7L2",
+    "did:key:zp7bveotLx5WYDMI4Z86bG",
+    "https://microblog.example/relationship/01MWSD5TTXRNHB8H1Y6Q6FFSD2"
+  ],
+  "replies": "https://objectstorage.example/user/quinn/collection/2434",
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2025-04-09T10:21:50Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "urn:uuid:468fd3f0-e9a4-49ae-86c2-a86a6823bb55",
+      "name": "Quinn Balogun",
+      "attributedTo": {
+        "type": "Organization",
+        "id": "https://aggregator.example/actor/7808",
+        "name": "Rio Okonkwo",
+        "preferredUsername": "nova"
+      },
+      "hreflang": "fr",
+      "preview": [
+        "https://microblog.example/user/mika/mention/2434",
+        "https://photos.example/objects/e29fb0d4-b906-403e-8f3e-6c9a475e0ea9",
+        "https://files.example/user/quinn/mention/2132c9ff-5fc4-4be3-bf95-cd04ca6b2e12"
+      ]
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/quinn/hashtag/2434",
+      "name": "#vermiculture"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01PHRXHH14NMK1FD7MGRNDGV0E",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/lin/actor/930f0714-2708-4c6f-8bdc-d37ab3fef2d2",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:z269RCoU5K6oqBBFYBsJGB",
+      "rel": "alternate"
+    }
+  ],
+  "updated": "2023-01-11T16:05:14Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:9aafe1fb-0453-4cc3-8bc7-38b1db481831",
+      "attributedTo": "https://relay.example/user/ana/actor/3088",
+      "hreflang": "fr",
+      "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+      "preview": [
+        "https://relay.example/link/01N903WSYNXVGV8MPM76B2VPC9",
+        {
+          "type": "Page",
+          "id": "https://gateway.example/objects/0c27884d-8a01-45a9-83e3-8d3c79aaea69",
+          "content": "Compost turning day falls on the first Saturday of May."
+        }
+      ],
+      "rel": "did:key:zJvBKkNthIHSSM2WP2lihN"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/relationship/01NSPG4ZAR42R6RVZPBFJE1T8W",
+      "attributedTo": {
+        "type": "Service",
+        "id": "urn:uuid:de76f3ab-f685-4937-8f03-28371921dbe1",
+        "name": "Mika Dlamini",
+        "preferredUsername": "dev"
+      },
+      "hreflang": "de",
+      "mediaType": "audio/mpeg",
+      "preview": [
+        "urn:uuid:fb501fe2-cac7-45fe-b5ef-433deac50af6",
+        {
+          "type": "Link",
+          "href": "did:plc:rJSUA3RdxzwW9REfnSfgq",
+          "mediaType": "video/mp4"
+        }
+      ],
+      "width": 5887
+    }
+  ],
+  "networkTime": 9676396030066259099
+}

@@ -1,0 +1,113 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/a070"
+  ],
+  "id": "https://photos.example/user/mika/event/9116",
+  "type": "Event",
+  "altitude": -20.3084,
+  "audience": [
+    "urn:uuid:3f8d0944-33b1-4dfe-88f4-d553c6c95362",
+    {
+      "type": "Person",
+      "id": "urn:uuid:55efee8d-141d-4f60-b153-2f9fcfc704c4",
+      "name": "Xu Balogun",
+      "preferredUsername": "mika"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": {
+    "type": "Link",
+    "href": "https://chat.example/actor/01HBE2DKPYGVD8TMPCAKSBM331",
+    "mediaType": "image/jpeg",
+    "rel": "alternate"
+  },
+  "context": [
+    "https://chat.example/user/mika/event/9116",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/dev/event/9116",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "duration": "PT6H18M8S",
+  "endTime": "2019-02-12T02:27:22Z",
+  "generator": {
+    "type": "Link",
+    "href": "urn:uuid:d9034cc5-96fe-4476-abf4-3096c9b05fce",
+    "mediaType": "audio/mpeg"
+  },
+  "icon": {
+    "type": "Link",
+    "href": "https://files.example/media/7cZcXNXQcNtKc__a6nj2w.jpg"
+  },
+  "image": {
+    "type": "Link",
+    "href": "https://photos.example/media/tkpVCeUA72vOVc2xYhthh.jpg"
+  },
+  "inReplyTo": [
+    "https://objectstorage.example/objects/467cff07-ffbe-4809-9478-8ed07ee0a8d5",
+    {
+      "type": "Document",
+      "id": "tag:objectstorage.example,2024:note/5631",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "location": [
+    "https://relay.example/place/01MHJ5P1TFJ743BBB4644K3HHX",
+    {
+      "type": "Place",
+      "name": "Dev's greenhouse",
+      "latitude": 36.1895,
+      "longitude": -36.3284
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/sam/place/9116",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "mediaType": "text/html",
+  "name": "The collective votes on new plots every equinox.",
+  "preview": [
+    "https://microblog.example/event/9116",
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/01FSZC4FA97HTG782E44TJSX4F",
+      "name": "vermiculture",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "published": "2024-05-12T05:36:05Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://microblog.example/user/mika/collection/9116"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "updated": "2025-01-02T23:18:14Z",
+  "url": "https://objectstorage.example/event/l1wGLJddjzb5doHZh9HiI",
+  "orderedAttachment": [
+    "https://gateway.example/attachment/l8BIOviRq8GOWFpG2O5ss"
+  ],
+  "orderedTag": [
+    {
+      "type": "Mention",
+      "href": "https://objectstorage.example/user/kai/actor/8cef6458-622c-4547-b46d-c772a3a7c732",
+      "name": "Ana Dlamini",
+      "attributedTo": "https://microblog.example/actor/dNkpNLqJaLsG8_6125tLj",
+      "height": 4215,
+      "hreflang": "de",
+      "rel": "tag:files.example,2026:mention/9116"
+    },
+    {
+      "type": "Note",
+      "id": "https://files.example/user/mika/hashtag/52153876-d166-4180-9e0c-650882c7c3e2",
+      "name": "#vermiculture"
+    }
+  ]
+}

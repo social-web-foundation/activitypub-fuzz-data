@@ -1,0 +1,183 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "AddAction": "https://schema.org/AddAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/add/5307",
+  "type": [
+    "Add",
+    "AddAction"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://relay.example/user/quinn/actor/700",
+    "mediaType": "image/png"
+  },
+  "altitude": 24.708,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/add/5307",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/add/sV-Rk-FV6BhUV_98sA72_",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/quinn/add/748ae582-808e-47df-ae09-4ee66e846671"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/add/jyG-RUly7m_kc1uNx47e7"
+    }
+  ],
+  "bcc": [
+    "https://social.example/actor/AQENcIipb2Qp9PlHdBlBe",
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/01FHX50VDFD29XRP3AKEGEW4GC",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "lin"
+    }
+  ],
+  "bto": [
+    "https://objectstorage.example/objects/07480030-4d12-472b-a5cb-52f897cf5740",
+    {
+      "type": "Group",
+      "id": "https://microblog.example/user/ana/actor/712",
+      "name": "Dev Mbeki",
+      "preferredUsername": "ana",
+      "inbox": "https://objectstorage.example/user/ana/inbox"
+    }
+  ],
+  "cc": [
+    "urn:uuid:6e481086-2330-4bca-ac08-6cb036c38845",
+    {
+      "type": "Link",
+      "href": "urn:uuid:c79d3cfb-80a8-4c61-ab90-9f283000f0ba",
+      "rel": "webmention"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": {
+    "type": "Article",
+    "id": "tag:gateway.example,2024:note/1512",
+    "name": "gardening",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "duration": "PT8H58M13S",
+  "endTime": "2019-08-05T20:01:40Z",
+  "generator": [
+    "did:web:gateway.example:users:lin",
+    {
+      "type": "Article",
+      "id": "https://social.example/note/uIQ3jAP8TMaLJWsPvB7w6"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://files.example/media/vnpTWddsArtIkYygpWzt5.jpg",
+    "mediaType": "image/png"
+  },
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/7d8b43e2-8275-4461-9bec-8ec8bdd1de45",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/place/01GKG1FJP09C7H77ADJ8F2GHWD"
+    },
+    {
+      "type": "Link",
+      "href": "tag:social.example,2025:place/5307",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/place/01P97MZTA7V318HW7KHTDJYA35",
+      "mediaType": "text/html"
+    }
+  ],
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": [
+    "https://aggregator.example/user/quinn/add/7032ecf3-4231-4492-a4e8-417b39ac4fd6",
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/01MEP07JPQSKTQANDW988ZDMB1",
+      "name": "compost",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/3212cb9f-f1fe-4089-b852-b87f6aa1a8e9",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "origin": [
+    "tag:social.example,2026:add/5307",
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/wJXbHsZ23hEIXMOz8I7qM"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2025:add/5307",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "replies": "https://relay.example/user/kai/collection/5307",
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2023-09-11T08:50:45Z",
+  "summaryMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "tag": {
+    "type": "Note",
+    "id": "https://objectstorage.example/objects/939d7624-60ca-4394-b469-b465ba7ed4ae",
+    "name": "#gardening"
+  },
+  "to": "as:Public",
+  "updated": "2019-01-09T08:18:44Z",
+  "url": {
+    "type": "Link",
+    "href": "tag:relay.example,2025:add/5307",
+    "mediaType": "application/ld+json",
+    "nameMap": {
+      "mi": "The collective votes on new plots every equinox. (mi)",
+      "en": "The collective votes on new plots every equinox. (en)"
+    },
+    "preview": [
+      "https://microblog.example/link/5307",
+      {
+        "type": "Note",
+        "id": "did:web:calendar.example:users:mika"
+      },
+      {
+        "type": "Link",
+        "href": "tag:microblog.example,2024:link/5307",
+        "mediaType": "audio/mpeg"
+      }
+    ],
+    "rel": "did:key:zBx1lsQvs7GJkRPATlwjpA",
+    "width": 4941
+  },
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

@@ -1,0 +1,114 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/a070"
+  ],
+  "id": "https://photos.example/user/rio/event/ec07d2f5-e8a3-4d66-9757-f37fe2842537",
+  "type": "Event",
+  "attributedTo": [
+    "tag:aggregator.example,2024:actor/8452",
+    {
+      "type": "Service",
+      "id": "https://photos.example/actor/5539",
+      "name": "Lin Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/01KX2FY0PAE83YPRNT38MB6073"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Group",
+      "id": "did:plc:mj2LRF3ltAdat5up1pPYV",
+      "name": "Xu Dlamini",
+      "inbox": "https://chat.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/ana/actor/2210b3ae-cabb-49af-87ca-856b15487859",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": [
+    "tag:objectstorage.example,2024:actor/2786",
+    {
+      "type": "Link",
+      "href": "https://social.example/user/dev/actor/07fa6d1d-a344-4612-8326-55a6fa65a63d",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "contentMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "context": [
+    "https://aggregator.example/user/xu/event/8128",
+    {
+      "type": "Document",
+      "id": "did:web:gateway.example:users:ana",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "icon": [
+    "https://aggregator.example/media/vEKV-3VQ6r3X12ehQGMGY.jpg",
+    "https://aggregator.example/media/-Q0pyzhpf4wV2fWmmP1VA.jpg",
+    "https://calendar.example/media/oK-DxFwl5eSFSjYkv-1OW.jpg",
+    "https://calendar.example/media/YMtybkCTdM_BUJdkjO7f4.jpg"
+  ],
+  "image": [
+    "https://relay.example/media/hB09jISOcxu9lf070EzdZ.jpg",
+    "https://relay.example/media/VInJStWEgOtFFek0jm-Mg.jpg",
+    "https://gateway.example/media/OjvckKREzx8fmIyzZczOH.jpg",
+    "https://social.example/media/DEaTtXM3y5-tHlvxXUoJC.jpg"
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "https://aggregator.example/objects/9f42d5ba-03f8-40d1-a7fd-246de4d60884",
+    "name": "compost",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "location": [
+    "https://aggregator.example/user/mika/place/8128",
+    "did:web:social.example:users:nova",
+    "https://files.example/objects/870499cb-5dfd-4680-b3ba-2cf16cfba375"
+  ],
+  "nameMap": {
+    "mi": "The collective votes on new plots every equinox. (mi)",
+    "en": "The collective votes on new plots every equinox. (en)"
+  },
+  "preview": [
+    "did:web:aggregator.example:users:xu",
+    {
+      "type": "Page",
+      "id": "https://calendar.example/user/rio/note/11fab725-c466-4674-9641-c4c82dc7634c"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/event/ClAn_jeNs7VqC0RVljAEB",
+      "mediaType": "image/png"
+    }
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2022-08-27T17:56:38Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "updated": "2020-09-01T06:35:07Z",
+  "url": "did:web:microblog.example:users:kai",
+  "orderedAttachment": [
+    "https://files.example/attachment/S3gs5aVIwVzMYeQMy7wxA"
+  ],
+  "orderedTag": [
+    "https://social.example/user/ana/hashtag/5d85aa1a-be48-4db9-a095-453a9bf3ff90",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/rio/hashtag/d86339be-2b2f-4d9f-84fd-5311062c82f8",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ]
+}

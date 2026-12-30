@@ -1,0 +1,145 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ViewAction": "https://schema.org/ViewAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://relay.example/user/ana/view/731d2a80-78b4-42c9-91e4-5857aa333501",
+  "type": [
+    "View",
+    "ViewAction"
+  ],
+  "actor": [
+    "urn:uuid:0a4dfa93-dee3-4c61-8f43-231c518ae2d6",
+    {
+      "type": "Group",
+      "id": "urn:uuid:bc26a764-f197-4b50-b4e9-d1f664b9cc17",
+      "name": "Xu Dlamini",
+      "inbox": "https://microblog.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/8935",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "attachment": "https://aggregator.example/view/01NZ0R691NZF3DCT3511QM35EC",
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "did:web:social.example:users:nova",
+      "name": "Mika Okafor",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/HH8FKueVtPvxM8MFedSI2",
+      "name": "Ana Dlamini",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/DaUnzmyu4B7rQiERVkDDZ",
+      "name": "Lin Balogun",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Application",
+      "id": "did:web:social.example:users:rio",
+      "name": "Quinn Okafor"
+    }
+  ],
+  "bto": "as:Public",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT9H40M14S",
+  "endTime": "2023-03-05T10:08:46Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/view/01KTAC7RB7TXH65NEADYEBQ41R",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/rio/view/351340e3-60b0-4078-ba68-8a634423e0b1",
+      "rel": "canonical"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/ff4c56d8-fe4d-42a4-8fff-6bbd1337f7c1",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/view/6500",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:yn00iv1FoccllMv8rdrr6"
+    }
+  ],
+  "instrument": "did:web:aggregator.example:users:quinn",
+  "location": [
+    "https://photos.example/place/GQEePz2fUe1PrFHNn7gVy",
+    {
+      "type": "Place",
+      "name": "Xu's bench",
+      "latitude": 39.3587,
+      "longitude": 55.3087,
+      "radius": 487.93,
+      "units": "inches"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "origin": [
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/3483"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/sam/view/6500"
+    }
+  ],
+  "preview": [
+    "https://social.example/view/6500",
+    {
+      "type": "Page",
+      "id": "tag:chat.example,2026:note/3688",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:df7820f0-e777-4a06-91bd-675463b88203",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "target": "https://photos.example/objects/be102fe5-25c3-47f5-988e-2e74aa6306eb",
+  "to": [
+    "https://photos.example/objects/ba56166b-4614-4dbe-a682-9a4b9ff709d3",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/KaGDcIoX3mU4dZR7hlt0Y",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "url": "https://social.example/view/01HFSDYKP3C5KS9Y0FFQYCF78V",
+  "actionStatus": "https://schema.org/FailedActionStatus"
+}

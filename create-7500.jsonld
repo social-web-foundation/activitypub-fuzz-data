@@ -1,0 +1,213 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "https://microblog.example/objects/d3a2befe-6d59-439b-9692-6ae3d6618322",
+  "type": "Create",
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/dGuGv0C6V4--fDEzzTGpc",
+      "name": "Nova Balogun",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Person",
+      "id": "https://photos.example/actor/01JYF054AWZQ7JZKBXYANN59QW",
+      "name": "Kai Balogun",
+      "preferredUsername": "quinn",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    }
+  ],
+  "attachment": {
+    "type": "Article",
+    "id": "https://aggregator.example/note/01N85XNAMGKPZZ2SJ7BC5HZZ0T",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "attributedTo": [
+    "https://photos.example/actor/m0yecYQyZ6z4fxeL515Kk",
+    {
+      "type": "Group",
+      "id": "https://social.example/user/dev/actor/843d20c1-5e2f-4926-8558-3b937d7c449e",
+      "name": "Mika Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/quinn/actor/2281",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "audience": {
+    "type": "Service",
+    "id": "https://calendar.example/actor/901",
+    "name": "Quinn Balogun",
+    "inbox": "https://chat.example/user/rio/inbox"
+  },
+  "bcc": {
+    "type": "Link",
+    "href": "https://photos.example/actor/TQsM1W2XtatggtRmKdpQK",
+    "mediaType": "video/mp4",
+    "rel": "preview"
+  },
+  "bto": {
+    "type": "Person",
+    "id": "https://calendar.example/actor/01HKBEGR752X2EZHNHNW2J6JP3",
+    "name": "Quinn Mbeki"
+  },
+  "duration": "PT9H14M38S",
+  "endTime": "2023-03-04T00:01:19Z",
+  "generator": [
+    "https://objectstorage.example/user/lin/create/7500",
+    {
+      "type": "Link",
+      "href": "https://chat.example/create/01H5CYMTN4R4W4W7ARA0W1FPDR"
+    }
+  ],
+  "image": [
+    "https://calendar.example/media/8fZYR32CZIUMvcOjDjclX.jpg",
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/yGTfIxX4ZsBJHapsj0-QP.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/bEtAK8EN1DE6sXauPey98.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://social.example/create/7500",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/create/7500",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/dev/create/7500",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/ana/create/7500",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://files.example/user/dev/create/7500",
+    "mediaType": "text/html"
+  },
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    "urn:uuid:f089aaac-0674-4154-873c-0046d417028d",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/01Q02T2RY44KFAS6VH8JE68E5A",
+      "name": "vermiculture",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:create/7500",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "origin": "https://social.example/user/lin/create/e542a207-5a05-424c-899e-4591b5116488",
+  "published": "2022-11-20T10:46:37Z",
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/9c6360a8-e30a-4129-815c-012f3486daaa",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/create/7500",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/ana/create/f68d7cd3-560d-4a1e-879b-06bb4b72e5b5",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:086ea49c-1dcb-4830-9cf9-1e03a5f98e2f"
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2026-11-21T04:53:25Z",
+  "target": [
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/_GgNZBBAlC_KtlfLmL6Sg",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/create/01HAQHY6AMVQGNPE5H3E6DSAZN"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/nsdKCV938dvOCJIFHRFZk",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:relay.example:users:lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/b507378e-9734-43aa-a879-6c3ead3e67e6"
+    }
+  ],
+  "updated": "2020-01-26T23:06:32Z",
+  "url": {
+    "type": "Link",
+    "href": "https://files.example/user/xu/create/7500",
+    "attributedTo": [
+      {
+        "type": "Link",
+        "href": "https://calendar.example/actor/u-mqgbfNXAWJpw0IuyF6M",
+        "mediaType": "image/png"
+      },
+      {
+        "type": "Link",
+        "href": "https://relay.example/objects/796fd96f-19aa-4498-9c19-7188ef103974",
+        "mediaType": "text/html",
+        "rel": "enclosure"
+      },
+      {
+        "type": "Link",
+        "href": "https://calendar.example/actor/Xoh_QbyCJdZ3b81Nhi4jW",
+        "mediaType": "application/ld+json",
+        "rel": "enclosure"
+      },
+      {
+        "type": "Link",
+        "href": "tag:chat.example,2026:actor/6005",
+        "rel": "alternate"
+      }
+    ],
+    "height": 3488,
+    "preview": "https://relay.example/user/lin/link/7500",
+    "width": 5815
+  },
+  "networkTime": 5593741495410047207
+}

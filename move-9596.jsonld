@@ -1,0 +1,216 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "Action": "https://schema.org/Action",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://microblog.example/user/dev/move/0440090d-f6d4-4278-b684-e09e742da7f8",
+  "type": [
+    "Move",
+    "Action"
+  ],
+  "actor": [
+    "https://microblog.example/user/rio/actor/d9755c66-3e87-4fdc-b95e-67699272172c",
+    {
+      "type": "Service",
+      "id": "https://calendar.example/user/mika/actor/8f13bea8-d157-43c9-9cca-1642665520af",
+      "name": "Lin Mbeki",
+      "preferredUsername": "mika"
+    }
+  ],
+  "altitude": 38.9608,
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2026:move/9596",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:dev",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "attributedTo": "urn:uuid:3429a8f8-242c-4eb8-a7ff-6ee96c3be54b",
+  "audience": [
+    "urn:uuid:47c4d9de-484f-4f9c-8c35-06939bc35eb2",
+    "https://chat.example/user/rio/actor/4855",
+    "did:web:objectstorage.example:users:quinn",
+    "https://photos.example/objects/d103cb38-efb2-496d-a2e0-8a418f55f42b"
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/objects/d5adcf4d-e49b-405d-8e1a-052a549e54a3",
+      "name": "Mika Okafor",
+      "inbox": "https://gateway.example/user/kai/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://relay.example/user/mika/actor/2932",
+      "name": "Quinn Okafor",
+      "inbox": "https://microblog.example/user/ana/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/actor/01KDH0NX8Q5PEP9DHEWF98BV5X",
+      "name": "Ana Okafor",
+      "preferredUsername": "nova"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:rio",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2024:actor/4526",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/5pkW1IRYeVhQtzVjqs5PI",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "context": "https://gateway.example/user/mika/move/9596",
+  "duration": "PT6H29M16S",
+  "endTime": "2020-08-16T21:02:11Z",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/objects/73323878-babd-4dc2-81d2-6c44f3af3ad0"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/move/01GG76SP2JS5GA3W9KENJHHDD2"
+    }
+  ],
+  "instrument": [
+    "https://aggregator.example/user/kai/move/59f2749f-abb7-4564-b349-0dbfebd44138",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/move/01ESR9BHRD9J9Y8CQSQGW398SB",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    "tag:photos.example,2026:place/9596",
+    {
+      "type": "Place",
+      "name": "Sam's bench",
+      "latitude": -46.2734,
+      "longitude": -29.2806,
+      "radius": 161.85,
+      "units": "km"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/place/3ciLCgST2fd70fkQ82RiT",
+      "rel": "enclosure"
+    }
+  ],
+  "nameMap": {
+    "de": "Seedlings harden off in the cold frame until June. (de)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "object": [
+    {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:nova"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/b7963400-d1d2-4537-aa50-5c17fe176fed",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/move/9596",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/quinn/move/23eb7ed9-3af4-41e3-9024-c497b1f7d4fd",
+      "mediaType": "text/html"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Link",
+      "href": "did:key:zyFQn5Un6iKveDTfJ3nb8H",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/rio/move/4feea694-8d94-4027-8421-304949e41cc3",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/xu/move/b8ae2656-9a74-426a-aa2c-85418d2b55e1",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/move/2269b2e3-c42b-440e-af29-df3966abb9a0"
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "https://social.example/user/dev/move/9596",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/user/mika/collection/100fa9ca-40ce-4a49-92e1-c328dce55148"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/html"
+  },
+  "summaryMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "target": [
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2024:move/9596",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/move/9596"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:a4aa4a41-6a92-47c9-96f7-fbce2ebe6cb3"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2024-07-12T03:31:56Z",
+  "url": [
+    "https://gateway.example/move/01GHQWHMBQCGC71VMEG5AACH5W",
+    "tag:microblog.example,2026:move/9596",
+    "tag:objectstorage.example,2024:move/9596",
+    "https://objectstorage.example/user/xu/move/b04fab6b-9f73-4570-acce-7ad3dec05774"
+  ],
+  "actionStatus": "https://schema.org/CompletedActionStatus"
+}

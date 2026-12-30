@@ -1,0 +1,166 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7bad"
+  ],
+  "id": "https://microblog.example/user/mika/offer/4295",
+  "type": "Offer",
+  "actor": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/mika/actor/68cc5294-0fb9-4137-9e15-4319749821d4",
+    "mediaType": "image/png"
+  },
+  "altitude": 69.5845,
+  "attachment": {
+    "type": "Link",
+    "href": "https://chat.example/user/ana/offer/4295",
+    "mediaType": "audio/mpeg"
+  },
+  "bcc": "https://social.example/user/ana/actor/2402",
+  "bto": "as:Public",
+  "cc": [
+    "https://chat.example/objects/0f80bc77-bfb6-4275-acf3-9d770c086fdf",
+    {
+      "type": "Link",
+      "href": "did:key:zPIlcDQnZZDpkEwAm17G26"
+    }
+  ],
+  "endTime": "2024-06-03T23:11:42Z",
+  "generator": [
+    "https://gateway.example/offer/4295",
+    "https://objectstorage.example/user/quinn/offer/4295"
+  ],
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/media/y10GttCqIA9WOtjcd8IHO.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/USxYuYncEUftPakJQkcTJ.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/oOKn0oJFeT7L5-HwYBWo6.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/HfwIzz_UnYaFHV5Da8mMB.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://gateway.example/user/rio/offer/a7908bdd-a67f-48dc-a1d1-e39deb0bc485",
+    "https://social.example/objects/f325bfad-a59f-44f4-a2e3-7e12be55cc39",
+    "https://photos.example/offer/4295",
+    "https://objectstorage.example/offer/01HXMG50XCM8G9DHTESWH5C0B9"
+  ],
+  "location": [
+    "https://relay.example/user/mika/place/df27d5c2-0e4c-444b-b741-c55419a24842",
+    "tag:relay.example,2025:place/4295",
+    "https://aggregator.example/user/sam/place/4295"
+  ],
+  "name": "The collective votes on new plots every equinox.",
+  "origin": [
+    "urn:uuid:be1ec61e-d510-4048-ad4f-ac9399f13ac7",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/ana/note/9beafca8-a8a4-4a1d-902e-69ef0882eab4",
+      "name": "seedlings",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "replies": "did:key:zFleSvLxJDm0ZpXAGc4yv3",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://relay.example/objects/7a9723bc-9baa-4906-9ee9-3d92c481247d",
+      "name": "Dev Dlamini",
+      "attributedTo": [
+        {
+          "type": "Application",
+          "id": "https://aggregator.example/user/ana/actor/206bbdc9-d0f5-4325-941e-4d5475971ec3",
+          "name": "Rio Okonkwo"
+        },
+        {
+          "type": "Person",
+          "id": "did:plc:1Bs0Fj0M999QcOMDtaRfa",
+          "name": "Ana Okafor",
+          "preferredUsername": "xu"
+        },
+        {
+          "type": "Application",
+          "id": "https://photos.example/user/mika/actor/3699",
+          "name": "Dev Dlamini",
+          "preferredUsername": "xu",
+          "inbox": "https://aggregator.example/user/kai/inbox"
+        },
+        {
+          "type": "Group",
+          "id": "urn:uuid:fb882e1b-cc68-4b06-9506-2f2cd04f37c7",
+          "name": "Ana Mbeki",
+          "preferredUsername": "nova"
+        }
+      ],
+      "hreflang": "de",
+      "preview": [
+        "https://calendar.example/user/sam/mention/6363467e-0d98-4d09-84fd-2998ef1474e6",
+        {
+          "type": "Link",
+          "href": "https://aggregator.example/mention/4295"
+        }
+      ],
+      "rel": "https://social.example/user/rio/mention/10f188cb-4be3-473e-96b5-03aff52b53ed"
+    },
+    {
+      "type": "Mention",
+      "href": "tag:gateway.example,2024:actor/4967",
+      "name": "Sam Okafor",
+      "preview": [
+        {
+          "type": "Note",
+          "id": "did:web:social.example:users:mika",
+          "name": "orchard",
+          "content": "Compost turning day falls on the first Saturday of May."
+        },
+        {
+          "type": "Link",
+          "href": "https://aggregator.example/objects/dbacd4ca-e7fa-4b9e-9611-6eb75aa65e34",
+          "mediaType": "text/plain",
+          "rel": "enclosure"
+        }
+      ],
+      "rel": "https://microblog.example/user/quinn/mention/4295"
+    }
+  ],
+  "target": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/offer/01KA9W8CF7R4KDPKJYRVEZ416W",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/objects/5be72651-cd00-4929-9e87-2cb6a7d6c43b",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/873c16fc-cdf3-46f7-b5c1-db5561f05bc9",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:f6d73739-e356-4c84-a164-35defa78ca43",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "to": [
+    "tag:aggregator.example,2026:actor/1377",
+    "https://aggregator.example/actor/01MQ48PWW8DX6JZJQNJWDFCSD7"
+  ],
+  "updated": "2026-10-28T09:58:57Z",
+  "url": "https://photos.example/offer/01MY9GTCZT1Z3VWPQQQGV480Q0",
+  "undoActivity": "https://calendar.example/undo/Z481ORW2vxWvG9x0VAGGp"
+}

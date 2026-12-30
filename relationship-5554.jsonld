@@ -1,0 +1,121 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "id": "did:web:calendar.example:users:nova",
+  "type": "Relationship",
+  "subject": {
+    "type": "Person",
+    "id": "did:key:zIDFd387rORLROBh2YCHBZ",
+    "name": "Ana Dlamini"
+  },
+  "relationship": "http://purl.org/vocab/relationship/colleagueOf",
+  "object": [
+    "urn:uuid:28ba0cf1-9ab4-418e-9c3e-2190df2e0f46",
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/actor/m3-DWsCDem10QyjYSSWT-",
+      "name": "Rio Balogun",
+      "preferredUsername": "nova"
+    }
+  ],
+  "attachment": [
+    "https://calendar.example/objects/ff76e8c3-3401-4368-967c-72531c761b31",
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/IeErB1T-IyUrOI_X_lXy_",
+      "name": "seedlings"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/relationship/5554",
+      "mediaType": "image/png"
+    }
+  ],
+  "attributedTo": [
+    "https://microblog.example/user/mika/actor/3275",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01F73VP4J3WY7SBB6NPWG7X6YT",
+      "mediaType": "text/html"
+    }
+  ],
+  "audience": "urn:uuid:cdb47081-4deb-45ad-87a3-5e79919c594a",
+  "bcc": [
+    "https://photos.example/objects/646b69c7-f03f-43df-ac40-6521bf2b8f41",
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/99773ac7-f503-46a3-a758-d5377e05e0ad",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "bto": [
+    "urn:uuid:25b984b2-e543-44ed-8089-1417e903d00d",
+    {
+      "type": "Organization",
+      "id": "https://files.example/actor/5350",
+      "name": "Ana Okafor",
+      "preferredUsername": "sam",
+      "inbox": "https://gateway.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e24d1c3e-03d5-4990-807a-f8065ca7414b",
+      "mediaType": "text/plain"
+    }
+  ],
+  "cc": {
+    "type": "Link",
+    "href": "https://chat.example/actor/488",
+    "mediaType": "image/png",
+    "rel": "webmention"
+  },
+  "duration": "PT9H21M20S",
+  "generator": "tag:objectstorage.example,2025:relationship/5554",
+  "icon": [
+    "https://calendar.example/media/8zRxomMY1Ex-IGCCdI1zk.jpg",
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/hhZc_nW7VhdfiSMdKtvCd.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "tag:calendar.example,2025:relationship/5554",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/relationship/01NEEX24CK79TYH70QT5GR7Y20",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "tag:files.example,2024:place/5554",
+    "mediaType": "image/png"
+  },
+  "mediaType": "video/mp4",
+  "replies": "https://social.example/collection/FJelz8okLDfw-vCml7tTk",
+  "tag": "https://calendar.example/hashtag/iks-VDcRycN7lYfx8Wv3g",
+  "to": [
+    "https://aggregator.example/user/nova/actor/2536",
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/01FYD100KTY6ZFDRJRKDBTJS08",
+      "name": "Rio Dlamini"
+    }
+  ],
+  "url": {
+    "type": "Link",
+    "href": "https://microblog.example/user/nova/relationship/dbed9d0c-336a-4aee-939e-dfdadfd2aee8",
+    "attributedTo": {
+      "type": "Application",
+      "id": "https://microblog.example/actor/PO52A4dIgj3kyG56Cq6w9",
+      "name": "Kai Balogun"
+    },
+    "height": 6732,
+    "hreflang": "mi",
+    "rel": "https://calendar.example/link/OlMcaUtSbc6fnS0kfABsa"
+  },
+  "networkTime": 8951707361198457712
+}

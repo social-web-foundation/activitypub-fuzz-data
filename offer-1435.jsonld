@@ -1,0 +1,158 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "type": [
+    "Offer",
+    "Activity"
+  ],
+  "actor": {
+    "type": "Link",
+    "href": "https://photos.example/actor/01NQGZQV91PP7WY8QQ9X8DDD81",
+    "mediaType": "image/png"
+  },
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "https://files.example/note/01Q5Y47NB53VJWFR1MKAET2CZ5",
+      "name": "greenhouse",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/offer/01JZGM0NX2FH1TXFB57EMGPTD8",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "attributedTo": {
+    "type": "Service",
+    "id": "did:web:gateway.example:users:mika",
+    "name": "Kai Okonkwo"
+  },
+  "cc": {
+    "type": "Link",
+    "href": "https://chat.example/actor/AguzX4qrVowRgSum07gEv",
+    "mediaType": "image/jpeg",
+    "rel": "preview"
+  },
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/mika/offer/1435"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/sam/offer/1435",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "tag:relay.example,2026:offer/1435",
+      "mediaType": "image/png"
+    }
+  ],
+  "duration": "PT9H22M1S",
+  "endTime": "2022-01-05T19:09:08Z",
+  "generator": [
+    "urn:uuid:ea89286f-2d72-45ab-a1cf-b5b27777ad61",
+    "tag:calendar.example,2024:offer/1435",
+    "https://files.example/offer/1435",
+    "urn:uuid:f8fd281a-f1da-4ddf-99da-4e99731a7a78"
+  ],
+  "inReplyTo": [
+    "https://calendar.example/offer/gNIsl-Jsc9wbs0VeDQCyF",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/01M5FTZS6ZDNXGS93BYF1D4ZM8",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/f99e2934-67f7-4e5f-83b4-034238d071d9",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    }
+  ],
+  "instrument": {
+    "type": "Link",
+    "href": "https://chat.example/offer/1435",
+    "mediaType": "audio/mpeg",
+    "rel": "preview"
+  },
+  "location": "https://social.example/place/1435",
+  "mediaType": "application/ld+json",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "object": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/offer/1435",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/dev/offer/cd346839-91dd-4b8b-9490-67c560db1985",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:0a2ea058-0556-41e4-9ce7-0d3289c03675"
+    },
+    {
+      "type": "Article",
+      "id": "https://photos.example/user/ana/note/5439",
+      "name": "gardening",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Note",
+      "id": "did:key:zwpg2msSttIggABcFof0KM",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "published": "2026-11-14T07:43:45Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://social.example/collection/1435"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-03-15T19:13:27Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    "https://social.example/objects/ac18eb5c-f7e5-4332-87a4-11b80240f83e",
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/29136654-6fcb-4407-9500-3983b96c2cce",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    }
+  ],
+  "target": [
+    "tag:calendar.example,2025:offer/1435",
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/pKorbO54pZ68yT2SYUZki"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/kai/offer/23ac3ce9-07cb-4b83-b3a9-47984b3e6c5f",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/ldVMuWKZkaxBsfCkdYEA7"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "updated": "2021-09-02T19:34:27Z"
+}

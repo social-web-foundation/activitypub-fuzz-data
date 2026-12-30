@@ -1,0 +1,115 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/336f"
+  ],
+  "id": "https://gateway.example/document/B-wAChqnXl-vqQ8sZrLvT",
+  "type": "Document",
+  "altitude": 33.2894,
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/nova/actor/7600",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zJtGaNFRuqvhb2ZePOY4sQ",
+      "rel": "enclosure"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Group",
+      "id": "urn:uuid:9a54d0be-e1d0-496b-ad7f-9459b3a98d27",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "kai",
+      "inbox": "https://relay.example/user/dev/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/actor/4238",
+      "name": "Kai Balogun",
+      "preferredUsername": "kai"
+    }
+  ],
+  "cc": {
+    "type": "Group",
+    "id": "https://objectstorage.example/user/kai/actor/21ae5de4-6bcc-4020-ae65-ce217d4910dc",
+    "name": "Ana Okonkwo",
+    "preferredUsername": "nova"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "https://aggregator.example/document/fnWO0Uc3DjeUG14LzrLkE",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/note/WdrS7494VENRI2kD7BQgP",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/document/_8mHQVVDfZINNwMk-1dLX",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "endTime": "2025-10-19T01:10:46Z",
+  "generator": [
+    "https://social.example/user/sam/document/3707",
+    "https://relay.example/user/mika/document/99e46354-22c2-4b38-8b43-0730a66a31ed",
+    "https://aggregator.example/user/kai/document/3707"
+  ],
+  "icon": [
+    "https://gateway.example/media/bpcOOYdboxW6xog2sWn4p.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/sLEGmfW6tnUbf6F8aabK0.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/shnACN2NNRc1-RPD9XSMf.jpg"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://files.example/media/P7c6OVoYws_dzP6HfmR2e.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://chat.example/document/01F69T6CQ6VBM27XXBKGBDHTKJ"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/document/3707",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "location": "https://gateway.example/place/01MMMZFYBR2FMEQHFGFTSA2BX8",
+  "mediaType": "text/plain",
+  "published": "2024-01-26T18:22:42Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/collection/3707"
+  },
+  "startTime": "2020-02-19T07:54:38Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "to": [
+    "https://files.example/actor/8663",
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2025:actor/3779",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "updated": "2021-12-11T06:07:52Z",
+  "coauthors": [
+    {
+      "id": "https://photos.example/authorizations/Y9nv8RCs1oKd0GOmmWLaz"
+    }
+  ]
+}

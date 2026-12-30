@@ -1,0 +1,138 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/4f18"
+  ],
+  "type": "Relationship",
+  "subject": {
+    "type": "Link",
+    "href": "https://relay.example/user/xu/actor/c63681a5-d8f0-4b37-89f6-d20a1fc2af81",
+    "mediaType": "application/ld+json",
+    "rel": "enclosure"
+  },
+  "relationship": "http://purl.org/vocab/relationship/friendOf",
+  "object": [
+    "https://relay.example/user/mika/actor/152",
+    {
+      "type": "Service",
+      "id": "urn:uuid:6cb3c0e5-1779-47e8-ae48-a05974bb75ad",
+      "name": "Nova Okafor"
+    }
+  ],
+  "altitude": 22.3462,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "did:key:zIB9JL9vaVIeF1VeD9Cb6C",
+      "name": "seedlings",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "did:key:z0TOKcaiLLkK1oBnOn4QFv",
+      "mediaType": "text/plain"
+    }
+  ],
+  "attributedTo": [
+    "https://social.example/user/quinn/actor/7463",
+    {
+      "type": "Application",
+      "id": "https://files.example/objects/4b083ae7-1a61-4cef-ba54-ab563d5a35d5",
+      "name": "Nova Dlamini",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/quinn/actor/d264eb98-b870-40d5-9910-7130655b09d6",
+      "rel": "webmention"
+    }
+  ],
+  "audience": [
+    "tag:relay.example,2026:actor/104",
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01EXWT7MVAVPWNNF5H21GSYCAM",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "bto": {
+    "type": "Application",
+    "id": "did:key:zQd9AZ0L6jMu4yhNCaByWy",
+    "name": "Ana Dlamini",
+    "preferredUsername": "mika",
+    "inbox": "https://relay.example/user/lin/inbox"
+  },
+  "cc": "as:Public",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": "https://gateway.example/relationship/01PFBTPMD052T67A74ESEAX0DR",
+  "duration": "PT1H19M6S",
+  "endTime": "2020-08-05T04:20:50Z",
+  "generator": [
+    "did:key:zkWXAcVP3ADy2YVaBknTyc",
+    {
+      "type": "Link",
+      "href": "did:plc:SIX9td42dO9JA2UeT8iNv"
+    }
+  ],
+  "icon": [
+    "https://photos.example/media/yHjnpUQLyQwlSBdK6Ix2N.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/dKFILxTERFPmei2_RvnZ7.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Note",
+    "id": "https://aggregator.example/note/7833",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "mediaType": "image/png",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "preview": [
+    "https://social.example/user/lin/relationship/5e0e825d-4e60-4a5a-be47-be4ecc3c14f2",
+    {
+      "type": "Link",
+      "href": "did:web:calendar.example:users:rio",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/user/mika/collection/4514"
+  },
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2025-06-27T10:03:21Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "to": [
+    "tag:relay.example,2025:actor/2661",
+    {
+      "type": "Service",
+      "id": "https://microblog.example/user/xu/actor/1509",
+      "name": "Ana Mbeki",
+      "inbox": "https://chat.example/user/nova/inbox"
+    }
+  ],
+  "url": {
+    "type": "Link",
+    "href": "https://chat.example/relationship/F1atiSYSD5Z0UX98CaEiI",
+    "nameMap": {
+      "fr": "The collective votes on new plots every equinox. (fr)",
+      "ga": "The collective votes on new plots every equinox. (ga)"
+    },
+    "preview": [
+      "https://calendar.example/link/01NA296T5Q3D23HK1YA2XTKZKZ",
+      {
+        "type": "Document",
+        "id": "https://chat.example/note/01GJEK2J2TADHJ1V4RYHWH99EB",
+        "content": "A rooftop garden feeds the office through the winter."
+      }
+    ],
+    "rel": "tag:gateway.example,2026:link/4514"
+  },
+  "networkTime": 11829531591945034310
+}

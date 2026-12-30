@@ -1,0 +1,175 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "DislikeAction": "https://schema.org/DislikeAction",
+      "actionStatus": {
+        "@id": "https://schema.org/actionStatus",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "https://calendar.example/user/dev/dislike/24a3179c-9b28-4737-a3ee-f4d74b38e3e9",
+  "type": [
+    "Dislike",
+    "Activity",
+    "DislikeAction"
+  ],
+  "actor": [
+    "https://gateway.example/objects/972f7464-e4c3-4637-92d7-fa8aeb90c52a",
+    {
+      "type": "Person",
+      "id": "https://gateway.example/objects/7eb5cddb-7bcd-42df-95ff-8d37482d42e1",
+      "name": "Quinn Okonkwo"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/dislike/BhOeP0-w6gITG5eOiYe2Z",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/xu/dislike/1754e05a-8595-4f11-b837-7180f322a702",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Person",
+      "id": "https://gateway.example/actor/5240",
+      "name": "Sam Balogun",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Person",
+      "id": "did:web:microblog.example:users:quinn",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/9981",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Service",
+      "id": "https://files.example/objects/7241d4ae-1bd0-4e3e-b9c1-2692d82669f8",
+      "name": "Nova Mbeki",
+      "inbox": "https://calendar.example/user/sam/inbox"
+    }
+  ],
+  "bto": {
+    "type": "Organization",
+    "id": "https://aggregator.example/actor/01NHEH5MX5FKHTWS0FSVBWTJP6",
+    "name": "Dev Okafor"
+  },
+  "cc": {
+    "type": "Link",
+    "href": "did:web:gateway.example:users:sam",
+    "mediaType": "text/html"
+  },
+  "contentMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "duration": "PT2H11M9S",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/o6zFfAaBL-1bV8JF35yM8.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/DYOMrrD3-iS0OF1DNz0Sp.jpg"
+    }
+  ],
+  "image": [
+    "https://aggregator.example/media/RrXc9Y1xO6IpqMFlSomB2.jpg",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/J9-1S47Cm89wCVYgduJVW.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://aggregator.example/dislike/PYuOB9my7OCyFCi9IIiCs",
+    {
+      "type": "Note",
+      "id": "did:key:zHEQBEFLSiy9hAHWW22R6b"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Mika's allotment"
+    },
+    {
+      "type": "Place",
+      "name": "Mika's allotment"
+    },
+    {
+      "type": "Place",
+      "name": "Sam's bench",
+      "radius": 67.56,
+      "units": "miles"
+    },
+    {
+      "type": "Place",
+      "name": "Nova's allotment"
+    }
+  ],
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "object": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/lin/note/6c582d08-49d5-4d49-8794-485f1f0b6ee9"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:dislike/8438",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "preview": [
+    "tag:photos.example,2026:dislike/8438",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/objects/499cfeb3-823c-4e2f-a127-1455e3497e67",
+      "name": "greenhouse",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/dislike/01N24RGZGCBAANDWRJ3BF7RCHR",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "did:web:photos.example:users:lin"
+  },
+  "startTime": "2024-01-14T16:08:15Z",
+  "target": [
+    "https://gateway.example/dislike/5ab1Ds4DuGeR7pDWVvwD9",
+    "https://aggregator.example/dislike/8438"
+  ],
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/7645",
+      "name": "Dev Okonkwo",
+      "inbox": "https://aggregator.example/user/sam/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2025:actor/331",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "updated": "2024-12-09T11:14:04Z",
+  "actionStatus": "https://schema.org/PotentialActionStatus"
+}

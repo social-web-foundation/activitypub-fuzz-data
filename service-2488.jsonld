@@ -1,0 +1,131 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://purl.archive.org/miscellany",
+    "https://w3id.org/fep/7628",
+    {
+      "as": "https://www.w3.org/ns/activitystreams#",
+      "as:movedTo": {
+        "@id": "https://www.w3.org/ns/activitystreams#movedTo",
+        "@type": "@id"
+      },
+      "fep7628": "https://w3id.org/fep/7628#",
+      "fep7628:movedTo": {
+        "@id": "https://w3id.org/fep/7628#movedTo",
+        "@type": "@id"
+      }
+    }
+  ],
+  "id": "tag:social.example,2025:service/2488",
+  "type": "Service",
+  "attachment": [
+    "https://gateway.example/service/01GVS7CEYG5WEY1ZAZ3A3B0XSM",
+    {
+      "type": "Page",
+      "id": "https://relay.example/objects/4cdb8f19-caed-4d53-933d-154eda29b119",
+      "name": "apiary",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "audience": {
+    "type": "Organization",
+    "id": "https://chat.example/actor/01HJY9PV7FZT29V24RFY24DRNG",
+    "name": "Ana Okonkwo",
+    "inbox": "https://aggregator.example/user/rio/inbox"
+  },
+  "bcc": [
+    {
+      "type": "Application",
+      "id": "urn:uuid:eef14287-58be-4822-8874-1445ba205b10",
+      "name": "Kai Dlamini",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:CKHQsGbmVPQ27UMUMSUge",
+      "mediaType": "text/html"
+    }
+  ],
+  "bto": [
+    "https://aggregator.example/actor/3594",
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/2804",
+      "name": "Dev Mbeki",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2025:actor/3540",
+      "mediaType": "text/plain"
+    }
+  ],
+  "cc": [
+    "https://chat.example/actor/8613",
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/dBVtl_AEk1vaRI7HbXg3z",
+      "name": "Sam Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://objectstorage.example/user/dev/inbox"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/user/xu/note/fd630f31-aa6a-49c8-8577-9811f826c60c",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/service/2488",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "duration": "PT5H10M12S",
+  "endTime": "2020-08-19T18:27:51Z",
+  "icon": [
+    "https://files.example/media/W_O70s7VbZVyEd5oznxS2.jpg",
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/cQoFvbJE772_mXs9mMIrz.jpg"
+    }
+  ],
+  "image": [
+    "https://microblog.example/media/GifxzTD4Fp8tp8ktbJF-_.jpg",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/8BysF3oZgGgNFgt2IsYr2.jpg"
+    }
+  ],
+  "liked": "https://objectstorage.example/objects/500d3b41-7a94-49a5-a808-0a3661ae46f8",
+  "likes": "did:web:photos.example:users:sam",
+  "location": {
+    "type": "Link",
+    "href": "https://objectstorage.example/place/01KAAE6KNCGNPKC9CR1B27SDQT",
+    "mediaType": "application/ld+json",
+    "rel": "preview"
+  },
+  "mediaType": "audio/mpeg",
+  "outbox": "https://files.example/service/01PACPNJF0480MW8RWDR0M1WQN",
+  "published": "2024-08-25T09:55:56Z",
+  "replies": "tag:social.example,2025:collection/2488",
+  "shares": "https://social.example/service/01HZRJHB49J8800GHPKX5XWBD0",
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/markdown"
+  },
+  "streams": "tag:relay.example,2026:service/2488",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "to": {
+    "type": "Organization",
+    "id": "https://gateway.example/objects/091cbb6d-8b30-43b4-ad89-d8fc4d2d5d94",
+    "name": "Nova Okonkwo"
+  },
+  "updated": "2026-06-21T23:37:50Z",
+  "manuallyApprovesFollowers": true,
+  "as:movedTo": "https://objectstorage.example/actors/kVQVHxhhjdJJfNtNi2zSr",
+  "fep7628:movedTo": "https://objectstorage.example/actors/kVQVHxhhjdJJfNtNi2zSr"
+}

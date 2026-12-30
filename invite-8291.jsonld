@@ -1,0 +1,212 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "id": "https://aggregator.example/user/kai/invite/0e8db725-7f95-4cb6-b597-1ad7ea84b82e",
+  "type": [
+    "Invite",
+    "Offer"
+  ],
+  "actor": [
+    {
+      "type": "Person",
+      "id": "https://relay.example/actor/3928",
+      "name": "Rio Okafor",
+      "preferredUsername": "nova"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/yz4oDX_LlMd_34mWVzQ4N",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "attachment": {
+    "type": "Link",
+    "href": "urn:uuid:d87ceffc-f911-4be5-9b34-a09fd6c55274",
+    "mediaType": "audio/mpeg"
+  },
+  "audience": [
+    "https://photos.example/objects/c8d2c2d6-1710-4797-a16d-38b2b1651b60",
+    {
+      "type": "Service",
+      "id": "did:key:zOQlGFF87eDaNwDsvJuyUa",
+      "name": "Rio Balogun"
+    }
+  ],
+  "bcc": [
+    "https://objectstorage.example/actor/3354",
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/1182",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "xu",
+      "inbox": "https://objectstorage.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/b2734d77-8207-4501-8d71-2f769df6809d",
+      "mediaType": "text/plain"
+    }
+  ],
+  "bto": [
+    "https://relay.example/actor/qNKIwVnBnXekgHkFwDS9P",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/actor/429c3ed8-ca5b-4ac4-ace1-44baf04e74a5",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "duration": "PT10H54M45S",
+  "endTime": "2025-12-01T16:34:05Z",
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:invite/8291"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:39b3bb29-3bea-430b-adcf-ffab10f8e78d",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/e41c8a3e-ce95-4ffa-b835-def7c8729f8b",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:calendar.example,2026:invite/8291",
+      "mediaType": "image/jpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/invite/XjOHNeCStnQNTSUtabOS5",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/invite/Po-CDA1OFUrft_XDc3qIX",
+      "mediaType": "text/html",
+      "rel": "webmention"
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:411a46f8-b717-4333-93e2-196891cde015",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/kai/place/893cfba1-cc5c-427b-af70-5846ba69c92a",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/place/7YZa3yg_rOEyPk97QMDab",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/place/01J5F7SWFK1SWQDMJ4MFHZN0FX",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "object": "https://relay.example/objects/fa04ba47-44dc-4938-b139-30b75e869acc",
+  "origin": [
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/hvy_aqyoYBc7BoioiLcvH",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/invite/01MADMZE28GYKWCM4Q321SGAV9",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "preview": "https://social.example/invite/IHXKXgRL8IYJlM0oQ9h-0",
+  "replies": "https://aggregator.example/collection/8291",
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/quinn/invite/8291",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/ana/invite/0d3a52c6-1b23-45c1-b7c4-f73bf8556df9",
+      "mediaType": "audio/mpeg",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:LN5RHE9nzAJ5E87UpmxOw",
+      "mediaType": "text/plain",
+      "rel": "webmention"
+    }
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": {
+    "type": "Note",
+    "id": "https://photos.example/objects/4497d08d-b2fd-431e-8700-c3ca043ab189",
+    "name": "#compost"
+  },
+  "target": [
+    {
+      "type": "Note",
+      "id": "https://files.example/objects/0a42e61f-fdd5-403f-a602-aa656d172f30",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/01PEDQJF2Q488TQ9WTZXE6NVE8",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/user/quinn/note/5cb757a4-b18f-4b05-a95b-85af176a38e8",
+      "name": "greenhouse",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "https://social.example/objects/798f3842-e832-4c11-b0a4-707fa13ec374",
+      "name": "compost"
+    }
+  ],
+  "to": [
+    "https://relay.example/user/rio/actor/3188",
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ],
+  "url": [
+    "https://microblog.example/invite/n0f9dBD9lj9SNNFCMJ9gZ",
+    {
+      "type": "Link",
+      "href": "did:key:z0j3MA24v8YdAQq4kNj1YB",
+      "hreflang": "fr",
+      "name": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ]
+}

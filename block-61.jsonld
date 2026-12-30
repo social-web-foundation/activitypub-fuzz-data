@@ -1,0 +1,107 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/7502"
+  ],
+  "type": "Block",
+  "actor": [
+    "urn:uuid:1b789252-7f9b-422a-a1da-01916068c768",
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/b9qeTu8E_WeXSEJW5l-nW",
+      "name": "Quinn Okafor",
+      "preferredUsername": "sam"
+    }
+  ],
+  "attachment": {
+    "type": "Link",
+    "href": "https://calendar.example/block/61",
+    "mediaType": "video/mp4",
+    "rel": "enclosure"
+  },
+  "attributedTo": "https://gateway.example/actor/4744",
+  "audience": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/mika/actor/9021"
+  },
+  "bcc": [
+    "https://social.example/user/dev/actor/a051f1a3-97ca-4a30-8032-a3a84e8c79af",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/rio/actor/107cef5f-0e5e-468c-a1e3-ef9e6eb2cea1",
+      "rel": "canonical"
+    }
+  ],
+  "bto": "did:plc:vc11QUO3fDRaS6gVer4T8",
+  "cc": [
+    {
+      "type": "Application",
+      "id": "did:web:chat.example:users:mika",
+      "name": "Lin Dlamini",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01H072RCW56P5BF2C2CF0NS80P"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": {
+    "type": "Link",
+    "href": "https://relay.example/user/dev/block/61",
+    "mediaType": "text/plain",
+    "rel": "canonical"
+  },
+  "duration": "PT4H20M5S",
+  "generator": {
+    "type": "Link",
+    "href": "did:plc:2ldO0sxemdt1VAi1K8zu9",
+    "mediaType": "application/ld+json",
+    "rel": "alternate"
+  },
+  "inReplyTo": "https://files.example/user/ana/block/5a180299-001c-4dc5-afb5-99654a139342",
+  "instrument": [
+    "https://calendar.example/block/JAcxusAxfqWpUe7HgiNml",
+    "tag:photos.example,2025:block/61"
+  ],
+  "location": [
+    "https://files.example/place/61",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/xu/place/20a42ef1-f310-4224-b45a-5d7fd5804121",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "object": "https://chat.example/user/rio/block/da415d6f-22f6-4376-b039-12e0940328b1",
+  "origin": "urn:uuid:59ed8368-3a33-449b-ba69-1d825e7d4224",
+  "published": "2020-06-21T19:44:31Z",
+  "replies": "did:key:zlZBPBo04MKaHQWDoC5IU6",
+  "result": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/F_kePKeEERFeFfKBBL-dA"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/block/d5346f6b-24d9-41ea-8f89-9e402749f1dc",
+      "mediaType": "image/png",
+      "rel": "webmention"
+    }
+  ],
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": {
+    "type": "Note",
+    "id": "did:plc:faMvwHxdXx6kJemFPir6G",
+    "name": "#gardening"
+  },
+  "to": [
+    {
+      "type": "Service",
+      "id": "https://relay.example/user/mika/actor/9038",
+      "name": "Xu Mbeki",
+      "inbox": "https://photos.example/user/quinn/inbox"
+    },
+    "http://www.w3.org/ns/auth/acl#AuthenticatedAgent"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/fep/2fa1"
+  ],
+  "id": "https://aggregator.example/document/01JCCEMZRCQEYSCTTM2GY5QGH4",
+  "type": "Document",
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://files.example/user/rio/document/691",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "tag:gateway.example,2025:document/691",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/xu/document/78d76992-e7a3-403f-8a42-34f0e6970a3a"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/document/MU50zBvPxw3X3EGFCYS4Z"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01PKSNRXQ1TC6TT6WBJBFPGS0G",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/6Lp1--9izD4flThMZpUVL",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": "https://relay.example/user/ana/actor/7959",
+  "cc": [
+    "did:plc:4aFR1Q5WLvHCmA5UaGuRY",
+    {
+      "type": "Person",
+      "id": "https://relay.example/objects/1cb18e40-6e4f-4ea1-a675-5af1ca1b257c",
+      "name": "Quinn Balogun",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/7307"
+    }
+  ],
+  "context": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:38ec4270-ebd8-4c53-8d6b-a4259693e494",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/document/01MG0P9585QCKCAJH7YCVGHR08",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:43fee4c4-dcc2-4bcb-a02f-1deb6b3eae7c",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT11H39M34S",
+  "endTime": "2026-07-21T11:53:20Z",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:ede277fd-7d8c-4abc-85de-c76ae35b1f39",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:22689ae2-54e0-4174-b26a-aa54739d05ca",
+      "name": "polytunnel",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Rio's garden",
+    "latitude": -56.9007,
+    "longitude": -155.0677
+  },
+  "mediaType": "image/png",
+  "preview": [
+    "https://photos.example/objects/565b5816-e964-4f48-bf1c-d3e69478aa0e",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/document/01JJW9D1BFZCC1GDWX224WXG7M",
+      "rel": "preview"
+    }
+  ],
+  "published": "2020-05-13T20:35:46Z",
+  "replies": "https://gateway.example/user/nova/collection/365d7611-76a9-4719-a4d0-db2e5d6fe0a2",
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2023-01-25T03:50:45Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    "https://chat.example/hashtag/BszfRQqiNBCgGTZMw88Cr",
+    {
+      "type": "Category",
+      "id": "https://aggregator.example/categories/gardening",
+      "name": "Gardening",
+      "inScheme": "https://w3id.org/fep/2fa1#Topic"
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/objects/034d3145-76d7-4d66-9777-be659bac48ee",
+      "name": "Kai Okonkwo"
+    },
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/1560",
+      "name": "Nova Mbeki",
+      "preferredUsername": "sam"
+    }
+  ],
+  "updated": "2022-10-02T13:08:44Z",
+  "url": "tag:microblog.example,2026:document/691"
+}
