@@ -1,0 +1,103 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://social.example/objects/fe315a49-a10f-495c-8ef5-f2e23ee64ffe",
+  "type": "Move",
+  "actor": "https://social.example/user/sam/actor/3567",
+  "attachment": [
+    "https://social.example/objects/beda42c1-e0c4-4cee-b68d-b0f4a62d275f",
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/quinn/note/2807"
+    }
+  ],
+  "audience": "https://aggregator.example/user/mika/actor/6585",
+  "bcc": {
+    "type": "Group",
+    "id": "https://social.example/objects/b73dad40-5ec9-4c4b-9530-5f217c12c54e",
+    "name": "Ana Dlamini",
+    "preferredUsername": "nova"
+  },
+  "bto": [
+    "https://photos.example/objects/a7866090-b305-455e-96de-84e42e3d27b7",
+    {
+      "type": "Service",
+      "id": "https://microblog.example/objects/57bb276a-dbeb-4a6e-94f5-f9f604af2b77",
+      "name": "Xu Okafor",
+      "preferredUsername": "dev"
+    }
+  ],
+  "cc": "as:Public",
+  "context": {
+    "type": "Document",
+    "id": "https://microblog.example/user/mika/note/0f860a84-c703-4ad5-8d71-db31dacd0122",
+    "name": "orchard",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "endTime": "2024-06-10T13:43:03Z",
+  "icon": {
+    "type": "Image",
+    "url": "https://aggregator.example/media/CqDf2PYjxwFsUVaXbRzeL.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/yzCc2k-mAKIFmTvguaTiy",
+      "name": "orchard"
+    },
+    {
+      "type": "Page",
+      "id": "https://chat.example/objects/2dddd9fe-fa75-4ef8-8368-8f4abbe56837",
+      "name": "polytunnel"
+    }
+  ],
+  "instrument": [
+    "tag:objectstorage.example,2024:move/7256",
+    "did:web:files.example:users:ana"
+  ],
+  "location": "tag:calendar.example,2026:place/7256",
+  "mediaType": "image/jpeg",
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/93Tl3qkVlR87FGq7ucZGo",
+      "name": "perennials"
+    },
+    {
+      "type": "Page",
+      "id": "tag:chat.example,2024:note/9798",
+      "name": "compost"
+    }
+  ],
+  "replies": {
+    "type": "CollectionPage",
+    "id": "did:plc:VH00a4i1xbD7DmbZrkXXQ",
+    "partOf": "urn:uuid:e26bf1ce-405e-46b4-9cb2-92f0399d18d5"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-12-26T14:48:54Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "target": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:36fdd5b4-6219-437f-9eaa-a005d2f1c4ed",
+      "name": "orchard"
+    },
+    {
+      "type": "Note",
+      "id": "tag:calendar.example,2025:note/6587",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "to": {
+    "type": "Person",
+    "id": "urn:uuid:5abdc737-0642-4714-9aaa-96317d2e607a",
+    "name": "Kai Dlamini",
+    "inbox": "https://social.example/user/ana/inbox"
+  },
+  "updated": "2021-11-05T13:45:33Z"
+}

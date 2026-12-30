@@ -1,0 +1,76 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:files.example:users:quinn",
+  "type": "Activity",
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/objects/5a41a60c-477d-45e0-871c-f53b10223185",
+      "name": "perennials",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "did:web:microblog.example:users:kai",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "attributedTo": "https://calendar.example/actor/01HF468DQCG1PFJ8ZD3EEQ8TFZ",
+  "audience": "https://photos.example/actor/9103",
+  "bcc": [
+    "https://chat.example/actor/3251",
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/6763",
+      "name": "Mika Dlamini"
+    }
+  ],
+  "cc": "as:Public",
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": {
+    "type": "Link",
+    "href": "tag:aggregator.example,2026:activity/9362"
+  },
+  "duration": "PT4H16M11S",
+  "endTime": "2020-11-19T16:05:27Z",
+  "generator": [
+    "https://gateway.example/activity/01P0ZZPT9SE5F9FB5D9QNPQN8C",
+    "https://aggregator.example/activity/9362"
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://photos.example/media/PIIcB9k2K5C3M7K5rrdbF.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": "tag:objectstorage.example,2026:activity/9362",
+  "location": "urn:uuid:a440387d-25a8-4007-b734-56084facd3db",
+  "object": {
+    "type": "Link",
+    "href": "https://chat.example/activity/9362",
+    "mediaType": "image/png",
+    "rel": "preview"
+  },
+  "published": "2025-02-17T06:19:07Z",
+  "result": "https://microblog.example/activity/fbYqTOjbmZx9QbZuX1ksP",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": {
+    "type": "Note",
+    "id": "https://objectstorage.example/hashtag/01PYE0NE9WCPBTQZ61P9GFRW22",
+    "name": "#seedlings"
+  },
+  "target": [
+    "https://files.example/activity/9362",
+    "https://calendar.example/user/sam/activity/0134a969-a23e-4522-a2cf-45807f57e477"
+  ],
+  "to": [
+    "did:web:chat.example:users:nova",
+    "https://photos.example/actor/NWZjB5WZX4PzSlceVIOvl"
+  ],
+  "updated": "2021-06-13T13:55:14Z",
+  "url": {
+    "type": "Link",
+    "href": "https://photos.example/user/mika/activity/80a07441-f4aa-4d9d-b4c1-2ab703083572",
+    "mediaType": "image/jpeg",
+    "rel": "alternate"
+  }
+}

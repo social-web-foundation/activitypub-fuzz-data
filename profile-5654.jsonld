@@ -1,0 +1,75 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://objectstorage.example/user/lin/profile/e619d846-b814-4c96-817a-e906a6b4578e",
+  "type": "Profile",
+  "describes": {
+    "type": "Person",
+    "id": "https://aggregator.example/user/quinn/actor/0a6cd04f-5f70-43c8-bbd1-3c2e6fa79f4b",
+    "name": "Lin Okonkwo"
+  },
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://microblog.example/user/nova/actor/2365",
+    "name": "Sam Balogun",
+    "preferredUsername": "rio"
+  },
+  "audience": "did:web:objectstorage.example:users:nova",
+  "bcc": [
+    "https://social.example/actor/1996",
+    {
+      "type": "Person",
+      "id": "https://photos.example/user/mika/actor/3539",
+      "name": "Lin Okafor",
+      "preferredUsername": "quinn",
+      "inbox": "https://aggregator.example/user/quinn/inbox"
+    }
+  ],
+  "bto": [
+    "urn:uuid:395024a9-b21b-4280-a25a-e07b2214561e",
+    {
+      "type": "Person",
+      "id": "tag:aggregator.example,2025:actor/1174",
+      "name": "Dev Dlamini"
+    }
+  ],
+  "cc": "did:key:zAl1b7oRGBKi3NROubebHx",
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:a261f8b4-2dce-4169-b06e-e0cb71388c1d"
+    },
+    {
+      "type": "Page",
+      "id": "tag:photos.example,2024:note/6357",
+      "name": "polytunnel",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "endTime": "2020-11-24T06:54:38Z",
+  "generator": {
+    "type": "Note",
+    "id": "urn:uuid:8623c512-543b-4a48-b032-48772bf85d93",
+    "name": "polytunnel"
+  },
+  "image": "https://microblog.example/media/u2dz4nZJQT_UhYyHV1vrn.jpg",
+  "inReplyTo": "https://social.example/user/dev/profile/a448eaf4-0420-4fa4-9d10-d0bbd53f6444",
+  "location": {
+    "type": "Place",
+    "name": "Kai's garden",
+    "latitude": -27.0592,
+    "longitude": 6.8631,
+    "radius": 173.3,
+    "units": "km"
+  },
+  "name": "A rooftop garden feeds the office through the winter.",
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "url": [
+    "https://relay.example/profile/ke1tZbV-f3UG_paJYwrDO",
+    "urn:uuid:46e1ae3f-7ff3-4b97-b5e3-a14e083f4935"
+  ]
+}

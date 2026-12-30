@@ -1,0 +1,124 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "urn:uuid:96f6e505-215e-480b-b312-28aa50d941ce",
+  "type": "Announce",
+  "actor": {
+    "type": "Group",
+    "id": "https://files.example/user/mika/actor/7ea53c0d-9258-409e-a3cd-4eae698fa2d1",
+    "name": "Nova Dlamini",
+    "preferredUsername": "mika",
+    "inbox": "https://calendar.example/user/lin/inbox"
+  },
+  "altitude": 71.2302,
+  "attributedTo": "tag:social.example,2024:actor/1223",
+  "audience": {
+    "type": "Person",
+    "id": "https://gateway.example/user/mika/actor/1337",
+    "name": "Ana Okonkwo",
+    "preferredUsername": "nova",
+    "inbox": "https://photos.example/user/dev/inbox"
+  },
+  "bcc": {
+    "type": "Person",
+    "id": "https://relay.example/user/lin/actor/a366c0fa-6dd5-45e0-9806-8b4186d9257a",
+    "name": "Lin Balogun",
+    "preferredUsername": "sam",
+    "inbox": "https://microblog.example/user/nova/inbox"
+  },
+  "bto": "urn:uuid:02f2431c-5afb-4243-8fa2-ca5ef12ca350",
+  "cc": [
+    "did:key:zkzVZDLGwwQcuAWgOHI9Do",
+    {
+      "type": "Service",
+      "id": "https://photos.example/objects/54820b05-abe9-4f9d-a486-9c13fb1ece9e",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "dev",
+      "inbox": "https://files.example/user/dev/inbox"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": "did:web:chat.example:users:sam",
+  "duration": "PT8H50M38S",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/lin/note/1860",
+      "name": "seedlings",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "https://files.example/user/lin/note/03bf32a3-834d-44b1-a128-e55a5cd238b3"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://aggregator.example/media/7_5ObL34PpTXdq1utPVSa.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": "https://calendar.example/user/nova/announce/6764",
+  "instrument": [
+    {
+      "type": "Article",
+      "id": "https://relay.example/objects/239e9b8d-f5a8-4a63-a56d-d809bd168639",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/note/LhHI_FloQUMXIzvve7Naq",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "location": "https://relay.example/place/01NEMW7ZA0EE8DNTSPH3VJW53Y",
+  "mediaType": "text/plain",
+  "nameMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)"
+  },
+  "object": {
+    "type": "Link",
+    "href": "https://social.example/user/lin/announce/2c432efd-40c1-477f-9841-3b0ca9b597d2",
+    "mediaType": "image/jpeg",
+    "rel": "webmention"
+  },
+  "origin": [
+    "https://social.example/user/quinn/announce/6764",
+    "did:web:relay.example:users:mika",
+    "https://objectstorage.example/objects/fe3145d2-1ede-4189-8177-829aa49c1dd8"
+  ],
+  "preview": [
+    "urn:uuid:2479aa9a-0b8c-4209-bbfa-6bdf6607f7fc",
+    "https://objectstorage.example/user/lin/announce/6764"
+  ],
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://aggregator.example/user/sam/page/7bdaf91f-1ec7-46ab-97fa-03e4e4b7ac09",
+    "partOf": "urn:uuid:f6213b12-b7cf-45cd-ac27-a9c80164a40b"
+  },
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/26a1e5ec-3892-45c3-884e-1ee9015ede2d",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "https://files.example/user/quinn/note/a651ae78-729f-4527-967d-007992d5715d"
+    }
+  ],
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "target": {
+    "type": "Link",
+    "href": "https://calendar.example/announce/6764",
+    "rel": "alternate"
+  },
+  "to": "as:Public",
+  "url": [
+    "https://microblog.example/announce/01P2C2HMJPCP8CMN4W8VWD7WF8",
+    "https://microblog.example/user/quinn/announce/6764"
+  ]
+}

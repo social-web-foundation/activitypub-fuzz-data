@@ -1,0 +1,89 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://gateway.example/read/820",
+  "type": [
+    "Read",
+    "Activity"
+  ],
+  "actor": {
+    "type": "Organization",
+    "id": "https://objectstorage.example/actor/nRzwMj6YdfZJYsQclA9xE",
+    "name": "Xu Dlamini",
+    "preferredUsername": "rio",
+    "inbox": "https://aggregator.example/user/ana/inbox"
+  },
+  "altitude": 81.9792,
+  "attachment": [
+    "did:web:chat.example:users:ana",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/mika/note/9988",
+      "name": "seedlings",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "attributedTo": {
+    "type": "Application",
+    "id": "https://chat.example/user/rio/actor/221f1847-d7bd-4378-92a7-56bf202e71df",
+    "name": "Mika Okafor",
+    "preferredUsername": "ana",
+    "inbox": "https://chat.example/user/ana/inbox"
+  },
+  "audience": {
+    "type": "Person",
+    "id": "https://microblog.example/user/mika/actor/6159",
+    "name": "Ana Dlamini",
+    "inbox": "https://relay.example/user/lin/inbox"
+  },
+  "bcc": "as:Public",
+  "bto": "as:Public",
+  "cc": "as:Public",
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": "https://photos.example/user/kai/read/820",
+  "duration": "PT2H1M38S",
+  "generator": "tag:social.example,2025:read/820",
+  "icon": {
+    "type": "Image",
+    "url": "https://chat.example/media/rb0NP80DgqAcNg6bsZbAC.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "instrument": [
+    "https://gateway.example/user/sam/read/820",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/01GWF9WFQ8QTTE1HDT39Z9TN58",
+      "name": "gardening"
+    }
+  ],
+  "location": "https://objectstorage.example/user/dev/place/820",
+  "mediaType": "image/jpeg",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": "did:plc:KbBlqL00B74Svmq8nC6of",
+  "origin": "did:key:z5KYp8PgRTA4tvPBcobKtO",
+  "published": "2022-08-16T09:55:18Z",
+  "result": "https://files.example/objects/442f6fe7-eab6-4596-a2b4-0f00ebaac4f1",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2024-04-18T10:39:26Z",
+  "summaryMap": {
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+    "en": "Compost turning day falls on the first Saturday of May. (en)"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://files.example/actor/NZhWWCChQlqeUt_jrcQ81",
+    "name": "Lin Mbeki"
+  },
+  "target": {
+    "type": "Article",
+    "id": "did:web:aggregator.example:users:sam",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "to": [
+    "tag:objectstorage.example,2025:actor/3572",
+    "https://photos.example/objects/3dda2150-5a41-474d-bc63-f3fbac70eb30"
+  ],
+  "url": "tag:gateway.example,2025:read/820"
+}

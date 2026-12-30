@@ -1,0 +1,86 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "OrderedCollection",
+  "orderedItems": [
+    {
+      "type": "Article",
+      "id": "did:web:relay.example:users:rio"
+    },
+    {
+      "type": "Page",
+      "id": "did:web:relay.example:users:mika",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "totalItems": 1,
+  "attachment": [
+    "did:web:chat.example:users:xu",
+    {
+      "type": "Document",
+      "id": "urn:uuid:cfa52168-6d8f-4a9c-83c8-cddec8de88fa",
+      "name": "greenhouse"
+    }
+  ],
+  "audience": {
+    "type": "Organization",
+    "id": "urn:uuid:4c83f55c-d3fe-4e0f-aea3-6521939778b3",
+    "name": "Quinn Mbeki",
+    "preferredUsername": "dev",
+    "inbox": "https://microblog.example/user/rio/inbox"
+  },
+  "bcc": {
+    "type": "Service",
+    "id": "https://relay.example/user/nova/actor/7985",
+    "name": "Mika Balogun",
+    "preferredUsername": "lin"
+  },
+  "cc": "https://relay.example/user/kai/actor/6340",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT2H8M46S",
+  "endTime": "2026-01-01T09:29:07Z",
+  "icon": {
+    "type": "Image",
+    "url": "https://relay.example/media/PNMK1Xbf0DsMT1l3jS7lU.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://files.example/orderedcollection/6220",
+    {
+      "type": "Article",
+      "id": "tag:photos.example,2025:note/5340",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "location": "https://objectstorage.example/place/W4kTF7XDJeBVmUrayR-ZJ",
+  "published": "2024-06-13T01:37:42Z",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2020-07-27T21:00:39Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "urn:uuid:9e061500-5f57-4ae3-883c-45fcdc323374"
+    },
+    {
+      "type": "Note",
+      "name": "#apiary"
+    }
+  ],
+  "to": [
+    "https://relay.example/actor/01N5C6C6J9TEC1YFK5S8PK9VHA",
+    "https://objectstorage.example/user/quinn/actor/b0607c80-4e9e-4d2f-8be3-320b3008f4cf"
+  ],
+  "updated": "2019-09-22T20:26:17Z",
+  "url": [
+    "urn:uuid:8dba3351-e58f-46f2-8c3c-fc0fce7269c6",
+    {
+      "type": "Link",
+      "href": "urn:uuid:f9dd6abe-d89e-47fa-8895-a85b39b5ffbf",
+      "mediaType": "video/mp4"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://gateway.example/user/xu/listen/443",
+  "type": "Listen",
+  "actor": "https://aggregator.example/actor/9008",
+  "attachment": {
+    "type": "Article",
+    "id": "https://chat.example/user/kai/note/8205",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "attributedTo": "urn:uuid:2bd7777b-00bd-4cc4-80ac-6297ae5a95d7",
+  "audience": {
+    "type": "Person",
+    "id": "did:web:chat.example:users:nova",
+    "name": "Dev Dlamini",
+    "preferredUsername": "mika",
+    "inbox": "https://chat.example/user/xu/inbox"
+  },
+  "bcc": [
+    "https://files.example/actor/6095",
+    "did:key:zvyfrD7ivhSXdLxBiPpiQT"
+  ],
+  "bto": [
+    "https://calendar.example/actor/SP1-J58Y3-NETOh53O4rQ",
+    {
+      "type": "Person",
+      "id": "tag:relay.example,2025:actor/3936",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "sam"
+    }
+  ],
+  "context": "https://social.example/listen/TTQnW5yqOgCPTiYBTxKRh",
+  "endTime": "2022-09-21T08:30:53Z",
+  "generator": [
+    {
+      "type": "Note",
+      "id": "tag:calendar.example,2025:note/5001",
+      "name": "seedlings"
+    },
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/mika/note/906",
+      "name": "orchard"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://gateway.example/media/F2mOZZ_uXgTCMTUKb4Ke2.jpg",
+    "mediaType": "image/png"
+  },
+  "image": {
+    "type": "Link",
+    "href": "https://calendar.example/media/cWn3vplXRG6dbCfUkydoT.jpg"
+  },
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://chat.example/user/kai/listen/8c5a6abf-f709-4d35-ab8b-ead5ba352798",
+    "rel": "enclosure"
+  },
+  "instrument": {
+    "type": "Document",
+    "id": "https://relay.example/user/kai/note/6266"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Nova's garden",
+    "latitude": -26.453,
+    "longitude": 43.6048
+  },
+  "mediaType": "text/plain",
+  "preview": [
+    "https://gateway.example/listen/443",
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/W6LoOwyajcW2_h04ayMRc",
+      "name": "orchard"
+    }
+  ],
+  "result": {
+    "type": "Document",
+    "id": "https://objectstorage.example/note/cRJ6LS1J_jeK_T2F17CQZ",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "startTime": "2020-08-02T02:24:10Z",
+  "tag": {
+    "type": "Mention",
+    "href": "tag:social.example,2025:actor/9544",
+    "name": "Kai Mbeki"
+  },
+  "target": [
+    "https://social.example/user/lin/listen/d169948b-17b1-4b87-a9c7-9e0e00d4d8b7",
+    {
+      "type": "Page",
+      "id": "https://social.example/note/5117"
+    }
+  ]
+}

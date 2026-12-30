@@ -1,0 +1,105 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/user/mika/offer/2111",
+  "type": "Offer",
+  "actor": {
+    "type": "Group",
+    "id": "https://objectstorage.example/user/xu/actor/7716",
+    "name": "Dev Dlamini",
+    "preferredUsername": "quinn"
+  },
+  "attributedTo": "did:web:relay.example:users:nova",
+  "bto": {
+    "type": "Person",
+    "id": "https://photos.example/objects/1864866e-9b59-4fd5-bea5-e7e174b9c182",
+    "name": "Dev Okafor",
+    "preferredUsername": "ana"
+  },
+  "cc": [
+    "https://chat.example/user/nova/actor/250",
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/01HHQA9X36SM4SHXDS2PXAKJPG",
+      "name": "Nova Dlamini",
+      "preferredUsername": "xu"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "duration": "PT7H38M18S",
+  "endTime": "2019-09-24T12:49:54Z",
+  "image": [
+    "https://files.example/media/b6J9ZanO1BG3YBNOw1PZn.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/zIHg13ePRWDZlSbl6Jr6V.jpg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "did:web:microblog.example:users:lin",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/objects/59d0b46e-f2ba-411e-8a1a-ae5cae688a5b",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Article",
+      "id": "https://files.example/user/mika/note/3264",
+      "name": "vermiculture",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/bemCcwVnlhRo1wbJ0U_iX",
+      "name": "vermiculture",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "origin": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:c8b468fe-82d0-4bde-8067-6eeb3392e328",
+      "name": "perennials",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://calendar.example/objects/88a2d91f-1d68-4924-b19b-01e284a3c227",
+      "name": "compost",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "preview": [
+    "https://aggregator.example/user/xu/offer/830f34e6-9421-45ba-8cfc-c0b866fb5492",
+    "did:key:zInvrO9RHafkpObmrdXru6",
+    "https://calendar.example/user/mika/offer/2111"
+  ],
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://objectstorage.example/user/dev/page/849a2599-78ca-41ee-bd5f-7b2070202e17",
+    "partOf": "https://social.example/user/dev/collection/94f988e2-9b4f-4969-a3bd-d3c561c4c4e9"
+  },
+  "result": {
+    "type": "Link",
+    "href": "urn:uuid:4edea9fc-ae42-45ba-b5d7-b2167ba49415",
+    "mediaType": "image/png",
+    "rel": "preview"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "target": {
+    "type": "Link",
+    "href": "urn:uuid:a31cd873-32c6-4796-aecf-6716d677aa77",
+    "mediaType": "image/png"
+  },
+  "to": "as:Public"
+}

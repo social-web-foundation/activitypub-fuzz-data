@@ -1,0 +1,103 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Travel",
+  "actor": {
+    "type": "Organization",
+    "id": "did:web:relay.example:users:kai",
+    "name": "Kai Mbeki"
+  },
+  "altitude": -42.9105,
+  "attachment": {
+    "type": "Link",
+    "href": "did:web:files.example:users:nova",
+    "mediaType": "text/html"
+  },
+  "attributedTo": "https://social.example/actor/5914",
+  "audience": {
+    "type": "Group",
+    "id": "tag:microblog.example,2025:actor/9877",
+    "name": "Lin Mbeki",
+    "preferredUsername": "xu"
+  },
+  "bcc": [
+    "https://social.example/user/dev/actor/4437",
+    {
+      "type": "Service",
+      "id": "tag:social.example,2024:actor/1445",
+      "name": "Dev Mbeki",
+      "preferredUsername": "xu"
+    }
+  ],
+  "bto": [
+    "https://relay.example/actor/01EMT38STAQHFPR0NWBRSAQC9B",
+    "https://files.example/objects/07837bf2-80a0-4077-9195-4c7b8545b994"
+  ],
+  "cc": {
+    "type": "Group",
+    "id": "https://aggregator.example/objects/583a41ca-348b-4ce0-9eac-9848f21649c0",
+    "name": "Xu Dlamini",
+    "inbox": "https://calendar.example/user/dev/inbox"
+  },
+  "generator": "https://microblog.example/user/xu/travel/50d1c8a1-0d45-43bd-8599-89514595be84",
+  "icon": {
+    "type": "Image",
+    "url": "https://gateway.example/media/F3mfN-V0EydVdXIA41HVY.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": "https://files.example/media/x7E7lez3HRixVDef2PP14.jpg",
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://social.example/note/5964",
+      "name": "gardening",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/01KS6MV73XD0QA1MQPVYHPP7YA",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "location": "https://relay.example/place/tpM1LNP5kEBR9Yet_Om3E",
+  "mediaType": "image/png",
+  "origin": {
+    "type": "Document",
+    "id": "did:web:relay.example:users:rio"
+  },
+  "preview": {
+    "type": "Article",
+    "id": "https://chat.example/user/rio/note/1829",
+    "name": "seedlings",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "published": "2026-03-23T00:47:13Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "did:web:microblog.example:users:kai",
+    "partOf": "https://files.example/user/nova/collection/9044"
+  },
+  "result": {
+    "type": "Link",
+    "href": "https://gateway.example/travel/9044",
+    "mediaType": "video/mp4"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "summaryMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)"
+  },
+  "target": [
+    "https://files.example/travel/9044",
+    "https://aggregator.example/user/dev/travel/9044",
+    "did:plc:CVfaBlXbSRcOUDOJgjo9H"
+  ],
+  "to": "https://objectstorage.example/user/ana/actor/2339",
+  "updated": "2022-12-19T08:17:22Z",
+  "url": [
+    "tag:chat.example,2025:travel/9044",
+    "https://objectstorage.example/objects/562877d8-79ce-423b-b76b-2e2957862246"
+  ]
+}

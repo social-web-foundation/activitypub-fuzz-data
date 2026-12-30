@@ -1,0 +1,96 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://files.example/objects/b4a659b3-5b88-421e-9100-5c0a89be1b6a",
+  "type": [
+    "Arrive",
+    "IntransitiveActivity"
+  ],
+  "actor": {
+    "type": "Organization",
+    "id": "https://gateway.example/user/dev/actor/4dd78b5d-b236-437a-af08-d775f44cc780",
+    "name": "Dev Mbeki",
+    "preferredUsername": "nova",
+    "inbox": "https://calendar.example/user/rio/inbox"
+  },
+  "attachment": [
+    "https://relay.example/user/lin/arrive/e92778e6-4300-405d-8e14-d819477fcd90",
+    "https://gateway.example/arrive/FWyXluMtKaFQfRUIIPaJL",
+    "tag:files.example,2025:arrive/4322"
+  ],
+  "audience": "tag:aggregator.example,2025:actor/2692",
+  "bcc": [
+    "urn:uuid:463afe66-6b84-46b5-820e-3c24ec00b6c0",
+    {
+      "type": "Service",
+      "id": "urn:uuid:63200b84-0a99-4a5c-811b-05362f63801d",
+      "name": "Mika Dlamini",
+      "preferredUsername": "sam",
+      "inbox": "https://calendar.example/user/quinn/inbox"
+    }
+  ],
+  "cc": [
+    "urn:uuid:e72a6b9e-5d4f-4ce1-af19-ec5097d93604",
+    "did:plc:b5z5Kj87LLh621hjkFm1F"
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "https://microblog.example/user/nova/arrive/4322",
+    {
+      "type": "Note",
+      "id": "urn:uuid:5104b686-382e-44c5-97e6-dc196ea40897",
+      "name": "seedlings"
+    }
+  ],
+  "duration": "PT4H57M24S",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/user/rio/note/9908",
+      "name": "harvest",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "tag:files.example,2026:note/4555",
+      "name": "perennials",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "image": [
+    "https://calendar.example/media/Lxb1E23GcSCHrqQnd5B40.jpg",
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/ToqjVOhEQko51MasEcSad.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Page",
+    "id": "https://gateway.example/note/NjNR_QkQY4H_ReuKknM1x",
+    "name": "polytunnel"
+  },
+  "location": "https://chat.example/place/01ENR572W9E4HCJ4NPRG6X5N8E",
+  "name": "The collective votes on new plots every equinox.",
+  "preview": "did:web:files.example:users:kai",
+  "result": {
+    "type": "Note",
+    "id": "urn:uuid:b792f35e-5338-4489-a59f-a0aa65bff41d",
+    "name": "greenhouse"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2021-06-19T18:27:15Z",
+  "tag": {
+    "type": "Note",
+    "id": "did:plc:X6HkkBHkRmkcGBoidxLPl",
+    "name": "#seedlings"
+  },
+  "updated": "2024-01-08T11:03:44Z",
+  "url": {
+    "type": "Link",
+    "href": "https://chat.example/arrive/lw8zO8NlTehvHQ70s_asH",
+    "mediaType": "image/png",
+    "rel": "preview"
+  }
+}

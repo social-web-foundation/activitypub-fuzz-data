@@ -1,0 +1,85 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/objects/26e64ee1-fa5a-4e34-a5ed-3e5947e4b2a3",
+  "type": "Reject",
+  "actor": {
+    "type": "Service",
+    "id": "did:web:social.example:users:dev",
+    "name": "Dev Mbeki"
+  },
+  "audience": {
+    "type": "Person",
+    "id": "https://microblog.example/objects/64a4f331-acc9-4701-81b8-aa856d8c6af9",
+    "name": "Rio Mbeki",
+    "preferredUsername": "rio",
+    "inbox": "https://objectstorage.example/user/kai/inbox"
+  },
+  "bcc": "as:Public",
+  "bto": [
+    "https://files.example/actor/01JC66QDR8VE5VW1GYCX6J1D9X",
+    "https://relay.example/user/lin/actor/9352"
+  ],
+  "cc": [
+    "https://microblog.example/actor/4263",
+    {
+      "type": "Service",
+      "id": "tag:aggregator.example,2024:actor/7619",
+      "name": "Sam Okafor",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": "https://aggregator.example/reject/aEBO_cd5mSruKi4cuDDaf",
+  "duration": "PT5H27M33S",
+  "generator": [
+    "urn:uuid:1f44a4ef-4c25-483f-968e-89429bae280a",
+    "https://microblog.example/reject/561"
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Kai's bench",
+    "latitude": -55.1662,
+    "longitude": 43.0587
+  },
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": [
+    "https://social.example/reject/8P-mRc1cM336ZQ4MmCL6z",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/objects/22aedf6d-36df-4ff0-b73e-6a5c651e1793",
+      "name": "harvest"
+    }
+  ],
+  "preview": {
+    "type": "Note",
+    "id": "https://social.example/user/mika/note/2675"
+  },
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://chat.example/page/01Q7V207E5JCCCP1GCH1XC2QDY",
+    "partOf": "https://calendar.example/objects/6fade6e8-8b39-44bb-985c-e378055fb981"
+  },
+  "result": {
+    "type": "Document",
+    "id": "https://relay.example/user/quinn/note/87df2f4c-16fd-450d-87d6-e99892fd6b43",
+    "name": "perennials"
+  },
+  "startTime": "2021-11-27T20:38:59Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "urn:uuid:16b50417-5835-4806-bbef-5082d343f0f9",
+      "name": "Mika Mbeki"
+    },
+    {
+      "type": "Mention",
+      "href": "tag:aggregator.example,2025:actor/2180",
+      "name": "Ana Balogun"
+    }
+  ],
+  "url": [
+    "urn:uuid:396ea813-fe4e-4593-9258-f5c259571994",
+    "https://files.example/reject/wE528NgU2bEf4AnbgKe0u"
+  ]
+}

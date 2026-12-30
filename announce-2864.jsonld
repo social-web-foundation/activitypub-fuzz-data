@@ -1,0 +1,91 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://relay.example/user/ana/announce/2864",
+  "type": "Announce",
+  "actor": {
+    "type": "Application",
+    "id": "https://files.example/user/ana/actor/2695",
+    "name": "Kai Dlamini",
+    "preferredUsername": "lin"
+  },
+  "altitude": 34.4142,
+  "audience": {
+    "type": "Person",
+    "id": "https://microblog.example/user/mika/actor/2438",
+    "name": "Mika Balogun",
+    "preferredUsername": "xu",
+    "inbox": "https://social.example/user/xu/inbox"
+  },
+  "bcc": "https://social.example/actor/lYozTStM7jx9qmYw2I8Ne",
+  "cc": [
+    "https://calendar.example/user/quinn/actor/9662",
+    {
+      "type": "Person",
+      "id": "tag:calendar.example,2025:actor/6288",
+      "name": "Quinn Balogun",
+      "preferredUsername": "rio",
+      "inbox": "https://gateway.example/user/mika/inbox"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "duration": "PT2H1M45S",
+  "endTime": "2020-08-25T02:49:20Z",
+  "generator": {
+    "type": "Note",
+    "id": "https://objectstorage.example/note/v3l-Dlb_2AG276AVrHLY1",
+    "name": "compost",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "icon": "https://calendar.example/media/4BY3xNUAMhMdKiX_STvHD.jpg",
+  "image": "https://microblog.example/media/ESlRmtQBwY88BWG8wH373.jpg",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/ana/announce/2864",
+    "mediaType": "text/html"
+  },
+  "location": "https://relay.example/place/e4PgmTGZKdAtPxgiXFcHL",
+  "origin": [
+    {
+      "type": "Article",
+      "id": "https://gateway.example/note/93xc0JSD71ln1t3f7KhYw"
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/Ihk17pTtYDgHH2d7dhvWe",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "preview": [
+    "did:key:zIFr3hAWRW2jWVPsmB168u",
+    "https://objectstorage.example/user/nova/announce/1a9b94bb-6ab4-4382-b390-5e13d7458ca8"
+  ],
+  "result": [
+    "https://gateway.example/user/dev/announce/2864",
+    "https://chat.example/user/mika/announce/1655074e-0153-466e-933d-3a9a194cddec"
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": {
+    "type": "Mention",
+    "href": "tag:gateway.example,2026:actor/2815",
+    "name": "Dev Balogun"
+  },
+  "target": {
+    "type": "Link",
+    "href": "tag:calendar.example,2025:announce/2864"
+  },
+  "to": [
+    "did:web:aggregator.example:users:mika",
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/01JPVNE005Q8GF9PY2PWQGNBNX",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "dev",
+      "inbox": "https://social.example/user/sam/inbox"
+    }
+  ],
+  "updated": "2020-10-03T22:23:34Z"
+}

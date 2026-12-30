@@ -1,0 +1,101 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "urn:uuid:c645cca8-56d6-4751-99ee-ec257d89c8aa",
+  "type": "Application",
+  "attachment": [
+    "https://objectstorage.example/objects/32dc176d-848f-4324-99bc-b67c2641700b",
+    "https://objectstorage.example/user/nova/application/ef7c0ff0-94ce-4d06-8d2d-5361ba6b3287",
+    "did:web:microblog.example:users:ana"
+  ],
+  "attributedTo": {
+    "type": "Person",
+    "id": "https://aggregator.example/actor/8775",
+    "name": "Sam Okonkwo",
+    "preferredUsername": "nova",
+    "inbox": "https://chat.example/user/quinn/inbox"
+  },
+  "audience": {
+    "type": "Group",
+    "id": "https://aggregator.example/objects/091a11c1-c68a-447f-8dd8-167d47f15f39",
+    "name": "Rio Okonkwo",
+    "preferredUsername": "rio",
+    "inbox": "https://social.example/user/nova/inbox"
+  },
+  "bcc": [
+    "https://chat.example/actor/01Q1H9P1AET7C8ZGMD9TC6R56Y",
+    {
+      "type": "Application",
+      "id": "tag:gateway.example,2024:actor/7417",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "sam"
+    }
+  ],
+  "bto": {
+    "type": "Group",
+    "id": "https://gateway.example/actor/PBpaO7AoHdqlqDecck4jB",
+    "name": "Xu Balogun",
+    "inbox": "https://photos.example/user/ana/inbox"
+  },
+  "cc": [
+    "https://relay.example/user/ana/actor/9855",
+    {
+      "type": "Service",
+      "id": "tag:social.example,2025:actor/6512",
+      "name": "Ana Balogun"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    "https://objectstorage.example/application/vXH4AIJFfEILnKOMzCWew",
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/xu/note/2095a7f8-4fbe-4520-a337-f3cf45d1b9bb",
+      "name": "gardening"
+    }
+  ],
+  "duration": "PT8H33M7S",
+  "endTime": "2021-09-22T03:57:32Z",
+  "followers": "did:web:chat.example:users:quinn",
+  "following": "https://photos.example/user/nova/application/563a700a-061d-4dbc-bd35-4a0f30eaa188",
+  "icon": {
+    "type": "Link",
+    "href": "https://objectstorage.example/media/W64xu3NGXItsBzTWa9ysI.jpg"
+  },
+  "inReplyTo": [
+    "https://files.example/application/01NPGS5SSNADE3TSKYE7K1XW01",
+    {
+      "type": "Article",
+      "id": "tag:objectstorage.example,2024:note/8175"
+    }
+  ],
+  "inbox": "did:web:chat.example:users:nova",
+  "liked": "https://calendar.example/objects/78f1b01d-9db4-4c41-a3d6-521382c8420c",
+  "outbox": "https://microblog.example/application/8065",
+  "preview": [
+    "did:plc:UVQGFTbsZUKcfIVEXohtR",
+    "https://objectstorage.example/application/01H0SEDV7M7MBXTWAA3H8MDHS2",
+    "did:web:chat.example:users:sam"
+  ],
+  "published": "2023-03-05T15:07:55Z",
+  "replies": "https://photos.example/collection/01KRX3Y9YVG9JSV54T1948XXZH",
+  "shares": "https://photos.example/application/gxlSoP8LxkfjokIpO1AMi",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/html"
+  },
+  "streams": "https://aggregator.example/user/lin/application/20614509-a785-4027-a6d5-1c6e94b9e513",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": {
+    "type": "Note",
+    "id": "did:plc:TDapZS4YhbtluqBYZx52x",
+    "name": "#polytunnel"
+  },
+  "url": [
+    "https://aggregator.example/application/NVA6TrV59l1LAdoQNO0_l",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/ana/application/8065",
+      "mediaType": "image/png"
+    }
+  ]
+}

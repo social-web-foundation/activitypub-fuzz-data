@@ -1,0 +1,106 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:files.example:users:nova",
+  "type": "TentativeReject",
+  "actor": {
+    "type": "Person",
+    "id": "https://relay.example/objects/05d3e827-c3ce-45f0-b79a-e87a411a0216",
+    "name": "Sam Dlamini",
+    "preferredUsername": "lin",
+    "inbox": "https://gateway.example/user/ana/inbox"
+  },
+  "attachment": [
+    "https://microblog.example/tentativereject/3946",
+    "https://chat.example/objects/6d3ed61f-fb95-41fc-86c0-53fcf720b22a",
+    "https://aggregator.example/tentativereject/3946"
+  ],
+  "attributedTo": "did:web:aggregator.example:users:rio",
+  "audience": "https://chat.example/actor/9512",
+  "bcc": "as:Public",
+  "bto": [
+    "https://files.example/actor/c1Rfd0vNdNtm0zf_qtvgb",
+    "https://calendar.example/actor/8903"
+  ],
+  "cc": [
+    "tag:chat.example,2024:actor/511",
+    {
+      "type": "Person",
+      "id": "https://social.example/user/mika/actor/5195165c-24ee-43a0-bf7d-f375505e63f1",
+      "name": "Nova Dlamini",
+      "preferredUsername": "nova"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": "https://aggregator.example/user/rio/tentativereject/3946",
+  "endTime": "2025-10-18T21:09:06Z",
+  "icon": {
+    "type": "Link",
+    "href": "https://photos.example/media/4g8iI3wHjugUo7dn0YTY_.jpg"
+  },
+  "image": {
+    "type": "Image",
+    "url": "https://files.example/media/OaDBuSECwoUNn1k_diSJS.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": {
+    "type": "Article",
+    "id": "https://calendar.example/user/rio/note/f490d217-1c0d-4736-a5ad-4b3b8ada481a",
+    "name": "greenhouse",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "instrument": {
+    "type": "Link",
+    "href": "https://objectstorage.example/user/mika/tentativereject/4a92b296-ef3f-416c-bd6e-fd17ddf97c6b",
+    "mediaType": "video/mp4",
+    "rel": "enclosure"
+  },
+  "location": "https://gateway.example/place/01P62C0JB10NA0CCRDKWREV2DJ",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "origin": [
+    "https://files.example/user/kai/tentativereject/3946",
+    "https://calendar.example/tentativereject/3946"
+  ],
+  "preview": [
+    "did:web:aggregator.example:users:mika",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/9157",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "replies": {
+    "type": "CollectionPage",
+    "id": "tag:objectstorage.example,2026:page/3946",
+    "partOf": "urn:uuid:f20f098e-2325-4448-8dc3-58adafbc4a61"
+  },
+  "summaryMap": {
+    "de": "Seedlings harden off in the cold frame until June. (de)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://chat.example/user/sam/actor/2770",
+      "name": "Lin Okonkwo"
+    },
+    {
+      "type": "Mention",
+      "href": "https://social.example/user/xu/actor/a96ff30f-3d6d-4bad-8fb9-7b33e15c5e84",
+      "name": "Rio Okafor"
+    }
+  ],
+  "target": [
+    {
+      "type": "Page",
+      "id": "https://files.example/note/9316",
+      "name": "orchard",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "did:web:calendar.example:users:dev"
+    }
+  ],
+  "updated": "2025-06-17T18:51:46Z",
+  "url": "https://photos.example/user/mika/tentativereject/3946"
+}

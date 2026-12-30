@@ -1,0 +1,103 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:aggregator.example:users:nova",
+  "type": "Relationship",
+  "subject": {
+    "type": "Person",
+    "id": "https://social.example/actor/01GM95J03CC8XDQ308QQ1GRRNJ",
+    "name": "Mika Dlamini"
+  },
+  "relationship": "http://purl.org/vocab/relationship/acquaintanceOf",
+  "object": {
+    "type": "Person",
+    "id": "https://chat.example/actor/2232",
+    "name": "Nova Mbeki"
+  },
+  "altitude": -88.6796,
+  "attachment": [
+    "https://photos.example/relationship/8570",
+    {
+      "type": "Article",
+      "id": "https://social.example/user/sam/note/73aa0ada-2432-4448-8e5d-e11d1bba2ad2",
+      "name": "gardening",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "attributedTo": {
+    "type": "Person",
+    "id": "https://relay.example/actor/01G57QYP0MT59A1MTAJHGC1PJV",
+    "name": "Sam Mbeki",
+    "preferredUsername": "xu",
+    "inbox": "https://calendar.example/user/rio/inbox"
+  },
+  "audience": "urn:uuid:37c1c3b4-dfb1-4561-8fca-b84d639743e5",
+  "bcc": [
+    "did:plc:6fD417qx9rCTGDadD2SwU",
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/01FXAMHMJW1RZHZE30WNTE4CC4",
+      "name": "Dev Balogun",
+      "preferredUsername": "rio"
+    }
+  ],
+  "bto": {
+    "type": "Group",
+    "id": "https://calendar.example/actor/2873",
+    "name": "Rio Okonkwo",
+    "preferredUsername": "rio",
+    "inbox": "https://relay.example/user/xu/inbox"
+  },
+  "cc": [
+    "https://aggregator.example/user/ana/actor/49b22666-e57b-4f73-96dc-870d758c7a05",
+    "urn:uuid:6a9d2f85-30bb-4ac9-8ba3-a77b6d006752"
+  ],
+  "context": [
+    "https://gateway.example/user/lin/relationship/8570",
+    "https://chat.example/user/nova/relationship/54c82ee8-8663-4d09-a7bb-e39038f95387"
+  ],
+  "duration": "PT4H34M35S",
+  "endTime": "2021-12-15T10:48:42Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://relay.example/relationship/01FJTD9EW9NR43Q43T8V1ZVKZ2",
+    "mediaType": "image/jpeg"
+  },
+  "icon": {
+    "type": "Link",
+    "href": "https://objectstorage.example/media/1wufeQDutEhbxaL5jAj2H.jpg"
+  },
+  "image": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/WpUdLT_ahctIu4Xl150wM.jpg"
+  },
+  "mediaType": "text/html",
+  "preview": [
+    "https://files.example/user/rio/relationship/213ef6b2-7aaf-4659-af46-937f986b85de",
+    "https://photos.example/relationship/lT_kUeLx3LLgVJh1t-O91"
+  ],
+  "published": "2023-11-15T07:04:17Z",
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/actor/8306"
+    },
+    {
+      "type": "Note",
+      "name": "#vermiculture"
+    }
+  ],
+  "to": [
+    "did:key:zcIbqI6LcspwIcc96Sq70J",
+    "tag:relay.example,2024:actor/3828"
+  ],
+  "updated": "2025-09-07T23:29:31Z",
+  "url": [
+    "tag:microblog.example,2024:relationship/8570",
+    "https://social.example/user/lin/relationship/8570"
+  ]
+}

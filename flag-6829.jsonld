@@ -1,0 +1,83 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://gateway.example/flag/01NHZHFMJGAEN10H4N6FQ84FDQ",
+  "type": "Flag",
+  "actor": {
+    "type": "Organization",
+    "id": "did:key:zguLKGIekvqX2b6MKk7ZAJ",
+    "name": "Ana Okonkwo"
+  },
+  "altitude": 73.3375,
+  "attachment": {
+    "type": "Link",
+    "href": "https://objectstorage.example/flag/6829"
+  },
+  "bcc": [
+    "https://social.example/objects/e55a25b7-a484-475d-9ca6-7cc956ae7c98",
+    "https://gateway.example/user/kai/actor/d5ff5de2-2d40-4ff6-852a-80890856a747"
+  ],
+  "bto": "tag:calendar.example,2025:actor/2900",
+  "cc": [
+    "https://calendar.example/user/quinn/actor/a808ff0c-6397-405f-bfb2-781e655fb8a1",
+    {
+      "type": "Person",
+      "id": "https://files.example/user/nova/actor/d0b23ad0-20ad-421d-b33e-68f8f7796e5a",
+      "name": "Lin Okonkwo",
+      "preferredUsername": "dev",
+      "inbox": "https://gateway.example/user/nova/inbox"
+    }
+  ],
+  "context": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/01PZF4WBYTFJAH6TP4FT28G0B4",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:3d2763d1-fffe-46f4-b4c9-5d526801dfbd",
+      "name": "perennials"
+    }
+  ],
+  "duration": "PT8H43M6S",
+  "generator": {
+    "type": "Note",
+    "id": "https://microblog.example/note/01G9JZDJDSCM5Q70Y8E9BC0WZY",
+    "name": "perennials"
+  },
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://gateway.example/flag/6829",
+    "mediaType": "image/png",
+    "rel": "alternate"
+  },
+  "instrument": {
+    "type": "Link",
+    "href": "urn:uuid:5dc49d0f-7d93-46bc-ae7b-97b47aa11e98",
+    "mediaType": "text/html"
+  },
+  "mediaType": "video/mp4",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": {
+    "type": "Link",
+    "href": "https://social.example/flag/01K65PQXANKWGWKS1Q7T1J8GDG"
+  },
+  "published": "2026-10-28T20:52:47Z",
+  "replies": {
+    "type": "Link",
+    "href": "https://social.example/collection/6829",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "result": "https://photos.example/user/mika/flag/24bb4388-403d-48bf-a358-da57ea942680",
+  "summary": "The collective votes on new plots every equinox.",
+  "target": [
+    "urn:uuid:a568ffcd-5391-48c3-87c6-18620606bf01",
+    "https://microblog.example/flag/6829",
+    "https://chat.example/user/lin/flag/c6fc96ad-aedb-4203-bc2d-3cd94ef4e03d"
+  ],
+  "to": [
+    "https://objectstorage.example/user/nova/actor/8621",
+    "did:web:gateway.example:users:nova"
+  ]
+}

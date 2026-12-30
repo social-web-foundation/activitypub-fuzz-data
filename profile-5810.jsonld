@@ -1,0 +1,68 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://files.example/user/xu/profile/d5a61bf1-6847-454e-ae39-3c6099412023",
+  "type": "Profile",
+  "describes": {
+    "type": "Service",
+    "id": "https://files.example/actor/01FJPV6WGAD4FCH73V8XRJEVMG",
+    "name": "Sam Okafor",
+    "preferredUsername": "lin",
+    "inbox": "https://gateway.example/user/xu/inbox"
+  },
+  "attachment": [
+    "https://relay.example/user/xu/profile/1ea8aadf-fd2f-441e-aa7b-0ca5dc1318bc",
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/-3O029LuPAhIQD6TldZY6",
+      "name": "greenhouse"
+    }
+  ],
+  "attributedTo": "did:key:zkTrYSTBP8gI6OEYm9lFl9",
+  "audience": {
+    "type": "Application",
+    "id": "urn:uuid:df33bf09-919d-4f7b-bb84-3bd0fa6bdff0",
+    "name": "Nova Mbeki",
+    "inbox": "https://files.example/user/xu/inbox"
+  },
+  "bcc": "as:Public",
+  "context": [
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/objects/9d411f5d-b711-4832-a8bc-c9f778bc1889",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "https://files.example/user/nova/note/0f7be593-a67d-4b75-bef6-b5604eb9600b"
+    }
+  ],
+  "duration": "PT8H32M32S",
+  "endTime": "2023-02-12T18:03:56Z",
+  "inReplyTo": "https://photos.example/profile/5810",
+  "location": {
+    "type": "Place",
+    "name": "Lin's garden"
+  },
+  "mediaType": "text/html",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": [
+    "https://objectstorage.example/profile/P-Ii8M-HJXqZx-eOytJ3t",
+    "https://calendar.example/profile/8e4X4LDAcisYR12__6qRn",
+    "https://social.example/user/mika/profile/5810"
+  ],
+  "published": "2020-08-22T15:19:58Z",
+  "replies": {
+    "type": "Link",
+    "href": "did:key:zAL2Pn1bnQ8Wq10pYer4SY",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "startTime": "2021-02-05T01:00:14Z",
+  "to": "did:web:files.example:users:xu",
+  "updated": "2021-05-08T12:28:07Z",
+  "url": {
+    "type": "Link",
+    "href": "https://chat.example/objects/d69f1f23-31b6-405c-bbb3-224b5ab1c8ab",
+    "mediaType": "image/jpeg"
+  }
+}

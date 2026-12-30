@@ -1,0 +1,123 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://photos.example/objects/ad09f957-fdd6-46dc-b808-475918c266e0",
+  "type": "Question",
+  "oneOf": [
+    {
+      "type": "Page",
+      "id": "https://social.example/objects/677175d0-f64f-4ba9-9968-4896b5558cec"
+    },
+    {
+      "type": "Article",
+      "id": "https://social.example/user/nova/note/3951"
+    }
+  ],
+  "anyOf": {
+    "type": "Document",
+    "id": "did:key:zoFVJF4HI5xw2NsQ6KnJdF",
+    "name": "harvest",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "actor": "https://chat.example/actor/01GRK6A920M2S48FPTB9KMV9DC",
+  "altitude": 14.2965,
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://chat.example/user/mika/note/0729d8ef-9f84-4c0d-8134-f69ccf2e1ae9",
+      "name": "seedlings",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "did:key:zRzGBMdNtQLaueCeBS4XO8",
+      "name": "polytunnel",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "attributedTo": {
+    "type": "Organization",
+    "id": "urn:uuid:734908a5-e827-460b-baa3-96316b30832f",
+    "name": "Nova Balogun",
+    "inbox": "https://gateway.example/user/rio/inbox"
+  },
+  "audience": "https://gateway.example/user/dev/actor/bf3598ef-09f6-49f1-9b53-c7472beef309",
+  "bcc": [
+    "https://social.example/user/lin/actor/73dff1ff-9cbd-49e5-8700-0b5ae80a75d2",
+    {
+      "type": "Person",
+      "id": "https://files.example/user/kai/actor/2045",
+      "name": "Rio Okafor"
+    }
+  ],
+  "contentMap": {
+    "mi": "Compost turning day falls on the first Saturday of May. (mi)",
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)"
+  },
+  "endTime": "2021-08-07T10:33:42Z",
+  "generator": "https://microblog.example/question/F8qSu2EiDqbac5uaUmvNY",
+  "icon": {
+    "type": "Image",
+    "url": "https://objectstorage.example/media/wLz3Y-sAsGX1DStaXZq6O.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/nova/note/2158",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "https://social.example/objects/8e11bfe3-a582-4777-89b9-673f82dfc02d",
+      "name": "greenhouse",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Quinn's bench"
+  },
+  "mediaType": "text/plain",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "origin": {
+    "type": "Page",
+    "id": "https://files.example/note/QN1swpID5dt86d_8hR1CU",
+    "name": "vermiculture",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "preview": {
+    "type": "Document",
+    "id": "https://relay.example/user/sam/note/240",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "published": "2025-01-15T13:48:56Z",
+  "replies": "https://calendar.example/user/rio/collection/033c6e95-27a1-4b8a-8c97-27bfd3e5b98b",
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/01N6SK5JE8XSSQ0Z2YYN94YRT3",
+      "name": "compost"
+    },
+    {
+      "type": "Document",
+      "id": "https://relay.example/user/sam/note/5157",
+      "name": "seedlings",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "startTime": "2025-02-20T17:40:24Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "https://social.example/actor/090-V75nqf8nUTqljDF7X",
+    "name": "Rio Okafor"
+  },
+  "target": {
+    "type": "Link",
+    "href": "https://relay.example/question/4823",
+    "mediaType": "image/jpeg",
+    "rel": "alternate"
+  },
+  "updated": "2025-01-15T18:34:23Z"
+}

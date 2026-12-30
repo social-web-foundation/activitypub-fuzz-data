@@ -1,0 +1,88 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:objectstorage.example:users:kai",
+  "type": "Relationship",
+  "subject": {
+    "type": "Organization",
+    "id": "https://gateway.example/user/kai/actor/6f1d9799-a18d-4ac3-a901-767745a2be04",
+    "name": "Kai Balogun",
+    "inbox": "https://relay.example/user/mika/inbox"
+  },
+  "relationship": "http://purl.org/vocab/relationship/acquaintanceOf",
+  "object": {
+    "type": "Service",
+    "id": "https://gateway.example/actor/BvblokxlBWbDfV2-aKt5k",
+    "name": "Quinn Mbeki",
+    "preferredUsername": "lin"
+  },
+  "attributedTo": {
+    "type": "Person",
+    "id": "https://aggregator.example/user/ana/actor/4031",
+    "name": "Quinn Okonkwo",
+    "inbox": "https://objectstorage.example/user/lin/inbox"
+  },
+  "bto": {
+    "type": "Organization",
+    "id": "https://chat.example/objects/c63ad05d-1b08-4fd5-9d2e-aaf7338ceb84",
+    "name": "Xu Okafor",
+    "preferredUsername": "nova"
+  },
+  "cc": "as:Public",
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": {
+    "type": "Link",
+    "href": "https://gateway.example/relationship/7738",
+    "mediaType": "text/plain"
+  },
+  "generator": [
+    "https://photos.example/user/mika/relationship/7738",
+    "https://objectstorage.example/relationship/7738"
+  ],
+  "image": "https://microblog.example/media/ZzljB3hSOrmARLpgoS-Pv.jpg",
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "tag:social.example,2026:note/9431",
+      "name": "perennials"
+    },
+    {
+      "type": "Note",
+      "id": "https://files.example/note/130",
+      "name": "seedlings"
+    }
+  ],
+  "location": "https://photos.example/place/7738",
+  "name": "The collective votes on new plots every equinox.",
+  "published": "2025-09-02T03:02:48Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://social.example/user/ana/page/7738",
+    "partOf": "urn:uuid:111354e5-d9a2-45fd-8610-24d0471e1dc4"
+  },
+  "startTime": "2020-11-02T10:19:13Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://photos.example/user/lin/actor/6738"
+    },
+    {
+      "type": "Note",
+      "name": "#orchard"
+    }
+  ],
+  "to": {
+    "type": "Organization",
+    "id": "urn:uuid:9df73fab-7ca1-4b83-ba51-8b01f3c25879",
+    "name": "Quinn Mbeki"
+  },
+  "updated": "2020-07-05T16:14:22Z",
+  "url": [
+    "https://photos.example/user/dev/relationship/5eb0da2f-9a3e-4219-877b-a43ff3944ed4",
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2026:relationship/7738",
+      "rel": "alternate"
+    }
+  ]
+}

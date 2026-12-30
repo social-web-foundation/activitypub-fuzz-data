@@ -1,0 +1,80 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "urn:uuid:e127d297-8816-47af-83a7-7728d3b66c1e",
+  "type": [
+    "Question",
+    "IntransitiveActivity"
+  ],
+  "oneOf": [
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/rV9LXsdzOaQmjkR1FSgJo"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/2453"
+    }
+  ],
+  "closed": true,
+  "altitude": 71.0064,
+  "attributedTo": {
+    "type": "Group",
+    "id": "https://microblog.example/actor/6041",
+    "name": "Xu Okafor"
+  },
+  "audience": "https://gateway.example/objects/c84e4797-77ff-4830-8778-06ec4ce69479",
+  "bto": {
+    "type": "Service",
+    "id": "https://microblog.example/actor/eICi8xJBdC0zM-GUOxqnl",
+    "name": "Nova Balogun",
+    "inbox": "https://objectstorage.example/user/nova/inbox"
+  },
+  "cc": "did:web:social.example:users:mika",
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "generator": [
+    "https://relay.example/question/QWidQS2oxdBj9SUNomsP2",
+    "https://calendar.example/question/Jyo8kktBkZ3k_AjOChI7J"
+  ],
+  "image": "https://social.example/media/eCHjtFJYQg_9XHfI7QsPO.jpg",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "tag:microblog.example,2026:question/7475",
+    "mediaType": "application/ld+json"
+  },
+  "instrument": "https://gateway.example/user/lin/question/9a93f7b6-4408-4845-a14b-d4acc5bf44e4",
+  "nameMap": {
+    "de": "Seedlings harden off in the cold frame until June. (de)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "origin": [
+    "urn:uuid:4f476cf3-bb3e-4a90-b156-61978ecc1a9c",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/lin/note/5243",
+      "name": "harvest"
+    }
+  ],
+  "published": "2020-03-20T06:06:02Z",
+  "replies": {
+    "type": "Link",
+    "href": "https://microblog.example/user/kai/collection/7475",
+    "mediaType": "video/mp4",
+    "rel": "alternate"
+  },
+  "result": {
+    "type": "Article",
+    "id": "https://gateway.example/user/rio/note/f7f45bef-4a3c-492b-9004-e8fc74d47210",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "startTime": "2023-03-02T06:40:49Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": {
+    "type": "Note",
+    "id": "https://gateway.example/hashtag/7475",
+    "name": "#vermiculture"
+  },
+  "target": {
+    "type": "Note",
+    "id": "https://microblog.example/user/dev/note/7978"
+  }
+}

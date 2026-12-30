@@ -1,0 +1,134 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://social.example/user/lin/create/05c97eb2-54ea-4a43-bce6-93ba36029828",
+  "type": [
+    "Create",
+    "Activity"
+  ],
+  "actor": "tag:photos.example,2026:actor/7465",
+  "attachment": {
+    "type": "Link",
+    "href": "https://photos.example/user/rio/create/c0e33201-efd9-4566-8191-b09e8cb57f7b",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "attributedTo": "urn:uuid:8fbfe2cd-c0d1-46c7-abad-85ca66711308",
+  "bto": [
+    "urn:uuid:bd2e4d11-db88-4f00-a64f-10b8111da6af",
+    {
+      "type": "Group",
+      "id": "https://relay.example/user/rio/actor/d44adf0a-0958-4ab3-b29b-94cb8f15da2c",
+      "name": "Kai Okafor",
+      "inbox": "https://social.example/user/mika/inbox"
+    }
+  ],
+  "cc": "as:Public",
+  "duration": "PT2H58M50S",
+  "endTime": "2023-05-24T14:04:57Z",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/sam/note/8ea66acc-ada4-4ffd-a646-f635502fec89",
+      "name": "vermiculture",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/4697",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "image": "https://calendar.example/media/FOrSkEnNYIE8-EGvMeQIJ.jpg",
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "https://files.example/user/kai/note/9ffa6d67-32e7-4c25-ad50-386e42e4e436",
+      "name": "gardening"
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/objects/08fb1caa-1f89-4e4d-8a69-38a0dcdb1f05",
+      "name": "compost",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Note",
+      "id": "did:web:files.example:users:quinn",
+      "name": "gardening",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "https://files.example/objects/f1d119c5-4626-4370-9d36-cd3cac67c3a2",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Sam's bench",
+    "latitude": -29.6656,
+    "longitude": -44.8217,
+    "radius": 36.77,
+    "units": "m"
+  },
+  "nameMap": {
+    "de": "Compost turning day falls on the first Saturday of May. (de)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://files.example/user/kai/note/9673"
+    },
+    {
+      "type": "Document",
+      "id": "https://social.example/user/mika/note/152",
+      "name": "vermiculture",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "published": "2023-12-06T11:11:38Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://relay.example/user/ana/page/1468",
+    "partOf": "https://chat.example/user/sam/collection/1468"
+  },
+  "result": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/08acd281-2ed6-45ca-bb5b-fde34ad95441",
+    "mediaType": "image/jpeg",
+    "rel": "alternate"
+  },
+  "startTime": "2023-02-18T09:23:58Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/objects/0fd0e846-526c-4f79-bc49-aed6dde9e823"
+    },
+    {
+      "type": "Note",
+      "name": "#gardening"
+    }
+  ],
+  "target": [
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/5196",
+      "name": "orchard",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/note/01K8PXPNCJ92P9AZWMGXMCSCCR"
+    }
+  ],
+  "to": {
+    "type": "Service",
+    "id": "https://objectstorage.example/user/xu/actor/48190408-ea14-494c-b02e-9675a6908b97",
+    "name": "Lin Mbeki",
+    "preferredUsername": "ana"
+  }
+}

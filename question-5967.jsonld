@@ -1,0 +1,105 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://chat.example/user/kai/question/964e323b-46a4-4a39-b30d-2ab6893ed0b4",
+  "type": [
+    "Question",
+    "IntransitiveActivity"
+  ],
+  "oneOf": [
+    {
+      "type": "Note",
+      "id": "tag:calendar.example,2026:note/3206"
+    },
+    {
+      "type": "Article",
+      "id": "did:key:zmmzNyMwktcnSRxcNlsybp"
+    },
+    {
+      "type": "Page",
+      "id": "tag:social.example,2026:note/7178",
+      "name": "perennials"
+    }
+  ],
+  "anyOf": {
+    "type": "Note",
+    "id": "https://aggregator.example/user/sam/note/7512",
+    "name": "perennials",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "closed": "2021-04-15T22:10:53Z",
+  "altitude": -27.6987,
+  "bto": "as:Public",
+  "context": {
+    "type": "Note",
+    "id": "https://social.example/note/0wN6i5W6Q9GqdtWOAIOMF",
+    "name": "orchard",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "endTime": "2019-12-06T12:20:42Z",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "did:plc:DBHZd0tCXamA4vbmEaz92",
+      "name": "orchard"
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/objects/c0bd4870-3464-4588-9d25-99ba36ad2ec1",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://social.example/media/anVVkyfkHXgGMkk7UteTg.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": [
+    "https://microblog.example/media/7iZUiqMvEe45nBBX4p29d.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/izKfSQXztNfnqVA1qwyUe.jpg"
+    }
+  ],
+  "location": "urn:uuid:4d479fe3-024e-47e4-8b59-a5cc798b7d24",
+  "mediaType": "text/plain",
+  "origin": "did:web:social.example:users:nova",
+  "published": "2024-11-06T12:58:50Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://relay.example/objects/d0dff41c-939d-46fe-89e9-b23446e3a15c",
+    "partOf": "https://relay.example/user/ana/collection/7441e5ec-daff-4faf-bb2b-0c2ee9d73abf"
+  },
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/markdown"
+  },
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "https://microblog.example/user/quinn/actor/8584",
+    "name": "Xu Balogun"
+  },
+  "target": [
+    "https://objectstorage.example/user/dev/question/c37e0739-5fa3-4ce0-8161-1aa3db15f58d",
+    {
+      "type": "Note",
+      "id": "did:key:z7fcFBBSvR47bh5c1lNVKZ",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "to": [
+    "did:web:objectstorage.example:users:xu",
+    {
+      "type": "Application",
+      "id": "urn:uuid:9b4f62b4-125f-48bc-a121-44cd5c3703c4",
+      "name": "Kai Mbeki",
+      "inbox": "https://files.example/user/rio/inbox"
+    }
+  ],
+  "updated": "2021-04-19T17:28:32Z",
+  "url": {
+    "type": "Link",
+    "href": "https://social.example/question/01M7DEDW01HDSZZ76NDJQSG60Y",
+    "mediaType": "image/png"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://microblog.example/objects/e9e94c6c-7275-40ae-affc-30d5d1216eeb",
+  "type": [
+    "Question",
+    "IntransitiveActivity"
+  ],
+  "oneOf": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:49cc32aa-3f71-4914-a7ac-a93c24d0a97e",
+      "name": "seedlings"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:25ca30ef-fe18-47e1-aaa0-a5482d11aded",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/73PBsnrjlMoj9IghFeXeE",
+      "name": "compost",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "anyOf": {
+    "type": "Page",
+    "id": "tag:relay.example,2025:note/9454"
+  },
+  "actor": {
+    "type": "Group",
+    "id": "urn:uuid:9efbae65-4a85-42e3-8be0-2cd84ab87e7b",
+    "name": "Ana Okafor",
+    "preferredUsername": "quinn",
+    "inbox": "https://microblog.example/user/nova/inbox"
+  },
+  "altitude": -77.1227,
+  "audience": "did:web:objectstorage.example:users:ana",
+  "bcc": [
+    "tag:chat.example,2025:actor/5067",
+    "https://files.example/user/rio/actor/5105"
+  ],
+  "cc": [
+    "https://aggregator.example/actor/01MJ6CCNA5AXE3NDEK21AJ0M83",
+    "tag:aggregator.example,2026:actor/8904"
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    "urn:uuid:7a37ec15-8c3d-4956-9706-69df6e87d9fa",
+    "https://social.example/question/01MRQPPY1T14Y76T6ZERHEC14Y"
+  ],
+  "duration": "PT3H49M55S",
+  "endTime": "2024-05-02T21:22:19Z",
+  "generator": [
+    "did:web:objectstorage.example:users:kai",
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/250"
+    }
+  ],
+  "inReplyTo": [
+    "https://aggregator.example/user/ana/question/507",
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/MlHoSDGzwZYsgFHPnHsdv",
+      "name": "gardening"
+    }
+  ],
+  "preview": [
+    "https://files.example/question/507",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/xu/note/2baef2e1-6799-47d4-83a5-8572de3108dc",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "replies": "tag:chat.example,2025:collection/507",
+  "result": [
+    "urn:uuid:14b85112-43c2-4cee-90d0-3e6e70e6d160",
+    "https://social.example/question/01M679XGMVG1Z48NDAMZJA5WKY",
+    "did:web:photos.example:users:mika"
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2021-03-13T14:37:45Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "urn:uuid:ef321a9f-5a5b-4bdb-acb4-39ba74161cc1",
+      "name": "Dev Okonkwo"
+    },
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/actor/YASOoGaLnKHfDJIvmYMO_",
+      "name": "Rio Dlamini"
+    }
+  ],
+  "target": "https://social.example/user/quinn/question/507",
+  "to": [
+    "https://objectstorage.example/actor/uXQ_-kfumWdQdcEt5eTwL",
+    "https://aggregator.example/actor/01PJKA82DRG2P98KNG1YBYFFWC"
+  ]
+}

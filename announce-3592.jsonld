@@ -1,0 +1,107 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://gateway.example/user/xu/announce/a9d2f124-2fea-47c4-8c8f-1e8f0e107908",
+  "type": "Announce",
+  "actor": {
+    "type": "Application",
+    "id": "did:web:calendar.example:users:rio",
+    "name": "Rio Okafor"
+  },
+  "altitude": 16.7199,
+  "attachment": [
+    "did:web:aggregator.example:users:mika",
+    {
+      "type": "Page",
+      "id": "https://microblog.example/user/sam/note/abd51c36-98fd-4631-9e7e-884ca3b163ac"
+    }
+  ],
+  "bcc": "urn:uuid:9cc745f5-38e0-4bb4-9c33-6591dd936459",
+  "bto": {
+    "type": "Group",
+    "id": "https://social.example/objects/75978ba0-e307-45f1-a8a2-2734a3e4b113",
+    "name": "Nova Okafor",
+    "preferredUsername": "lin"
+  },
+  "cc": "as:Public",
+  "contentMap": {
+    "fr": "Seedlings harden off in the cold frame until June. (fr)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "duration": "PT5H32M30S",
+  "generator": [
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/user/nova/note/ab878ff1-8d30-4b22-b76b-091666aa879a",
+      "name": "harvest",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:3544bf68-3a5e-4d8b-b8b5-52255fd3ede1",
+      "name": "harvest"
+    }
+  ],
+  "icon": "https://social.example/media/T3cplLYv1JIhU9hVhOVzb.jpg",
+  "image": {
+    "type": "Link",
+    "href": "https://microblog.example/media/Go65aGKvsioXpgKW90W6w.jpg"
+  },
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://photos.example/announce/3592",
+    "mediaType": "video/mp4",
+    "rel": "preview"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Dev's greenhouse",
+    "latitude": 19.0755,
+    "longitude": -94.1951,
+    "radius": 185.96,
+    "units": "cm"
+  },
+  "mediaType": "audio/mpeg",
+  "object": "https://social.example/objects/d575b4af-d71a-4730-ac0e-d12c4058b4a8",
+  "origin": [
+    "tag:microblog.example,2026:announce/3592",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/note/7262",
+      "name": "greenhouse",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "preview": [
+    "urn:uuid:d4de592c-e99e-411b-86cd-ddd1bbbad976",
+    "https://relay.example/announce/3592",
+    "did:key:z0y1kzKZAQfA6TzgM2DnKD"
+  ],
+  "published": "2024-06-09T15:55:59Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "did:web:calendar.example:users:lin",
+    "partOf": "https://photos.example/objects/882e1981-2358-496f-a93c-e4a1b150ac9c"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": {
+    "type": "Note",
+    "id": "did:key:zNR4gSYtFxyNiEd12bRMIg",
+    "name": "#perennials"
+  },
+  "target": "https://aggregator.example/objects/3316bc7b-5cf5-4d4c-bf8d-55a295e7ada4",
+  "to": [
+    "https://photos.example/objects/1d202a24-a8d4-43e5-b5a0-3f3741c819be",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:1ffd020d-cd5e-428b-a6fb-8c62f067f967",
+      "name": "Dev Okafor",
+      "preferredUsername": "lin",
+      "inbox": "https://chat.example/user/kai/inbox"
+    }
+  ],
+  "updated": "2020-10-03T14:18:08Z"
+}

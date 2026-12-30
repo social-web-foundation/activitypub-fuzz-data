@@ -1,0 +1,73 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "urn:uuid:56f401dc-ec1a-435e-9797-7fa000e3bec1",
+  "type": "Invite",
+  "actor": {
+    "type": "Application",
+    "id": "https://calendar.example/user/mika/actor/4614",
+    "name": "Kai Balogun",
+    "preferredUsername": "lin"
+  },
+  "attributedTo": "https://microblog.example/actor/3403",
+  "audience": {
+    "type": "Application",
+    "id": "did:web:gateway.example:users:lin",
+    "name": "Dev Okonkwo",
+    "preferredUsername": "sam"
+  },
+  "bcc": [
+    "urn:uuid:43bc5f54-eb66-4037-89f4-ed389c3841c4",
+    "https://objectstorage.example/user/nova/actor/1455"
+  ],
+  "bto": "as:Public",
+  "cc": "as:Public",
+  "context": [
+    "https://microblog.example/objects/80a0af3b-0376-4614-9b5a-779eb805c039",
+    "https://microblog.example/user/lin/invite/61bf9034-f632-442f-9895-136f984be43b",
+    "https://aggregator.example/objects/df50dfd7-49ec-4565-bf50-066c47a7cd2c"
+  ],
+  "endTime": "2024-01-10T15:29:41Z",
+  "generator": {
+    "type": "Document",
+    "id": "https://calendar.example/user/quinn/note/3978",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "instrument": {
+    "type": "Document",
+    "id": "https://social.example/user/dev/note/78b96f67-8923-4807-9f65-4560f6226606",
+    "name": "seedlings",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "location": "https://microblog.example/place/01PGR6NMHSTN4D030J1WP76G83",
+  "mediaType": "application/ld+json",
+  "object": "https://objectstorage.example/objects/e3b5f8c8-ff9d-4868-a038-4b01141b20ae",
+  "origin": "https://calendar.example/user/ana/invite/7277fedc-f5dc-43e5-9499-555ff1a072c8",
+  "preview": {
+    "type": "Note",
+    "id": "https://calendar.example/objects/935c62f0-e2c4-41bf-9bdd-8b844d8b56f5"
+  },
+  "published": "2026-07-22T07:50:56Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://objectstorage.example/user/dev/page/296eaadd-7617-449a-9e0e-924973877244",
+    "partOf": "tag:relay.example,2026:collection/2727"
+  },
+  "startTime": "2022-08-08T09:38:06Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:calendar.example,2024:actor/1529",
+      "name": "Lin Dlamini"
+    },
+    {
+      "type": "Mention",
+      "href": "https://social.example/user/dev/actor/5105",
+      "name": "Rio Okonkwo"
+    }
+  ],
+  "to": [
+    "tag:relay.example,2025:actor/5343",
+    "https://gateway.example/actor/2555"
+  ]
+}

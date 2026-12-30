@@ -1,0 +1,83 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:calendar.example:users:dev",
+  "type": "Remove",
+  "actor": {
+    "type": "Organization",
+    "id": "https://objectstorage.example/actor/3095",
+    "name": "Sam Balogun",
+    "preferredUsername": "mika",
+    "inbox": "https://microblog.example/user/sam/inbox"
+  },
+  "altitude": 23.815,
+  "attachment": {
+    "type": "Link",
+    "href": "https://social.example/user/xu/remove/7791",
+    "mediaType": "application/ld+json",
+    "rel": "enclosure"
+  },
+  "audience": "https://aggregator.example/actor/3429",
+  "bcc": "as:Public",
+  "bto": {
+    "type": "Person",
+    "id": "urn:uuid:a2e6484b-36ed-4e38-94d7-a61c564a1470",
+    "name": "Mika Okafor",
+    "preferredUsername": "kai",
+    "inbox": "https://chat.example/user/xu/inbox"
+  },
+  "content": "A rooftop garden feeds the office through the winter.",
+  "duration": "PT11H12M28S",
+  "endTime": "2026-02-19T06:32:04Z",
+  "icon": "https://social.example/media/kx1nDQxpBp2T6PPhzUBS_.jpg",
+  "image": {
+    "type": "Link",
+    "href": "https://gateway.example/media/VirY6Np_QuMxK8Sr6hdIy.jpg"
+  },
+  "inReplyTo": "did:key:zFFfOeAgbPtoFBelEOikJu",
+  "instrument": {
+    "type": "Page",
+    "id": "https://gateway.example/user/xu/note/b052df66-5f26-4525-b181-3b50512dd78a",
+    "name": "orchard"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Xu's allotment"
+  },
+  "mediaType": "video/mp4",
+  "name": "Seedlings harden off in the cold frame until June.",
+  "origin": {
+    "type": "Document",
+    "id": "https://files.example/note/2654"
+  },
+  "published": "2021-01-20T22:37:37Z",
+  "replies": "https://microblog.example/collection/01FF0ZJ4WW5PADWYQAHF85PT94",
+  "result": [
+    "tag:microblog.example,2026:remove/7791",
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/aSY5UCJryk5-RVeNOMzsc"
+    }
+  ],
+  "tag": {
+    "type": "Mention",
+    "href": "https://objectstorage.example/user/quinn/actor/61473a02-4746-4d4f-80d5-bf79f159c6b3",
+    "name": "Sam Okonkwo"
+  },
+  "target": {
+    "type": "Link",
+    "href": "tag:photos.example,2024:remove/7791",
+    "mediaType": "image/png"
+  },
+  "to": {
+    "type": "Group",
+    "id": "tag:social.example,2024:actor/9969",
+    "name": "Xu Balogun",
+    "preferredUsername": "rio"
+  },
+  "updated": "2020-05-03T17:38:34Z",
+  "url": {
+    "type": "Link",
+    "href": "tag:gateway.example,2026:remove/7791",
+    "mediaType": "text/plain"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://relay.example/user/mika/profile/1f6b6e27-4426-4ae9-918f-eb918472eb4c",
+  "type": "Profile",
+  "describes": {
+    "type": "Service",
+    "id": "https://chat.example/objects/dfda52f5-0a66-4863-a394-a28420cab07f",
+    "name": "Lin Mbeki",
+    "preferredUsername": "lin",
+    "inbox": "https://calendar.example/user/ana/inbox"
+  },
+  "attributedTo": {
+    "type": "Service",
+    "id": "https://calendar.example/user/ana/actor/3074",
+    "name": "Mika Okonkwo",
+    "preferredUsername": "rio"
+  },
+  "audience": {
+    "type": "Service",
+    "id": "urn:uuid:01a6262b-c6e4-4808-8bb7-5f8fa0e93ddc",
+    "name": "Ana Balogun",
+    "preferredUsername": "dev",
+    "inbox": "https://photos.example/user/lin/inbox"
+  },
+  "bcc": [
+    "https://relay.example/user/kai/actor/b72365a9-12d7-4b0b-abe3-5880ac5f001c",
+    {
+      "type": "Person",
+      "id": "https://gateway.example/objects/433502de-c1f0-4e29-b885-8f77a8698fc3",
+      "name": "Quinn Mbeki"
+    }
+  ],
+  "bto": "did:plc:eveaaydc6zqLUtHzGbKKp",
+  "context": {
+    "type": "Document",
+    "id": "did:web:relay.example:users:kai",
+    "name": "harvest"
+  },
+  "endTime": "2025-05-03T09:45:09Z",
+  "generator": [
+    "https://social.example/profile/01NP0GZQF1PDTSSDA5KAQV37Y2",
+    "https://photos.example/profile/01GSD941GQ8K9MQ4K5CXERPEQ0",
+    "urn:uuid:5d7a23e7-8f9c-485a-bf32-922e55b54dfe"
+  ],
+  "image": [
+    "https://gateway.example/media/kdwywg0jdJiZy4_eeKA_i.jpg",
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/zCjdIFMjJVRIA0iCH01oB.jpg"
+    }
+  ],
+  "inReplyTo": "https://calendar.example/objects/2a96ebfe-594e-4fd1-beb9-5acf5c4a990f",
+  "location": "https://chat.example/place/246",
+  "mediaType": "text/html",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "preview": [
+    "urn:uuid:ceac5e3b-72f4-4ac5-9f00-a027a6678e02",
+    {
+      "type": "Article",
+      "id": "tag:gateway.example,2025:note/3117",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "published": "2020-11-18T03:26:15Z",
+  "replies": {
+    "type": "Link",
+    "href": "tag:objectstorage.example,2026:collection/246",
+    "mediaType": "text/html"
+  },
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2019-05-25T08:47:00Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "to": "as:Public",
+  "url": [
+    "https://chat.example/user/dev/profile/246",
+    {
+      "type": "Link",
+      "href": "urn:uuid:ec2f8da4-c1cd-4484-9efa-eb8e949cb58e",
+      "mediaType": "image/jpeg"
+    }
+  ]
+}

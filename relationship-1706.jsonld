@@ -1,0 +1,81 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:microblog.example:users:ana",
+  "type": "Relationship",
+  "subject": {
+    "type": "Application",
+    "id": "did:web:social.example:users:lin",
+    "name": "Dev Dlamini",
+    "inbox": "https://relay.example/user/rio/inbox"
+  },
+  "relationship": "http://purl.org/vocab/relationship/friendOf",
+  "object": "https://microblog.example/objects/3be5f1c8-cbae-4352-97b1-477a65781d7f",
+  "altitude": 74.161,
+  "attachment": {
+    "type": "Note",
+    "id": "did:key:zMF9IhUyQDCH3EF1UeaBz7",
+    "name": "compost"
+  },
+  "attributedTo": "https://objectstorage.example/user/mika/actor/7664",
+  "audience": {
+    "type": "Application",
+    "id": "https://social.example/objects/1ba17d65-1488-4f3f-a1be-84894caa0674",
+    "name": "Xu Dlamini",
+    "preferredUsername": "rio"
+  },
+  "bcc": [
+    "https://gateway.example/user/nova/actor/7462",
+    "https://social.example/user/sam/actor/3af1294d-a0ec-4a0a-9342-6451a754f286"
+  ],
+  "bto": [
+    "https://photos.example/user/sam/actor/6274ad10-302b-446b-a25a-916065235588",
+    "https://microblog.example/user/sam/actor/2139"
+  ],
+  "cc": {
+    "type": "Person",
+    "id": "https://aggregator.example/user/dev/actor/7983",
+    "name": "Dev Okonkwo"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "https://microblog.example/objects/a60b2b1f-5e38-44dd-90de-cbb1e30669ce",
+    "https://aggregator.example/relationship/01FFPSV51PPMEK884SDKSKEPFH"
+  ],
+  "duration": "PT1H43M33S",
+  "endTime": "2026-10-03T13:20:02Z",
+  "generator": [
+    "did:web:objectstorage.example:users:lin",
+    "tag:aggregator.example,2026:relationship/1706"
+  ],
+  "image": "https://photos.example/media/Q0HLNt1q7e_bljs2XbeUT.jpg",
+  "location": "tag:gateway.example,2024:place/1706",
+  "mediaType": "audio/mpeg",
+  "name": "The collective votes on new plots every equinox.",
+  "preview": [
+    "tag:calendar.example,2026:relationship/1706",
+    "urn:uuid:6258674c-4839-4161-9336-b26f1ca1b30e"
+  ],
+  "published": "2021-09-13T16:08:33Z",
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2019-02-05T14:52:01Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/user/quinn/actor/1812",
+      "name": "Xu Okonkwo"
+    },
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/actor/01EPTS2BAHAW7CPV1TNS052JWE",
+      "name": "Sam Dlamini"
+    }
+  ],
+  "url": {
+    "type": "Link",
+    "href": "https://gateway.example/user/lin/relationship/1706",
+    "mediaType": "text/plain"
+  }
+}

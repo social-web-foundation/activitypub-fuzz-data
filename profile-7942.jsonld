@@ -1,0 +1,76 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/user/rio/profile/13ba4e6d-b7d8-496e-a9f4-5499d51969df",
+  "type": "Profile",
+  "describes": {
+    "type": "Organization",
+    "id": "https://objectstorage.example/user/xu/actor/5303",
+    "name": "Xu Okafor",
+    "preferredUsername": "dev",
+    "inbox": "https://gateway.example/user/sam/inbox"
+  },
+  "audience": {
+    "type": "Group",
+    "id": "https://calendar.example/user/mika/actor/5018",
+    "name": "Xu Balogun",
+    "inbox": "https://aggregator.example/user/dev/inbox"
+  },
+  "bcc": [
+    "https://relay.example/user/nova/actor/2410",
+    "urn:uuid:9e32b818-898b-4695-ad84-a8e325e8e16f"
+  ],
+  "bto": [
+    "https://objectstorage.example/objects/fdad8008-b279-40a1-afa1-114d74c7d808",
+    {
+      "type": "Group",
+      "id": "https://chat.example/user/sam/actor/6ded33f1-4a5b-4015-b77c-dcae95363c74",
+      "name": "Ana Okafor",
+      "preferredUsername": "lin"
+    }
+  ],
+  "context": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/3fc03077-b930-4bb3-b375-f4d07d0fbb74",
+    "mediaType": "image/png"
+  },
+  "endTime": "2022-06-07T18:14:15Z",
+  "generator": "did:web:relay.example:users:ana",
+  "icon": {
+    "type": "Image",
+    "url": "https://photos.example/media/cLj_iGW7JnUtr4R0SHvp4.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": "https://microblog.example/media/zEyCJr4mKsBJEEEKFcg9i.jpg",
+  "inReplyTo": [
+    "https://aggregator.example/objects/05f92160-de2e-4499-aa46-c91ef3885bc3",
+    "urn:uuid:346543a1-f577-44e9-a9cb-b23bcf398934",
+    "https://relay.example/user/xu/profile/7942"
+  ],
+  "mediaType": "image/jpeg",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": {
+    "type": "Link",
+    "href": "urn:uuid:bf3346f3-f2bc-44e5-99fd-1125b4f208ef",
+    "mediaType": "application/ld+json"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "summaryMap": {
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "to": [
+    "https://photos.example/actor/2002",
+    "https://social.example/user/lin/actor/9017"
+  ],
+  "updated": "2020-04-08T10:38:55Z",
+  "url": [
+    "tag:relay.example,2024:profile/7942",
+    {
+      "type": "Link",
+      "href": "urn:uuid:6189213c-2d3f-455a-a3d9-a9ace8fbbdba"
+    }
+  ]
+}

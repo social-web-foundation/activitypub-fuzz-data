@@ -1,0 +1,104 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "tag:chat.example,2025:join/180",
+  "type": "Join",
+  "actor": {
+    "type": "Organization",
+    "id": "urn:uuid:c16001b5-cfe6-436e-b40b-e7bf0622cd48",
+    "name": "Dev Balogun",
+    "preferredUsername": "rio",
+    "inbox": "https://photos.example/user/nova/inbox"
+  },
+  "attributedTo": "https://social.example/actor/01G8EZNA3042031SH66JHMJCSB",
+  "audience": {
+    "type": "Person",
+    "id": "https://gateway.example/actor/5426",
+    "name": "Rio Okafor",
+    "preferredUsername": "nova"
+  },
+  "bcc": "as:Public",
+  "bto": "as:Public",
+  "cc": [
+    "https://objectstorage.example/user/dev/actor/9a977521-2d39-4598-a805-36fe7d36ed12",
+    {
+      "type": "Group",
+      "id": "urn:uuid:d5db11b9-df9a-4d3e-b466-09e5a4cfa126",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "https://objectstorage.example/join/180",
+    "https://chat.example/join/180",
+    "https://objectstorage.example/join/180"
+  ],
+  "endTime": "2024-02-12T15:33:56Z",
+  "generator": [
+    "https://objectstorage.example/user/ana/join/36aa3325-6f8c-4360-a1e6-2f6deacee10e",
+    "tag:social.example,2025:join/180",
+    "https://objectstorage.example/join/01PCGM41Q1922XPQX48K51043W"
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://relay.example/media/NLvkEWoN2q_1UnPxapE_m.jpg",
+    "mediaType": "image/png"
+  },
+  "instrument": [
+    "did:web:files.example:users:ana",
+    "https://gateway.example/user/ana/join/180",
+    "urn:uuid:ae8c444b-a415-4498-b0fb-ac9b27df1b3d"
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Ana's allotment",
+    "latitude": 10.4104,
+    "longitude": -146.5887
+  },
+  "mediaType": "video/mp4",
+  "nameMap": {
+    "mi": "A rooftop garden feeds the office through the winter. (mi)",
+    "de": "A rooftop garden feeds the office through the winter. (de)"
+  },
+  "object": {
+    "type": "Document",
+    "id": "urn:uuid:5e6af431-3301-4d82-97d8-def520b00c92"
+  },
+  "origin": {
+    "type": "Link",
+    "href": "https://relay.example/join/180",
+    "rel": "webmention"
+  },
+  "preview": {
+    "type": "Link",
+    "href": "https://objectstorage.example/join/3k3gVaORuLNOBKHEj42zh",
+    "mediaType": "text/html"
+  },
+  "published": "2021-02-24T22:21:08Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://gateway.example/page/180",
+    "partOf": "https://gateway.example/collection/AQvl3adlrKvbbivIb41cv"
+  },
+  "startTime": "2022-08-26T03:05:01Z",
+  "summaryMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "target": {
+    "type": "Link",
+    "href": "https://files.example/objects/efad9a66-6f72-40b3-92d5-5edf2ca786f9",
+    "mediaType": "text/plain"
+  },
+  "to": [
+    "tag:social.example,2025:actor/718",
+    {
+      "type": "Service",
+      "id": "tag:microblog.example,2024:actor/4133",
+      "name": "Quinn Balogun",
+      "preferredUsername": "kai"
+    }
+  ],
+  "updated": "2023-09-22T07:18:11Z",
+  "url": "did:web:microblog.example:users:nova"
+}

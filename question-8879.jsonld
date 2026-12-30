@@ -1,0 +1,92 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://relay.example/user/kai/question/b74582f9-8a68-4e3b-b8d5-5b03bcfa80d1",
+  "type": [
+    "Question",
+    "IntransitiveActivity"
+  ],
+  "oneOf": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:5285a615-c4ce-40a5-b90a-485af0411be7"
+    },
+    {
+      "type": "Page",
+      "id": "tag:photos.example,2026:note/4915"
+    },
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/01M0HPPSDSTAYJ40D3Q09NAKCT",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "closed": false,
+  "actor": "https://aggregator.example/user/mika/actor/5142",
+  "altitude": 26.1843,
+  "attachment": [
+    "https://photos.example/user/kai/question/90f7920f-c4ed-476c-b33e-88a2ac5d71e1",
+    "tag:gateway.example,2026:question/8879",
+    "did:web:photos.example:users:rio"
+  ],
+  "bcc": [
+    "https://gateway.example/user/quinn/actor/4627",
+    {
+      "type": "Service",
+      "id": "urn:uuid:65b0c844-8602-462f-86fd-6038b2049235",
+      "name": "Rio Okonkwo",
+      "inbox": "https://chat.example/user/rio/inbox"
+    }
+  ],
+  "bto": [
+    "tag:aggregator.example,2025:actor/4120",
+    {
+      "type": "Person",
+      "id": "did:web:objectstorage.example:users:nova",
+      "name": "Nova Balogun"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    {
+      "type": "Page",
+      "id": "https://files.example/objects/393d5b42-490c-4d79-b6d7-ee573a56a3dc"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/m9vZp2WYFBKUnQyY8NoIu",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "duration": "PT8H24M45S",
+  "endTime": "2026-06-22T01:52:03Z",
+  "generator": "https://social.example/question/01J3R6D0Q879VW3B8YF9Z9YS0X",
+  "icon": "https://relay.example/media/5aO4E4rsxb-6Va12KSqbA.jpg",
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "en": "Rainwater barrels line the north fence by the tool shed. (en)",
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)"
+  },
+  "preview": "https://photos.example/user/xu/question/8879",
+  "replies": "https://social.example/collection/8879",
+  "result": {
+    "type": "Document",
+    "id": "https://microblog.example/user/kai/note/9101ab55-5618-4716-87c1-2785eb0ff8c2"
+  },
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2021-02-05T11:27:38Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://files.example/objects/27c03756-6fbb-4301-ade5-3f47a9f2ac11"
+    },
+    {
+      "type": "Note",
+      "name": "#polytunnel"
+    }
+  ],
+  "target": "https://files.example/question/YNpTpfYkjRs7BA2zWtGHB",
+  "updated": "2019-10-07T19:21:52Z"
+}

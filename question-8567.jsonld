@@ -1,0 +1,107 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:calendar.example:users:quinn",
+  "type": "Question",
+  "oneOf": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/01NDQR2YG373ARFK5RZQBJN2T3",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Article",
+      "id": "did:web:social.example:users:rio",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:60aca5fe-501f-4b1f-b8e8-c045faa27282"
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/2653",
+      "name": "gardening"
+    }
+  ],
+  "actor": "https://objectstorage.example/objects/1eaaf354-832f-479d-a021-2fd915038277",
+  "attachment": {
+    "type": "Page",
+    "id": "https://microblog.example/user/kai/note/2deaae49-455e-4ea1-a1de-9ce06520f7e8",
+    "name": "harvest",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://social.example/actor/01GZS1FE3BD3HR13NBHZSS66TA",
+    "name": "Kai Mbeki"
+  },
+  "audience": {
+    "type": "Service",
+    "id": "https://calendar.example/actor/01HHED67Y80P6G91N2SCBG0F0A",
+    "name": "Rio Okonkwo",
+    "preferredUsername": "ana"
+  },
+  "bcc": "as:Public",
+  "cc": "https://chat.example/actor/4937",
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": "tag:social.example,2026:question/8567",
+  "endTime": "2019-05-02T19:44:33Z",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/objects/e8fae6d9-5f0b-4093-97c8-e35225251d1b",
+      "name": "greenhouse",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:c854eee5-ce6b-4112-a542-ca03f2db2c20",
+      "name": "perennials"
+    }
+  ],
+  "icon": "https://objectstorage.example/media/dqgnfSZKz8QT2EqZAvZSd.jpg",
+  "inReplyTo": [
+    "https://calendar.example/user/nova/question/8567",
+    "https://relay.example/question/01PTDRD194XRRDA0ABJM9FXN0Q",
+    "https://relay.example/question/eNalkF6CWBBTu0J2Yj5iT"
+  ],
+  "instrument": {
+    "type": "Note",
+    "id": "https://files.example/objects/a48fcf83-a1cf-4402-ba0e-b19dfee7c3ec",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "location": {
+    "type": "Place",
+    "name": "Rio's greenhouse",
+    "latitude": 20.6125,
+    "longitude": -25.1138,
+    "radius": 97.27,
+    "units": "km"
+  },
+  "mediaType": "application/ld+json",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "preview": "https://photos.example/user/dev/question/6d200191-9689-4138-8016-c5ad53555d45",
+  "published": "2019-07-04T01:52:44Z",
+  "replies": "https://photos.example/collection/01MH2XMTJREKCYT4DWMESA116J",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "tag": {
+    "type": "Mention",
+    "href": "did:web:objectstorage.example:users:dev",
+    "name": "Ana Mbeki"
+  },
+  "to": "as:Public",
+  "updated": "2022-05-09T05:23:32Z",
+  "url": [
+    "https://aggregator.example/objects/ba0bc227-cdf6-401b-abba-d99c3f756d7d",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/question/8567",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ]
+}

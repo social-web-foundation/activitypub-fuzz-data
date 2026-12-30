@@ -1,0 +1,87 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:aggregator.example:users:rio",
+  "type": "Leave",
+  "altitude": 81.9474,
+  "attributedTo": {
+    "type": "Application",
+    "id": "https://gateway.example/actor/01N318N67PKV541T54RXB74EFT",
+    "name": "Rio Mbeki",
+    "inbox": "https://gateway.example/user/dev/inbox"
+  },
+  "audience": "urn:uuid:fd1e6a13-b778-496b-ad56-96cf8f0c4b69",
+  "bto": {
+    "type": "Service",
+    "id": "https://photos.example/objects/7e509438-6a13-4695-a0f6-ea3b176623a4",
+    "name": "Rio Okonkwo"
+  },
+  "cc": "as:Public",
+  "contentMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)"
+  },
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/01Q7CXDEQ2Q3TCYA887TD3EJDG",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "https://files.example/note/tnm9n9DNdT3NzLv4McQkK"
+    }
+  ],
+  "duration": "PT6H30M18S",
+  "generator": [
+    "https://microblog.example/user/quinn/leave/9333",
+    "tag:microblog.example,2026:leave/9333"
+  ],
+  "icon": "https://social.example/media/8Qpf_rxv7euAqUGerNo7P.jpg",
+  "mediaType": "image/png",
+  "object": {
+    "type": "Link",
+    "href": "urn:uuid:0eef8cf6-1f26-439e-bdf9-c7848829a7b3",
+    "mediaType": "text/plain"
+  },
+  "origin": [
+    "did:web:aggregator.example:users:dev",
+    "https://files.example/user/kai/leave/9333",
+    "urn:uuid:bb1cd924-a1aa-4fe7-b321-97a2bc9d92b9"
+  ],
+  "published": "2024-03-04T13:15:07Z",
+  "replies": {
+    "type": "Link",
+    "href": "urn:uuid:43dc3b97-3446-444b-afa8-1514a0558b8d",
+    "mediaType": "application/ld+json",
+    "rel": "canonical"
+  },
+  "result": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:97c15060-40e0-440a-9ad0-1734fd144e2d",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "https://calendar.example/objects/cb1a51d1-24c2-4b30-9e3d-54fafd075fcc",
+      "name": "vermiculture"
+    }
+  ],
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/markdown"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://relay.example/objects/7b8194e0-6922-4d09-b3f1-bea38882fc48",
+    "name": "Ana Balogun"
+  },
+  "target": "did:web:photos.example:users:lin",
+  "to": "did:web:social.example:users:quinn",
+  "updated": "2026-02-17T08:24:10Z",
+  "url": {
+    "type": "Link",
+    "href": "https://photos.example/objects/fd7bf451-a51b-41bd-b857-0196461435a0",
+    "mediaType": "video/mp4"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://photos.example/user/kai/accept/6709",
+  "type": "Accept",
+  "altitude": -48.6865,
+  "audience": {
+    "type": "Organization",
+    "id": "https://photos.example/user/rio/actor/fd949776-4c75-4547-8efa-30cdbe47a73a",
+    "name": "Rio Balogun",
+    "preferredUsername": "sam",
+    "inbox": "https://relay.example/user/lin/inbox"
+  },
+  "bcc": {
+    "type": "Application",
+    "id": "did:web:calendar.example:users:kai",
+    "name": "Sam Okafor",
+    "preferredUsername": "xu"
+  },
+  "bto": "as:Public",
+  "cc": [
+    "tag:relay.example,2026:actor/1644",
+    "tag:files.example,2024:actor/410"
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/3_9yqX8aVpBT810MxLzK6"
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/SPG0sAK4rYvMhveOiuL1F",
+      "name": "vermiculture"
+    }
+  ],
+  "duration": "PT8H18M28S",
+  "endTime": "2026-10-14T04:19:01Z",
+  "generator": [
+    "https://social.example/user/sam/accept/6709",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/xu/note/3755",
+      "name": "polytunnel"
+    }
+  ],
+  "inReplyTo": [
+    "https://files.example/user/dev/accept/6709",
+    "https://microblog.example/accept/6709",
+    "https://gateway.example/user/quinn/accept/ce710a93-5ba1-48b4-80fe-6061019c75c3"
+  ],
+  "instrument": [
+    {
+      "type": "Page",
+      "id": "https://photos.example/user/quinn/note/5116",
+      "name": "apiary"
+    },
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/7334"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Kai's greenhouse",
+    "latitude": -30.0488,
+    "longitude": -81.4719,
+    "radius": 103.44,
+    "units": "m"
+  },
+  "mediaType": "text/html",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "origin": "https://chat.example/objects/7310e97b-01c0-488a-b643-a1d230ada5a3",
+  "published": "2024-06-14T15:19:46Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "did:key:znBsbFO2AftVcSdIWBiIbj",
+    "partOf": "https://microblog.example/objects/31ff026f-a756-463a-8bc8-4cc33943b4a3"
+  },
+  "result": {
+    "type": "Note",
+    "id": "https://chat.example/note/8768"
+  },
+  "startTime": "2020-03-19T04:07:50Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/objects/53f9bd4e-efd7-40b6-8193-4b6650ede660"
+    },
+    {
+      "type": "Note",
+      "name": "#orchard"
+    }
+  ],
+  "url": [
+    "https://chat.example/accept/6709",
+    {
+      "type": "Link",
+      "href": "https://photos.example/accept/6709",
+      "mediaType": "application/ld+json"
+    }
+  ]
+}

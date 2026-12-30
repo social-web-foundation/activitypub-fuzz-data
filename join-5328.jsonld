@@ -1,0 +1,108 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://files.example/join/5328",
+  "type": [
+    "Join",
+    "Activity"
+  ],
+  "actor": "urn:uuid:548a85bd-1165-47f1-8b2a-d1733596a317",
+  "attachment": [
+    "https://social.example/join/01MWHTCR8MKYKZ7EBDQAVJY50A",
+    {
+      "type": "Note",
+      "id": "did:plc:6Nmwej3iJpgJq585bring",
+      "name": "seedlings"
+    }
+  ],
+  "attributedTo": {
+    "type": "Organization",
+    "id": "did:key:zYEyDWZwLpFiPfu1G5yW4M",
+    "name": "Ana Okonkwo",
+    "preferredUsername": "quinn",
+    "inbox": "https://relay.example/user/dev/inbox"
+  },
+  "bcc": [
+    "https://aggregator.example/user/quinn/actor/43f366aa-5a96-43e5-b916-8e043db4c298",
+    "https://calendar.example/actor/01P3P0MV4RG5B3J17FBBQCTTXM"
+  ],
+  "cc": [
+    "https://chat.example/actor/6188",
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/01J7M8EJ5T88JXJJVQTMP7AKM6",
+      "name": "Nova Dlamini",
+      "preferredUsername": "kai"
+    }
+  ],
+  "context": {
+    "type": "Link",
+    "href": "urn:uuid:8143b1ba-a6ee-4d28-976a-a2b5f27b5893",
+    "mediaType": "image/png",
+    "rel": "enclosure"
+  },
+  "duration": "PT10H24M8S",
+  "endTime": "2021-07-16T17:56:29Z",
+  "image": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/6ZZau0c_0ITQIFyrQ2cUi.jpg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "https://files.example/note/01NWH8NC8T7FTN3SCCPBGTDFRD"
+    },
+    {
+      "type": "Page",
+      "id": "https://social.example/note/01KT37B98R6C8FTPWHAK0MV3JA"
+    }
+  ],
+  "instrument": "https://calendar.example/join/01NCJ7M0RSKKVDZFDDK5XB1B35",
+  "location": {
+    "type": "Place",
+    "name": "Kai's garden",
+    "latitude": -36.9399,
+    "longitude": 38.2242
+  },
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    "https://relay.example/objects/f30f61a9-b147-4279-af2a-1bae71db3fc0",
+    "https://social.example/objects/11e718de-aa29-4afe-ab82-680db02d17e3",
+    "https://aggregator.example/join/01H3MY5SAMDNSYJQHHZF44F3JH"
+  ],
+  "origin": "tag:microblog.example,2025:join/5328",
+  "preview": [
+    {
+      "type": "Page",
+      "id": "did:key:ztssWee92K5rOLmlOBo2EK"
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/185",
+      "name": "greenhouse",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "published": "2024-10-18T12:17:46Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "tag:objectstorage.example,2026:page/5328",
+    "partOf": "did:web:chat.example:users:sam"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-09-28T16:04:36Z",
+  "tag": {
+    "type": "Mention",
+    "href": "https://aggregator.example/objects/9a0819d4-de2f-45f5-9bf6-b6811dcb87ed",
+    "name": "Dev Dlamini"
+  },
+  "to": "did:plc:bJjyk7SoBaCONLHSjbWH7",
+  "url": {
+    "type": "Link",
+    "href": "https://chat.example/join/LidQdiTffj0tFcePTUwjX",
+    "mediaType": "application/ld+json",
+    "rel": "enclosure"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/travel/1296",
+  "type": "Travel",
+  "actor": {
+    "type": "Organization",
+    "id": "https://gateway.example/user/sam/actor/6527",
+    "name": "Rio Balogun",
+    "preferredUsername": "rio",
+    "inbox": "https://calendar.example/user/nova/inbox"
+  },
+  "altitude": 42.6502,
+  "attachment": {
+    "type": "Link",
+    "href": "https://calendar.example/objects/458c5920-05a9-4a49-b604-fd2c8b8b3e04",
+    "mediaType": "video/mp4",
+    "rel": "enclosure"
+  },
+  "audience": {
+    "type": "Service",
+    "id": "https://microblog.example/user/rio/actor/9f0b6aec-a2b1-4140-b1c5-5636d28c8ec1",
+    "name": "Mika Mbeki"
+  },
+  "bcc": [
+    "https://aggregator.example/actor/Fszy0LIkw0LAfVcaOB1bA",
+    "tag:relay.example,2025:actor/6527"
+  ],
+  "bto": {
+    "type": "Service",
+    "id": "tag:files.example,2024:actor/6813",
+    "name": "Nova Okafor",
+    "preferredUsername": "nova"
+  },
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": {
+    "type": "Link",
+    "href": "https://relay.example/objects/93b6f0aa-7793-466c-bf05-775d771c7291",
+    "mediaType": "text/plain"
+  },
+  "duration": "PT1H32M10S",
+  "endTime": "2025-07-08T06:24:24Z",
+  "generator": [
+    "https://chat.example/travel/7Kf0yv7gyXa8_xwqLayUK",
+    {
+      "type": "Note",
+      "id": "tag:relay.example,2025:note/3219",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "image": "https://calendar.example/media/vva6070DaABH-URJEjijS.jpg",
+  "inReplyTo": [
+    "did:plc:6YZpxGgDVeoOD6suP1Bj2",
+    "https://objectstorage.example/travel/4HPY58_HsraC8H3blV3wi",
+    "https://chat.example/user/nova/travel/058f378a-5e08-445b-bf60-8c2d8ebb5cf5"
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Quinn's greenhouse",
+    "latitude": 41.608,
+    "longitude": 93.5677
+  },
+  "mediaType": "application/ld+json",
+  "published": "2024-07-22T19:17:21Z",
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/note/OJp7IAgkqs4CVjy6KuLhp",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Page",
+      "id": "https://social.example/user/sam/note/cbc10fc3-c805-4b57-894d-b19d4dcedd3d",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:photos.example,2024:actor/4166",
+      "name": "Quinn Mbeki"
+    },
+    {
+      "type": "Mention",
+      "href": "https://photos.example/user/sam/actor/1a98f75a-34c5-4e39-84e2-0b20964df97f",
+      "name": "Mika Balogun"
+    }
+  ],
+  "to": "as:Public"
+}

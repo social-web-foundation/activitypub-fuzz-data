@@ -1,0 +1,85 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://relay.example/accept/1093",
+  "type": [
+    "Accept",
+    "Activity"
+  ],
+  "attachment": {
+    "type": "Article",
+    "id": "https://chat.example/note/4146",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "attributedTo": {
+    "type": "Service",
+    "id": "urn:uuid:0ec524db-5d50-4a18-8c4a-2e9c96e0d871",
+    "name": "Quinn Mbeki",
+    "preferredUsername": "mika"
+  },
+  "audience": {
+    "type": "Organization",
+    "id": "tag:chat.example,2025:actor/3418",
+    "name": "Mika Mbeki",
+    "inbox": "https://calendar.example/user/mika/inbox"
+  },
+  "cc": "did:web:relay.example:users:sam",
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": {
+    "type": "Link",
+    "href": "https://aggregator.example/accept/1093",
+    "mediaType": "image/png"
+  },
+  "endTime": "2020-12-04T05:04:49Z",
+  "icon": [
+    "https://objectstorage.example/media/NsKW8PVeK7n1P9wLPgdZh.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/_Jkv0Vpz-DEaekVxP_egJ.jpg"
+    }
+  ],
+  "inReplyTo": "https://gateway.example/objects/75b1b5f0-abbf-4d85-9b73-5ea3a60c1d29",
+  "location": {
+    "type": "Place",
+    "name": "Lin's allotment",
+    "radius": 44.3,
+    "units": "feet"
+  },
+  "mediaType": "video/mp4",
+  "preview": {
+    "type": "Note",
+    "id": "urn:uuid:0b404c77-571d-4327-b1b7-3ebb4e2e62c5"
+  },
+  "published": "2021-08-21T03:12:22Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "tag:relay.example,2024:page/1093",
+    "partOf": "did:plc:ZjzGWo2pfnMLfZsdqHJxq"
+  },
+  "summaryMap": {
+    "ga": "A rooftop garden feeds the office through the winter. (ga)",
+    "en": "A rooftop garden feeds the office through the winter. (en)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "did:key:zSKV4Uvy6KO5rk50b22Kgy",
+      "name": "Mika Dlamini"
+    },
+    {
+      "type": "Mention",
+      "href": "https://photos.example/user/kai/actor/e7b5c601-457c-4694-8a94-8af8dc617486",
+      "name": "Nova Dlamini"
+    }
+  ],
+  "target": [
+    "https://calendar.example/user/mika/accept/1093",
+    "https://calendar.example/user/xu/accept/1093",
+    "https://social.example/objects/e807c485-24d2-4558-8424-fb853258f7fb"
+  ],
+  "url": {
+    "type": "Link",
+    "href": "tag:social.example,2025:accept/1093",
+    "mediaType": "audio/mpeg",
+    "rel": "preview"
+  }
+}

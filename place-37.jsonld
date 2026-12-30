@@ -1,0 +1,105 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://relay.example/user/mika/place/37",
+  "type": "Place",
+  "altitude": 30.1226,
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/01FWTYN2NY6XXKHXF5CEZJWS5J",
+      "name": "orchard",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://chat.example/objects/d50c3b46-11e0-4161-b243-5a324e6da3e9",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "attributedTo": {
+    "type": "Service",
+    "id": "https://gateway.example/actor/6172",
+    "name": "Mika Dlamini",
+    "preferredUsername": "lin"
+  },
+  "audience": {
+    "type": "Person",
+    "id": "https://files.example/actor/45",
+    "name": "Sam Balogun",
+    "inbox": "https://aggregator.example/user/nova/inbox"
+  },
+  "bcc": "as:Public",
+  "bto": {
+    "type": "Person",
+    "id": "https://social.example/actor/5401",
+    "name": "Dev Okonkwo",
+    "preferredUsername": "dev"
+  },
+  "cc": [
+    "https://microblog.example/actor/01P7HD8M2G8HNA1T4SP6MAG5YZ",
+    {
+      "type": "Person",
+      "id": "did:plc:fOITFKYstULAhldX7lYEb",
+      "name": "Xu Okafor",
+      "preferredUsername": "mika"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://objectstorage.example/objects/12496d63-8f83-4a9a-b540-b052cf434a7c",
+    {
+      "type": "Article",
+      "id": "did:web:calendar.example:users:rio",
+      "name": "perennials"
+    }
+  ],
+  "duration": "PT4H15M20S",
+  "generator": {
+    "type": "Link",
+    "href": "https://photos.example/place/37",
+    "mediaType": "image/jpeg",
+    "rel": "enclosure"
+  },
+  "icon": [
+    "https://chat.example/media/W9G816En7MsgPiterFruB.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/FUr_FDWV4lslUwPQVMbrJ.jpg"
+    }
+  ],
+  "image": "https://aggregator.example/media/2bR8e_Nz2QEl3Ol4_pu59.jpg",
+  "inReplyTo": "did:key:zpZRQvsSqBke6xl1uA8qGq",
+  "location": {
+    "type": "Place",
+    "name": "Dev's allotment"
+  },
+  "mediaType": "text/html",
+  "preview": [
+    "https://calendar.example/user/kai/place/75e23d81-ed02-4a86-971b-c240503c67ed",
+    {
+      "type": "Document",
+      "id": "did:web:photos.example:users:mika"
+    }
+  ],
+  "published": "2020-07-20T15:00:28Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "urn:uuid:406dd0a6-b197-4393-a1a2-94a4f9ae3667",
+    "partOf": "https://files.example/collection/LMiBoSgwh98xkl9CsCmKI"
+  },
+  "startTime": "2019-06-27T22:10:46Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "units": "miles",
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Home",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "214 Larch Ave",
+    "vcard:locality": "Springfield",
+    "vcard:region": "ON",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "39777"
+  }
+}

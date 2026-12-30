@@ -1,0 +1,90 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://files.example/user/ana/delete/b83aa27a-6184-4ae4-b787-c4d6dc0a0d4c",
+  "type": "Delete",
+  "actor": "tag:gateway.example,2026:actor/5051",
+  "attachment": {
+    "type": "Link",
+    "href": "https://chat.example/objects/4c5075ed-ca3b-4977-9a71-17ec3cd866b7",
+    "mediaType": "audio/mpeg"
+  },
+  "attributedTo": "https://social.example/user/xu/actor/1e246a84-f8da-4021-b9a9-512e787ec6c4",
+  "audience": "https://microblog.example/user/mika/actor/4334",
+  "bcc": [
+    "https://aggregator.example/user/rio/actor/1494",
+    {
+      "type": "Organization",
+      "id": "did:plc:ePdRgpZkzxl5xifdggwxy",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "ana",
+      "inbox": "https://calendar.example/user/ana/inbox"
+    }
+  ],
+  "bto": "https://files.example/user/rio/actor/7993",
+  "cc": "as:Public",
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://social.example/user/nova/note/b881b940-a298-4a4c-98d8-97ff08bdc732"
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/7RLXXqP0fiXoiYbmkT3zz",
+      "name": "polytunnel",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "generator": {
+    "type": "Page",
+    "id": "https://photos.example/note/01PRG183XZMRJD4E94ECK166K2"
+  },
+  "icon": [
+    "https://relay.example/media/P5yNK3laoeBnI7mKVf3Fg.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/OorYt2Xt78bZUC1uavAVw.jpg"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://chat.example/media/SGZ0LTUrg24cPEMvmrNQp.jpg"
+  },
+  "instrument": [
+    "https://aggregator.example/delete/6929",
+    {
+      "type": "Page",
+      "id": "https://social.example/user/rio/note/1654962e-69fc-4ff3-979e-bd37020fdd41",
+      "name": "polytunnel",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "location": "https://social.example/objects/fde57440-2292-4302-b13d-89c2abdf3dcf",
+  "mediaType": "text/plain",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "origin": "did:web:photos.example:users:rio",
+  "preview": [
+    "https://social.example/delete/c318c9IyvxnpIKm6Y9jtu",
+    "tag:photos.example,2025:delete/6929"
+  ],
+  "published": "2023-02-26T03:43:13Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://objectstorage.example/page/sE7yiE-9rWy2IGtWtBeD1",
+    "partOf": "https://social.example/user/rio/collection/6929"
+  },
+  "result": {
+    "type": "Link",
+    "href": "tag:objectstorage.example,2025:delete/6929"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "to": "https://chat.example/objects/db170d25-1048-4e53-a167-8faac7d2eb88",
+  "url": [
+    "tag:relay.example,2025:delete/6929",
+    "https://relay.example/user/dev/delete/6929"
+  ]
+}

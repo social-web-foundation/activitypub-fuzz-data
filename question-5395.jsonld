@@ -1,0 +1,105 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "urn:uuid:29d0dfa0-971f-42c9-87ff-48c6e4e5c113",
+  "type": "Question",
+  "anyOf": [
+    {
+      "type": "Document",
+      "id": "https://files.example/note/01GG578KHV28N2B0NPV4EKAB4W",
+      "name": "vermiculture",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "tag:photos.example,2025:note/2354",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/4079",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "audience": {
+    "type": "Application",
+    "id": "tag:photos.example,2026:actor/3473",
+    "name": "Sam Mbeki",
+    "preferredUsername": "mika"
+  },
+  "bcc": {
+    "type": "Service",
+    "id": "did:key:zek6JVMxwi6VzQSLaEvO1m",
+    "name": "Rio Okafor",
+    "preferredUsername": "dev",
+    "inbox": "https://objectstorage.example/user/kai/inbox"
+  },
+  "generator": [
+    "did:web:gateway.example:users:kai",
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/9705",
+      "name": "apiary"
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://objectstorage.example/media/kmkT8tItjYCQXic4_eC4o.jpg"
+  },
+  "image": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/8IcehGXDFhdMOCB7R8A_1.jpg"
+  },
+  "inReplyTo": {
+    "type": "Note",
+    "id": "https://objectstorage.example/objects/9a5010ca-09d1-4146-8a7f-a12abe8e610e"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Xu's garden",
+    "latitude": 6.5965,
+    "longitude": 87.9101,
+    "radius": 184.72,
+    "units": "km"
+  },
+  "mediaType": "text/plain",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "origin": {
+    "type": "Document",
+    "id": "https://calendar.example/user/kai/note/3164",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "preview": [
+    "https://aggregator.example/question/01J9MCM4ZQ8WK4TY4P1KXS6F6R",
+    "did:plc:xoyWr3tdLVkG2ByOwvdO0",
+    "did:plc:D1SrvPj2yNcqc4MArdATL"
+  ],
+  "published": "2020-07-20T14:03:30Z",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-08-07T04:31:57Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "urn:uuid:df3309d4-3d91-41c5-8c4e-f0a3b172abde"
+    },
+    {
+      "type": "Note",
+      "name": "#apiary"
+    }
+  ],
+  "target": {
+    "type": "Document",
+    "id": "https://relay.example/objects/19bf6b2b-bb2c-4e56-8591-6fcc5ca09fec",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "url": [
+    "https://gateway.example/question/zRH9Q77Ac-4DIoRc3vnXl",
+    {
+      "type": "Link",
+      "href": "https://files.example/question/5395",
+      "mediaType": "text/html"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://gateway.example/update/2962",
+  "type": "Update",
+  "actor": {
+    "type": "Person",
+    "id": "urn:uuid:ba8a26b1-8dc9-4043-8317-74084952a51a",
+    "name": "Rio Okonkwo",
+    "preferredUsername": "nova",
+    "inbox": "https://relay.example/user/sam/inbox"
+  },
+  "attributedTo": {
+    "type": "Person",
+    "id": "https://chat.example/objects/c080d1ca-3ce3-488c-a4ff-d6a98486cfa3",
+    "name": "Ana Okonkwo",
+    "preferredUsername": "rio"
+  },
+  "bcc": {
+    "type": "Group",
+    "id": "https://photos.example/objects/38696847-5a25-4cca-abc6-8691c52e2dca",
+    "name": "Nova Mbeki",
+    "inbox": "https://gateway.example/user/rio/inbox"
+  },
+  "bto": [
+    "https://objectstorage.example/user/sam/actor/2675",
+    {
+      "type": "Group",
+      "id": "https://files.example/actor/01PBDRPC85M1FKM2VY3PZGM1C5",
+      "name": "Mika Balogun",
+      "preferredUsername": "dev"
+    }
+  ],
+  "cc": "as:Public",
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": "https://social.example/update/2962",
+  "duration": "PT2H45M58S",
+  "endTime": "2025-05-01T05:19:02Z",
+  "generator": [
+    "https://objectstorage.example/update/01GNCJ6QQ19WSMF07VV5C3PSAQ",
+    "https://photos.example/user/xu/update/2962"
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://social.example/media/RGUkNoYANm766nLRVHbDW.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "did:web:calendar.example:users:dev",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Article",
+      "id": "https://social.example/user/quinn/note/a3cd1709-dcb2-4ce4-92b5-aa10365a816a",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "location": "https://gateway.example/place/2962",
+  "mediaType": "image/png",
+  "origin": "tag:objectstorage.example,2024:update/2962",
+  "published": "2021-06-01T07:20:45Z",
+  "replies": "https://aggregator.example/user/sam/collection/2962",
+  "result": [
+    "https://social.example/user/lin/update/2962",
+    {
+      "type": "Note",
+      "id": "urn:uuid:232f6222-c90c-466c-bfa6-c9cfd667d217"
+    }
+  ],
+  "startTime": "2025-11-18T21:48:36Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "https://aggregator.example/user/nova/actor/10852a8e-997a-4474-bab1-7d0a2dbc716e",
+    "name": "Nova Okonkwo"
+  },
+  "updated": "2022-12-05T03:47:32Z",
+  "url": [
+    "https://aggregator.example/update/2962",
+    {
+      "type": "Link",
+      "href": "did:key:zEnNXbFb7t97iPRoruJqOs",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ]
+}

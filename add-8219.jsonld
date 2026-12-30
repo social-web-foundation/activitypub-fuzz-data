@@ -1,0 +1,87 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://microblog.example/user/nova/add/fb0fad7e-bf13-4649-a992-a6602b5d16f2",
+  "type": "Add",
+  "actor": "https://chat.example/user/nova/actor/012d0120-413e-4046-8dbc-c0c2b6a163f0",
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/9051",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "https://chat.example/note/1gleQZnhEeN7O-1O_zzsu",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "attributedTo": {
+    "type": "Person",
+    "id": "tag:aggregator.example,2025:actor/5858",
+    "name": "Rio Okonkwo",
+    "inbox": "https://social.example/user/mika/inbox"
+  },
+  "audience": "tag:files.example,2024:actor/6475",
+  "bcc": {
+    "type": "Person",
+    "id": "https://calendar.example/user/nova/actor/d98eb93b-0754-4fde-a3b6-485ddf6a0e88",
+    "name": "Kai Okonkwo"
+  },
+  "bto": "https://gateway.example/actor/HIr7B_LgE9xArfwn9n7q8",
+  "content": "A rooftop garden feeds the office through the winter.",
+  "icon": "https://relay.example/media/X5X8bmIchXB4AIWqntoJj.jpg",
+  "image": [
+    "https://aggregator.example/media/6J2pCAJvdfev9vLsdT3Ch.jpg",
+    {
+      "type": "Image",
+      "url": "https://calendar.example/media/Lqw2TKTf1t0O1I6Mr9Sow.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Article",
+    "id": "https://microblog.example/note/01EWT19CE4W7PKYMRAD842A02B"
+  },
+  "instrument": "https://calendar.example/add/MAF-QsP9C8iQT2w1thrpT",
+  "location": {
+    "type": "Place",
+    "name": "Quinn's garden",
+    "latitude": 31.82,
+    "longitude": -102.8662
+  },
+  "mediaType": "text/html",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    "https://calendar.example/user/ana/add/8219",
+    {
+      "type": "Note",
+      "id": "urn:uuid:fbb9c3e9-98ea-419c-9480-f86b77b64785",
+      "name": "gardening",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "preview": [
+    "https://relay.example/user/nova/add/863f3339-c130-45ef-9ab3-4f644da5e0bf",
+    {
+      "type": "Page",
+      "id": "https://chat.example/user/mika/note/62926c9d-4be3-47c6-9606-13f90b771891",
+      "name": "gardening"
+    }
+  ],
+  "published": "2023-10-04T21:35:53Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://calendar.example/page/8219",
+    "partOf": "https://gateway.example/collection/01NYYNHHQK7S2167QJM70YDKBB"
+  },
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2020-08-10T02:34:12Z",
+  "to": {
+    "type": "Service",
+    "id": "urn:uuid:b461461e-a696-4fb2-90db-8175ed5ae1cf",
+    "name": "Xu Balogun",
+    "inbox": "https://relay.example/user/quinn/inbox"
+  }
+}

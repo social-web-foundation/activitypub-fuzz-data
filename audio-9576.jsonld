@@ -1,0 +1,121 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:photos.example:users:rio",
+  "type": "Audio",
+  "attributedTo": {
+    "type": "Application",
+    "id": "did:key:zqA1FNGGQK9cAVqmk910qe",
+    "name": "Ana Dlamini"
+  },
+  "audience": {
+    "type": "Service",
+    "id": "urn:uuid:7ef25bd3-764e-41f5-8129-55a9ae9ef4c9",
+    "name": "Quinn Okafor",
+    "preferredUsername": "mika"
+  },
+  "bcc": [
+    "did:plc:BbeXIjB0AKbugXvcq705X",
+    {
+      "type": "Service",
+      "id": "did:plc:rUnbt2c62b2IgvxatrQrv",
+      "name": "Ana Dlamini",
+      "inbox": "https://photos.example/user/sam/inbox"
+    }
+  ],
+  "bto": {
+    "type": "Person",
+    "id": "https://objectstorage.example/actor/1326",
+    "name": "Nova Okafor"
+  },
+  "cc": [
+    "did:key:zg9eJ2BPmuuCcFTnxMXvyO",
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/PnJnjDY78gHFhU87DAwjy",
+      "name": "Kai Balogun",
+      "inbox": "https://gateway.example/user/sam/inbox"
+    }
+  ],
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": [
+    "https://photos.example/user/mika/audio/9576",
+    {
+      "type": "Note",
+      "id": "urn:uuid:555ad0ac-b057-4962-94f9-382156c5b8e7"
+    }
+  ],
+  "duration": "PT5H46M23S",
+  "endTime": "2022-12-19T23:56:48Z",
+  "generator": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/c2d1280c-1aba-49fb-a5d8-787c865f87e3",
+      "name": "compost",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "https://chat.example/objects/b36119e5-6426-4096-abf5-08515dd3cb51",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://files.example/objects/29eadc51-c0a8-4ab7-a98c-161729e067b8",
+    "mediaType": "video/mp4"
+  },
+  "location": "https://relay.example/objects/be74291c-8296-49c6-9ee7-31a8facc3d9f",
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/AQBT0gI5eghT9X32W1OaQ",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "tag:photos.example,2024:note/9134"
+    }
+  ],
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://gateway.example/page/9576",
+    "partOf": "https://microblog.example/objects/7074fe0f-4f6f-492a-8630-e302c140bf47"
+  },
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2025-03-01T11:17:58Z",
+  "summaryMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "de": "Seedlings harden off in the cold frame until June. (de)"
+  },
+  "tag": {
+    "type": "Note",
+    "id": "https://social.example/user/lin/hashtag/9576",
+    "name": "#polytunnel"
+  },
+  "to": [
+    "https://photos.example/objects/e225ca3e-df77-4ed5-aa04-b4e24670a5f9",
+    {
+      "type": "Group",
+      "id": "did:plc:l9A7D23DkFaCZ9VpjKjy9",
+      "name": "Sam Okafor",
+      "preferredUsername": "nova",
+      "inbox": "https://calendar.example/user/mika/inbox"
+    }
+  ],
+  "url": [
+    "https://chat.example/audio/9576",
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:audio/9576",
+      "rel": "enclosure"
+    }
+  ]
+}

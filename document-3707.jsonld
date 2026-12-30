@@ -1,0 +1,77 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/document/3707",
+  "type": "Document",
+  "audience": "urn:uuid:55db7985-8983-4288-81a5-755bcef71397",
+  "bcc": "as:Public",
+  "bto": [
+    "https://chat.example/actor/2325",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/user/lin/actor/2777",
+      "name": "Mika Balogun",
+      "inbox": "https://relay.example/user/kai/inbox"
+    }
+  ],
+  "cc": {
+    "type": "Organization",
+    "id": "https://calendar.example/user/rio/actor/ee2119dd-28b0-4bc2-a8be-444087438687",
+    "name": "Quinn Dlamini"
+  },
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "context": {
+    "type": "Note",
+    "id": "tag:objectstorage.example,2025:note/1447"
+  },
+  "duration": "PT7H16M37S",
+  "endTime": "2019-02-14T02:56:49Z",
+  "generator": [
+    "https://aggregator.example/objects/03d8ff00-cbe2-423b-8484-1fdf4c063ed5",
+    {
+      "type": "Article",
+      "id": "did:key:zEEb72Oe7nXz5QKC3ruDsb",
+      "name": "vermiculture"
+    }
+  ],
+  "icon": [
+    "https://photos.example/media/WdJN04RYumzxk6t9dXxCm.jpg",
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/Jxu04vlJ4rkgrMfp1HrZk.jpg"
+    }
+  ],
+  "image": "https://files.example/media/8yYSKm9wp0p1rFcmPu7JA.jpg",
+  "location": {
+    "type": "Place",
+    "name": "Quinn's greenhouse",
+    "radius": 122.73,
+    "units": "inches"
+  },
+  "mediaType": "text/plain",
+  "nameMap": {
+    "de": "Seedlings harden off in the cold frame until June. (de)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "preview": [
+    "https://files.example/user/xu/document/f5c807d3-75d7-4feb-a61d-06b07dfc34cd",
+    {
+      "type": "Page",
+      "id": "https://relay.example/objects/cee0ce19-8065-418e-899f-350818045f12",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://chat.example/page/X7uiFudHlDHd7Vt2uXOjX",
+    "partOf": "https://aggregator.example/collection/01GCYYVHTQQE07G96MKM5MFQKD"
+  },
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "to": "https://aggregator.example/user/quinn/actor/9719",
+  "url": {
+    "type": "Link",
+    "href": "https://microblog.example/user/ana/document/3707"
+  }
+}

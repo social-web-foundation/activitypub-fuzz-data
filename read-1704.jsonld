@@ -1,0 +1,90 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://objectstorage.example/user/sam/read/1704",
+  "type": "Read",
+  "actor": {
+    "type": "Application",
+    "id": "urn:uuid:7188b2c9-524d-405e-a788-d45d97c590fc",
+    "name": "Quinn Dlamini",
+    "inbox": "https://objectstorage.example/user/quinn/inbox"
+  },
+  "altitude": -21.8111,
+  "attachment": {
+    "type": "Link",
+    "href": "https://calendar.example/read/1704",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "audience": {
+    "type": "Application",
+    "id": "https://calendar.example/user/lin/actor/0ff18b04-04ac-4657-adbc-67cc4d528b66",
+    "name": "Mika Okonkwo",
+    "preferredUsername": "sam"
+  },
+  "bcc": "as:Public",
+  "bto": "as:Public",
+  "cc": "as:Public",
+  "contentMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "context": "tag:photos.example,2025:read/1704",
+  "endTime": "2019-09-02T10:05:03Z",
+  "generator": "https://aggregator.example/user/kai/read/ade505e5-03eb-4a66-87e5-0d226838da67",
+  "image": {
+    "type": "Link",
+    "href": "https://gateway.example/media/p7Lxx-J4kvrIte2DPCoiX.jpg"
+  },
+  "inReplyTo": "https://objectstorage.example/objects/25bff3b4-5c91-4ede-b647-5e4b2af91800",
+  "instrument": {
+    "type": "Article",
+    "id": "tag:chat.example,2024:note/6974",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "location": "urn:uuid:8f9b7f1d-b267-48cd-b124-306732776e03",
+  "mediaType": "application/ld+json",
+  "object": {
+    "type": "Link",
+    "href": "https://calendar.example/read/1704",
+    "mediaType": "video/mp4"
+  },
+  "replies": {
+    "type": "CollectionPage",
+    "id": "did:plc:8MbRFTUk9qUdI62rttUaW",
+    "partOf": "did:key:zGoPG8ZbEaPt7INvmjIi5W"
+  },
+  "result": [
+    "https://microblog.example/user/quinn/read/1704",
+    {
+      "type": "Note",
+      "id": "https://social.example/note/2282",
+      "name": "seedlings",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "startTime": "2023-12-13T14:15:25Z",
+  "tag": {
+    "type": "Mention",
+    "href": "did:key:zSzasGZ19vpAhDxf2vOYme",
+    "name": "Rio Balogun"
+  },
+  "target": {
+    "type": "Link",
+    "href": "urn:uuid:d5e49efd-1551-47ba-a531-e93ded5d7175",
+    "mediaType": "video/mp4"
+  },
+  "to": {
+    "type": "Group",
+    "id": "https://calendar.example/user/quinn/actor/c4b0e30c-d8e7-48f2-a12e-8a81d93e6b5e",
+    "name": "Xu Mbeki",
+    "inbox": "https://files.example/user/dev/inbox"
+  },
+  "url": [
+    "https://aggregator.example/user/mika/read/aefea6e3-59f3-481e-8099-7b9cddc92e54",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/read/1704",
+      "mediaType": "text/html"
+    }
+  ]
+}

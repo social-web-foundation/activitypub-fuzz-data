@@ -1,0 +1,101 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://calendar.example/user/sam/like/746783c1-9502-4c1f-9535-f801150b80f5",
+  "type": "Like",
+  "actor": {
+    "type": "Group",
+    "id": "https://microblog.example/user/mika/actor/9157",
+    "name": "Quinn Dlamini",
+    "preferredUsername": "lin",
+    "inbox": "https://social.example/user/mika/inbox"
+  },
+  "attachment": {
+    "type": "Link",
+    "href": "https://aggregator.example/like/4550",
+    "mediaType": "text/plain"
+  },
+  "audience": {
+    "type": "Service",
+    "id": "tag:gateway.example,2024:actor/1221",
+    "name": "Nova Okafor",
+    "preferredUsername": "xu",
+    "inbox": "https://calendar.example/user/kai/inbox"
+  },
+  "bto": "as:Public",
+  "cc": "https://chat.example/user/lin/actor/2939",
+  "contentMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "generator": [
+    {
+      "type": "Document",
+      "id": "did:web:files.example:users:nova"
+    },
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/xu/note/4638",
+      "name": "orchard",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "icon": [
+    "https://objectstorage.example/media/bsemIfcDLnS7jqEAadnPb.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/3iHuDqcvpadgYJdoG_qco.jpg"
+    }
+  ],
+  "instrument": [
+    "https://microblog.example/user/kai/like/4550",
+    {
+      "type": "Document",
+      "id": "https://microblog.example/user/nova/note/3033",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "mediaType": "video/mp4",
+  "preview": [
+    "urn:uuid:401eb9bb-29fa-48cd-a6a1-954b3f5f0780",
+    {
+      "type": "Article",
+      "id": "urn:uuid:657f7fa9-c557-4920-8af2-6c38a2f82093",
+      "name": "compost"
+    }
+  ],
+  "replies": "https://chat.example/user/quinn/collection/43531ad8-259d-46fa-81ae-755cbeaca68b",
+  "result": [
+    "tag:calendar.example,2025:like/4550",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/objects/ef6c6b81-6d10-44e3-a14e-2e567b781e77",
+      "name": "vermiculture",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2019-12-09T03:21:42Z",
+  "tag": {
+    "type": "Mention",
+    "href": "urn:uuid:c2b3958d-8c92-490c-9003-57355ee21220",
+    "name": "Dev Balogun"
+  },
+  "target": [
+    "urn:uuid:053e9839-2c4b-447c-b623-33f0130fa5fb",
+    "https://social.example/user/kai/like/2ce99c6c-5e72-4839-b18a-101268a97283"
+  ],
+  "to": [
+    "https://social.example/user/sam/actor/633db998-6989-4023-bc36-a0bfa126a580",
+    "tag:files.example,2024:actor/5041"
+  ],
+  "updated": "2023-11-17T19:47:55Z",
+  "url": {
+    "type": "Link",
+    "href": "https://gateway.example/like/4550",
+    "mediaType": "text/html",
+    "rel": "canonical"
+  }
+}

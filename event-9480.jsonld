@@ -1,0 +1,70 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://social.example/event/9480",
+  "type": "Event",
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://objectstorage.example/objects/0c5baf00-2e44-41ea-966a-69a930db4fb3",
+    "name": "Lin Balogun",
+    "inbox": "https://calendar.example/user/sam/inbox"
+  },
+  "audience": "https://calendar.example/user/rio/actor/3784",
+  "bcc": [
+    "https://photos.example/actor/2739",
+    {
+      "type": "Group",
+      "id": "did:web:gateway.example:users:ana",
+      "name": "Lin Okafor",
+      "preferredUsername": "ana",
+      "inbox": "https://relay.example/user/dev/inbox"
+    }
+  ],
+  "bto": "as:Public",
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "duration": "PT5H43M9S",
+  "endTime": "2023-08-04T01:24:12Z",
+  "generator": "tag:microblog.example,2026:event/9480",
+  "icon": {
+    "type": "Image",
+    "url": "https://aggregator.example/media/52-nGl90ylfH9n36_cjvv.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": {
+    "type": "Document",
+    "id": "https://relay.example/note/A1yh1Vnvqooo_73pnic5n",
+    "name": "harvest",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "location": {
+    "type": "Place",
+    "name": "Kai's garden"
+  },
+  "mediaType": "application/ld+json",
+  "preview": {
+    "type": "Page",
+    "id": "https://calendar.example/note/gIY-KDi7klgNwXPhf_Xj5"
+  },
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2020-09-11T22:39:40Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://social.example/actor/229"
+    },
+    {
+      "type": "Note",
+      "name": "#seedlings"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2022-02-14T12:08:50Z",
+  "url": {
+    "type": "Link",
+    "href": "tag:relay.example,2024:event/9480",
+    "mediaType": "video/mp4"
+  }
+}

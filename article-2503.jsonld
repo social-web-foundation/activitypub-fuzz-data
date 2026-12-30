@@ -1,0 +1,77 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:gateway.example:users:sam",
+  "type": "Article",
+  "attachment": {
+    "type": "Link",
+    "href": "https://calendar.example/user/mika/article/b5d51854-af91-46e9-937d-3dfa85194de0",
+    "mediaType": "text/html"
+  },
+  "attributedTo": {
+    "type": "Organization",
+    "id": "urn:uuid:d4394273-510b-4585-8925-5d1b4eddbb34",
+    "name": "Rio Okonkwo",
+    "preferredUsername": "lin",
+    "inbox": "https://chat.example/user/rio/inbox"
+  },
+  "audience": {
+    "type": "Organization",
+    "id": "https://relay.example/actor/7222",
+    "name": "Mika Mbeki"
+  },
+  "bcc": [
+    "did:plc:bKyp1bbjBLNgUQl4q3UUg",
+    {
+      "type": "Application",
+      "id": "https://relay.example/user/ana/actor/3028b5ba-e9bb-4bbb-a2f5-3e263e8f427b",
+      "name": "Lin Mbeki"
+    }
+  ],
+  "bto": {
+    "type": "Service",
+    "id": "urn:uuid:9ed59768-de79-43e9-8445-5ca819dd9781",
+    "name": "Kai Dlamini",
+    "preferredUsername": "sam",
+    "inbox": "https://microblog.example/user/xu/inbox"
+  },
+  "cc": {
+    "type": "Group",
+    "id": "tag:files.example,2025:actor/4435",
+    "name": "Rio Mbeki"
+  },
+  "contentMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "duration": "PT9H21M27S",
+  "endTime": "2024-01-17T13:46:32Z",
+  "image": "https://photos.example/media/A3KyIhE44ZpRaNlpaziFs.jpg",
+  "mediaType": "text/html",
+  "nameMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "preview": [
+    "https://aggregator.example/article/2503",
+    "urn:uuid:fba1eb00-25f3-4290-b7e7-ed505461e021",
+    "https://files.example/article/2503"
+  ],
+  "published": "2022-04-14T13:24:53Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "urn:uuid:a40003da-371d-4ac8-b3ae-aa5f0a05cd78",
+    "partOf": "tag:relay.example,2024:collection/2503"
+  },
+  "startTime": "2025-10-08T13:04:12Z",
+  "tag": {
+    "type": "Note",
+    "id": "https://gateway.example/user/nova/hashtag/6524cabc-2022-423f-b00f-0a1087e90ecf",
+    "name": "#orchard"
+  },
+  "url": {
+    "type": "Link",
+    "href": "urn:uuid:1c99f72c-2335-4203-a026-70811cf27ac7",
+    "mediaType": "image/png",
+    "rel": "enclosure"
+  }
+}

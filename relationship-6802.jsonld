@@ -1,0 +1,72 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://relay.example/user/kai/relationship/8680b8c5-238c-41b5-8403-7ba93bcd50e1",
+  "type": "Relationship",
+  "subject": {
+    "type": "Application",
+    "id": "https://aggregator.example/user/mika/actor/7765",
+    "name": "Dev Balogun"
+  },
+  "relationship": "http://purl.org/vocab/relationship/friendOf",
+  "object": {
+    "type": "Group",
+    "id": "https://relay.example/user/lin/actor/1b934a5a-0c1a-4b69-871f-fd5e0ba52c44",
+    "name": "Nova Dlamini",
+    "inbox": "https://aggregator.example/user/ana/inbox"
+  },
+  "attachment": {
+    "type": "Note",
+    "id": "https://files.example/note/WHA4HYlRN0cHgITgzvvkd",
+    "name": "vermiculture"
+  },
+  "bcc": [
+    "https://microblog.example/user/mika/actor/6429",
+    {
+      "type": "Service",
+      "id": "https://social.example/user/nova/actor/37b1b028-8966-4458-8345-c9c34dd23442",
+      "name": "Quinn Balogun",
+      "preferredUsername": "lin"
+    }
+  ],
+  "bto": "tag:social.example,2025:actor/2679",
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://files.example/note/bL9r-ahzIHC8RiIkMN9FH"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/4740"
+    }
+  ],
+  "duration": "PT6H51M7S",
+  "icon": {
+    "type": "Image",
+    "url": "https://chat.example/media/0ePqFGWEcFLakuu-NBTI6.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": "https://files.example/media/0cui0m5k15NpdoVhjMj1T.jpg",
+  "inReplyTo": "https://microblog.example/relationship/I4ycbPfiCqf_OCf38m6e1",
+  "location": "https://objectstorage.example/user/rio/place/6802",
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "fr": "Seedlings harden off in the cold frame until June. (fr)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "published": "2020-08-21T16:24:51Z",
+  "replies": "https://objectstorage.example/collection/01N19SYHY068MTJXABTP70Y1Z8",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://social.example/actor/01G5KZ2CX2SCAABQXM5T9JZRXR"
+    },
+    {
+      "type": "Note",
+      "name": "#seedlings"
+    }
+  ],
+  "to": "as:Public",
+  "updated": "2023-01-25T01:50:52Z"
+}

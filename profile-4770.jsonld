@@ -1,0 +1,75 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://objectstorage.example/objects/ac8d360e-6f2a-4db7-9693-1ad7a045ed1c",
+  "type": "Profile",
+  "describes": {
+    "type": "Organization",
+    "id": "https://gateway.example/actor/2332",
+    "name": "Nova Okafor"
+  },
+  "audience": "https://microblog.example/actor/8524",
+  "bcc": [
+    "did:web:calendar.example:users:mika",
+    {
+      "type": "Service",
+      "id": "https://relay.example/objects/52076533-f94f-4638-9a3b-e6f4fc7d4b5e",
+      "name": "Sam Dlamini",
+      "preferredUsername": "xu"
+    }
+  ],
+  "bto": "as:Public",
+  "cc": "https://photos.example/user/lin/actor/7f763986-01f4-4eb8-b254-5be1f8ab4523",
+  "content": "The collective votes on new plots every equinox.",
+  "context": [
+    "https://objectstorage.example/user/mika/profile/4770",
+    "https://calendar.example/user/kai/profile/4770",
+    "https://aggregator.example/user/dev/profile/c3e556da-ed74-423f-9404-80c54909b15d"
+  ],
+  "endTime": "2026-05-27T17:58:42Z",
+  "generator": [
+    "https://microblog.example/profile/4770",
+    {
+      "type": "Article",
+      "id": "https://files.example/note/6133"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://social.example/media/u2-MwUl611cccySkMdcvr.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://microblog.example/profile/4770",
+    {
+      "type": "Document",
+      "id": "https://social.example/user/ana/note/c3aaf134-b2d7-456e-9d6d-b5d173e35b01",
+      "name": "perennials"
+    }
+  ],
+  "location": "https://chat.example/place/MdnYPdo4i8x2LpmMt2O5l",
+  "mediaType": "image/jpeg",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "preview": [
+    "did:web:calendar.example:users:quinn",
+    "urn:uuid:e00db0ca-4021-4214-af00-b4f5fd62c605"
+  ],
+  "published": "2019-01-25T04:00:45Z",
+  "startTime": "2021-02-22T00:16:08Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "to": {
+    "type": "Application",
+    "id": "https://chat.example/objects/e6fb8409-5861-4636-8658-192e095fef1b",
+    "name": "Mika Mbeki",
+    "inbox": "https://social.example/user/dev/inbox"
+  },
+  "updated": "2022-08-13T02:44:56Z",
+  "url": [
+    "https://objectstorage.example/profile/4770",
+    {
+      "type": "Link",
+      "href": "tag:files.example,2024:profile/4770",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ]
+}
