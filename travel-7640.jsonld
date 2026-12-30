@@ -1,0 +1,180 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:aggregator.example:users:xu",
+  "type": "Travel",
+  "actor": [
+    {
+      "type": "Link",
+      "href": "did:web:objectstorage.example:users:rio",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:microblog.example:users:mika",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "altitude": 68.3581,
+  "audience": "did:plc:yOSbgfciMlGjsI4IVarvh",
+  "bcc": [
+    "urn:uuid:af641e08-5046-432d-a6a8-992c750e0aef",
+    {
+      "type": "Application",
+      "id": "https://gateway.example/user/lin/actor/2312",
+      "name": "Nova Dlamini"
+    }
+  ],
+  "bto": [
+    "https://microblog.example/actor/7025",
+    "tag:social.example,2026:actor/5025",
+    "https://microblog.example/actor/lJHdv42lki6MaKDsU2M5k",
+    "urn:uuid:2cd7772a-662f-41a1-a028-f2a08a81bec9"
+  ],
+  "cc": {
+    "type": "Service",
+    "id": "https://calendar.example/objects/a4e29fdd-4fdb-4645-bf6d-4973dc78b3d0",
+    "name": "Nova Dlamini"
+  },
+  "duration": "PT2H24M29S",
+  "endTime": "2023-01-08T19:10:49Z",
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://chat.example/media/VxLlGXjpNoJ1UYxNymbbS.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/FAhmWluMmxTYh1d338k3s.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/nHazBHRzesLdIT9TEdxbY.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "image": {
+    "type": "Link",
+    "href": "https://calendar.example/media/d0UfGy3gFpCpk9vHTNn1V.jpg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/travel/7640",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:4d75a845-01e5-4e6f-97d9-4ac820306794",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/308cd5b4-e2ff-4f2c-8d93-b13b42035f66"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:861b5491-3f69-462a-91dc-72207ec646be",
+      "rel": "enclosure"
+    }
+  ],
+  "location": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/place/01MTY4ZC9SWF3N4D0RKMYC0EQS",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:rio",
+      "mediaType": "image/png",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/place/7640",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/kai/place/5e4d478e-55b8-461c-b21a-f759a3feb415",
+      "rel": "webmention"
+    }
+  ],
+  "mediaType": "text/html",
+  "nameMap": {
+    "ga": "The collective votes on new plots every equinox. (ga)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "origin": [
+    "https://gateway.example/user/xu/travel/7640",
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/-ymby7r3owABqXlObXEkq"
+    }
+  ],
+  "preview": {
+    "type": "Page",
+    "id": "https://relay.example/user/mika/note/3421"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "urn:uuid:77fae2a9-905c-4fa4-a430-64260f484b4d"
+  },
+  "result": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/travel/01F4CPJF8PV58J1G4SA51TV73B"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/travel/01PNGSWAPDBJ3FN28SPJXZ1V48",
+      "mediaType": "image/png",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:46123d92-7899-4125-8dc0-db1ff7a1ac5e",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "startTime": "2023-07-04T00:44:42Z",
+  "summary": "The collective votes on new plots every equinox.",
+  "tag": {
+    "type": "Mention",
+    "href": "https://aggregator.example/user/lin/actor/6289",
+    "name": "Dev Okonkwo"
+  },
+  "target": [
+    "https://chat.example/user/nova/travel/8cf0992b-f9fe-4d9d-b630-ca8b4bde9646",
+    "https://calendar.example/travel/01JJ1A1AXY0GXHBJCNEHJGFAEC",
+    "urn:uuid:c87ec8d0-562d-49ce-afde-cb6b98900fdf",
+    "tag:files.example,2024:travel/7640"
+  ],
+  "to": "as:Public",
+  "updated": "2020-10-15T15:17:09Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://social.example/user/kai/travel/bde976c6-fb2e-4c68-9107-3b13f1a60bde",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/travel/k0sebZMJiJ9Cni5nQuesl",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/travel/01EXFK5G2SZQRS68CCD4C5RPKQ",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ]
+}

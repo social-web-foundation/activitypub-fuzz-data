@@ -1,0 +1,188 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://photos.example/user/ana/question/1235",
+  "type": [
+    "Question",
+    "IntransitiveActivity"
+  ],
+  "anyOf": [
+    "https://social.example/user/xu/question/1235",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/quinn/question/1235",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "closed": "2020-09-05T02:16:26Z",
+  "actor": [
+    "did:web:chat.example:users:ana",
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/actor/4459",
+      "mediaType": "text/html",
+      "rel": "canonical"
+    }
+  ],
+  "altitude": -21.785,
+  "attributedTo": [
+    "https://social.example/user/quinn/actor/da5f0ea0-7a94-4678-9af3-5c5b80541978",
+    {
+      "type": "Link",
+      "href": "urn:uuid:e72a5ba0-f77f-4689-b360-ef23de0a4080",
+      "rel": "canonical"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "urn:uuid:37c37726-6563-4ab5-b949-56b58db242b4",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "lin"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:sa1Qoai8fdHnbS8fDDp11",
+      "mediaType": "text/html"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/01KWP76J2705JRZSNZWARY7FSW",
+      "name": "Sam Mbeki",
+      "inbox": "https://microblog.example/user/lin/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/80d996a9-b2fb-4149-87e5-26423a1afe7b"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01JA6D1YFW00QXT9E6178X2H8Q"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/rsYItsN6_NBpRC0GTjFQX",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/fc244658-553d-46b8-a3ac-291d8db15485",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "cc": {
+    "type": "Organization",
+    "id": "https://photos.example/actor/01JSDZE1C1YF8A2XH0M17656BY",
+    "name": "Ana Okonkwo",
+    "preferredUsername": "dev"
+  },
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": [
+    "https://chat.example/question/01G3MCBP8GMHYAW91746WQATA3",
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/sam/note/6722",
+      "name": "orchard"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/question/KIZqJTOocxVeCOWugmvcH",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "endTime": "2025-09-19T10:29:58Z",
+  "generator": [
+    "urn:uuid:7b67e3be-ec35-484b-8ed6-f0dd27c8ac07",
+    {
+      "type": "Link",
+      "href": "urn:uuid:0d3455a4-c390-4a7b-806a-1b5f9b4e1d2b",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://social.example/media/vCYKaIbuhL8U1BOzTahpj.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": [
+    "https://gateway.example/media/ikrSpKm5sxfx4kTudlaIt.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/MLc9Tnnw641OxF6MFcD81.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "instrument": {
+    "type": "Document",
+    "id": "https://relay.example/user/rio/note/1484",
+    "name": "orchard"
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Lin's bench",
+      "latitude": -19.9243,
+      "longitude": 15.7265
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/d89bef97-790a-4fcb-9838-9e770806259c",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "mediaType": "text/html",
+  "origin": "did:plc:lTyyDhhAT7VXtPF5eUDUB",
+  "preview": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/BOKHbJ3w95bUHUmYnRXs4",
+      "name": "polytunnel",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/4472",
+      "name": "orchard",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/01P6Z3RK3AGNAQ8XS321FKAH4V",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:4f8c2272-44fc-4874-ad42-f1294249703c",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "published": "2022-12-27T11:33:59Z",
+  "replies": "https://microblog.example/user/mika/collection/1235",
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2020-06-02T16:46:50Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "did:plc:o2rSf11tEpv7QADRl0Joe",
+      "name": "#vermiculture"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:60bed04c-5310-402a-8701-3df3cbf7a9ee"
+    }
+  ],
+  "target": "https://social.example/question/um3tWki6s8EIYsLoxOk_b",
+  "to": "as:Public",
+  "updated": "2021-10-21T02:17:19Z",
+  "url": [
+    "https://files.example/question/01EVE5Z42NZ7K52CZ02EFQHHXM",
+    "https://microblog.example/question/01NVS4BMCZ7KEQAAXFKKM8B46J"
+  ]
+}

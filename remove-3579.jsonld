@@ -1,0 +1,195 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://microblog.example/remove/01JQMZJ2KF2XTKW02KW4XHPV49",
+  "type": "Remove",
+  "actor": [
+    "https://aggregator.example/actor/VfAa9NHAA17nM1fH8DvPh",
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01K08JHESWFDJFEY2VVR756E0K",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "altitude": -60.5492,
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://files.example/note/eRelCQP-bondBajQs8VLn",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/sYJ5pYu0pvoYG1d_H-XJw",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "urn:uuid:d24a63b2-5fd7-4902-83dc-556e26910342",
+      "name": "harvest",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://photos.example/user/sam/note/7214",
+      "name": "orchard",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/actor/01EQ6ATHH27RBZ3VSTJAYRYMG9",
+      "name": "Rio Dlamini",
+      "inbox": "https://microblog.example/user/mika/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "did:web:photos.example:users:kai",
+      "name": "Sam Balogun"
+    },
+    {
+      "type": "Service",
+      "id": "did:web:chat.example:users:quinn",
+      "name": "Kai Mbeki",
+      "inbox": "https://calendar.example/user/ana/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/actor/9925",
+      "name": "Ana Okafor"
+    }
+  ],
+  "cc": [
+    "https://social.example/actor/01M1FM8E09564677QQN2BVY08Q",
+    {
+      "type": "Application",
+      "id": "https://microblog.example/actor/2784",
+      "name": "Quinn Balogun",
+      "preferredUsername": "mika",
+      "inbox": "https://microblog.example/user/kai/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/01P6GTVSD1P9AAVT0WW142HYMC",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "context": [
+    "tag:microblog.example,2026:remove/3579",
+    {
+      "type": "Article",
+      "id": "https://photos.example/objects/829972a9-e342-4195-82d2-3115fbb20f70"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/remove/3579",
+      "mediaType": "text/html"
+    }
+  ],
+  "duration": "PT7H48M6S",
+  "endTime": "2024-01-27T14:00:22Z",
+  "icon": [
+    "https://microblog.example/media/Rf89xrSW5kZqbXuegF-S1.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/5kIVM3qJvHF2crOKwwbdr.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/media/Ivrv-CgY3xldmFdbj3KdF.jpg"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Xu's greenhouse",
+      "latitude": -17.1867,
+      "longitude": -33.8698,
+      "radius": 344.92,
+      "units": "inches"
+    },
+    {
+      "type": "Place",
+      "name": "Mika's greenhouse",
+      "latitude": -5.3068,
+      "longitude": 142.4215,
+      "radius": 353.78,
+      "units": "miles"
+    }
+  ],
+  "mediaType": "text/html",
+  "nameMap": {
+    "de": "Seedlings harden off in the cold frame until June. (de)",
+    "en": "Seedlings harden off in the cold frame until June. (en)"
+  },
+  "object": [
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/01GT548Y736ERWP7VXWVD07K3C",
+      "name": "apiary",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "tag:files.example,2026:note/903",
+      "name": "harvest"
+    }
+  ],
+  "origin": "https://gateway.example/user/nova/remove/3579",
+  "preview": "https://social.example/user/xu/remove/3579",
+  "published": "2024-05-27T13:26:24Z",
+  "replies": "did:plc:U15A6s18obswrczdbUvGh",
+  "result": [
+    "https://gateway.example/user/quinn/remove/aa3a1b93-a3e3-40cd-93c3-c4baa7019576",
+    "https://microblog.example/remove/3579",
+    "https://chat.example/objects/fc8c9fc1-df99-4f8a-9d76-50e3e65b301a",
+    "did:key:zZYJOP29BV21fNFZnKQqQQ"
+  ],
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "target": [
+    "tag:relay.example,2024:remove/3579",
+    {
+      "type": "Document",
+      "id": "https://social.example/user/sam/note/5465",
+      "name": "harvest"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/a0ecf1fc-e062-41b8-b4d3-62f6423e096e",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ],
+  "to": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:35023310-4269-461c-b695-cb528f44f59e",
+      "name": "Nova Dlamini",
+      "inbox": "https://chat.example/user/lin/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/9565",
+      "name": "Lin Okafor",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/actor/2008",
+      "name": "Lin Okafor"
+    },
+    {
+      "type": "Person",
+      "id": "https://calendar.example/user/mika/actor/292872ec-3090-487f-a146-ac93f735dd97",
+      "name": "Nova Okafor",
+      "preferredUsername": "rio",
+      "inbox": "https://photos.example/user/xu/inbox"
+    }
+  ],
+  "updated": "2022-12-16T21:33:41Z"
+}

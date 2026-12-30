@@ -1,0 +1,113 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://files.example/add/1303",
+  "type": [
+    "Add",
+    "Activity"
+  ],
+  "actor": [
+    "did:web:microblog.example:users:nova",
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2026:actor/6902"
+    }
+  ],
+  "attachment": [
+    "https://objectstorage.example/user/sam/add/1303",
+    "tag:relay.example,2024:add/1303",
+    "did:web:social.example:users:mika",
+    "urn:uuid:348e6b84-ab8b-4fc4-9f90-ba7a0beaa32e"
+  ],
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "tag:aggregator.example,2025:actor/1558",
+      "name": "Kai Mbeki",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:0b117ff0-1005-4820-aa07-bee1b7377278",
+      "mediaType": "image/png"
+    }
+  ],
+  "bto": {
+    "type": "Application",
+    "id": "tag:calendar.example,2024:actor/3115",
+    "name": "Dev Mbeki",
+    "preferredUsername": "xu"
+  },
+  "cc": [
+    "urn:uuid:c2787d3d-c598-49c6-ad83-51b1dbeae341",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/TC9WoAmjkOhKDFxvXqPnW",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/01H440HKBHXQBEM51RJ661HNKS"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/rio/add/3236e15f-a1ea-4e7c-bd34-c900cbbbc06a",
+      "mediaType": "text/plain"
+    }
+  ],
+  "duration": "PT10H58M8S",
+  "endTime": "2020-02-25T13:55:31Z",
+  "generator": "tag:files.example,2024:add/1303",
+  "icon": [
+    "https://social.example/media/fRN65gKUVcOBTL086k2gZ.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/18EhOd8grzYB0SG-nARi7.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    "tag:gateway.example,2024:add/1303",
+    "tag:gateway.example,2025:add/1303",
+    "https://photos.example/add/lFZ4tNA2K824cVWmrp0pO"
+  ],
+  "instrument": [
+    "https://microblog.example/add/01JP05C23XE3AG5G2B2FJ2S63R",
+    {
+      "type": "Link",
+      "href": "https://relay.example/add/GDoRAAlv4xXewJXkW4plb",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "nameMap": {
+    "fr": "The collective votes on new plots every equinox. (fr)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "https://files.example/collection/01FP82FN28DD5CB4FSGSK74F2E"
+  },
+  "result": {
+    "type": "Link",
+    "href": "https://aggregator.example/add/pWegEZyJq07yChtoUs9uw",
+    "mediaType": "text/plain"
+  },
+  "startTime": "2019-06-17T15:57:28Z",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:7a89cbbb-0ff7-4637-8d44-7975c3b3f422",
+      "name": "#gardening"
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/user/mika/hashtag/1303",
+      "name": "#apiary"
+    }
+  ],
+  "to": "as:Public"
+}

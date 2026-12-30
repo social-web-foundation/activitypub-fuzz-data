@@ -1,0 +1,161 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:objectstorage.example:users:rio",
+  "type": "Offer",
+  "actor": [
+    {
+      "type": "Person",
+      "id": "https://calendar.example/user/rio/actor/2717",
+      "name": "Rio Okafor"
+    },
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/JjX99OCDBK47w8q4ovGgn",
+      "name": "Rio Balogun"
+    },
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/user/rio/actor/8357d405-a82b-486d-aee4-e93ca3606c6a",
+      "name": "Dev Mbeki"
+    }
+  ],
+  "altitude": 37.3341,
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/01MGVYS0SN683K2H63GTGE2B50",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/PGyCUxjoHaDTs0q0dcWGc",
+      "name": "apiary",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://chat.example/note/8l3nTkqO-0H8a3kEQaUEk"
+    },
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/user/sam/note/f4353746-182b-46c9-a07f-9e4ae658cd4a",
+      "name": "orchard"
+    }
+  ],
+  "audience": [
+    "https://microblog.example/actor/5687",
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/user/rio/actor/d263d369-f08b-4a20-b90b-68d9ed3bcab8",
+      "name": "Sam Balogun",
+      "preferredUsername": "dev"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/user/rio/actor/876",
+      "name": "Quinn Dlamini",
+      "inbox": "https://microblog.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/dev/actor/32b7a423-287a-4e60-b66a-a2b32be9201c",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "bto": "https://relay.example/objects/e62841bf-673b-446f-8885-52728d90d724",
+  "cc": {
+    "type": "Link",
+    "href": "https://chat.example/actor/1bcmhNK4XUUtdSFx69kzg"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    {
+      "type": "Page",
+      "id": "https://chat.example/objects/43f12a1b-9cc6-44d6-a88b-31b6b8913d6f",
+      "name": "polytunnel"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/user/rio/offer/3099",
+      "rel": "canonical"
+    }
+  ],
+  "endTime": "2024-11-24T16:08:10Z",
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/mdio21s4rHkx4nfzoCVHB.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/dXf0dqmCAcfKqNrrkfYAE.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Page",
+    "id": "https://social.example/user/kai/note/3765",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "location": [
+    "https://microblog.example/user/nova/place/3099",
+    {
+      "type": "Place",
+      "name": "Rio's greenhouse",
+      "latitude": -10.5164,
+      "longitude": 134.9277,
+      "radius": 111.84,
+      "units": "miles"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    "did:web:relay.example:users:rio",
+    {
+      "type": "Document",
+      "id": "urn:uuid:183c9c40-6e7e-42fd-a2db-ad5388c88a67",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:6db45f76-9eeb-4bfa-b056-920db1adda5e",
+      "mediaType": "image/png"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Article",
+      "id": "tag:calendar.example,2026:note/6870",
+      "name": "perennials",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/offer/3099",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "published": "2021-07-01T11:12:00Z",
+  "replies": "urn:uuid:85603840-eadb-40d9-870b-8857eede2290",
+  "result": [
+    "https://gateway.example/offer/CMDLYWF3fLz8VXNbHGnmw",
+    "did:web:chat.example:users:dev"
+  ],
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2025-06-12T23:59:48Z",
+  "to": {
+    "type": "Service",
+    "id": "https://relay.example/actor/mKGy_IwuPcQoiKi4t7cOk",
+    "name": "Dev Mbeki",
+    "inbox": "https://files.example/user/kai/inbox"
+  },
+  "updated": "2026-05-25T12:48:07Z"
+}

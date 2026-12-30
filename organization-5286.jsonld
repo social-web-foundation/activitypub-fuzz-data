@@ -1,0 +1,160 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://relay.example/objects/0e1b9b51-7549-412a-a8d5-98217b0fed4f",
+  "type": "Organization",
+  "altitude": 32.4607,
+  "attachment": [
+    "https://chat.example/objects/7b12f547-b158-4af8-a5a7-09a6a19defc9",
+    {
+      "type": "Document",
+      "id": "did:web:files.example:users:ana",
+      "name": "greenhouse",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "audience": {
+    "type": "Link",
+    "href": "did:web:microblog.example:users:rio",
+    "mediaType": "audio/mpeg"
+  },
+  "bcc": {
+    "type": "Organization",
+    "id": "https://aggregator.example/actor/cUQjFc_xIFVAJe1PsK1W4",
+    "name": "Ana Balogun",
+    "inbox": "https://aggregator.example/user/sam/inbox"
+  },
+  "bto": {
+    "type": "Application",
+    "id": "https://gateway.example/objects/d6a64b5d-1e17-4c90-b043-a462c94813d0",
+    "name": "Kai Okafor",
+    "preferredUsername": "xu",
+    "inbox": "https://files.example/user/kai/inbox"
+  },
+  "cc": [
+    {
+      "type": "Link",
+      "href": "did:plc:hxNdkiAcJlCnA6HhWnNZu",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/cHqcTQuViazmw_6JSnlIx",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2024:actor/6793",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "endTime": "2025-01-17T12:15:29Z",
+  "following": "https://calendar.example/objects/4f5d6b97-9ad2-4e8d-bcaa-10ef504f726b",
+  "generator": {
+    "type": "Document",
+    "id": "https://files.example/note/01P6GJ5FJRB5CEF02AR7AW9E29",
+    "name": "apiary"
+  },
+  "icon": [
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/izb-_RTjsi74EPrq0jiJk.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/dc14tro2GQUrWL0aypfG9.jpg"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://photos.example/media/mV3zsV1-5WwfIrmo43TVR.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": {
+    "type": "Page",
+    "id": "tag:chat.example,2024:note/4174",
+    "name": "perennials"
+  },
+  "inbox": "urn:uuid:874c498b-05f5-4499-814d-dffed0ab5614",
+  "liked": "did:key:z1yWEKqd2LC7GJCZVmXzsA",
+  "likes": "https://files.example/organization/HgGRTGf53CLf-kSjusgCp",
+  "location": [
+    {
+      "type": "Link",
+      "href": "did:web:relay.example:users:ana",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/place/01F1CH5S16DYEZ85GXMV0S5Z4A",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zbCPCvVkdwHV7Qm0TL5ajN",
+      "mediaType": "text/html",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/place/01NDSB3DY3F1C5ZQP99PS1YSV7",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "outbox": "https://gateway.example/objects/db256a47-d605-4646-8ce2-35e44e9ecc96",
+  "preview": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/quinn/note/3e05cfdf-ff28-489a-ba95-67cd8ec9236c"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/organization/3R-RwaMvWjas85DRzH8na",
+      "mediaType": "text/plain"
+    }
+  ],
+  "published": "2022-09-11T16:40:51Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/user/rio/collection/b8c3cb45-3e46-4260-b825-0ef9ddae02bf"
+  },
+  "shares": "did:web:microblog.example:users:xu",
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-05-27T09:55:15Z",
+  "streams": "https://photos.example/user/quinn/organization/5286",
+  "to": [
+    "https://objectstorage.example/actor/01GKTRB8267A9MNEDDY5130JTB",
+    "https://aggregator.example/actor/8178",
+    "did:web:files.example:users:rio"
+  ],
+  "url": {
+    "type": "Link",
+    "href": "https://gateway.example/organization/5286"
+  },
+  "vcard:hasFN": "Ana Balogun",
+  "vcard:hasEmail": "mailto:lin@chat.example",
+  "vcard:hasTelephone": {
+    "type": [
+      "vcard:Fax",
+      "vcard:Work"
+    ],
+    "vcard:hasValue": "tel:+1-555-0107"
+  },
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "6958 Maple Ave",
+    "vcard:locality": "Riverton",
+    "vcard:region": "CA",
+    "vcard:country-name": "Canada",
+    "vcard:postal-code": "17437"
+  },
+  "vcard:hasNickname": "lin",
+  "vcard:hasOrganizationName": "Example Co."
+}

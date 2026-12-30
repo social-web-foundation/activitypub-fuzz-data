@@ -1,0 +1,78 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://files.example/person/01N4HGMR077P3HVH6XYS6SCEAW",
+  "type": "Person",
+  "audience": [
+    "tag:objectstorage.example,2025:actor/5891",
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/objects/855a2d62-4e68-473d-b645-4815b97bd47c",
+      "name": "Rio Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:e2fdc04e-6073-4885-9b5a-edeb97fed4dc",
+      "rel": "preview"
+    }
+  ],
+  "bcc": [
+    "https://calendar.example/objects/a7cd2c32-4937-40f4-84e4-15404bebbdf2",
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/objects/9e74abf9-20a9-44f9-ba8a-b3ed11187ab1",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "mika"
+    }
+  ],
+  "bto": "as:Public",
+  "contentMap": {
+    "de": "Rainwater barrels line the north fence by the tool shed. (de)",
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)"
+  },
+  "duration": "PT10H11M58S",
+  "endTime": "2022-07-03T18:35:14Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/kai/person/9500",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:person/9500"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/person/01HZR0DAV00DGZ662ECJ31VWKY"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/kai/person/6194faa3-3395-4b06-b3b3-b4484be8ffed",
+      "mediaType": "application/ld+json",
+      "rel": "preview"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Page",
+    "id": "did:web:microblog.example:users:rio"
+  },
+  "inbox": "https://aggregator.example/person/bqlhns0kRga7zzeiMD9qo",
+  "liked": "https://files.example/person/01NAWFR12XWK9M0GEW1J333BAY",
+  "mediaType": "application/ld+json",
+  "outbox": "https://aggregator.example/person/9500",
+  "preferredUsername": "dev",
+  "published": "2019-01-17T20:58:24Z",
+  "replies": "https://files.example/user/lin/collection/71fde883-9069-48b6-9d85-47834bda725a",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2026-04-21T16:13:40Z",
+  "streams": "https://social.example/person/01JJ296RZ76NDHAE5MDWBX9C7X",
+  "to": [
+    "did:web:social.example:users:sam",
+    "https://photos.example/user/kai/actor/7674",
+    "https://chat.example/user/quinn/actor/4524"
+  ],
+  "updated": "2026-01-15T09:14:20Z"
+}

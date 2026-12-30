@@ -1,0 +1,156 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Group",
+  "attachment": "https://objectstorage.example/objects/85bf304c-58e0-4429-b1b8-5c7e9d0243a0",
+  "audience": [
+    "https://social.example/objects/789cc925-8091-4dbb-a175-03ec810bfaad",
+    {
+      "type": "Organization",
+      "id": "https://chat.example/user/nova/actor/4939",
+      "name": "Quinn Balogun",
+      "inbox": "https://aggregator.example/user/quinn/inbox"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "did:web:social.example:users:mika",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/rio/actor/54bb46eb-a50e-48f8-b292-8a889a8ba905",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/lin/actor/9784"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/4542",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/ana/actor/aaa36c86-fe5c-4e2b-a9ec-165384ffc43c",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/6555676d-2d89-4a19-8100-747b51c6ce03",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/rio/actor/1140",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/objects/700bb3d8-9d5a-48da-9378-0d1cde6ae6cf"
+    }
+  ],
+  "cc": {
+    "type": "Group",
+    "id": "https://photos.example/user/dev/actor/7668",
+    "name": "Xu Okafor"
+  },
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": [
+    "https://photos.example/objects/a02610fe-ca59-4ca9-beb5-a9908fe5c029",
+    {
+      "type": "Link",
+      "href": "https://chat.example/group/KEyKFYzTtX5Pj93Retq1O"
+    }
+  ],
+  "duration": "PT3H31M31S",
+  "endTime": "2019-04-22T12:57:36Z",
+  "icon": [
+    "https://social.example/media/Nmpf29RMz-7hx3-K6SVnr.jpg",
+    {
+      "type": "Link",
+      "href": "https://photos.example/media/eJlc14-VoakSoFVuYAM8s.jpg"
+    }
+  ],
+  "image": [
+    "https://microblog.example/media/OSQ7MVnuLiBO3zwhYcKzC.jpg",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/FEgMGFCKvIX4D-O_95k5B.jpg"
+    }
+  ],
+  "likes": "tag:relay.example,2024:group/3919",
+  "location": {
+    "type": "Link",
+    "href": "did:web:gateway.example:users:nova",
+    "mediaType": "application/ld+json"
+  },
+  "mediaType": "video/mp4",
+  "outbox": "https://aggregator.example/user/sam/group/3919",
+  "preferredUsername": "lin",
+  "preview": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:16c96e65-0340-40e5-85c4-e0e0d59b1e14",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/group/01PDBC2PBV2XWCV4Z8SR91QPD7"
+    }
+  ],
+  "published": "2020-07-02T20:04:23Z",
+  "shares": "https://aggregator.example/objects/2911899f-262a-4903-b938-814843aae29b",
+  "source": {
+    "content": "Compost turning day falls on the first Saturday of May.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2026-12-26T05:05:59Z",
+  "streams": "https://objectstorage.example/group/3919",
+  "tag": {
+    "type": "Link",
+    "href": "tag:microblog.example,2026:hashtag/3919",
+    "mediaType": "image/png"
+  },
+  "to": [
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/01EZEFEP3HDX3GS8KRS8G6M95A",
+      "name": "Lin Dlamini",
+      "preferredUsername": "nova",
+      "inbox": "https://chat.example/user/mika/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/wYwaHjx2548-EomTqW81Y",
+      "mediaType": "text/html"
+    }
+  ],
+  "url": [
+    "urn:uuid:816d8ade-69e7-4ea0-9598-cce096411810",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/objects/8680fe1c-c88f-449d-aa1a-2436b7ebd069",
+      "rel": "alternate"
+    }
+  ],
+  "vcard:hasFN": "Mika Mbeki",
+  "vcard:hasEmail": "mailto:rio@chat.example",
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "2850 Cedar Ave",
+    "vcard:locality": "Milford",
+    "vcard:region": "BC",
+    "vcard:country-name": "United States",
+    "vcard:postal-code": "75337"
+  },
+  "vcard:hasURL": "https://chat.example/users/rio",
+  "vcard:hasOrganizationName": "Aggregator Example Inc."
+}

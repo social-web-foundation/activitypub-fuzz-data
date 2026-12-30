@@ -1,0 +1,176 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:calendar.example:users:xu",
+  "type": "Add",
+  "attachment": {
+    "type": "Link",
+    "href": "tag:photos.example,2025:add/315",
+    "rel": "alternate"
+  },
+  "attributedTo": "did:web:relay.example:users:dev",
+  "audience": "urn:uuid:43397822-7c50-4fcf-ad74-228cc16389c1",
+  "bcc": [
+    "https://gateway.example/user/quinn/actor/ecf90fb4-a601-4349-98f6-37be64439c7e",
+    {
+      "type": "Application",
+      "id": "did:plc:S8oz3KdNr7cRJ6LS1Jaje",
+      "name": "Quinn Okonkwo",
+      "inbox": "https://chat.example/user/nova/inbox"
+    }
+  ],
+  "cc": [
+    "https://chat.example/actor/01M3CZT92JJSV999RZYY1FC8SA",
+    "tag:gateway.example,2025:actor/1249",
+    "https://objectstorage.example/user/kai/actor/2650"
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": {
+    "type": "Page",
+    "id": "https://calendar.example/objects/17b1eb87-a9c7-4e0e-80d4-d8b783c27a90",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "duration": "PT3H37M31S",
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "https://gateway.example/objects/e32cc8e7-8636-4151-b630-60ad02ec9e36",
+      "name": "gardening"
+    },
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/2896",
+      "name": "polytunnel"
+    }
+  ],
+  "instrument": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/user/xu/add/b18400c0-d069-44a4-9f54-7db3f6c96bfa",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:8008e53a-9ce8-4a7d-bea8-fbe4212bb197",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2024:add/315",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/add/315",
+      "mediaType": "image/png",
+      "rel": "preview"
+    }
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Lin's greenhouse"
+    },
+    {
+      "type": "Place",
+      "name": "Lin's bench",
+      "latitude": 42.2772,
+      "longitude": -83.3013
+    },
+    {
+      "type": "Place",
+      "name": "Kai's bench"
+    },
+    {
+      "type": "Place",
+      "name": "Ana's greenhouse",
+      "latitude": -29.0727,
+      "longitude": 33.056,
+      "radius": 27.92,
+      "units": "km"
+    }
+  ],
+  "mediaType": "text/plain",
+  "object": [
+    "tag:relay.example,2025:add/315",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/nova/add/315",
+      "rel": "canonical"
+    }
+  ],
+  "preview": [
+    "https://social.example/add/01M00JSTB67DSXQGB7ZF77MQGC",
+    {
+      "type": "Note",
+      "id": "https://social.example/user/kai/note/1dac6276-fb07-42d0-84a8-4dfe391a6f00",
+      "name": "gardening"
+    }
+  ],
+  "replies": {
+    "type": "Collection",
+    "id": "https://photos.example/objects/c2140f86-3553-4d2d-b995-8289170feb9d"
+  },
+  "result": [
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/5MUTeJwqEsoa-jD0zC8Sa",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/add/315",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2024-08-16T09:21:09Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:files.example,2026:actor/6862",
+      "name": "Dev Dlamini"
+    },
+    {
+      "type": "Mention",
+      "href": "urn:uuid:674f8e16-98ed-4eee-be62-4952077d0ddd",
+      "name": "Kai Mbeki"
+    },
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/actor/3072",
+      "name": "Lin Balogun"
+    },
+    {
+      "type": "Mention",
+      "href": "https://social.example/objects/77137e35-5e77-4e5b-8ec0-e8c4acac78b0",
+      "name": "Dev Dlamini"
+    }
+  ],
+  "target": "https://photos.example/add/315",
+  "to": [
+    "https://social.example/actor/4316",
+    {
+      "type": "Service",
+      "id": "https://files.example/user/mika/actor/be29f3b3-63a1-488f-9b66-e7625e2feff0",
+      "name": "Quinn Dlamini",
+      "inbox": "https://social.example/user/ana/inbox"
+    }
+  ],
+  "updated": "2026-08-14T06:49:10Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/86c25c5c-b70b-4319-aeee-3ca2b6870b70"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:ana",
+      "mediaType": "video/mp4",
+      "rel": "enclosure"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://photos.example/user/ana/like/eeb9a7c9-14e7-435c-84b7-a222b95ce278",
+  "type": "Like",
+  "actor": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:9e0b016e-db50-41d3-8eef-355ebdeef7bd",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/e3613292-bcac-4d77-9ea9-15900dc31a43",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/uY78nbkAdTIX_4n5MEo5k",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:29ee6565-7ff4-4d28-b387-cbeb5d4c1faf",
+      "mediaType": "text/html"
+    }
+  ],
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/rio/note/8281",
+      "name": "gardening",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/like/7202",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "attributedTo": {
+    "type": "Application",
+    "id": "did:key:zktdAUb5SVQF1luxC2WHTd",
+    "name": "Ana Okonkwo",
+    "inbox": "https://files.example/user/ana/inbox"
+  },
+  "audience": [
+    "https://chat.example/objects/e66db58c-3f21-4130-b462-bb97cf72eeaf",
+    {
+      "type": "Group",
+      "id": "https://chat.example/actor/6721",
+      "name": "Kai Okafor",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/objects/c35b892f-95e2-46a8-aaa6-ff7935056cba",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Service",
+      "id": "https://calendar.example/user/dev/actor/8471",
+      "name": "Mika Okafor",
+      "preferredUsername": "xu",
+      "inbox": "https://aggregator.example/user/rio/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/iQInM2TiIPAbpcoOfsxnF",
+      "name": "Dev Dlamini",
+      "preferredUsername": "quinn",
+      "inbox": "https://microblog.example/user/nova/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/7166",
+      "name": "Xu Mbeki"
+    },
+    {
+      "type": "Application",
+      "id": "https://aggregator.example/actor/6411",
+      "name": "Kai Balogun",
+      "preferredUsername": "mika"
+    }
+  ],
+  "bto": [
+    "https://chat.example/actor/01G28AXYDS5YSTJKKM8JARHF7W",
+    {
+      "type": "Group",
+      "id": "https://microblog.example/actor/2ZgSe4LL9Ayob3kzfVRjd",
+      "name": "Sam Okafor",
+      "preferredUsername": "sam",
+      "inbox": "https://aggregator.example/user/xu/inbox"
+    }
+  ],
+  "cc": "https://gateway.example/actor/rYxY_6HogxZKmxMKdOiTy",
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "endTime": "2020-11-19T01:05:45Z",
+  "icon": {
+    "type": "Image",
+    "url": "https://gateway.example/media/XDsxSsN2UdyEVMIiCKCl0.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": [
+    "https://chat.example/media/zHcU9ziJGa_pXwmT02Jxw.jpg",
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/yzfzZGUL1TX9VBW_T8y9w.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/rio/like/8e75e708-a741-44e5-992e-4098118b8d17",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/ana/like/7202",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:photos.example:users:dev",
+      "rel": "webmention"
+    }
+  ],
+  "mediaType": "video/mp4",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": [
+    "https://relay.example/like/bFbmlYmoj_rJmjZC19fXm",
+    {
+      "type": "Article",
+      "id": "did:plc:9QJfJxmNZjYZg04uJdU9G",
+      "name": "seedlings"
+    }
+  ],
+  "origin": "tag:aggregator.example,2026:like/7202",
+  "replies": {
+    "type": "Collection",
+    "id": "https://calendar.example/objects/71f0b89d-982f-49a3-8fac-f42d3c0d1292"
+  },
+  "startTime": "2021-10-03T22:08:24Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:67e177b2-4b08-4900-af9e-52d8f0667b80",
+      "name": "#harvest"
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/mika/hashtag/7202",
+      "name": "#harvest"
+    },
+    {
+      "type": "Note",
+      "id": "tag:gateway.example,2024:hashtag/7202",
+      "name": "#seedlings"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/hashtag/7202",
+      "name": "#vermiculture"
+    }
+  ],
+  "target": [
+    "https://files.example/like/JzwLoCsKY_JWDf7jMHP1g",
+    "tag:microblog.example,2024:like/7202",
+    "https://files.example/objects/8fa2c74a-3903-47bf-b079-8c3a15b028ea"
+  ],
+  "url": [
+    "https://photos.example/user/nova/like/a7f1ed81-e0c0-4f0b-8d2d-bd5b74c77a8a",
+    "tag:chat.example,2024:like/7202",
+    "https://relay.example/objects/00874722-f540-446d-bc19-b85bb7a3032e",
+    "https://photos.example/objects/d1fb5c97-3aa7-4023-949a-cdddf79ac410"
+  ]
+}

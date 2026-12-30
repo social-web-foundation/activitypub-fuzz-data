@@ -1,0 +1,128 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:gateway.example:users:nova",
+  "type": "Group",
+  "attachment": {
+    "type": "Link",
+    "href": "https://files.example/user/kai/group/f72e988a-b3f1-4d46-840b-16fde6a75691",
+    "rel": "enclosure"
+  },
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/01ESZJRQE6F9K6QGH5SF892132",
+      "name": "Quinn Okafor",
+      "preferredUsername": "kai"
+    },
+    {
+      "type": "Application",
+      "id": "https://social.example/user/dev/actor/5953",
+      "name": "Xu Mbeki"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/5226",
+      "name": "Rio Dlamini"
+    },
+    {
+      "type": "Organization",
+      "id": "did:web:objectstorage.example:users:dev",
+      "name": "Kai Dlamini",
+      "preferredUsername": "ana"
+    }
+  ],
+  "bcc": [
+    "https://files.example/user/mika/actor/e9133813-be47-4432-ae52-04ca571c34b9",
+    "https://relay.example/objects/16e835d2-b294-477a-bfd7-2b2b74c6df91"
+  ],
+  "bto": {
+    "type": "Person",
+    "id": "https://chat.example/objects/e1663b6c-0891-49bd-a59c-2c575c607448",
+    "name": "Nova Dlamini"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://relay.example/objects/d439ca9c-b315-4279-a399-33d751569028",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01FS95VGMX68ZRDE4DS1RPTC61"
+    },
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/note/Foo0u3yamHmylbRFm7HAr",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "duration": "PT1H50M27S",
+  "followers": "did:key:zggr0SxUPjey54N4SkuA8Q",
+  "following": "https://microblog.example/group/1423",
+  "image": [
+    "https://aggregator.example/media/92zZJrKS63HPCAHEbWS76.jpg",
+    {
+      "type": "Link",
+      "href": "https://chat.example/media/AM7dOF0VR1xDNI9y5Rttk.jpg"
+    }
+  ],
+  "inReplyTo": "https://files.example/group/FZ7uzkDriFvFA8-VRAnlH",
+  "likes": "https://aggregator.example/objects/40447aa5-a951-4977-b3a0-97e362dda317",
+  "location": [
+    "https://photos.example/place/01KJTT4DR0S1Z7W7DX0FPKDRXC",
+    {
+      "type": "Place",
+      "name": "Lin's allotment"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/quinn/place/52cb6047-e5a2-4584-82cc-c524707482c5",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "outbox": "https://relay.example/group/uf7TWNjogmMUaPhz0Js2o",
+  "preferredUsername": "xu",
+  "preview": "https://calendar.example/group/HB42FxVYs8X3kRqK-B_c5",
+  "published": "2019-08-04T11:01:29Z",
+  "shares": "https://objectstorage.example/group/01MC0WWW06Z15AW1QC0MSXZMVD",
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2024-03-27T02:52:04Z",
+  "streams": "https://aggregator.example/user/nova/group/50a87e9f-9589-4e57-8f36-98c40d999ccf",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2025:hashtag/1423",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/hashtag/1423",
+      "mediaType": "image/png"
+    }
+  ],
+  "to": [
+    "https://photos.example/actor/01EYA43ZDP97EC9M5VZ8CKMWCP",
+    {
+      "type": "Organization",
+      "id": "https://relay.example/actor/1471",
+      "name": "Sam Mbeki",
+      "inbox": "https://objectstorage.example/user/lin/inbox"
+    }
+  ],
+  "updated": "2023-06-05T17:24:17Z",
+  "url": [
+    "https://microblog.example/group/1423",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/group/1K2voM89tRHlKjJDPOhts",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/objects/82c9ae50-faaa-4ae7-8209-f25d149aff9a",
+  "type": "Relationship",
+  "subject": "https://photos.example/objects/9661ece6-a0f0-44cf-8474-1cb6e41cdda5",
+  "relationship": "http://purl.org/vocab/relationship/friendOf",
+  "object": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/quinn/actor/4c194b4d-3dd5-4240-a110-84769ca8862f",
+    "mediaType": "image/jpeg",
+    "rel": "preview"
+  },
+  "attachment": {
+    "type": "Link",
+    "href": "https://relay.example/relationship/mB7-Y2IbWuuZbLRTawIGd",
+    "rel": "enclosure"
+  },
+  "attributedTo": [
+    {
+      "type": "Person",
+      "id": "did:key:zgQ6OlvilgSV64E3lcFLAI",
+      "name": "Ana Okafor",
+      "inbox": "https://relay.example/user/lin/inbox"
+    },
+    {
+      "type": "Application",
+      "id": "https://photos.example/user/xu/actor/ccf4e1ee-a5ac-42d4-98fc-eb32991368cb",
+      "name": "Kai Balogun",
+      "inbox": "https://files.example/user/lin/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/actor/dR13qW0QFs1rPRQW4esi4",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "mika"
+    }
+  ],
+  "audience": "https://chat.example/actor/vFWtLxfh1WQv7y936XDxj",
+  "bcc": [
+    "urn:uuid:798e2441-4deb-4d1d-a365-b86ab343f3cb",
+    {
+      "type": "Service",
+      "id": "urn:uuid:1705e19e-6dcc-4ba7-9523-f0f286b549b2",
+      "name": "Lin Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/nova/actor/a6b9b573-8c2f-4f85-817a-cb75e8b21f65",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "bto": [
+    "https://calendar.example/actor/4770",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/dev/actor/a4c5e797-ed0c-4157-9d75-e89f0e103e92",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Application",
+      "id": "https://relay.example/user/xu/actor/b0280f29-ef76-4216-ad68-f0bfd7e74b5a",
+      "name": "Rio Dlamini"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/639e1ecd-0d3f-42ff-a17c-fe533e49f3e0",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "context": "https://files.example/user/xu/relationship/8466",
+  "duration": "PT10H59M8S",
+  "endTime": "2026-03-26T20:45:23Z",
+  "generator": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:f87afb56-eccc-42ef-ae6b-17b67012c03e"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2025:relationship/8466",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/relationship/8466"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://files.example/media/VLI00G1iTLioA1hOjhGss.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "image": [
+    "https://microblog.example/media/VTMxCojQgShztz5JkJmp2.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/7cxzkk4VZfmjfUSMDfIax.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/NTHD0F3IkITOpDJ9i3grd.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "tag:relay.example,2024:relationship/8466",
+    "https://chat.example/objects/e9d3e660-c85c-46e0-b0ff-146b775727f0",
+    "did:key:zDdiyUjuhmaBdz0PzOyhUE"
+  ],
+  "location": [
+    "https://calendar.example/place/8466",
+    {
+      "type": "Place",
+      "name": "Nova's bench",
+      "latitude": -5.062,
+      "longitude": 159.4648
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "name": "The collective votes on new plots every equinox.",
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/e0ac7d3c-3166-441c-8c20-f702b1599d81",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Page",
+      "id": "tag:relay.example,2024:note/4691",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Note",
+      "id": "did:plc:smZrvbpG6QEb5BZwhW0a5",
+      "name": "harvest",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "published": "2022-04-26T14:47:30Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/collection/SDylLCHx9CbVXCWmIc0yG"
+  },
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/html"
+  },
+  "startTime": "2024-01-07T15:21:34Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "tag": [
+    "urn:uuid:b276de47-5626-4d16-be3f-c0828fd17b26",
+    "https://relay.example/user/ana/hashtag/943f94a7-8259-4f0e-bebb-17be3d69146b"
+  ],
+  "to": "as:Public",
+  "updated": "2019-07-08T14:54:21Z"
+}

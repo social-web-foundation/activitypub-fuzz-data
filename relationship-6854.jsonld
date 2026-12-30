@@ -1,0 +1,128 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:calendar.example:users:quinn",
+  "type": "Relationship",
+  "subject": {
+    "type": "Link",
+    "href": "did:web:objectstorage.example:users:mika",
+    "mediaType": "text/plain"
+  },
+  "relationship": "http://purl.org/vocab/relationship/colleagueOf",
+  "object": {
+    "type": "Service",
+    "id": "https://calendar.example/actor/01JK6XNDPF3HSW5VH388HZXWJW",
+    "name": "Ana Dlamini"
+  },
+  "attachment": [
+    "https://aggregator.example/relationship/d78vnX2kkB57SAqM30Kcp",
+    {
+      "type": "Link",
+      "href": "urn:uuid:837b261b-01d0-4b68-a59d-5a31895dfdb8",
+      "mediaType": "image/jpeg",
+      "rel": "webmention"
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://microblog.example/actor/285",
+      "name": "Nova Okonkwo",
+      "inbox": "https://calendar.example/user/lin/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://relay.example/actor/NENr-k2A7ZEhmAApAHznN",
+      "name": "Dev Dlamini",
+      "preferredUsername": "mika",
+      "inbox": "https://calendar.example/user/lin/inbox"
+    }
+  ],
+  "audience": [
+    "https://photos.example/user/lin/actor/5128",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01EW29TTC5XFEZGDRXA51P5H67",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "bcc": "urn:uuid:d5052bc2-4a7f-47d7-bf6d-c7655b531375",
+  "bto": [
+    "urn:uuid:4036b18a-4e79-4ce3-a5a7-539618465009",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/hoi80dkuAm0m6Rt9AIPTS",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "cc": [
+    "https://chat.example/actor/4604",
+    "https://microblog.example/actor/01HD7AGK4W3VY4XD6FYSZY3Z6N",
+    "https://photos.example/user/nova/actor/6328ef9b-a869-49b0-92b0-5f37043b07d9"
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": {
+    "type": "Link",
+    "href": "https://photos.example/objects/23f7d6e3-d0d7-4d8a-8440-40d63960b075",
+    "mediaType": "text/html"
+  },
+  "duration": "PT10H37M6S",
+  "endTime": "2024-05-03T23:08:17Z",
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/JOZsZXG3y3WkGDQSIIc8o.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/media/m-xH2aeWyT5Vy91Or2SNz.jpg"
+    }
+  ],
+  "mediaType": "text/plain",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": "https://microblog.example/objects/bb5260e3-753d-4b4c-ab84-3358f977b1e5",
+  "startTime": "2025-02-06T04:56:25Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://files.example/hashtag/3n1MpUDy00ybV5Qi11Ru1",
+      "name": "#gardening"
+    },
+    {
+      "type": "Note",
+      "id": "https://microblog.example/hashtag/Klds5rF0xq89ijAFOCn3j",
+      "name": "#perennials"
+    },
+    {
+      "type": "Note",
+      "id": "https://photos.example/hashtag/6854",
+      "name": "#vermiculture"
+    },
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/3d050744-b736-4259-ad4a-0bfc45f1f515",
+      "name": "#apiary"
+    }
+  ],
+  "to": [
+    {
+      "type": "Link",
+      "href": "https://calendar.example/actor/5191",
+      "mediaType": "audio/mpeg",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/objects/578834a7-1923-4008-8fbf-1ea5b441c1b8",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:ana",
+      "rel": "webmention"
+    }
+  ],
+  "updated": "2025-07-27T12:22:28Z"
+}

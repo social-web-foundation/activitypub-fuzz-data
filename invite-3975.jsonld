@@ -1,0 +1,122 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Invite",
+  "actor": [
+    "https://objectstorage.example/user/mika/actor/5664",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/user/ana/actor/8443",
+      "name": "Ana Okonkwo",
+      "inbox": "https://chat.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/lin/actor/8861",
+      "mediaType": "image/png"
+    }
+  ],
+  "attachment": {
+    "type": "Document",
+    "id": "tag:aggregator.example,2026:note/3113",
+    "name": "apiary"
+  },
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "did:web:files.example:users:quinn",
+      "name": "Lin Balogun"
+    },
+    {
+      "type": "Person",
+      "id": "https://gateway.example/user/ana/actor/6193",
+      "name": "Kai Okonkwo",
+      "inbox": "https://gateway.example/user/mika/inbox"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Application",
+      "id": "https://files.example/actor/3-iwIca1tBx5d-GsJ0exs",
+      "name": "Nova Okonkwo",
+      "preferredUsername": "xu"
+    },
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/user/dev/actor/4342",
+      "name": "Dev Balogun",
+      "preferredUsername": "sam",
+      "inbox": "https://calendar.example/user/xu/inbox"
+    }
+  ],
+  "bcc": {
+    "type": "Group",
+    "id": "tag:relay.example,2025:actor/8295",
+    "name": "Kai Dlamini",
+    "inbox": "https://gateway.example/user/kai/inbox"
+  },
+  "bto": "https://files.example/actor/dNF92hj6DAUYARbJzrvrQ",
+  "cc": [
+    "did:web:files.example:users:rio",
+    {
+      "type": "Person",
+      "id": "https://photos.example/actor/5715",
+      "name": "Xu Balogun",
+      "preferredUsername": "dev"
+    }
+  ],
+  "context": [
+    "did:plc:3IYyUCj8RWR1In4KV7Jip",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/kai/invite/3975",
+      "rel": "enclosure"
+    }
+  ],
+  "duration": "PT7H41M43S",
+  "image": [
+    "https://photos.example/media/kPsqBH2sWoiQdeC6fb8cl.jpg",
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/O1BbkGZBA1y4kLpEpQ53V.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "did:web:photos.example:users:rio"
+  },
+  "instrument": [
+    "https://calendar.example/invite/01GCAE4N70F5GXC6KF0NBH382E",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/2e518322-4770-4988-a8b0-fef1e743e2cf",
+      "mediaType": "text/html"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Rio's bench"
+  },
+  "origin": {
+    "type": "Link",
+    "href": "https://chat.example/invite/01GYBDT8BYA782M87VMDZWH8RH",
+    "rel": "enclosure"
+  },
+  "startTime": "2020-12-08T06:24:21Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://social.example/actor/9049",
+      "name": "Quinn Okafor"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:3c7a3bf7-5cd8-4b49-99d3-fb285bd566ff",
+      "name": "#apiary"
+    }
+  ],
+  "target": [
+    "tag:gateway.example,2025:invite/3975",
+    "https://gateway.example/user/rio/invite/3975"
+  ],
+  "updated": "2025-05-20T18:45:55Z"
+}

@@ -1,0 +1,139 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Invite",
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://social.example/actor/1544",
+      "name": "Nova Balogun",
+      "preferredUsername": "dev"
+    },
+    {
+      "type": "Person",
+      "id": "https://objectstorage.example/actor/3253",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "ana",
+      "inbox": "https://calendar.example/user/dev/inbox"
+    }
+  ],
+  "audience": [
+    "https://calendar.example/objects/250dd7a1-015e-4fa5-9ecd-17b1ada80855",
+    {
+      "type": "Group",
+      "id": "urn:uuid:14a3b4a3-23bb-4cf9-a227-6a2926b485f3",
+      "name": "Nova Mbeki",
+      "preferredUsername": "mika",
+      "inbox": "https://objectstorage.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/01MD340E9X1TKAH42JRV40NYCC",
+      "rel": "webmention"
+    }
+  ],
+  "cc": [
+    "https://gateway.example/objects/317646cd-c867-4bc9-b4e3-4946c6a11281",
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/01GFV0VFTCDXEF8W4V65G2W7A6",
+      "mediaType": "text/html"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/mika/note/3178",
+      "name": "perennials",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "https://chat.example/objects/ef275e40-cbc0-45b0-81ee-1adc3c9b44eb",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/1734"
+    }
+  ],
+  "duration": "PT5H59M30S",
+  "endTime": "2021-12-26T21:43:02Z",
+  "image": [
+    "https://objectstorage.example/media/uSusQUbj62qEvfBg8OA0F.jpg",
+    {
+      "type": "Link",
+      "href": "https://relay.example/media/KOnr9ti0w0Ov1WGX7XqNW.jpg"
+    }
+  ],
+  "instrument": [
+    "tag:gateway.example,2024:invite/1791",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/nova/invite/1791",
+      "mediaType": "text/plain"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "urn:uuid:5cf074da-38be-4e2f-8bb0-a3c783fc1988",
+    "mediaType": "image/png",
+    "rel": "preview"
+  },
+  "object": [
+    "https://photos.example/invite/ORBgWzrZl-dcCCSOPdfvD",
+    {
+      "type": "Link",
+      "href": "did:web:chat.example:users:dev",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "published": "2023-10-28T20:23:38Z",
+  "replies": {
+    "type": "Collection",
+    "id": "did:web:gateway.example:users:ana"
+  },
+  "result": [
+    "https://objectstorage.example/user/dev/invite/1791",
+    {
+      "type": "Note",
+      "id": "did:plc:6EOdjFsM3J71jMvWXuMiJ",
+      "name": "gardening"
+    }
+  ],
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-09-06T12:30:11Z",
+  "summaryMap": {
+    "en": "Compost turning day falls on the first Saturday of May. (en)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/quinn/hashtag/1791",
+      "name": "#harvest"
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/objects/36fe328c-a55c-413e-86e8-9bc1bf6a0707",
+      "name": "#perennials"
+    },
+    {
+      "type": "Note",
+      "id": "https://chat.example/user/quinn/hashtag/10af2e01-324c-48ae-ae2f-1e79c86a5fb3",
+      "name": "#compost"
+    }
+  ],
+  "target": "tag:aggregator.example,2024:invite/1791",
+  "updated": "2020-08-22T09:58:08Z",
+  "url": [
+    "urn:uuid:3ba32d49-a8dc-44a4-ada4-d8ee6ddf52b7",
+    "urn:uuid:c7522f88-0cb0-42c7-a897-20de36fa8d3c",
+    "https://files.example/invite/7BlSfx4vwtjEC-9YuRt2s",
+    "https://aggregator.example/user/dev/invite/2f5e0bc2-6176-4c1c-95f1-92e2a07736c8"
+  ]
+}

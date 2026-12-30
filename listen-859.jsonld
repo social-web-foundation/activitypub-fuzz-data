@@ -1,0 +1,166 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://photos.example/user/nova/listen/859",
+  "type": [
+    "Listen",
+    "Activity"
+  ],
+  "actor": [
+    "https://calendar.example/user/sam/actor/f187ee8e-74af-4859-b3f3-0ef3fdf488ac",
+    {
+      "type": "Organization",
+      "id": "urn:uuid:3e6e3b3d-62c1-49ee-b345-f7e176d5fee5",
+      "name": "Mika Dlamini",
+      "preferredUsername": "mika"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/lin/actor/23a5bc31-2afc-4869-ad07-fd306260dfc7",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "attachment": {
+    "type": "Link",
+    "href": "tag:calendar.example,2026:listen/859",
+    "mediaType": "application/ld+json"
+  },
+  "audience": [
+    {
+      "type": "Person",
+      "id": "tag:aggregator.example,2024:actor/465",
+      "name": "Sam Mbeki",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/actor/FjLjPs9MllkwktUrIk5pe",
+      "name": "Dev Okafor",
+      "preferredUsername": "dev",
+      "inbox": "https://calendar.example/user/quinn/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "https://photos.example/user/lin/actor/1801",
+      "name": "Dev Dlamini",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Service",
+      "id": "https://gateway.example/actor/01KER53XKXJRF8JHVGH3XCZWAQ",
+      "name": "Quinn Balogun",
+      "preferredUsername": "nova"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Person",
+      "id": "urn:uuid:6679c345-9f8a-452d-ad40-08dd1587eb5c",
+      "name": "Nova Okafor"
+    },
+    {
+      "type": "Application",
+      "id": "did:key:zB7edacd0tpMAljJcaKSom",
+      "name": "Mika Okafor",
+      "inbox": "https://microblog.example/user/sam/inbox"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Link",
+      "href": "tag:files.example,2026:actor/2021",
+      "mediaType": "image/png",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/actor/mxzDQSA_vCsFPLeXMEd3Q",
+      "rel": "canonical"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "duration": "PT3H12M37S",
+  "endTime": "2026-09-02T12:16:02Z",
+  "image": [
+    "https://objectstorage.example/media/zFHfZqdcrkGWZHhIPEUw8.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/SAEIjV_yPCvJneSGnU8k7.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/media/vfyVJNantO71MdKUurKs-.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "urn:uuid:0ceb208f-83b4-4252-bb89-def6c4b1d236",
+    "mediaType": "image/jpeg"
+  },
+  "instrument": "https://calendar.example/listen/01GKNKMY1W0K2B6PY44KA2D6YZ",
+  "location": [
+    "https://chat.example/objects/88b8402f-27b7-40cf-b22f-a0d9f6b05117",
+    {
+      "type": "Place",
+      "name": "Sam's allotment",
+      "latitude": -2.6708,
+      "longitude": -83.0691
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": {
+    "type": "Article",
+    "id": "https://microblog.example/user/kai/note/8517",
+    "name": "greenhouse",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "origin": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:c815e298-cbf7-4df2-b37a-d477813f96b5",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/objects/180eb826-a391-4074-99b0-e54bfc30c7c8"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:968d527f-b8b0-4b33-b581-08d45db0ae07",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/ana/listen/51e421d0-acaa-42e9-9d20-df4ebdd14163",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/3e833a87-89f4-406f-98e8-199ccf749342"
+    }
+  ],
+  "published": "2021-11-28T15:02:19Z",
+  "replies": "https://relay.example/collection/859",
+  "result": [
+    "https://gateway.example/listen/859",
+    "https://gateway.example/listen/x27Lz1b2Rd5KImY91Iars",
+    "urn:uuid:f7c1aab1-b106-45eb-b5c1-2a8b7a447b0c"
+  ],
+  "startTime": "2022-10-28T19:19:16Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": {
+    "type": "Mention",
+    "href": "urn:uuid:5d631413-9ecf-4609-8100-c4222cceddc4",
+    "name": "Quinn Mbeki"
+  },
+  "updated": "2025-07-02T18:41:13Z",
+  "url": {
+    "type": "Link",
+    "href": "https://social.example/listen/01NHYH4JMG7YGJQWTYREB04XYH",
+    "mediaType": "text/html"
+  }
+}

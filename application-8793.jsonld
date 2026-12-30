@@ -1,0 +1,156 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/user/sam/application/8793",
+  "type": "Application",
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:9730d6fe-1e33-4fbc-ba16-0ee21792911b"
+    },
+    {
+      "type": "Article",
+      "id": "urn:uuid:79ff2676-ad98-4c9e-9c1e-9840f5b160f1",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "did:key:zajnCBKAJJO75LnmVIE68p",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "attributedTo": [
+    {
+      "type": "Group",
+      "id": "https://relay.example/user/sam/actor/128",
+      "name": "Rio Dlamini",
+      "preferredUsername": "ana"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:cd6ae10f-2b97-43f4-9b17-0671a625f0be",
+      "mediaType": "text/plain"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Application",
+      "id": "urn:uuid:79d2c651-728d-4f4e-94a5-3aa666f7e365",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "nova",
+      "inbox": "https://aggregator.example/user/xu/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01GA4KEYPEDHHP48KEW07KKDRC",
+      "rel": "preview"
+    }
+  ],
+  "bto": [
+    "https://files.example/user/kai/actor/6796",
+    {
+      "type": "Organization",
+      "id": "did:plc:llq9FMV17qUkPzYP5u0PS",
+      "name": "Xu Mbeki",
+      "preferredUsername": "mika",
+      "inbox": "https://gateway.example/user/nova/inbox"
+    }
+  ],
+  "cc": [
+    "https://photos.example/user/rio/actor/9393",
+    {
+      "type": "Group",
+      "id": "urn:uuid:8b38a09e-382a-4e04-97c9-c9e357cd1fed",
+      "name": "Quinn Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/actor/01KKCATRV9A2100B9ZTYB285DB",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": {
+    "type": "Document",
+    "id": "urn:uuid:dee0ddf5-b02b-42a2-9bb4-61122e0a6f3f"
+  },
+  "duration": "PT1H41M26S",
+  "endTime": "2025-12-21T11:15:55Z",
+  "following": "https://microblog.example/application/8793",
+  "generator": {
+    "type": "Link",
+    "href": "did:web:microblog.example:users:rio"
+  },
+  "icon": "https://chat.example/media/jq1hxvjlfjSDo6rnBM5yb.jpg",
+  "image": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/media/M19Vz0wi-0LkZAdVvxwQW.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/media/dZdTbufW7ROcinvvBjEiY.jpg"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/media/fVl3q0YKMLsMNx_8jWbEN.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "https://files.example/note/6946",
+    "name": "harvest"
+  },
+  "inbox": "https://aggregator.example/user/quinn/application/8793",
+  "liked": "did:plc:7ueycs8x7NhMtLfmTbklE",
+  "likes": "did:plc:o2aYIaQZXzJYfa5XDhPjg",
+  "location": [
+    {
+      "type": "Place",
+      "name": "Rio's greenhouse",
+      "latitude": 63.9677,
+      "longitude": -53.7577
+    },
+    {
+      "type": "Place",
+      "name": "Dev's greenhouse"
+    }
+  ],
+  "nameMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "outbox": "tag:microblog.example,2025:application/8793",
+  "preferredUsername": "mika",
+  "preview": {
+    "type": "Link",
+    "href": "did:plc:waAodalTRYhVcrSXhqHfy",
+    "mediaType": "text/html"
+  },
+  "published": "2023-07-03T13:19:24Z",
+  "replies": "https://gateway.example/user/quinn/collection/8793",
+  "shares": "https://objectstorage.example/objects/ea91e6f7-8ee5-4cf2-a59f-7d3c446f9e8a",
+  "startTime": "2022-08-27T21:46:03Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "to": [
+    {
+      "type": "Person",
+      "id": "https://microblog.example/actor/01MGKNP6F2MN9VHYBNBEZ32GT9",
+      "name": "Nova Okafor"
+    },
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/actor/AETAA2dEcJ1c01HNLGUrr",
+      "name": "Nova Mbeki",
+      "preferredUsername": "sam",
+      "inbox": "https://chat.example/user/kai/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "https://relay.example/objects/f24b6bc8-9139-49d5-a852-1a67e2a41eca",
+      "name": "Quinn Dlamini",
+      "inbox": "https://calendar.example/user/xu/inbox"
+    }
+  ],
+  "updated": "2025-11-21T19:18:00Z"
+}

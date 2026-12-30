@@ -1,0 +1,159 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "urn:uuid:2a9514fb-9b58-42ec-bc3f-f9a106b0e4af",
+  "type": "Activity",
+  "actor": {
+    "type": "Person",
+    "id": "https://aggregator.example/user/mika/actor/7d285d11-c9ce-43db-a3f7-f865822abec4",
+    "name": "Sam Okafor",
+    "preferredUsername": "rio"
+  },
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/objects/bc9cb4e4-7252-4ef2-8e48-212c50addab2"
+    },
+    {
+      "type": "Page",
+      "id": "https://social.example/note/21ueQ5DxSYquBJgtR81im",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "audience": [
+    {
+      "type": "Organization",
+      "id": "https://gateway.example/objects/131b9f8e-8d6d-4b3f-8122-0b92c8a88a08",
+      "name": "Quinn Dlamini",
+      "preferredUsername": "dev",
+      "inbox": "https://chat.example/user/xu/inbox"
+    },
+    {
+      "type": "Organization",
+      "id": "did:web:relay.example:users:lin",
+      "name": "Xu Mbeki",
+      "preferredUsername": "lin",
+      "inbox": "https://relay.example/user/kai/inbox"
+    }
+  ],
+  "bcc": [
+    {
+      "type": "Person",
+      "id": "https://calendar.example/user/nova/actor/9358",
+      "name": "Rio Dlamini"
+    },
+    {
+      "type": "Application",
+      "id": "https://objectstorage.example/objects/d512141e-6cdc-4886-8b76-afdd3e396759",
+      "name": "Mika Okonkwo",
+      "preferredUsername": "lin",
+      "inbox": "https://social.example/user/nova/inbox"
+    }
+  ],
+  "bto": [
+    {
+      "type": "Group",
+      "id": "https://relay.example/user/dev/actor/5014",
+      "name": "Dev Okafor",
+      "preferredUsername": "nova",
+      "inbox": "https://files.example/user/mika/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "https://files.example/actor/01MNQ09ZWF1F25ESDYNVJMZMQR",
+      "name": "Nova Balogun"
+    }
+  ],
+  "duration": "PT4H32M52S",
+  "endTime": "2020-03-22T00:47:48Z",
+  "inReplyTo": [
+    {
+      "type": "Document",
+      "id": "https://social.example/objects/d71c3738-80e0-40f2-b8d1-bb7b3b500e90"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/kai/activity/9986",
+      "mediaType": "text/html"
+    }
+  ],
+  "mediaType": "image/png",
+  "object": [
+    "urn:uuid:25f564d3-71f4-41e4-bdfa-265647befb99",
+    "did:plc:6dtXWroMkoBz9yCEKjNaY"
+  ],
+  "origin": {
+    "type": "Link",
+    "href": "tag:aggregator.example,2024:activity/9986",
+    "mediaType": "video/mp4"
+  },
+  "preview": [
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/593d6cc7-8067-4b15-8e31-abe49d649e59",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://relay.example/user/rio/activity/6ca2e469-dfb4-439f-9e00-2a00c1bf1656",
+      "mediaType": "audio/mpeg"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:87afeea9-87d2-4744-8e9a-278fb006ab4e",
+      "mediaType": "image/jpeg",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:microblog.example:users:mika",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "published": "2021-06-12T21:21:32Z",
+  "replies": "https://aggregator.example/user/sam/collection/9986",
+  "result": [
+    "https://photos.example/activity/01H324CDS2Q3WBRMM3MXZ9E9Q9",
+    {
+      "type": "Link",
+      "href": "did:plc:6oJ2fa0ftowNW6Yq7HD7p",
+      "rel": "alternate"
+    }
+  ],
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2026-03-01T12:12:41Z",
+  "summaryMap": {
+    "fr": "Rainwater barrels line the north fence by the tool shed. (fr)",
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)"
+  },
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://gateway.example/hashtag/01FZ30CTGNW8P90WTAQQ9GE3BK",
+      "name": "#greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/b2d08815-d7fc-40ae-b334-a21b81289f99",
+      "mediaType": "image/jpeg",
+      "rel": "canonical"
+    }
+  ],
+  "target": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:f0c67e09-3ec0-4de3-8205-ac79ff1be097",
+      "name": "harvest",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:0d67380e-5ecd-4e93-ae17-883c84ffcae2",
+      "mediaType": "image/jpeg",
+      "rel": "alternate"
+    }
+  ],
+  "updated": "2022-03-09T13:56:13Z"
+}

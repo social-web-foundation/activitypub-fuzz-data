@@ -1,0 +1,87 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://photos.example/user/mika/document/4227",
+  "type": "Document",
+  "audience": {
+    "type": "Application",
+    "id": "https://files.example/actor/01KBN5Z644HYWBPPWEJZ6YP8MD",
+    "name": "Lin Dlamini",
+    "preferredUsername": "lin"
+  },
+  "bcc": {
+    "type": "Group",
+    "id": "https://microblog.example/actor/01MW7FKYT3EK95QRR1J7784063",
+    "name": "Sam Balogun",
+    "preferredUsername": "mika"
+  },
+  "bto": {
+    "type": "Link",
+    "href": "https://social.example/actor/2010",
+    "mediaType": "image/png"
+  },
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    "https://relay.example/user/xu/document/4227",
+    {
+      "type": "Document",
+      "id": "did:key:zLCC2wWaQaOoBI6jtBIizS",
+      "name": "perennials"
+    },
+    {
+      "type": "Link",
+      "href": "https://calendar.example/document/4227",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "duration": "PT6H52M17S",
+  "generator": [
+    "https://chat.example/document/EJnHmSj6oZhEmXON4nLrv",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/document/ys-S7BAbEysGfd3fcpiF5",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://gateway.example/media/BkZLgB5iU8K8R3wGKd3tW.jpg",
+    "mediaType": "image/png"
+  },
+  "image": [
+    "https://relay.example/media/NjU7dGuOaCHJjVuOJy-yA.jpg",
+    "https://gateway.example/media/olxt9LOVfrIHQTIa2R27K.jpg",
+    "https://objectstorage.example/media/4aNdK5hxqJK4Dr3qj5jpS.jpg"
+  ],
+  "mediaType": "video/mp4",
+  "preview": {
+    "type": "Link",
+    "href": "https://gateway.example/document/4227",
+    "rel": "preview"
+  },
+  "published": "2021-07-14T00:55:52Z",
+  "startTime": "2022-07-07T22:08:49Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "to": [
+    {
+      "type": "Group",
+      "id": "https://calendar.example/user/lin/actor/2a33c4a2-9cc0-495a-9e25-c2d6e234114b",
+      "name": "Dev Dlamini"
+    },
+    {
+      "type": "Organization",
+      "id": "https://relay.example/user/lin/actor/ce465482-fa14-462b-847e-038a53ec90c4",
+      "name": "Dev Balogun",
+      "preferredUsername": "lin",
+      "inbox": "https://aggregator.example/user/sam/inbox"
+    },
+    {
+      "type": "Person",
+      "id": "tag:gateway.example,2025:actor/9296",
+      "name": "Lin Balogun",
+      "preferredUsername": "kai"
+    }
+  ],
+  "url": "tag:photos.example,2024:document/4227"
+}

@@ -1,0 +1,130 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://calendar.example/question/1027",
+  "type": "Question",
+  "oneOf": [
+    "https://social.example/user/ana/question/1027",
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/qhlWHZGpIReX_Ak9k1M8Z"
+    }
+  ],
+  "actor": [
+    "https://objectstorage.example/actor/2822",
+    {
+      "type": "Service",
+      "id": "https://gateway.example/objects/f48cf0a5-2f9f-4e68-b858-58770f028b36",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "sam",
+      "inbox": "https://files.example/user/xu/inbox"
+    }
+  ],
+  "attachment": [
+    "https://relay.example/question/01HJ1GPCWDK0MBMPMVRR78Q9N4",
+    {
+      "type": "Link",
+      "href": "https://relay.example/objects/92bbe03d-6ec3-40bd-9e36-92714381e4f0",
+      "mediaType": "video/mp4"
+    }
+  ],
+  "attributedTo": "https://files.example/user/nova/actor/79136bdf-9142-4f51-b413-615545277893",
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:6c0db212-9abf-4261-8608-bf724e7a122e",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/actor/ebp3Dyr3ydklKIgQiCYzk"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "https://chat.example/question/1027",
+    {
+      "type": "Article",
+      "id": "https://photos.example/objects/0b0b6203-5185-4f52-b1a5-c49ba0851be2",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "duration": "PT9H10M2S",
+  "endTime": "2020-02-22T22:36:35Z",
+  "inReplyTo": {
+    "type": "Note",
+    "id": "https://photos.example/user/xu/note/8d19d099-2f04-4dab-b0da-89c985666a08",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "location": [
+    {
+      "type": "Place",
+      "name": "Lin's bench",
+      "latitude": -24.6009,
+      "longitude": -161.2923
+    },
+    {
+      "type": "Place",
+      "name": "Xu's greenhouse"
+    }
+  ],
+  "mediaType": "audio/mpeg",
+  "nameMap": {
+    "ga": "Compost turning day falls on the first Saturday of May. (ga)",
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)"
+  },
+  "preview": [
+    "https://aggregator.example/question/01FGB1CVYN3T5416SHB3FA77XM",
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/question/aauWLYWBjJeIIbrbUrfuy",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ],
+  "published": "2020-04-10T13:06:25Z",
+  "replies": {
+    "type": "Collection",
+    "id": "tag:social.example,2025:collection/1027"
+  },
+  "result": [
+    "https://objectstorage.example/question/01MBP0EXX1647G30V650QJAP92",
+    {
+      "type": "Article",
+      "id": "did:web:objectstorage.example:users:sam",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/lin/question/4b9f086f-ff6f-44a9-b830-d5e5097f5441",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    }
+  ],
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/bbcode"
+  },
+  "tag": {
+    "type": "Note",
+    "id": "https://objectstorage.example/user/xu/hashtag/1027",
+    "name": "#polytunnel"
+  },
+  "target": [
+    {
+      "type": "Article",
+      "id": "https://calendar.example/user/ana/note/5ca3f526-0963-4f7c-9660-8782bddc17c3",
+      "name": "compost",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/question/UtFiWnMZUZUT9UhqTWPJs"
+    }
+  ],
+  "to": {
+    "type": "Link",
+    "href": "tag:aggregator.example,2026:actor/910",
+    "rel": "alternate"
+  },
+  "updated": "2021-07-11T08:50:23Z"
+}

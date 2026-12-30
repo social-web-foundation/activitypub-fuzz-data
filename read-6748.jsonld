@@ -1,0 +1,179 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://microblog.example/user/lin/read/6748",
+  "type": "Read",
+  "actor": [
+    "urn:uuid:acc92c25-c1d2-439e-8ebd-008ad7fcbbc1",
+    {
+      "type": "Application",
+      "id": "https://photos.example/objects/00baa55b-e360-4c82-928b-e5d4c6e2c16b",
+      "name": "Rio Dlamini",
+      "preferredUsername": "rio"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:social.example:users:sam",
+      "rel": "alternate"
+    }
+  ],
+  "altitude": 53.8045,
+  "attachment": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/lin/read/e0c8f85a-1d1d-4304-8293-37a251b1377a",
+    "mediaType": "audio/mpeg"
+  },
+  "attributedTo": [
+    {
+      "type": "Service",
+      "id": "https://aggregator.example/actor/5506",
+      "name": "Rio Mbeki"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:f011437f-301a-45df-bb68-16efde51c096",
+      "mediaType": "audio/mpeg",
+      "rel": "canonical"
+    }
+  ],
+  "audience": [
+    "https://relay.example/actor/6301",
+    "urn:uuid:0d77a1dd-e400-48e9-b327-12cd927758ee",
+    "https://microblog.example/actor/01PRE9V0641T2PJVN2A2RHX7M5"
+  ],
+  "bcc": "as:Public",
+  "bto": "as:Public",
+  "cc": "https://aggregator.example/user/lin/actor/3123",
+  "context": [
+    {
+      "type": "Page",
+      "id": "did:web:calendar.example:users:kai"
+    },
+    {
+      "type": "Note",
+      "id": "did:key:z829b5SRIQkdeF1pMPJ6El",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Article",
+      "id": "https://social.example/objects/5e473a04-b8cb-468d-9add-07c3f7f93b7a",
+      "name": "harvest"
+    }
+  ],
+  "duration": "PT6H20M32S",
+  "endTime": "2025-05-25T14:22:13Z",
+  "icon": {
+    "type": "Link",
+    "href": "https://chat.example/media/UvRnYlbmL3nRMbTi-4JY_.jpg"
+  },
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/jvAUpwooE6GZYF8ugSHxZ.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/dwvI1vlr-px0GA0kruBaz.jpg",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Link",
+      "href": "tag:photos.example,2025:read/6748",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:b622e517-0b74-4564-a3ec-db59929a49eb",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/read/01P55C93SBFFZ8B9B8344RBH1N",
+      "mediaType": "audio/mpeg",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/nova/read/e53e74df-4e2c-4bd1-bc7a-7d0236870040",
+      "mediaType": "text/plain"
+    }
+  ],
+  "instrument": "https://relay.example/read/01GJTEEBAG7EVJCKY9K4CK7CZW",
+  "location": "https://aggregator.example/place/01JKCDP6ZARM3J96TGF32BDMWS",
+  "mediaType": "text/html",
+  "name": "A rooftop garden feeds the office through the winter.",
+  "object": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:98c14868-1683-444b-a09e-64a44cc9cd82",
+      "mediaType": "application/ld+json",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/kai/read/6748",
+      "mediaType": "text/plain",
+      "rel": "preview"
+    }
+  ],
+  "preview": [
+    "https://relay.example/read/01MZBNKJ7ARQRFPSVHHN15N2AM",
+    "tag:calendar.example,2026:read/6748",
+    "https://aggregator.example/user/xu/read/78ce99e3-dbf7-416b-b453-ad0a6ef982a7"
+  ],
+  "replies": "https://calendar.example/collection/6748",
+  "result": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/FvTVVQ0Whcl4VUkFNrJe9",
+      "name": "compost",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://gateway.example/user/nova/note/7451",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2023-05-22T01:51:19Z",
+  "summaryMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "mi": "The collective votes on new plots every equinox. (mi)"
+  },
+  "target": [
+    "did:plc:f0bvowzYCZXVnjIShabdA",
+    {
+      "type": "Note",
+      "id": "https://social.example/note/tHYVC9kfLoUn2vapRNt7O",
+      "name": "gardening"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/read/m8MBRn4lYzsU0pYedRa8P",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "to": [
+    "https://microblog.example/actor/RQVCoid9cEhRyZHulKIk_",
+    {
+      "type": "Person",
+      "id": "https://microblog.example/user/rio/actor/2fde8e24-e12c-48ea-be77-2695fd54204e",
+      "name": "Quinn Mbeki",
+      "preferredUsername": "sam"
+    }
+  ],
+  "url": [
+    "https://microblog.example/user/dev/read/ff039127-137d-4c10-ae82-39591dab46d0",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/read/01GC38VATRXQP68N92FRCSFA67"
+    }
+  ]
+}

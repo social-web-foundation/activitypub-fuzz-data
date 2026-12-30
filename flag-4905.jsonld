@@ -1,0 +1,154 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://social.example/user/xu/flag/deb46c02-a68f-41e9-a2c5-6d4106cbc928",
+  "type": "Flag",
+  "actor": [
+    "https://microblog.example/actor/01N013YC5V0Q2B6TWWR4Q0WM68",
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/objects/cba2139c-9a99-400e-9903-7821928c2b91",
+      "name": "Kai Okonkwo",
+      "preferredUsername": "rio",
+      "inbox": "https://relay.example/user/dev/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/ohh4f1upeM93fd3jiX1kf"
+    }
+  ],
+  "attachment": "tag:aggregator.example,2025:flag/4905",
+  "audience": [
+    "tag:relay.example,2026:actor/6281",
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/user/quinn/actor/3905",
+      "name": "Sam Dlamini",
+      "preferredUsername": "ana",
+      "inbox": "https://objectstorage.example/user/xu/inbox"
+    }
+  ],
+  "bcc": {
+    "type": "Service",
+    "id": "https://objectstorage.example/actor/01EPDBJJPWHPCJME4VDGA649AD",
+    "name": "Dev Dlamini"
+  },
+  "context": {
+    "type": "Link",
+    "href": "tag:gateway.example,2025:flag/4905",
+    "rel": "webmention"
+  },
+  "duration": "PT9H48M5S",
+  "generator": "https://microblog.example/flag/4905",
+  "location": [
+    "https://photos.example/user/quinn/place/9cff80f1-f75f-4008-9e5a-52b251a1cb0b",
+    {
+      "type": "Place",
+      "name": "Sam's allotment",
+      "latitude": 26.1919,
+      "longitude": -126.9927,
+      "radius": 4.45,
+      "units": "km"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/place/01NB7SG33V04Y6VYWNDWPQJHT0",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    }
+  ],
+  "nameMap": {
+    "mi": "Rainwater barrels line the north fence by the tool shed. (mi)",
+    "ga": "Rainwater barrels line the north fence by the tool shed. (ga)"
+  },
+  "object": [
+    {
+      "type": "Article",
+      "id": "tag:objectstorage.example,2026:note/3487",
+      "name": "perennials",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "https://microblog.example/user/lin/note/f51ec3e7-c1d2-43f6-84e1-957e80e362e1",
+      "name": "seedlings"
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/user/mika/note/6626",
+      "name": "orchard"
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/objects/622729c9-cbab-4d34-ac96-f02c7bd9ef1d",
+      "name": "greenhouse"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Page",
+      "id": "tag:chat.example,2024:note/2719"
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/user/nova/flag/31b9ccd3-693f-4124-853d-e98cd4ad155c",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "preview": [
+    {
+      "type": "Note",
+      "id": "did:key:zILITndSEP41Ck8hAMXHft"
+    },
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/dev/note/07a723a8-8743-4961-a4d2-7b2b867006f8",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "published": "2022-01-07T05:53:05Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/user/ana/collection/4905"
+  },
+  "result": "tag:photos.example,2025:flag/4905",
+  "source": {
+    "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": {
+    "type": "Link",
+    "href": "https://relay.example/user/sam/hashtag/4905",
+    "mediaType": "application/ld+json"
+  },
+  "to": [
+    {
+      "type": "Application",
+      "id": "https://photos.example/actor/01JATZK0SNVG1R2H38Z2Z3VV9Q",
+      "name": "Kai Okonkwo"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:dev",
+      "mediaType": "text/plain",
+      "rel": "alternate"
+    }
+  ],
+  "updated": "2024-01-01T06:00:33Z",
+  "url": [
+    {
+      "type": "Link",
+      "href": "urn:uuid:f717a1da-f65d-4a6c-8389-0236e77d63d9"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/flag/01HCYRT0Q9QP22X3JJ0QMEBS13",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "tag:microblog.example,2026:flag/4905",
+      "mediaType": "image/jpeg"
+    }
+  ]
+}

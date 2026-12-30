@@ -1,0 +1,151 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://microblog.example/objects/1b30f80d-cfbc-4c10-bc6d-34cca9730c22",
+  "type": "Person",
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/2102",
+      "mediaType": "text/html"
+    },
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2024:actor/5390",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "audience": {
+    "type": "Person",
+    "id": "https://photos.example/objects/2499cb62-0ef3-4696-a966-ee4074cfe46c",
+    "name": "Mika Dlamini",
+    "inbox": "https://chat.example/user/rio/inbox"
+  },
+  "bcc": [
+    "https://objectstorage.example/actor/9559",
+    {
+      "type": "Link",
+      "href": "urn:uuid:f66bbad9-1f7b-4318-8d9c-e415ae058a3f",
+      "rel": "alternate"
+    }
+  ],
+  "bto": [
+    "https://files.example/user/xu/actor/9d17e909-9a7e-4375-a3c0-8cc78c3227b2",
+    {
+      "type": "Service",
+      "id": "tag:files.example,2024:actor/4857",
+      "name": "Lin Okafor"
+    },
+    {
+      "type": "Link",
+      "href": "tag:objectstorage.example,2026:actor/2305",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "cc": [
+    {
+      "type": "Person",
+      "id": "https://chat.example/actor/5673",
+      "name": "Ana Okafor",
+      "preferredUsername": "xu",
+      "inbox": "https://gateway.example/user/ana/inbox"
+    },
+    {
+      "type": "Service",
+      "id": "urn:uuid:c7fae6c2-0f97-4959-90a8-97328d98548d",
+      "name": "Quinn Balogun"
+    },
+    {
+      "type": "Application",
+      "id": "https://photos.example/user/ana/actor/501",
+      "name": "Rio Dlamini",
+      "preferredUsername": "ana"
+    }
+  ],
+  "context": [
+    "tag:files.example,2024:person/88",
+    "urn:uuid:0542554f-9265-4f30-87de-849dbd115c3d",
+    "https://objectstorage.example/objects/b4c06114-6f39-42ff-a0bf-e0600852831f",
+    "urn:uuid:b4b2a8fa-e233-4780-bfa8-af256ed1ab70"
+  ],
+  "duration": "PT2H55M27S",
+  "followers": "urn:uuid:c2ffc710-82b4-470b-9048-96ee252e806a",
+  "following": "https://chat.example/person/88",
+  "generator": {
+    "type": "Document",
+    "id": "urn:uuid:d9a548a7-e78a-4abf-8b52-b8a4302a029e",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "image": [
+    {
+      "type": "Image",
+      "url": "https://files.example/media/Fr3eum0cmmokj6wdcABLd.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/YrQV4aFhjRBzMu6FWhZU6.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/sENWuZbJvoq8NDoBNE2QU.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/GN1VLa4PWVhFh08K-C_hQ.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "https://objectstorage.example/person/r_cwOfY4ZXgnPElNZhVwQ",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/dev/person/88",
+      "mediaType": "image/png",
+      "rel": "canonical"
+    }
+  ],
+  "inbox": "https://chat.example/person/88",
+  "liked": "urn:uuid:88feec8d-5f5f-4d8a-8521-b655c70ccc4e",
+  "mediaType": "image/png",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "outbox": "https://chat.example/user/kai/person/12df855b-da87-4702-81ea-9d3e08259aae",
+  "preferredUsername": "xu",
+  "preview": {
+    "type": "Link",
+    "href": "https://files.example/person/01NZ94D089PC7WJG6WNBKNBPHG",
+    "mediaType": "image/png"
+  },
+  "shares": "https://chat.example/user/lin/person/5b969be4-353c-4779-8893-219d5549d803",
+  "startTime": "2020-12-01T07:47:08Z",
+  "streams": "https://calendar.example/person/88",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": {
+    "type": "Note",
+    "id": "tag:calendar.example,2025:hashtag/88",
+    "name": "#greenhouse"
+  },
+  "to": "as:Public",
+  "updated": "2022-08-25T08:45:16Z",
+  "vcard:hasFN": "Xu Okonkwo",
+  "vcard:hasEmail": "mailto:kai@chat.example",
+  "vcard:hasTelephone": {
+    "type": "vcard:Home",
+    "vcard:hasValue": "tel:+1-555-0106"
+  },
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Work",
+      "vcard:Pref"
+    ],
+    "vcard:street-address": "5070 Cedar Ave",
+    "vcard:locality": "Springfield",
+    "vcard:region": "NY",
+    "vcard:country-name": "United States",
+    "vcard:postal-code": "26867"
+  },
+  "vcard:hasNickname": "kai"
+}

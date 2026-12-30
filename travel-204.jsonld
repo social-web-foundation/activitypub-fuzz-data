@@ -1,0 +1,170 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "urn:uuid:c67a9b9d-185d-417c-a55b-b55453fed511",
+  "type": [
+    "Travel",
+    "IntransitiveActivity"
+  ],
+  "actor": [
+    "https://objectstorage.example/actor/9449",
+    "https://calendar.example/actor/3639",
+    "tag:gateway.example,2025:actor/2521"
+  ],
+  "attributedTo": [
+    {
+      "type": "Link",
+      "href": "https://files.example/actor/WQXe-wThI0_23V6A4VGTs",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/actor/Ky3VvdcVOG0ls4c2sL_57"
+    },
+    {
+      "type": "Link",
+      "href": "https://social.example/actor/yg2PdZo6HVdSVuczuUZDk",
+      "mediaType": "audio/mpeg"
+    }
+  ],
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://social.example/actor/gSCfXtVA0nMjhYLDaBnc1",
+      "name": "Sam Balogun"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:aggregator.example:users:mika",
+      "mediaType": "video/mp4",
+      "rel": "alternate"
+    }
+  ],
+  "cc": "https://objectstorage.example/objects/9e6b0144-1b89-4a5d-a53d-ca8217f44839",
+  "contentMap": {
+    "de": "A rooftop garden feeds the office through the winter. (de)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "endTime": "2026-11-01T00:34:04Z",
+  "generator": [
+    "https://relay.example/travel/204",
+    {
+      "type": "Link",
+      "href": "did:plc:mTVtw3EZ1VUdYarJXtzGY"
+    }
+  ],
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/9xdAd_sIkvpcz_-Vg92vl.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/LQwiGVN5caVmLiTpiccDQ.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/SVk-oYSphVV9qr_URFQ8E.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/DQxRsctTRvVBg1Sowyw1f.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "image": [
+    "https://gateway.example/media/q1E17iIv2YUlNKXWV1rqo.jpg",
+    {
+      "type": "Link",
+      "href": "https://social.example/media/03L1QKMxtz0N3I1DjqbYK.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Document",
+    "id": "https://gateway.example/note/9244",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "instrument": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/objects/8496216a-fc09-473c-ae73-fcbc11d92ff8"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/user/dev/travel/204",
+      "mediaType": "image/png",
+      "rel": "alternate"
+    }
+  ],
+  "location": {
+    "type": "Link",
+    "href": "urn:uuid:845cfa94-a6d3-467d-9825-906ccf4c8f12",
+    "rel": "preview"
+  },
+  "mediaType": "audio/mpeg",
+  "preview": "https://chat.example/travel/01F4E1JD9GH6SBN8Q42ZPXM23Q",
+  "published": "2025-06-03T10:40:27Z",
+  "replies": "urn:uuid:d0747407-5aa5-449a-af82-d67a26d8c8ab",
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://social.example/objects/fe6edcd6-e3f1-4ad9-8202-be723433d54e",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Document",
+      "id": "tag:relay.example,2024:note/1752",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/TIAqvoukyvuGS7r3i0-LB"
+    }
+  ],
+  "startTime": "2023-02-07T09:50:16Z",
+  "tag": [
+    {
+      "type": "Link",
+      "href": "https://files.example/hashtag/01EM8H1M0NZMTFKPVY1KPM46N0",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/ana/hashtag/fc2b69a3-d6af-436e-9f35-2728eeafab5c",
+      "rel": "alternate"
+    },
+    {
+      "type": "Link",
+      "href": "did:plc:esxnzbu62mQnWJaa0LbAz",
+      "rel": "canonical"
+    }
+  ],
+  "target": {
+    "type": "Link",
+    "href": "https://aggregator.example/objects/ffb64893-ea41-4b15-8b41-68dd452f7cc3",
+    "mediaType": "image/jpeg"
+  },
+  "to": [
+    "https://social.example/objects/80b87a8d-ee24-497a-9418-ca358732abae",
+    {
+      "type": "Service",
+      "id": "did:web:social.example:users:sam",
+      "name": "Ana Okonkwo",
+      "preferredUsername": "quinn",
+      "inbox": "https://gateway.example/user/rio/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "tag:chat.example,2025:actor/3460",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "updated": "2026-07-21T10:09:47Z",
+  "url": [
+    "https://chat.example/user/rio/travel/1c2d996b-f2e3-46f4-8854-553648802601",
+    "https://aggregator.example/user/lin/travel/b5b23887-5e1d-46eb-855b-1d5c554f9f4c",
+    "https://gateway.example/user/kai/travel/34e9b41f-a82f-4e8a-b954-e9b659bd44a2"
+  ]
+}

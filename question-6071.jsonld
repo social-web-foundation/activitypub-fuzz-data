@@ -1,0 +1,158 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://chat.example/user/lin/question/282b08df-3672-44b9-87e0-5b4f372031e4",
+  "type": "Question",
+  "anyOf": [
+    {
+      "type": "Note",
+      "id": "tag:files.example,2024:note/9702",
+      "name": "apiary"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:8d0ebe33-90f6-4be5-92c4-79a7c49b5dd2",
+      "rel": "preview"
+    }
+  ],
+  "actor": [
+    {
+      "type": "Service",
+      "id": "https://chat.example/actor/01J6M5ZDH5D1QRZG33F857KMRY",
+      "name": "Xu Okonkwo",
+      "preferredUsername": "quinn"
+    },
+    {
+      "type": "Application",
+      "id": "https://microblog.example/user/ana/actor/1b641e6e-0917-43ae-8962-d8cac9ea4ff5",
+      "name": "Lin Okonkwo"
+    },
+    {
+      "type": "Service",
+      "id": "urn:uuid:5e51083c-a06a-477e-accb-e8e1067abc45",
+      "name": "Kai Mbeki"
+    },
+    {
+      "type": "Group",
+      "id": "https://gateway.example/user/lin/actor/0afbbcb6-b41a-4dd0-9484-ad8a9395f28a",
+      "name": "Sam Balogun",
+      "preferredUsername": "rio"
+    }
+  ],
+  "attachment": [
+    "urn:uuid:0f5e567b-2d16-42ff-9135-d630de98517a",
+    "tag:calendar.example,2026:question/6071"
+  ],
+  "attributedTo": [
+    "https://gateway.example/user/xu/actor/1291",
+    {
+      "type": "Service",
+      "id": "urn:uuid:9b50565e-6f6b-4bfd-8ae9-f52c0cb93f46",
+      "name": "Lin Okafor",
+      "preferredUsername": "sam"
+    },
+    {
+      "type": "Link",
+      "href": "did:web:gateway.example:users:nova",
+      "rel": "alternate"
+    }
+  ],
+  "audience": [
+    "https://chat.example/objects/e6331be1-0ae5-407b-8601-da97076ad3a5",
+    "urn:uuid:7cfd6d65-e68b-4b32-83b2-fb78359cb719",
+    "https://gateway.example/actor/459"
+  ],
+  "bto": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/f8956296-de94-41b2-8b7f-b0ac6e2c1af9"
+  },
+  "cc": [
+    "https://objectstorage.example/user/xu/actor/913",
+    {
+      "type": "Link",
+      "href": "https://gateway.example/objects/2cb8107e-0632-4cca-b199-a5b0c55b0078",
+      "mediaType": "image/png"
+    }
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    "https://microblog.example/user/ana/question/1cf24b88-3834-436c-a814-24f18f94ba7c",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/note/01KR9AVZ65T4HSF9FD9HVSD6WB"
+    }
+  ],
+  "inReplyTo": [
+    {
+      "type": "Article",
+      "id": "https://files.example/note/1235"
+    },
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/user/sam/note/8697",
+      "name": "orchard"
+    },
+    {
+      "type": "Document",
+      "id": "https://social.example/user/sam/note/1825",
+      "name": "harvest"
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/SHSJOrkMTv_hVN1CKle5y",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "instrument": [
+    "did:plc:Xtl4OMvvtlHUIPFehbUub",
+    "https://aggregator.example/user/lin/question/1edf984e-303e-41e2-9998-c1abd396931f"
+  ],
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "origin": [
+    "https://photos.example/question/6071",
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/user/kai/note/3153"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/user/dev/question/6071",
+      "mediaType": "application/ld+json",
+      "rel": "canonical"
+    }
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "https://social.example/question/jVUpHr3y2Ts0fSPGfHHjL",
+    "mediaType": "image/png"
+  },
+  "replies": {
+    "type": "Collection",
+    "id": "https://objectstorage.example/collection/01F0QSKG9FW29DB1B7CMRYSC1K"
+  },
+  "result": [
+    "did:plc:ub7ouuLGMcr3xDTY9Pcse",
+    {
+      "type": "Article",
+      "id": "did:plc:xQS6VQUopfhcAKDxyEgzE",
+      "name": "greenhouse",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "source": {
+    "content": "A rooftop garden feeds the office through the winter.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2019-06-20T01:46:23Z",
+  "to": [
+    "https://objectstorage.example/objects/d07737b2-4a22-434d-9587-15198e0eda79",
+    "did:web:photos.example:users:mika",
+    "https://photos.example/user/nova/actor/b6eadd75-ef04-46e9-8e7b-1f347ff09ad0",
+    "urn:uuid:58ccb231-1eec-47f5-8456-512a75a5fdea"
+  ],
+  "url": [
+    "https://relay.example/user/sam/question/84375eb2-218d-45b5-9b83-18f8d3f32169",
+    "tag:social.example,2025:question/6071",
+    "https://social.example/user/mika/question/72fe1239-0927-4212-9465-ad08a20bbfa9"
+  ]
+}

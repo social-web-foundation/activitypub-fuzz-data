@@ -1,0 +1,145 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": [
+    "Announce",
+    "Activity"
+  ],
+  "attachment": [
+    {
+      "type": "Link",
+      "href": "https://social.example/announce/472",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Link",
+      "href": "https://photos.example/user/sam/announce/472",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    },
+    {
+      "type": "Link",
+      "href": "https://chat.example/announce/472"
+    },
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/announce/472",
+      "mediaType": "application/ld+json",
+      "rel": "webmention"
+    }
+  ],
+  "attributedTo": {
+    "type": "Link",
+    "href": "https://relay.example/actor/01FEWHRAWYWGEF8195FB04DJEJ",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  },
+  "bcc": [
+    {
+      "type": "Link",
+      "href": "https://microblog.example/actor/01KSPSDV1C39VMJTM5CCTEVSC5",
+      "mediaType": "video/mp4",
+      "rel": "preview"
+    },
+    {
+      "type": "Link",
+      "href": "urn:uuid:1fcc7550-b8c1-44bd-9537-52d6682c9524",
+      "mediaType": "video/mp4"
+    },
+    {
+      "type": "Link",
+      "href": "https://gateway.example/actor/01HNK7AZMSNW4P0ZEXX5W3XWCG",
+      "mediaType": "text/html",
+      "rel": "enclosure"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/kai/actor/940"
+    }
+  ],
+  "bto": {
+    "type": "Person",
+    "id": "https://chat.example/objects/e32b44ba-f385-4550-9cf7-9ea4546718d4",
+    "name": "Kai Okonkwo",
+    "inbox": "https://photos.example/user/rio/inbox"
+  },
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/ana/note/bd0278ff-3ed9-4e58-a028-17fdc7737aa8",
+      "name": "polytunnel",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "tag:objectstorage.example,2024:note/1922",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "duration": "PT8H28M5S",
+  "endTime": "2019-10-03T03:52:32Z",
+  "generator": {
+    "type": "Article",
+    "id": "https://social.example/user/dev/note/4066",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "inReplyTo": {
+    "type": "Document",
+    "id": "urn:uuid:cc1d526d-f88e-434c-a1b7-00d6423d9fc5",
+    "name": "polytunnel"
+  },
+  "instrument": {
+    "type": "Link",
+    "href": "did:plc:A5OQ6Grnv3fg8JyhmtUON",
+    "mediaType": "audio/mpeg",
+    "rel": "alternate"
+  },
+  "mediaType": "text/plain",
+  "object": [
+    "https://objectstorage.example/announce/01Q5BJVAGH0G03K4YQWPXSQN97",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/783"
+    }
+  ],
+  "preview": {
+    "type": "Note",
+    "id": "https://aggregator.example/user/rio/note/0447ff9c-8d4e-41fe-b6f4-e2575f935889",
+    "name": "greenhouse"
+  },
+  "published": "2021-09-25T23:21:04Z",
+  "replies": "urn:uuid:3c48e989-baa9-447c-8ee3-e271885857b2",
+  "result": [
+    "https://microblog.example/user/dev/announce/472",
+    {
+      "type": "Article",
+      "id": "https://files.example/note/9520",
+      "name": "gardening",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Link",
+      "href": "https://files.example/objects/d403c5e9-8561-4997-bde6-2a4688c2c62b",
+      "mediaType": "application/ld+json",
+      "rel": "enclosure"
+    }
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/markdown"
+  },
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "target": [
+    {
+      "type": "Page",
+      "id": "tag:files.example,2026:note/2353",
+      "name": "apiary",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://objectstorage.example/note/01GK70C5A7QEGZ5T2VCNZY6Y67",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "to": "https://social.example/actor/01G2V52798BSC6NT58M64QK3KJ"
+}

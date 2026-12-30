@@ -1,0 +1,169 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://files.example/like/5954",
+  "type": "Like",
+  "actor": "https://relay.example/user/sam/actor/d74000a0-021c-4b1a-8529-e48bc4a3f57c",
+  "attachment": [
+    "https://objectstorage.example/like/ObtKX0Bijn_3dFQLtIfmC",
+    {
+      "type": "Link",
+      "href": "urn:uuid:4cbde1f5-b7fd-4885-88e3-c742dc3dfa6e",
+      "mediaType": "image/png"
+    }
+  ],
+  "attributedTo": {
+    "type": "Person",
+    "id": "https://microblog.example/user/dev/actor/2654",
+    "name": "Dev Okafor",
+    "preferredUsername": "rio",
+    "inbox": "https://microblog.example/user/nova/inbox"
+  },
+  "audience": [
+    {
+      "type": "Group",
+      "id": "https://calendar.example/actor/01M61WR74B772J08T06NFF6RJY",
+      "name": "Quinn Balogun",
+      "inbox": "https://microblog.example/user/quinn/inbox"
+    },
+    {
+      "type": "Group",
+      "id": "tag:chat.example,2025:actor/6486",
+      "name": "Sam Balogun",
+      "preferredUsername": "nova",
+      "inbox": "https://social.example/user/rio/inbox"
+    }
+  ],
+  "bcc": "https://files.example/actor/01K7Z4T79A8WR7M0DAGCFHDMF1",
+  "bto": {
+    "type": "Link",
+    "href": "https://chat.example/user/nova/actor/50e8aa75-9464-4848-a955-9334dd4f7075",
+    "mediaType": "audio/mpeg"
+  },
+  "cc": {
+    "type": "Link",
+    "href": "urn:uuid:3b5418ad-7669-49d7-bc18-2724a02f7f52",
+    "rel": "preview"
+  },
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": [
+    "https://gateway.example/like/5954",
+    {
+      "type": "Document",
+      "id": "did:key:zWtkSaBpqX62MH2xslBeKA",
+      "name": "polytunnel",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/user/kai/like/b8f24a88-a415-4141-8f66-a4c060bd8bee",
+      "mediaType": "application/ld+json"
+    }
+  ],
+  "duration": "PT10H30M15S",
+  "endTime": "2019-02-27T16:04:31Z",
+  "generator": {
+    "type": "Link",
+    "href": "https://objectstorage.example/objects/671e3cd0-0925-48ee-bf17-590337a59c51",
+    "mediaType": "text/html"
+  },
+  "icon": [
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/5uaJ07pLnbMOXflVJ021z.jpg",
+      "mediaType": "image/png"
+    },
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/i-E--RVg7TzqD_TBPYORm.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/RGXRoWcKvG4tY120t9pPx.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "type": "Image",
+      "url": "https://photos.example/media/G1LyYbhJ_TZVF6_Sxosrk.jpg",
+      "mediaType": "image/png"
+    }
+  ],
+  "inReplyTo": [
+    "https://chat.example/user/xu/like/5954",
+    "https://photos.example/like/Xga8-lVdAlfPd49RGprEP",
+    "https://gateway.example/like/5954",
+    "https://relay.example/like/5954"
+  ],
+  "location": [
+    {
+      "type": "Place",
+      "name": "Nova's garden"
+    },
+    {
+      "type": "Place",
+      "name": "Xu's greenhouse",
+      "latitude": 58.8868,
+      "longitude": -107.1707
+    },
+    {
+      "type": "Place",
+      "name": "Ana's garden",
+      "latitude": 58.7314,
+      "longitude": -103.8571
+    },
+    {
+      "type": "Place",
+      "name": "Xu's garden",
+      "latitude": -11.8844,
+      "longitude": -37.1117,
+      "radius": 309.54,
+      "units": "miles"
+    }
+  ],
+  "mediaType": "image/jpeg",
+  "published": "2022-03-26T11:21:13Z",
+  "replies": {
+    "type": "Collection",
+    "id": "https://gateway.example/objects/c2a17dd2-4ac7-43c4-8066-47b9d9d08122"
+  },
+  "result": [
+    "tag:gateway.example,2025:like/5954",
+    "https://files.example/like/5954",
+    "https://gateway.example/user/mika/like/5954",
+    "tag:microblog.example,2025:like/5954"
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/html"
+  },
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "tag": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/hashtag/5954",
+      "name": "#greenhouse"
+    },
+    {
+      "type": "Link",
+      "href": "https://objectstorage.example/objects/a8b120de-70d3-441a-82d1-daac7af757cd",
+      "mediaType": "text/plain",
+      "rel": "enclosure"
+    }
+  ],
+  "to": [
+    {
+      "type": "Application",
+      "id": "https://gateway.example/actor/ts-jQactvnbSr64r4f_x3",
+      "name": "Mika Okafor",
+      "preferredUsername": "nova",
+      "inbox": "https://files.example/user/nova/inbox"
+    },
+    {
+      "type": "Link",
+      "href": "did:key:zrhuju18BeLe0Braiq8Rmb",
+      "mediaType": "text/html",
+      "rel": "alternate"
+    }
+  ],
+  "url": "https://gateway.example/like/5954"
+}
