@@ -1,0 +1,86 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://calendar.example/event/2460",
+  "type": "Event",
+  "attributedTo": "https://relay.example/user/rio/actor/6aa446ca-fcc9-4a7a-b3eb-e3a8997447e0",
+  "audience": {
+    "type": "Group",
+    "id": "tag:relay.example,2025:actor/5242",
+    "name": "Dev Mbeki",
+    "preferredUsername": "nova",
+    "inbox": "https://gateway.example/user/nova/inbox"
+  },
+  "bcc": [
+    "https://objectstorage.example/user/xu/actor/1567",
+    {
+      "type": "Group",
+      "id": "https://chat.example/user/dev/actor/860",
+      "name": "Sam Balogun",
+      "preferredUsername": "dev",
+      "inbox": "https://chat.example/user/rio/inbox"
+    }
+  ],
+  "bto": [
+    "did:web:aggregator.example:users:mika"
+  ],
+  "cc": [
+    "https://relay.example/actor/4IkfIgJoBZAd03Bl1OBv1"
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": "https://files.example/event/vt0B2YZqeOkKxH1zXS82l",
+  "endTime": "2020-02-02T08:53:20Z",
+  "icon": [
+    "https://microblog.example/media/xdU9uN70Z1YB6gq6BCE53.jpg",
+    {
+      "type": "Image",
+      "url": "https://microblog.example/media/vHRSm6M9EEn03u9SQ2KjZ.jpg"
+    }
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://microblog.example/media/UG8BV-1F2BXYgGFZhryIV.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    {
+      "type": "Note",
+      "id": "urn:uuid:9c4f23cc-5a58-4933-b23d-2f0ffc522abe",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/9083",
+      "name": "orchard"
+    }
+  ],
+  "location": "tag:relay.example,2024:place/2460",
+  "mediaType": "audio/mpeg",
+  "name": "The collective votes on new plots every equinox.",
+  "published": "2026-01-24T12:37:58Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://microblog.example/page/41uqbNiJ4wONqjqs3r9MS",
+    "partOf": "https://chat.example/objects/bbfed514-b015-4ad2-afd3-dbd8be5b8e0f"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2019-11-22T22:09:59Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:photos.example,2026:actor/30",
+      "name": "Sam Mbeki"
+    },
+    {
+      "type": "Mention",
+      "href": "https://chat.example/actor/01ETNER1Q2YYY4FBZTYCP9G8TA",
+      "name": "Mika Balogun"
+    }
+  ],
+  "to": [
+    "did:web:objectstorage.example:users:kai"
+  ]
+}

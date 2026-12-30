@@ -1,0 +1,79 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://relay.example/user/dev/reject/7061",
+  "type": "Reject",
+  "actor": {
+    "type": "Service",
+    "id": "https://microblog.example/user/rio/actor/2d45bdd2-b019-4546-8849-65bc5922109b",
+    "name": "Mika Mbeki",
+    "preferredUsername": "mika",
+    "inbox": "https://social.example/user/dev/inbox"
+  },
+  "attachment": "https://files.example/reject/7061",
+  "audience": {
+    "type": "Organization",
+    "id": "urn:uuid:ff699d96-5365-4c41-b166-a9f4e8119d18",
+    "name": "Mika Dlamini"
+  },
+  "bcc": {
+    "type": "Application",
+    "id": "tag:objectstorage.example,2026:actor/4080",
+    "name": "Dev Mbeki",
+    "preferredUsername": "xu",
+    "inbox": "https://social.example/user/nova/inbox"
+  },
+  "bto": [
+    "https://www.w3.org/ns/activitystreams#Public"
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://files.example/objects/c21dc83e-4fe0-432e-b081-8002f2f271c0",
+      "name": "orchard",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/rio/note/9c2286f7-4806-4063-bc21-b8e139bb0245"
+    }
+  ],
+  "duration": "PT9H58M42S",
+  "endTime": "2021-01-22T05:33:47Z",
+  "generator": "did:plc:y6W4y9b2MXnF2WjJwPxnb",
+  "instrument": "tag:microblog.example,2026:reject/7061",
+  "location": "did:plc:H8upHHM5IaUSWdOOiw7ad",
+  "mediaType": "text/html",
+  "preview": [
+    "https://files.example/objects/79fa090a-0044-48b9-9dd4-50a96d8f61db",
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/unK_F-JTbcOp5_lNPEYoR",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://photos.example/page/f6A7tAnDqtQb9xM9XN8-o",
+    "partOf": "tag:social.example,2025:collection/7061"
+  },
+  "result": {
+    "type": "Document",
+    "id": "https://social.example/objects/9198d83a-8fd5-4091-a906-1f131421631a"
+  },
+  "startTime": "2022-08-14T15:22:07Z",
+  "tag": {
+    "type": "Mention",
+    "href": "https://calendar.example/user/kai/actor/76ffae90-f8e5-4e11-bbc8-dd3abfcfad40",
+    "name": "Nova Okafor"
+  },
+  "target": [
+    "https://files.example/user/sam/reject/7061",
+    "https://aggregator.example/reject/tZxWAD47BbbX6k1YXD9C7"
+  ],
+  "to": [
+    "https://www.w3.org/ns/activitystreams#Public"
+  ],
+  "updated": "2023-09-28T02:12:40Z",
+  "url": "https://relay.example/objects/c5a504e3-e55e-433b-9eb5-fe3035d2aacc"
+}

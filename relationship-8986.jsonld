@@ -1,0 +1,86 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:social.example:users:xu",
+  "type": "Relationship",
+  "subject": {
+    "type": "Application",
+    "id": "https://objectstorage.example/user/quinn/actor/9cf77b37-e672-4897-a057-f29996a92021",
+    "name": "Mika Balogun",
+    "preferredUsername": "sam"
+  },
+  "relationship": "http://purl.org/vocab/relationship/friendOf",
+  "object": "https://photos.example/user/ana/actor/84ba21a0-26dc-428c-a318-9276f9d50b51",
+  "altitude": 22.8695,
+  "attachment": "https://aggregator.example/relationship/8986",
+  "audience": {
+    "type": "Application",
+    "id": "https://photos.example/objects/bd8e95fe-c7ac-4136-9318-e1bfb5d2ed51",
+    "name": "Ana Balogun",
+    "preferredUsername": "xu"
+  },
+  "bcc": [
+    "https://chat.example/actor/KuGUw8KNVMXOYkm4o5kJT"
+  ],
+  "bto": [
+    "https://gateway.example/actor/01HSD2F5E617907FBFBE72FR22",
+    "did:web:photos.example:users:ana"
+  ],
+  "cc": {
+    "type": "Organization",
+    "id": "https://chat.example/user/dev/actor/128b83fa-dd30-4519-bbbb-460b9d87e992",
+    "name": "Nova Dlamini",
+    "inbox": "https://objectstorage.example/user/kai/inbox"
+  },
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": "urn:uuid:79f57e9f-4cc7-44da-8cea-6d0df15123be",
+  "duration": "PT4H26M58S",
+  "endTime": "2026-09-13T14:59:09Z",
+  "generator": {
+    "type": "Document",
+    "id": "urn:uuid:21e3c878-e155-44fc-8b34-1458102056a5",
+    "name": "apiary"
+  },
+  "image": [
+    "https://objectstorage.example/media/RogpRs7-msPtplvUGSXW1.jpg",
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/K4uwUkh9_m2b6vdFBgqcV.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://photos.example/relationship/8986",
+    "mediaType": "application/ld+json"
+  },
+  "location": "https://photos.example/user/rio/place/8986",
+  "mediaType": "text/html",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "preview": [
+    "https://social.example/relationship/8986",
+    {
+      "type": "Document",
+      "id": "urn:uuid:af24e59b-0b18-4535-82c1-d125d9db318f",
+      "name": "orchard"
+    }
+  ],
+  "published": "2021-11-09T18:47:43Z",
+  "replies": "tag:gateway.example,2024:collection/8986",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "https://aggregator.example/user/sam/actor/d6e8159b-4506-43d9-92d6-a754389b1178",
+    "name": "Quinn Okonkwo"
+  },
+  "to": [
+    "tag:relay.example,2024:actor/5097"
+  ],
+  "url": [
+    "https://social.example/relationship/01KKX5WQT5GKG1CMYVFP8MARKY",
+    {
+      "type": "Link",
+      "href": "https://calendar.example/user/nova/relationship/8986",
+      "mediaType": "audio/mpeg",
+      "rel": "preview"
+    }
+  ]
+}

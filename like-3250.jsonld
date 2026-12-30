@@ -1,0 +1,77 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:social.example:users:ana",
+  "type": "Like",
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/user/lin/note/1c0c70fe-0345-4df0-b45b-c97dd02f5d72",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Article",
+      "id": "https://photos.example/note/-DmDdgV3c3Nb6ESNWCFg5"
+    }
+  ],
+  "attributedTo": {
+    "type": "Application",
+    "id": "tag:chat.example,2024:actor/7676",
+    "name": "Quinn Mbeki",
+    "inbox": "https://microblog.example/user/ana/inbox"
+  },
+  "audience": {
+    "type": "Group",
+    "id": "https://calendar.example/actor/01ERA680B0T8E4RNXS0VCSV48C",
+    "name": "Sam Okonkwo",
+    "preferredUsername": "kai",
+    "inbox": "https://files.example/user/dev/inbox"
+  },
+  "bcc": [
+    "https://www.w3.org/ns/activitystreams#Public"
+  ],
+  "bto": [
+    "https://microblog.example/actor/01H0MES1RDB7G44AJK6G5MEJ3Y",
+    "tag:aggregator.example,2026:actor/7460"
+  ],
+  "cc": {
+    "type": "Service",
+    "id": "did:key:zQIVmBb99daA7hASRqAmny",
+    "name": "Dev Mbeki",
+    "preferredUsername": "kai"
+  },
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "duration": "PT6H58M33S",
+  "endTime": "2022-11-03T10:00:50Z",
+  "generator": [
+    "https://photos.example/user/mika/like/3250",
+    "https://photos.example/user/quinn/like/f4dbfd08-bbec-47ae-bfd1-1c52946f10f8"
+  ],
+  "image": "https://objectstorage.example/media/OOfkGI9RXCApiZ9FY41Ko.jpg",
+  "location": "https://files.example/user/xu/place/3250",
+  "mediaType": "image/jpeg",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    "https://objectstorage.example/user/xu/like/3250",
+    "urn:uuid:9932929a-69c8-47f8-b4e6-d3903ff15172",
+    "urn:uuid:980a7442-ec4e-4be2-a758-6909881de889"
+  ],
+  "published": "2025-04-18T18:17:23Z",
+  "result": {
+    "type": "Link",
+    "href": "did:plc:X1borTrPiJogUvbxN73fp",
+    "rel": "alternate"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://social.example/actor/ZW7eGJ1s1qDU3Zo2_TX-a",
+    "name": "Mika Okafor"
+  },
+  "to": [
+    "https://social.example/actor/51"
+  ],
+  "url": {
+    "type": "Link",
+    "href": "https://relay.example/like/3250",
+    "mediaType": "image/jpeg"
+  }
+}

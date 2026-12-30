@@ -1,0 +1,91 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:gateway.example:users:kai",
+  "type": "Follow",
+  "altitude": -24.8612,
+  "attributedTo": {
+    "type": "Group",
+    "id": "https://gateway.example/user/xu/actor/c57961cc-b53c-4fff-8d22-1880230549ba",
+    "name": "Dev Okonkwo",
+    "preferredUsername": "sam",
+    "inbox": "https://relay.example/user/xu/inbox"
+  },
+  "audience": {
+    "type": "Service",
+    "id": "https://photos.example/user/mika/actor/910f667c-dc9d-4d09-9c92-32b3ee7f10ab",
+    "name": "Kai Dlamini",
+    "inbox": "https://gateway.example/user/dev/inbox"
+  },
+  "bto": [
+    "https://photos.example/actor/01F70XS0MPKQTG4D0PE8GBZE88",
+    {
+      "type": "Service",
+      "id": "https://photos.example/objects/e30687c8-8bef-4f73-a626-fd29763426af",
+      "name": "Kai Dlamini"
+    }
+  ],
+  "cc": [
+    "https://microblog.example/actor/01N0VM4YG28XN3C633A8AFK9FT",
+    {
+      "type": "Service",
+      "id": "urn:uuid:e1b84029-cd94-4fef-a174-eaafb410979e",
+      "name": "Mika Dlamini",
+      "inbox": "https://relay.example/user/quinn/inbox"
+    }
+  ],
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "context": {
+    "type": "Link",
+    "href": "https://social.example/follow/850"
+  },
+  "generator": [
+    "https://photos.example/objects/0ac8f961-d79e-4c70-859b-9e8557b4595a",
+    "did:web:chat.example:users:lin",
+    "did:plc:jeOYzVufQI75mLMJt1RxF"
+  ],
+  "image": {
+    "type": "Image",
+    "url": "https://files.example/media/1Qee8vpTAS6It8LCq3ulI.jpg",
+    "mediaType": "image/png"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Ana's allotment",
+    "latitude": -28.9463,
+    "longitude": 114.3666
+  },
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": "did:plc:MGcTHSmEGGtObAagXrEZn",
+  "preview": [
+    "https://relay.example/user/sam/follow/8de86594-0cea-4664-93c9-c8bb3e66f3b1",
+    "https://chat.example/follow/vUnrqBJGhHU57Ls16iBIH"
+  ],
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2026-10-19T18:50:49Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "did:plc:yB2ip2uRWNulSnvzjrDJr",
+      "name": "Sam Dlamini"
+    },
+    {
+      "type": "Mention",
+      "href": "https://social.example/actor/01JMHA7MX3695WDHK2T4MV3GY3",
+      "name": "Dev Okafor"
+    }
+  ],
+  "to": [
+    "https://microblog.example/actor/0yljhNh9PnH_jnT7iCYqE",
+    "https://chat.example/user/ana/actor/8255"
+  ],
+  "url": {
+    "type": "Link",
+    "href": "https://objectstorage.example/follow/850",
+    "mediaType": "audio/mpeg",
+    "rel": "alternate"
+  }
+}

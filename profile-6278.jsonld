@@ -1,0 +1,84 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://photos.example/profile/6278",
+  "type": "Profile",
+  "describes": {
+    "type": "Service",
+    "id": "https://aggregator.example/user/sam/actor/3498",
+    "name": "Lin Okafor",
+    "inbox": "https://microblog.example/user/lin/inbox"
+  },
+  "altitude": -88.5718,
+  "attachment": {
+    "type": "Link",
+    "href": "https://relay.example/profile/6278",
+    "rel": "enclosure"
+  },
+  "bcc": [
+    "https://chat.example/actor/6828",
+    {
+      "type": "Service",
+      "id": "https://objectstorage.example/user/rio/actor/6746",
+      "name": "Mika Balogun",
+      "preferredUsername": "sam"
+    }
+  ],
+  "cc": [
+    "urn:uuid:124c66c4-54ad-454e-93d8-1dc133e7645c"
+  ],
+  "generator": [
+    "https://chat.example/user/nova/profile/b1158757-30b8-4146-afa9-ba2059d03a73",
+    "https://calendar.example/profile/01MZ6WZJJNSGBF94W31MFJBTRK"
+  ],
+  "icon": [
+    "https://photos.example/media/JG_2tT5vy9r65-bYpDzws.jpg",
+    {
+      "type": "Image",
+      "url": "https://files.example/media/ecR24v6lt8G_eVI8-njZN.jpg"
+    }
+  ],
+  "inReplyTo": [
+    "https://gateway.example/objects/f8591e1b-8b81-46b1-be3c-0fdc38c8b23d",
+    "urn:uuid:76c1bdf9-b172-4592-9aef-91342c1220e4"
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Lin's garden",
+    "latitude": -0.9538,
+    "longitude": -58.5771
+  },
+  "preview": [
+    "https://photos.example/objects/fd30fb6e-c066-4a8e-8954-b69af6b71037",
+    "https://social.example/user/ana/profile/377d4b17-0cfb-4ac2-ac29-f7671b478fa5",
+    "did:key:zdGnlESfTWobBPodBPlGwF"
+  ],
+  "published": "2025-10-08T03:06:56Z",
+  "replies": {
+    "type": "Link",
+    "href": "tag:chat.example,2026:collection/6278",
+    "mediaType": "text/plain"
+  },
+  "source": {
+    "content": "The collective votes on new plots every equinox.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-12-01T19:39:52Z",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "urn:uuid:8af8cde4-d7ba-4b14-8c87-9b2c85362d81",
+      "name": "Nova Okonkwo"
+    },
+    {
+      "type": "Mention",
+      "href": "https://calendar.example/user/ana/actor/9220",
+      "name": "Kai Okonkwo"
+    }
+  ],
+  "to": {
+    "type": "Service",
+    "id": "https://objectstorage.example/user/rio/actor/1225",
+    "name": "Quinn Dlamini"
+  }
+}

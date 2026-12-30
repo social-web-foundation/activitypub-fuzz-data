@@ -1,0 +1,120 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Question",
+  "anyOf": [
+    {
+      "type": "Note",
+      "id": "https://chat.example/note/01J1N5F4ZV73GVQJ15SBCWNSXB"
+    },
+    {
+      "type": "Document",
+      "id": "https://photos.example/note/01JA5MS5ET923CQYE1NPQSN3GZ"
+    },
+    {
+      "type": "Article",
+      "id": "https://microblog.example/note/01HCCGF6PBD4KK33BK9FPB35RX",
+      "name": "perennials"
+    }
+  ],
+  "closed": {
+    "type": "Note",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "actor": {
+    "type": "Service",
+    "id": "https://photos.example/actor/tnjLz6anyNBN0jmUMjGMI",
+    "name": "Sam Okafor",
+    "preferredUsername": "xu"
+  },
+  "altitude": -34.1883,
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "did:web:objectstorage.example:users:kai",
+      "name": "compost",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "https://social.example/user/ana/note/5122",
+      "name": "seedlings",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "audience": {
+    "type": "Application",
+    "id": "urn:uuid:1d002ab8-6c2c-48a8-84b8-3f0b98f39435",
+    "name": "Rio Okafor",
+    "preferredUsername": "xu"
+  },
+  "content": "Seedlings harden off in the cold frame until June.",
+  "context": [
+    "https://aggregator.example/user/quinn/question/2691",
+    {
+      "type": "Article",
+      "id": "https://photos.example/user/nova/note/3315",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "endTime": "2021-10-23T10:30:44Z",
+  "generator": [
+    "urn:uuid:3c10eba1-1032-4ddc-acf2-df9ffba2b1c1",
+    {
+      "type": "Page",
+      "id": "did:plc:ZY7svdSk1ACadiUqUuaBh",
+      "name": "orchard",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "icon": {
+    "type": "Link",
+    "href": "https://objectstorage.example/media/xhW5vIQ98D5ZqXwsD-2xb.jpg"
+  },
+  "image": "https://microblog.example/media/aCsS01nMJa75N-0g_p344.jpg",
+  "inReplyTo": {
+    "type": "Note",
+    "id": "https://chat.example/note/6510",
+    "name": "gardening"
+  },
+  "instrument": [
+    "https://files.example/question/2691",
+    "https://social.example/user/ana/question/0f9b3602-5969-4316-a12b-7b8ab6fb7445"
+  ],
+  "location": "https://photos.example/user/mika/place/a899d725-f67d-42a3-9658-cc2f2997ab3e",
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "fr": "A rooftop garden feeds the office through the winter. (fr)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "origin": "did:web:aggregator.example:users:kai",
+  "replies": {
+    "type": "Link",
+    "href": "did:key:z25Qr1RUyBjReomi13HmMw",
+    "mediaType": "image/png"
+  },
+  "result": {
+    "type": "Page",
+    "id": "urn:uuid:f4d950c1-6556-4961-a6e1-44171e108e53",
+    "name": "compost",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "startTime": "2022-11-05T03:50:37Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "target": [
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/user/nova/note/517",
+      "name": "orchard",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/note/01KG9A3ZRP4KM6PV810BNEPK0D",
+      "name": "apiary",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "to": [
+    "https://gateway.example/actor/7930"
+  ]
+}

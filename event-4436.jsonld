@@ -1,0 +1,95 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:calendar.example:users:nova",
+  "type": "Event",
+  "attachment": [
+    "urn:uuid:e6cd96c1-a25e-4c92-9f4c-a586f70e93b5",
+    {
+      "type": "Article",
+      "id": "https://files.example/user/rio/note/80fe8a08-c6d5-46f3-a290-7fb5e3f4db19"
+    }
+  ],
+  "attributedTo": {
+    "type": "Group",
+    "id": "did:key:zrVeVXhAAlWId0f05ZQpsZ",
+    "name": "Quinn Balogun",
+    "preferredUsername": "rio"
+  },
+  "audience": "https://chat.example/actor/705",
+  "bcc": {
+    "type": "Application",
+    "id": "tag:aggregator.example,2026:actor/396",
+    "name": "Kai Okafor",
+    "preferredUsername": "nova"
+  },
+  "bto": [
+    "https://relay.example/actor/4OPFVmYWI3zHz_DqjWdU9",
+    "https://files.example/actor/898"
+  ],
+  "cc": {
+    "type": "Application",
+    "id": "did:web:files.example:users:xu",
+    "name": "Lin Mbeki",
+    "preferredUsername": "sam",
+    "inbox": "https://microblog.example/user/rio/inbox"
+  },
+  "context": [
+    "https://calendar.example/user/xu/event/741470f0-c05b-436d-ab91-30c593cb3b47",
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/KqbJJ7gY__d-gfqUzN8WD"
+    }
+  ],
+  "endTime": "2022-02-26T13:06:39Z",
+  "icon": [
+    "https://objectstorage.example/media/H_RpwyQAPYBdyjvuGSefw.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/50fNAz-GJNkWoGHo3g4xV.jpg"
+    }
+  ],
+  "image": [
+    "https://relay.example/media/U0LgxuJ0EkfRWHGQdi9b1.jpg",
+    {
+      "type": "Image",
+      "url": "https://aggregator.example/media/BusN0puouLdhgLhjMq310.jpg"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Page",
+    "id": "tag:objectstorage.example,2024:note/7050",
+    "name": "perennials"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Nova's bench",
+    "latitude": -36.5672,
+    "longitude": 92.6313
+  },
+  "mediaType": "image/png",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "published": "2021-12-25T23:16:47Z",
+  "replies": {
+    "type": "Link",
+    "href": "https://social.example/user/lin/collection/c92367f5-41a6-48a6-80c1-2a58ea1f44fa",
+    "rel": "alternate"
+  },
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "startTime": "2025-05-06T18:37:16Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/user/kai/actor/465"
+    },
+    {
+      "type": "Note",
+      "name": "#perennials"
+    }
+  ],
+  "to": [
+    "https://aggregator.example/actor/01K6H8WCTWCKAB6021PYPZPRVD"
+  ]
+}

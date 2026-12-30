@@ -1,0 +1,100 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://photos.example/user/xu/delete/c9e7dcb3-07ab-4580-812f-cf6d5f8df47c",
+  "type": "Delete",
+  "actor": {
+    "type": "Organization",
+    "id": "https://relay.example/actor/9690",
+    "name": "Nova Dlamini",
+    "preferredUsername": "dev",
+    "inbox": "https://social.example/user/nova/inbox"
+  },
+  "attributedTo": "https://gateway.example/objects/8a12a57e-af82-4106-90bc-4c229b1a67ac",
+  "bcc": {
+    "type": "Organization",
+    "id": "https://files.example/objects/b0b7bab6-1fd0-466e-a4a1-42bf92541153",
+    "name": "Rio Balogun",
+    "preferredUsername": "ana",
+    "inbox": "https://files.example/user/sam/inbox"
+  },
+  "bto": [
+    "https://gateway.example/actor/7649",
+    "https://aggregator.example/user/mika/actor/2325"
+  ],
+  "cc": [
+    "tag:files.example,2025:actor/5725",
+    {
+      "type": "Service",
+      "id": "urn:uuid:eca3abb1-4426-402d-8b50-cd8bfc025261",
+      "name": "Quinn Okonkwo"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": [
+    "did:plc:JTc72Q60xuVtmg6nIysIg",
+    {
+      "type": "Document",
+      "id": "https://files.example/user/quinn/note/0f1ac24f-58aa-4793-a10a-3c3c17e75a64",
+      "name": "orchard",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "duration": "PT7H28M21S",
+  "endTime": "2025-12-22T14:18:36Z",
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/quinn/note/3a877856-3fb5-4ab2-8c68-46627cfc2ffa",
+      "name": "greenhouse"
+    },
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/2521"
+    }
+  ],
+  "icon": [
+    "https://aggregator.example/media/WijPqRlIycQhhUMO_f_TB.jpg",
+    {
+      "type": "Image",
+      "url": "https://relay.example/media/iZ3yJAoOFZkRWHo3ROFaW.jpg"
+    }
+  ],
+  "image": "https://gateway.example/media/QTSn_IT_48syzVdF96XeW.jpg",
+  "location": {
+    "type": "Place",
+    "name": "Nova's garden",
+    "latitude": 66.2792,
+    "longitude": 52.9594
+  },
+  "mediaType": "application/ld+json",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "published": "2019-03-01T15:40:07Z",
+  "replies": "https://calendar.example/objects/908fb399-90f0-48e7-8bd6-ea74da3350c1",
+  "result": [
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/6695",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Document",
+      "id": "did:key:zDulNIKkOueoJFG5CBAtVW"
+    }
+  ],
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-12-22T03:35:08Z",
+  "tag": {
+    "type": "Note",
+    "id": "https://photos.example/hashtag/377",
+    "name": "#apiary"
+  },
+  "target": "https://calendar.example/delete/377",
+  "to": [
+    "tag:relay.example,2024:actor/9325",
+    "urn:uuid:a1e70e1b-db65-46e0-8cd4-03d7f61aeca1"
+  ],
+  "updated": "2023-11-15T06:46:07Z"
+}

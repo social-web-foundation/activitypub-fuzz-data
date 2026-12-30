@@ -1,0 +1,126 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:plc:lVImzN2T8aRyIz4FqFIdg",
+  "type": "Question",
+  "anyOf": [
+    {
+      "type": "Page",
+      "id": "https://files.example/note/8264",
+      "name": "seedlings"
+    },
+    {
+      "type": "Page",
+      "id": "did:web:photos.example:users:quinn"
+    },
+    {
+      "type": "Page",
+      "id": "https://calendar.example/note/972"
+    }
+  ],
+  "closed": true,
+  "actor": "did:web:calendar.example:users:nova",
+  "altitude": -22.6096,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://calendar.example/objects/8577828e-90d3-4454-8deb-d4168a5319e9",
+      "name": "orchard",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "https://social.example/objects/6337d923-4e3b-4622-8f27-e084e662f299"
+    }
+  ],
+  "audience": "https://files.example/actor/01Q41GPDC1KD2Q2VQGFST2E5QB",
+  "bcc": {
+    "type": "Application",
+    "id": "https://calendar.example/user/xu/actor/6535",
+    "name": "Sam Okonkwo",
+    "preferredUsername": "rio"
+  },
+  "bto": [
+    "https://gateway.example/user/mika/actor/7881"
+  ],
+  "cc": [
+    "https://microblog.example/user/nova/actor/2764",
+    "did:plc:FTxjaksnDMg2cqb0X8cDV"
+  ],
+  "contentMap": {
+    "fr": "Compost turning day falls on the first Saturday of May. (fr)",
+    "de": "Compost turning day falls on the first Saturday of May. (de)"
+  },
+  "context": {
+    "type": "Document",
+    "id": "did:key:zXJ12qkZqkwA2OmjU9btpB",
+    "name": "compost"
+  },
+  "endTime": "2023-12-22T21:33:54Z",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "tag:calendar.example,2025:question/3159",
+    "mediaType": "video/mp4"
+  },
+  "location": {
+    "type": "Place",
+    "name": "Nova's bench",
+    "latitude": 55.8537,
+    "longitude": 89.2688
+  },
+  "name": "The collective votes on new plots every equinox.",
+  "origin": {
+    "type": "Link",
+    "href": "https://aggregator.example/user/xu/question/3159",
+    "mediaType": "image/png"
+  },
+  "preview": "https://chat.example/question/01GN0YTT86FY8MQPXC8TDGGSH4",
+  "published": "2021-04-02T20:28:14Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://objectstorage.example/page/JGxErLeQY_8ixWdTkqcFU",
+    "partOf": "https://social.example/collection/01HER1Q9QES64S8WYD31EB8PEN"
+  },
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/user/sam/note/2c31ae71-2df8-4d70-8aec-659a782a24cf"
+    },
+    {
+      "type": "Document",
+      "id": "did:key:zbfxr6ZcKq8MrrP1XStcUA"
+    }
+  ],
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-12-26T20:47:23Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://microblog.example/actor/aoCB5Od8kd4NFDtHz7Nh0"
+    },
+    {
+      "type": "Note",
+      "name": "#seedlings"
+    }
+  ],
+  "target": {
+    "type": "Article",
+    "id": "https://gateway.example/note/9760",
+    "name": "perennials",
+    "content": "Seedlings harden off in the cold frame until June."
+  },
+  "to": {
+    "type": "Application",
+    "id": "https://objectstorage.example/actor/01MBYGC0Q85Y5HQQMYZF46B5CE",
+    "name": "Ana Okafor",
+    "preferredUsername": "xu"
+  },
+  "url": {
+    "type": "Link",
+    "href": "https://relay.example/question/3159",
+    "mediaType": "application/ld+json",
+    "rel": "webmention"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://relay.example/relationship/01F7T06SV2K1DYCYJEZVRFEVVB",
+  "type": "Relationship",
+  "subject": {
+    "type": "Organization",
+    "id": "https://files.example/actor/dtg2B6mxzTMSRVnXTbTQ_",
+    "name": "Ana Dlamini"
+  },
+  "relationship": "http://purl.org/vocab/relationship/friendOf",
+  "object": {
+    "type": "Service",
+    "id": "did:web:chat.example:users:ana",
+    "name": "Sam Okonkwo",
+    "preferredUsername": "mika"
+  },
+  "attachment": {
+    "type": "Page",
+    "id": "https://aggregator.example/note/kWLDD5itK-TuwbNJI9P7X",
+    "name": "seedlings",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "bcc": [
+    "https://www.w3.org/ns/activitystreams#Public"
+  ],
+  "bto": {
+    "type": "Service",
+    "id": "https://microblog.example/actor/RPufsepVqnNVuHurBkRZg",
+    "name": "Kai Okafor",
+    "preferredUsername": "ana",
+    "inbox": "https://relay.example/user/kai/inbox"
+  },
+  "cc": [
+    "tag:files.example,2025:actor/7950",
+    "https://aggregator.example/user/lin/actor/2998"
+  ],
+  "context": [
+    {
+      "type": "Document",
+      "id": "urn:uuid:d436452e-8eb5-4085-8aa2-a14d29b66822",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Article",
+      "id": "did:key:zU63Urmj2qgZNkC4vg6wIq",
+      "name": "perennials"
+    }
+  ],
+  "duration": "PT2H54M31S",
+  "generator": [
+    "https://objectstorage.example/user/kai/relationship/6b102a23-7aa7-4271-9069-93d8883aa0c4",
+    "https://chat.example/objects/3bccd7d2-0149-4f20-ab2f-603cd41e84c9"
+  ],
+  "inReplyTo": [
+    "https://social.example/relationship/a6rI_g5izzsg_FowjFrhw",
+    "https://chat.example/relationship/1290"
+  ],
+  "location": "https://photos.example/user/dev/place/1290",
+  "mediaType": "audio/mpeg",
+  "preview": {
+    "type": "Link",
+    "href": "https://photos.example/user/nova/relationship/7c8349ec-3f83-4513-83e1-1d49535f91c5",
+    "mediaType": "text/html"
+  },
+  "startTime": "2024-04-21T17:45:33Z",
+  "to": {
+    "type": "Service",
+    "id": "did:key:zK3LazbrrYm00vZD5vrBvd",
+    "name": "Rio Dlamini",
+    "preferredUsername": "quinn",
+    "inbox": "https://aggregator.example/user/sam/inbox"
+  },
+  "updated": "2026-05-03T14:00:48Z",
+  "url": [
+    "did:web:files.example:users:mika",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/relationship/gvyytdA5_Ddl1AXoFVAzH",
+      "mediaType": "video/mp4"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:gateway.example:users:kai",
+  "type": "Question",
+  "anyOf": [
+    {
+      "type": "Note",
+      "id": "https://microblog.example/user/rio/note/4b944b09-304f-4ad7-8762-84fff145a797",
+      "name": "perennials"
+    },
+    {
+      "type": "Document",
+      "id": "did:key:zhIDsanfVoFWBNUKWsoh8g",
+      "name": "perennials"
+    },
+    {
+      "type": "Article",
+      "id": "https://chat.example/user/sam/note/555437f3-e0ff-4eb6-9076-9522ba192b82",
+      "name": "harvest",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "actor": {
+    "type": "Application",
+    "id": "https://gateway.example/user/sam/actor/7674",
+    "name": "Kai Dlamini",
+    "inbox": "https://aggregator.example/user/ana/inbox"
+  },
+  "altitude": -59.5156,
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/lin/note/800",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "did:plc:68asMRIYjQv22bHBmjZXo",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "audience": {
+    "type": "Group",
+    "id": "https://microblog.example/actor/jbVdHQFvyKtJ5HGlv2Llu",
+    "name": "Nova Okonkwo"
+  },
+  "bto": [
+    "tag:microblog.example,2024:actor/2561",
+    {
+      "type": "Organization",
+      "id": "https://social.example/actor/01N63K84NTVT7S9FZC719XSKBT",
+      "name": "Rio Dlamini",
+      "preferredUsername": "lin"
+    }
+  ],
+  "cc": {
+    "type": "Organization",
+    "id": "https://aggregator.example/actor/01F5EWHV3FJWC4MAMV09RD4XJP",
+    "name": "Kai Okonkwo",
+    "preferredUsername": "ana"
+  },
+  "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "duration": "PT9H50M58S",
+  "endTime": "2021-04-19T00:31:12Z",
+  "image": "https://calendar.example/media/brJuRKQid-oS1okZyHhXB.jpg",
+  "inReplyTo": [
+    "tag:objectstorage.example,2024:question/5083",
+    "urn:uuid:ddb3f665-dfa9-4ed8-9346-3a5f7fbacf8d"
+  ],
+  "instrument": "tag:photos.example,2026:question/5083",
+  "mediaType": "application/ld+json",
+  "nameMap": {
+    "de": "The collective votes on new plots every equinox. (de)",
+    "fr": "The collective votes on new plots every equinox. (fr)"
+  },
+  "origin": [
+    "https://photos.example/objects/7b877c6a-37c1-4a89-a97d-d753cb90a4c6",
+    {
+      "type": "Note",
+      "id": "https://microblog.example/objects/6079de25-1da2-46fe-9099-3f4606234543",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "preview": [
+    "https://aggregator.example/question/kTRHFz9ETjEgDhEnKyeaG",
+    "https://aggregator.example/question/Kz4ZJNUUAN3NF5e8ROdCU",
+    "tag:social.example,2024:question/5083"
+  ],
+  "source": {
+    "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+    "mediaType": "text/html"
+  },
+  "startTime": "2019-08-20T05:22:25Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "target": "https://microblog.example/user/sam/question/11df292c-83a1-4dae-a0cf-450f82360bc7",
+  "updated": "2019-07-25T12:23:33Z"
+}

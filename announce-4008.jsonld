@@ -1,0 +1,129 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://objectstorage.example/announce/AsbPNq4b1dW41JvYPjQ0O",
+  "type": [
+    "Announce",
+    "Activity"
+  ],
+  "actor": {
+    "type": "Application",
+    "id": "https://relay.example/user/ana/actor/f3e7be12-363a-4f26-8920-4585fca2685a",
+    "name": "Mika Okafor",
+    "inbox": "https://microblog.example/user/rio/inbox"
+  },
+  "attachment": [
+    "https://chat.example/objects/14f22e07-5648-40de-8a77-5c450ce4d980",
+    "https://social.example/user/dev/announce/c4bfdded-c601-43f4-8233-3ea8414ac3f1",
+    "did:key:zIjwgB33Gr4511YWqn0cUK"
+  ],
+  "attributedTo": "https://files.example/objects/1d03c5b1-e3cc-4225-9ed4-99fe402ff48d",
+  "audience": {
+    "type": "Group",
+    "id": "https://gateway.example/user/nova/actor/f4f1eeb7-18ed-4abb-9fa8-05a585c5b625",
+    "name": "Ana Okafor",
+    "preferredUsername": "quinn",
+    "inbox": "https://chat.example/user/mika/inbox"
+  },
+  "bcc": [
+    "https://microblog.example/actor/158",
+    {
+      "type": "Organization",
+      "id": "https://calendar.example/actor/bo1xYve7NEqbHVqCjED2q",
+      "name": "Rio Okonkwo",
+      "preferredUsername": "sam"
+    }
+  ],
+  "bto": [
+    "https://www.w3.org/ns/activitystreams#Public"
+  ],
+  "context": [
+    "https://aggregator.example/user/quinn/announce/4008",
+    {
+      "type": "Document",
+      "id": "https://photos.example/objects/21698c35-127c-4ede-8b47-69855d659969"
+    }
+  ],
+  "duration": "PT2H16M30S",
+  "endTime": "2026-01-20T10:06:04Z",
+  "generator": [
+    "tag:objectstorage.example,2024:announce/4008",
+    "did:key:zt5dNkSij5soJ6sUc1Z0rd"
+  ],
+  "icon": "https://relay.example/media/izvTXluR-XyHBI5kfx2Io.jpg",
+  "image": {
+    "type": "Link",
+    "href": "https://calendar.example/media/s3gcNuJ53P_4MV0N8sxzq.jpg"
+  },
+  "inReplyTo": [
+    "did:web:aggregator.example:users:sam",
+    {
+      "type": "Page",
+      "id": "urn:uuid:4f14e187-3eb0-4001-b148-9c9e3cb50d7c",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "instrument": [
+    "https://files.example/user/quinn/announce/4008",
+    {
+      "type": "Page",
+      "id": "tag:gateway.example,2024:note/2531",
+      "name": "harvest"
+    }
+  ],
+  "location": "https://relay.example/objects/62ff7694-5b8f-4527-acc8-22b58133a0d4",
+  "mediaType": "image/jpeg",
+  "nameMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "ga": "Seedlings harden off in the cold frame until June. (ga)"
+  },
+  "object": [
+    "https://chat.example/user/quinn/announce/4008",
+    "https://files.example/user/rio/announce/64cfc1b9-4e01-4f1b-9cd9-dbd5f9d68027"
+  ],
+  "origin": {
+    "type": "Document",
+    "id": "https://files.example/note/6222",
+    "name": "gardening"
+  },
+  "published": "2021-04-06T21:14:35Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "urn:uuid:bc4e4b23-d05c-429c-8396-ea73d72f114e",
+    "partOf": "https://gateway.example/collection/q7c5UXhqsmkhigCoa8OUZ"
+  },
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://aggregator.example/note/01J238V836B6X6EWSQQP3J7XVF"
+    },
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/user/quinn/note/8861"
+    }
+  ],
+  "startTime": "2026-09-24T16:57:43Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://files.example/actor/S7RQth8LhN4m2lFgvTHw3"
+    },
+    {
+      "type": "Note",
+      "name": "#seedlings"
+    }
+  ],
+  "to": [
+    "https://www.w3.org/ns/activitystreams#Public"
+  ],
+  "updated": "2023-10-28T11:14:24Z",
+  "url": [
+    "tag:calendar.example,2025:announce/4008",
+    {
+      "type": "Link",
+      "href": "tag:aggregator.example,2026:announce/4008",
+      "mediaType": "text/plain",
+      "rel": "canonical"
+    }
+  ]
+}

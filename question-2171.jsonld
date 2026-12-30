@@ -1,0 +1,102 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://objectstorage.example/question/01END8R7KM1F2YETNB836T2PEE",
+  "type": "Question",
+  "oneOf": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/note/6112"
+    },
+    {
+      "type": "Article",
+      "id": "https://chat.example/user/mika/note/5288",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/user/rio/note/4600",
+      "name": "harvest",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "https://gateway.example/objects/1c0cbabc-ed62-4654-8b1a-1fba8610e23b",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "anyOf": [
+    {
+      "type": "Page",
+      "id": "urn:uuid:a33ff429-c186-41e6-8804-70c7befa0f72",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "closed": "2024-01-10T23:13:40Z",
+  "attachment": "https://microblog.example/user/dev/question/7ecdedbd-7a2c-422f-9943-59b5534ddd76",
+  "audience": "did:web:gateway.example:users:nova",
+  "bcc": [
+    "https://www.w3.org/ns/activitystreams#Public"
+  ],
+  "cc": [
+    "did:web:files.example:users:nova",
+    "https://relay.example/actor/7375"
+  ],
+  "context": [
+    "https://objectstorage.example/user/ana/question/2171",
+    "https://relay.example/user/dev/question/30adbd42-abb3-4f47-8570-feae42fb32a3"
+  ],
+  "duration": "PT3H59M18S",
+  "endTime": "2024-02-27T07:44:01Z",
+  "generator": "https://files.example/question/2171",
+  "inReplyTo": {
+    "type": "Link",
+    "href": "https://calendar.example/user/lin/question/2171",
+    "rel": "preview"
+  },
+  "instrument": {
+    "type": "Note",
+    "id": "urn:uuid:94ed3d98-b79d-4ee7-a442-a04e034afbaa",
+    "name": "apiary"
+  },
+  "origin": [
+    "urn:uuid:74f7a02e-cb75-449a-a9bf-f1d833100e2b",
+    "https://social.example/user/rio/question/3137def7-5ffe-4b30-8104-48df60b9844f"
+  ],
+  "preview": [
+    "https://social.example/question/zYbOwEBtjinQKnowyxKh6",
+    {
+      "type": "Note",
+      "id": "tag:relay.example,2026:note/9579",
+      "name": "orchard",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "replies": {
+    "type": "Link",
+    "href": "https://files.example/objects/04da09cf-3671-4365-88ca-752c0285bf04",
+    "mediaType": "audio/mpeg"
+  },
+  "result": [
+    "https://chat.example/objects/c57bfeaf-8f03-4e56-b4ab-e83611959d9e",
+    "did:key:zs5aZpdHW5WiOj1jcB2n1C",
+    "https://chat.example/question/2171"
+  ],
+  "startTime": "2022-09-14T01:21:25Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:chat.example,2026:actor/986"
+    },
+    {
+      "type": "Note",
+      "name": "#harvest"
+    }
+  ],
+  "target": "https://social.example/user/mika/question/ce483194-5136-476d-a9e4-c95efe3d892b",
+  "updated": "2020-02-18T10:27:12Z",
+  "url": [
+    "tag:chat.example,2025:question/2171",
+    "https://aggregator.example/objects/be4900c1-3d10-423b-bcc6-f20b02bfe4c2"
+  ]
+}

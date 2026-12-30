@@ -1,0 +1,121 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://objectstorage.example/leave/xRIbipWZkdMwLm4MjJiwl",
+  "type": "Leave",
+  "actor": "https://gateway.example/user/rio/actor/237837ad-3737-4872-800d-c95951b4d3ac",
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/objects/49cafd84-a106-4680-ab96-78e5e586bfab",
+      "name": "vermiculture"
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/2822",
+      "name": "greenhouse"
+    }
+  ],
+  "attributedTo": {
+    "type": "Application",
+    "id": "https://social.example/user/sam/actor/6956",
+    "name": "Xu Dlamini"
+  },
+  "bcc": [
+    "https://chat.example/user/sam/actor/8729",
+    {
+      "type": "Application",
+      "id": "https://gateway.example/user/kai/actor/407",
+      "name": "Quinn Okonkwo",
+      "inbox": "https://gateway.example/user/sam/inbox"
+    }
+  ],
+  "bto": [
+    "tag:objectstorage.example,2025:actor/9343",
+    {
+      "type": "Application",
+      "id": "urn:uuid:075fe81d-9c81-4c96-a8e1-46551e736a04",
+      "name": "Dev Okonkwo",
+      "preferredUsername": "sam"
+    }
+  ],
+  "cc": [
+    "https://files.example/objects/aa27fbc6-08fa-44ac-9acb-27515889fae1",
+    {
+      "type": "Person",
+      "id": "did:plc:tZNe9QTel4OZwqg32K6KQ",
+      "name": "Xu Balogun",
+      "inbox": "https://microblog.example/user/sam/inbox"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "context": {
+    "type": "Link",
+    "href": "https://files.example/leave/01EY2Q759S9ZNR91CV7CY1D7JM",
+    "mediaType": "image/jpeg",
+    "rel": "webmention"
+  },
+  "endTime": "2019-10-01T07:17:55Z",
+  "inReplyTo": [
+    "https://chat.example/user/mika/leave/0e12dea0-ee52-4178-89df-afdfefb83c0f",
+    "https://aggregator.example/leave/337"
+  ],
+  "instrument": [
+    "tag:photos.example,2025:leave/337",
+    "https://chat.example/leave/337"
+  ],
+  "location": "https://social.example/objects/118f0dd3-2ff3-4aa5-a81d-de613e5a2521",
+  "mediaType": "text/html",
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "object": "https://microblog.example/user/sam/leave/337",
+  "origin": [
+    "https://microblog.example/objects/02c7f45b-585a-4342-9cdd-2c07d5017db2",
+    "tag:chat.example,2025:leave/337",
+    "https://relay.example/leave/qcAOFsv149WPyqIFxVS3u"
+  ],
+  "published": "2023-05-17T01:56:54Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://gateway.example/page/01EZ2DY0481R3NZCSDZN4T65QG",
+    "partOf": "tag:relay.example,2024:collection/337"
+  },
+  "result": {
+    "type": "Link",
+    "href": "https://calendar.example/leave/337",
+    "mediaType": "text/plain",
+    "rel": "alternate"
+  },
+  "source": {
+    "content": "Rainwater barrels line the north fence by the tool shed.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2020-03-26T15:34:47Z",
+  "summaryMap": {
+    "mi": "Seedlings harden off in the cold frame until June. (mi)",
+    "fr": "Seedlings harden off in the cold frame until June. (fr)"
+  },
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "urn:uuid:8beea6a1-6bc6-47c3-a2cf-2651d70a8d7f"
+    },
+    {
+      "type": "Note",
+      "name": "#vermiculture"
+    }
+  ],
+  "to": [
+    "https://aggregator.example/objects/22147152-5ad6-42ef-8c85-aca05f3e4090",
+    {
+      "type": "Application",
+      "id": "did:web:relay.example:users:kai",
+      "name": "Kai Balogun",
+      "inbox": "https://aggregator.example/user/lin/inbox"
+    }
+  ],
+  "updated": "2021-03-08T07:06:17Z",
+  "url": {
+    "type": "Link",
+    "href": "https://microblog.example/objects/1b2fddd0-a7a6-4e30-ae2f-a1f97593682f",
+    "rel": "canonical"
+  }
+}

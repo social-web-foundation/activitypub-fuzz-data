@@ -1,0 +1,73 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Note",
+  "attachment": "https://social.example/note/0VCKL5R5FtNKLkCvo1VRS",
+  "attributedTo": {
+    "type": "Service",
+    "id": "did:web:gateway.example:users:sam",
+    "name": "Sam Okonkwo",
+    "inbox": "https://aggregator.example/user/quinn/inbox"
+  },
+  "audience": {
+    "type": "Service",
+    "id": "https://objectstorage.example/actor/01NVVXGK2KZRVG97B8TMEYQT4S",
+    "name": "Dev Okonkwo",
+    "preferredUsername": "sam",
+    "inbox": "https://calendar.example/user/xu/inbox"
+  },
+  "bcc": [
+    "https://gateway.example/user/dev/actor/2885"
+  ],
+  "contentMap": {
+    "en": "A rooftop garden feeds the office through the winter. (en)",
+    "ga": "A rooftop garden feeds the office through the winter. (ga)"
+  },
+  "generator": {
+    "type": "Note",
+    "id": "https://relay.example/user/kai/note/5829963b-a8e1-45be-a480-bbf8219d25d1"
+  },
+  "icon": [
+    "https://aggregator.example/media/vtvZW9AMSfiNfi4uzRUy9.jpg",
+    {
+      "type": "Image",
+      "url": "https://objectstorage.example/media/tJgwXie9oF1GkVRUtrRLi.jpg"
+    }
+  ],
+  "image": "https://chat.example/media/3-V5zC8yhpVm8K7_p_d3m.jpg",
+  "location": {
+    "type": "Place",
+    "name": "Nova's garden"
+  },
+  "mediaType": "application/ld+json",
+  "name": "The collective votes on new plots every equinox.",
+  "preview": [
+    {
+      "type": "Note",
+      "id": "https://calendar.example/note/01NXA8XGYEXM9J77GP03V4REN6",
+      "name": "compost",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Note",
+      "id": "https://microblog.example/user/ana/note/7911",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "published": "2021-11-19T13:20:28Z",
+  "summary": "A rooftop garden feeds the office through the winter.",
+  "tag": {
+    "type": "Mention",
+    "href": "did:web:calendar.example:users:quinn",
+    "name": "Quinn Mbeki"
+  },
+  "updated": "2026-05-16T16:18:22Z",
+  "url": [
+    "https://microblog.example/objects/378708be-3034-4282-a105-0bcd4c0e5e3d",
+    {
+      "type": "Link",
+      "href": "https://aggregator.example/user/dev/note/7497d283-ca25-460d-828c-f55e004c3381",
+      "mediaType": "text/html",
+      "rel": "preview"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/user/rio/question/7475",
+  "type": "Question",
+  "oneOf": [
+    {
+      "type": "Document",
+      "id": "https://chat.example/user/rio/note/533f88f2-d09d-44f3-8e40-d02c0cda0e1b",
+      "name": "compost",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Article",
+      "id": "tag:gateway.example,2026:note/3637",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    },
+    {
+      "type": "Document",
+      "id": "https://social.example/objects/f969ae6d-7ff5-464f-a18e-bd8f1abec256",
+      "name": "apiary",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Page",
+      "id": "tag:aggregator.example,2026:note/7037",
+      "name": "orchard"
+    }
+  ],
+  "anyOf": [
+    {
+      "type": "Page",
+      "id": "https://gateway.example/objects/c756504b-d95d-4ceb-b1e0-b33c276bf95d"
+    }
+  ],
+  "actor": {
+    "type": "Group",
+    "id": "https://microblog.example/objects/c9a9b76c-93d2-40bc-b56d-9802aedc4c01",
+    "name": "Xu Dlamini"
+  },
+  "altitude": -10.9944,
+  "attachment": [
+    "https://gateway.example/question/7475",
+    {
+      "type": "Document",
+      "id": "https://social.example/note/01GQKTF53809RF66E1T9YS74Z1"
+    }
+  ],
+  "attributedTo": "https://gateway.example/actor/01GBG8J95C2BJ6T2FN61FSA41D",
+  "bto": {
+    "type": "Service",
+    "id": "https://gateway.example/actor/01H8NZPJGNT5FACSKNQDH2CDR9",
+    "name": "Mika Mbeki",
+    "preferredUsername": "xu",
+    "inbox": "https://aggregator.example/user/xu/inbox"
+  },
+  "cc": [
+    "did:web:files.example:users:ana"
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "duration": "PT9H43M32S",
+  "generator": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/objects/f5e13f07-5c32-46ff-8f0a-3e888576b02e"
+    },
+    {
+      "type": "Page",
+      "id": "https://calendar.example/user/nova/note/9ff5e498-a4fb-4af0-accb-1ee635d1179b",
+      "name": "perennials"
+    }
+  ],
+  "icon": "https://gateway.example/media/Qj76XKuihMEVfmOEnguXD.jpg",
+  "image": {
+    "type": "Image",
+    "url": "https://photos.example/media/QEUjo7QEaepPpW7X3lxJ_.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    {
+      "type": "Page",
+      "id": "https://chat.example/user/mika/note/2982",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Note",
+      "id": "https://relay.example/note/01MHZR3HWRR9TYYT3ZHPM7VVSD",
+      "name": "orchard",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Dev's greenhouse",
+    "latitude": 12.4898,
+    "longitude": 97.8668,
+    "radius": 380.95,
+    "units": "miles"
+  },
+  "mediaType": "text/plain",
+  "nameMap": {
+    "ga": "Seedlings harden off in the cold frame until June. (ga)",
+    "mi": "Seedlings harden off in the cold frame until June. (mi)"
+  },
+  "origin": [
+    {
+      "type": "Article",
+      "id": "tag:calendar.example,2025:note/8237",
+      "name": "orchard"
+    },
+    {
+      "type": "Document",
+      "id": "https://calendar.example/user/quinn/note/d5a2cbf4-006c-4cdb-9966-f5090c315e9b"
+    }
+  ],
+  "preview": [
+    "did:key:zLmv8roZ90VBqHf14aIJ6D",
+    {
+      "type": "Note",
+      "id": "did:web:chat.example:users:lin",
+      "name": "seedlings",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "published": "2025-11-09T09:11:54Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://calendar.example/page/7475",
+    "partOf": "https://relay.example/collection/cL9d5W8snHfz37NDvvTR0"
+  },
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/markdown"
+  },
+  "startTime": "2022-10-25T21:51:20Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://chat.example/user/ana/actor/432e6667-ec80-43e2-bca4-ea78ddc3768d"
+    },
+    {
+      "type": "Note",
+      "name": "#greenhouse"
+    }
+  ],
+  "target": "https://files.example/user/nova/question/7475",
+  "to": [
+    "urn:uuid:db0169a7-dd58-4213-a821-e8beaba665cd",
+    {
+      "type": "Application",
+      "id": "https://social.example/actor/5417",
+      "name": "Xu Dlamini",
+      "preferredUsername": "rio",
+      "inbox": "https://files.example/user/kai/inbox"
+    }
+  ]
+}

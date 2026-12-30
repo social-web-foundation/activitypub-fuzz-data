@@ -1,0 +1,77 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/activity/1614",
+  "type": "Activity",
+  "actor": {
+    "type": "Service",
+    "id": "urn:uuid:ea55a7f3-c40e-4c72-8838-13cff3ee419f",
+    "name": "Rio Okonkwo"
+  },
+  "bcc": [
+    "did:web:gateway.example:users:mika",
+    {
+      "type": "Organization",
+      "id": "https://aggregator.example/objects/f07b936a-11e6-4a55-9a87-5a16eeb535aa",
+      "name": "Mika Okonkwo",
+      "inbox": "https://calendar.example/user/kai/inbox"
+    }
+  ],
+  "bto": {
+    "type": "Organization",
+    "id": "urn:uuid:0e780ae5-10db-4228-892e-ddb0c89c508a",
+    "name": "Rio Okafor",
+    "preferredUsername": "sam"
+  },
+  "context": [
+    {
+      "type": "Document",
+      "id": "https://files.example/note/694"
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:a66c6041-939d-4d92-add1-a2032cebde59",
+      "name": "apiary"
+    }
+  ],
+  "duration": "PT3H12M47S",
+  "endTime": "2019-09-12T06:35:57Z",
+  "icon": {
+    "type": "Image",
+    "url": "https://gateway.example/media/DTRXqhqvPs0pNBAmAZHdt.jpg",
+    "mediaType": "image/png"
+  },
+  "image": {
+    "type": "Image",
+    "url": "https://microblog.example/media/KL0DJIfU0mBSRYG5mc3ij.jpg",
+    "mediaType": "image/png"
+  },
+  "instrument": "https://objectstorage.example/user/xu/activity/1614",
+  "mediaType": "video/mp4",
+  "object": [
+    "https://chat.example/user/rio/activity/1614",
+    "https://chat.example/activity/1614",
+    "https://social.example/activity/01GGAJDXRYAFDFDHHRC7TRWQPC"
+  ],
+  "origin": "https://photos.example/objects/d1b8430d-a8c0-4573-a049-7df42558d3b3",
+  "preview": {
+    "type": "Document",
+    "id": "https://gateway.example/note/01K27H3SC4WZH4K7N9GMGCJHFR",
+    "name": "compost",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "published": "2025-02-03T02:39:35Z",
+  "replies": "did:web:calendar.example:users:mika",
+  "result": "urn:uuid:593f0a05-3217-4aa8-b915-c8c4850f6a68",
+  "startTime": "2024-06-16T12:21:31Z",
+  "summary": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "target": {
+    "type": "Document",
+    "id": "https://aggregator.example/note/01PQ17FYSBZGJ5J767JP5B11RA",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "to": [
+    "https://aggregator.example/user/sam/actor/174953a0-cf36-470c-b0f0-e926c1b85392",
+    "https://gateway.example/user/mika/actor/9087"
+  ],
+  "updated": "2026-02-11T01:26:59Z"
+}

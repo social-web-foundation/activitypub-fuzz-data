@@ -1,0 +1,121 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://files.example/objects/8078f885-f53a-4c3d-89cf-142f8d58a239",
+  "type": "Activity",
+  "actor": {
+    "type": "Person",
+    "id": "https://photos.example/actor/fS3mgaourFxC38j6xvq3Z",
+    "name": "Sam Dlamini",
+    "preferredUsername": "rio",
+    "inbox": "https://objectstorage.example/user/dev/inbox"
+  },
+  "attachment": [
+    "urn:uuid:1f83a923-95a5-4b9b-bb57-40c72c00935d",
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/user/ana/note/af36163f-88c5-42a0-8d29-0cc27a379fc4"
+    }
+  ],
+  "audience": {
+    "type": "Organization",
+    "id": "urn:uuid:6d2a9986-a39f-4b0b-8f7e-d5157aa0cf43",
+    "name": "Sam Dlamini"
+  },
+  "bto": [
+    "https://aggregator.example/objects/e96ddd25-e6d1-4555-8538-2c93a8a45ce1",
+    {
+      "type": "Service",
+      "id": "https://files.example/objects/c8648501-66d2-43c6-88dd-eeb1590c8b87",
+      "name": "Sam Balogun"
+    }
+  ],
+  "cc": [
+    "https://chat.example/actor/sQiT02x7ez3YiG0mZTn2I",
+    "did:key:z8yX7ZVAoqsNqAlwx2L3sS"
+  ],
+  "content": "Rainwater barrels line the north fence by the tool shed.",
+  "duration": "PT8H6M15S",
+  "generator": [
+    "urn:uuid:a44ad790-4bfc-44e3-a6d1-f773611cb934",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/note/01PN2QEQ1MNYCVDXT7YP18JZRC",
+      "name": "compost"
+    }
+  ],
+  "icon": {
+    "type": "Image",
+    "url": "https://photos.example/media/bDcL3YcgPXKdnSN0_oLkW.jpg",
+    "mediaType": "image/png"
+  },
+  "image": {
+    "type": "Image",
+    "url": "https://objectstorage.example/media/1NVOlh_i3r_2YTpudAnLX.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "instrument": "https://microblog.example/user/nova/activity/3590",
+  "location": {
+    "type": "Place",
+    "name": "Rio's bench",
+    "radius": 7.0,
+    "units": "km"
+  },
+  "mediaType": "text/plain",
+  "name": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "object": [
+    {
+      "type": "Article",
+      "id": "https://aggregator.example/user/xu/note/7707"
+    },
+    {
+      "type": "Document",
+      "id": "tag:social.example,2026:note/1338",
+      "name": "polytunnel"
+    }
+  ],
+  "origin": [
+    {
+      "type": "Article",
+      "id": "tag:aggregator.example,2025:note/3374",
+      "name": "harvest",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Note",
+      "id": "urn:uuid:17ddb42a-500f-4e3e-ace4-604705ce7b64",
+      "name": "vermiculture"
+    }
+  ],
+  "preview": {
+    "type": "Document",
+    "id": "https://photos.example/note/z0VoWX2dd8686jvSyvMvC",
+    "name": "orchard"
+  },
+  "published": "2019-08-04T21:39:04Z",
+  "result": "https://social.example/objects/21be811d-16f7-4d60-9a7b-e045f8b4a7d6",
+  "source": {
+    "content": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+    "mediaType": "text/bbcode"
+  },
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "https://gateway.example/actor/01M63MYKBK3F19RCN924WZYEYR",
+    "name": "Quinn Mbeki"
+  },
+  "target": {
+    "type": "Link",
+    "href": "https://relay.example/user/nova/activity/3590",
+    "rel": "enclosure"
+  },
+  "to": [
+    "tag:files.example,2025:actor/6989",
+    {
+      "type": "Application",
+      "id": "https://files.example/user/quinn/actor/8536",
+      "name": "Mika Balogun",
+      "preferredUsername": "quinn"
+    }
+  ],
+  "url": "https://aggregator.example/activity/3590"
+}

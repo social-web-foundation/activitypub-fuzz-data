@@ -1,0 +1,121 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:objectstorage.example:users:ana",
+  "type": "Group",
+  "attachment": [
+    "urn:uuid:d2a4cff3-8c91-49fd-8174-94816b7fa9f6",
+    {
+      "type": "Document",
+      "id": "https://aggregator.example/user/ana/note/1918",
+      "name": "perennials"
+    }
+  ],
+  "attributedTo": {
+    "type": "Group",
+    "id": "https://photos.example/actor/01M8WRPBQNPJMKBNBV238N6ZRN",
+    "name": "Quinn Okonkwo"
+  },
+  "audience": {
+    "type": "Service",
+    "id": "https://objectstorage.example/objects/78f64e51-1549-4ee7-b88a-80c3cb1bb965",
+    "name": "Rio Okonkwo"
+  },
+  "bto": [
+    "https://social.example/actor/QygLKaZIS_dwTEbnv1nmA"
+  ],
+  "cc": [
+    "https://relay.example/actor/01NMKKYJ3B9X6XV8ZG8N0GJPZV",
+    {
+      "type": "Group",
+      "id": "https://relay.example/user/dev/actor/7159",
+      "name": "Ana Okafor",
+      "preferredUsername": "kai",
+      "inbox": "https://social.example/user/mika/inbox"
+    }
+  ],
+  "content": "The collective votes on new plots every equinox.",
+  "duration": "PT7H19M9S",
+  "followers": "https://photos.example/group/01NWSSKWMN1HFYPFDBMDCWPZQ6",
+  "following": "urn:uuid:a122b560-0651-4332-a184-689710ec11ad",
+  "image": {
+    "type": "Image",
+    "url": "https://chat.example/media/YBqKR9Xyhy5T7d1P7nMfh.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    "https://microblog.example/group/j73jk0Ngeecn9f4fZZPCU",
+    {
+      "type": "Document",
+      "id": "did:web:photos.example:users:rio",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "liked": "urn:uuid:51643688-6734-4b41-8c75-e171ce007b58",
+  "likes": "https://aggregator.example/objects/2dad5040-b3f3-4329-839c-d7b209261152",
+  "location": {
+    "type": "Place",
+    "name": "Kai's bench",
+    "latitude": 42.7015,
+    "longitude": 141.4868,
+    "radius": 141.22,
+    "units": "km"
+  },
+  "outbox": "https://calendar.example/objects/49e0edf5-5d02-40ba-9f3b-e63eb1afeaa8",
+  "preferredUsername": "xu",
+  "preview": [
+    {
+      "type": "Document",
+      "id": "tag:microblog.example,2026:note/2885",
+      "name": "polytunnel",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/01GCMVKQV8XY9A0YZPFZKKWSEH",
+      "name": "compost",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "published": "2025-02-08T12:15:53Z",
+  "replies": {
+    "type": "Link",
+    "href": "https://objectstorage.example/collection/19cHAlaQ3KhtcYrEpxQUo",
+    "mediaType": "image/jpeg"
+  },
+  "shares": "urn:uuid:d8eaa11c-0f8d-4e4e-8c08-72c55504f050",
+  "startTime": "2021-11-28T19:28:02Z",
+  "streams": "did:web:gateway.example:users:xu",
+  "summary": "Compost turning day falls on the first Saturday of May.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://files.example/objects/4a526b3e-b471-42cd-a433-b19bb47e73a6",
+      "name": "Kai Okafor"
+    },
+    {
+      "type": "Mention",
+      "href": "https://objectstorage.example/actor/5603",
+      "name": "Ana Balogun"
+    }
+  ],
+  "to": [
+    "https://social.example/actor/3097",
+    "urn:uuid:3e165282-a3c7-47ec-a8e0-a110fe84a8c8"
+  ],
+  "updated": "2021-11-23T15:18:50Z",
+  "vcard:hasFN": "Sam Balogun",
+  "vcard:hasEmail": "mailto:rio@microblog.example",
+  "vcard:hasAddress": {
+    "type": [
+      "vcard:Address",
+      "vcard:Postal"
+    ],
+    "vcard:street-address": "9316 Birch Ave",
+    "vcard:locality": "Milford",
+    "vcard:region": "ON",
+    "vcard:country-name": "United States",
+    "vcard:postal-code": "99252"
+  },
+  "vcard:hasNickname": "rio",
+  "vcard:hasOrganizationName": "Aggregator Example Inc."
+}

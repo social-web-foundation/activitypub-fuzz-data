@@ -1,0 +1,92 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:microblog.example:users:xu",
+  "type": "Follow",
+  "actor": {
+    "type": "Application",
+    "id": "https://aggregator.example/actor/01G95RG2EZ0ANHESH5FNC5BMKV",
+    "name": "Ana Okafor",
+    "preferredUsername": "nova",
+    "inbox": "https://objectstorage.example/user/sam/inbox"
+  },
+  "audience": {
+    "type": "Organization",
+    "id": "https://objectstorage.example/actor/hKhe89TyV5Cz7_HR1obHK",
+    "name": "Dev Dlamini",
+    "inbox": "https://gateway.example/user/kai/inbox"
+  },
+  "bcc": {
+    "type": "Service",
+    "id": "https://relay.example/actor/3097",
+    "name": "Ana Okafor",
+    "preferredUsername": "sam",
+    "inbox": "https://relay.example/user/quinn/inbox"
+  },
+  "bto": [
+    "https://photos.example/objects/b5ee05f0-089f-43e8-8317-019af56f7b62",
+    {
+      "type": "Organization",
+      "id": "https://objectstorage.example/actor/8260",
+      "name": "Ana Okafor"
+    }
+  ],
+  "cc": [
+    "https://objectstorage.example/actor/01JNAXQY68MT94ZSRTE89DMER5"
+  ],
+  "context": {
+    "type": "Note",
+    "id": "did:key:zAaub2yVcAP1q9VGlo9crg",
+    "name": "seedlings"
+  },
+  "duration": "PT11H58M1S",
+  "generator": {
+    "type": "Link",
+    "href": "tag:gateway.example,2025:follow/4542",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": [
+    "https://social.example/follow/01MHKCY17S23JFJX5C675XKCJP",
+    {
+      "type": "Article",
+      "id": "tag:calendar.example,2024:note/2594",
+      "name": "orchard",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "instrument": [
+    "did:web:photos.example:users:ana",
+    {
+      "type": "Page",
+      "id": "urn:uuid:f91427c8-6a98-4870-98a6-d952dbfa3fb2",
+      "name": "apiary"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Sam's allotment",
+    "latitude": -33.3531,
+    "longitude": -14.6491
+  },
+  "mediaType": "image/jpeg",
+  "replies": "did:key:zMD3QO182FUVZErEILC5AB",
+  "result": "https://social.example/objects/98e7966d-b5e7-4299-b2c8-4bbca844e3b1",
+  "startTime": "2023-10-25T18:20:36Z",
+  "summary": "Rainwater barrels line the north fence by the tool shed.",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "tag:social.example,2025:actor/6322"
+    },
+    {
+      "type": "Note",
+      "name": "#harvest"
+    }
+  ],
+  "target": "https://objectstorage.example/follow/01NJWANNSQ6CZ7JNDTD4Q2P94R",
+  "to": [
+    "tag:social.example,2025:actor/4700",
+    "https://relay.example/user/rio/actor/7bc32a28-a14d-4b4a-a890-6c29a0a7b547"
+  ],
+  "updated": "2025-06-21T12:20:48Z",
+  "url": "https://photos.example/user/mika/follow/2ba44dd6-7e7e-4275-bd0e-0612ded8237f"
+}

@@ -1,0 +1,82 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:social.example:users:rio",
+  "type": [
+    "Page",
+    "Document"
+  ],
+  "altitude": 20.321,
+  "attachment": [
+    "https://relay.example/user/sam/page/6483",
+    {
+      "type": "Page",
+      "id": "tag:photos.example,2026:note/153",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "audience": "https://calendar.example/user/mika/actor/9385",
+  "bcc": {
+    "type": "Service",
+    "id": "urn:uuid:45a70d8b-3587-43a0-9867-632aaa59a6ed",
+    "name": "Sam Okafor",
+    "inbox": "https://microblog.example/user/sam/inbox"
+  },
+  "bto": {
+    "type": "Service",
+    "id": "https://microblog.example/user/mika/actor/8803bbe7-6e6c-400c-99ef-8c67f5974c55",
+    "name": "Rio Dlamini"
+  },
+  "cc": {
+    "type": "Application",
+    "id": "https://calendar.example/actor/HsfmjxCyoku8SqMPzLjy9",
+    "name": "Rio Okonkwo",
+    "preferredUsername": "nova"
+  },
+  "context": {
+    "type": "Link",
+    "href": "https://objectstorage.example/page/fS-Ra5CsKt_hPGjGM0FNK"
+  },
+  "generator": [
+    {
+      "type": "Document",
+      "id": "https://gateway.example/note/01F9RP46HPK8NTM2BYKCV9VA8G",
+      "name": "harvest",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Document",
+      "id": "tag:gateway.example,2024:note/2433",
+      "name": "polytunnel"
+    }
+  ],
+  "inReplyTo": {
+    "type": "Page",
+    "id": "tag:aggregator.example,2025:note/1829",
+    "name": "seedlings"
+  },
+  "mediaType": "image/jpeg",
+  "name": "Compost turning day falls on the first Saturday of May.",
+  "preview": {
+    "type": "Link",
+    "href": "https://gateway.example/user/xu/page/6483",
+    "mediaType": "text/plain",
+    "rel": "canonical"
+  },
+  "published": "2022-10-25T07:58:18Z",
+  "replies": "https://gateway.example/user/rio/collection/6483",
+  "summaryMap": {
+    "en": "Seedlings harden off in the cold frame until June. (en)",
+    "de": "Seedlings harden off in the cold frame until June. (de)"
+  },
+  "to": [
+    "did:web:microblog.example:users:xu",
+    {
+      "type": "Person",
+      "id": "https://aggregator.example/objects/7768d2c9-4254-42a2-a623-64ceceb760c4",
+      "name": "Sam Balogun",
+      "preferredUsername": "quinn",
+      "inbox": "https://files.example/user/lin/inbox"
+    }
+  ],
+  "updated": "2022-04-01T08:40:27Z"
+}

@@ -1,0 +1,102 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://gateway.example/arrive/5050",
+  "type": "Arrive",
+  "actor": {
+    "type": "Application",
+    "id": "urn:uuid:d2de3785-4459-4d6f-9b38-a39643fbda7f",
+    "name": "Kai Okonkwo",
+    "preferredUsername": "quinn",
+    "inbox": "https://aggregator.example/user/kai/inbox"
+  },
+  "attachment": {
+    "type": "Link",
+    "href": "did:plc:gUScpb9EiYFgGjTTBmuBa",
+    "mediaType": "audio/mpeg"
+  },
+  "audience": {
+    "type": "Application",
+    "id": "https://gateway.example/actor/cFgm-egNnKHWpDVDI5UfU",
+    "name": "Rio Okafor"
+  },
+  "bto": {
+    "type": "Group",
+    "id": "https://microblog.example/user/ana/actor/95475f58-171d-408f-b758-ffc98ba030fb",
+    "name": "Dev Balogun",
+    "preferredUsername": "lin",
+    "inbox": "https://chat.example/user/kai/inbox"
+  },
+  "cc": [
+    "tag:objectstorage.example,2024:actor/7938",
+    {
+      "type": "Person",
+      "id": "https://social.example/objects/75b83ae9-f994-4d0f-b5f5-86ffda87af70",
+      "name": "Rio Okafor",
+      "preferredUsername": "sam"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "context": [
+    "urn:uuid:0543ddbd-23f8-49a0-a19d-b648cd7e133d",
+    "https://social.example/user/nova/arrive/323e30e7-5e80-4a2f-b59b-5c58379c74a7"
+  ],
+  "endTime": "2023-12-07T08:32:56Z",
+  "generator": "did:plc:Ka6mGOa7xkMKMauQmA3YE",
+  "image": {
+    "type": "Link",
+    "href": "https://chat.example/media/sxAG_1_HB0FdOUwWzmWov.jpg"
+  },
+  "inReplyTo": [
+    "https://calendar.example/user/dev/arrive/5050",
+    {
+      "type": "Document",
+      "id": "https://social.example/user/mika/note/56d56512-2899-4331-a700-7b580bd315a4"
+    }
+  ],
+  "mediaType": "text/plain",
+  "origin": [
+    "did:web:social.example:users:mika",
+    {
+      "type": "Page",
+      "id": "https://social.example/note/E8mXrYcAo9DDL3GKHStO-",
+      "name": "polytunnel"
+    }
+  ],
+  "result": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:81ed5e77-5201-4bb1-a1ca-15f11d3a1fb5"
+    },
+    {
+      "type": "Document",
+      "id": "did:web:relay.example:users:dev"
+    }
+  ],
+  "startTime": "2025-10-27T16:40:23Z",
+  "tag": [
+    {
+      "type": "Mention",
+      "href": "https://gateway.example/actor/01FD8DKSB7PA3391MSSS723GCT",
+      "name": "Lin Mbeki"
+    },
+    {
+      "type": "Mention",
+      "href": "https://aggregator.example/user/ana/actor/e3259e05-0f24-4d1a-b06b-d98e075f1184",
+      "name": "Lin Okonkwo"
+    }
+  ],
+  "to": [
+    "https://aggregator.example/user/sam/actor/aebd7da3-62a9-4415-aedd-cc668bb1a8ab",
+    "urn:uuid:0c2bb033-fa84-461d-883e-27975cf60bcb"
+  ],
+  "updated": "2024-10-27T18:05:21Z",
+  "url": [
+    "https://photos.example/arrive/01EJZA3DM2TWPDGJ5XVKYGT1YG",
+    {
+      "type": "Link",
+      "href": "https://files.example/user/sam/arrive/c0b72208-1c4f-45c9-8564-c59dadab6cb9",
+      "mediaType": "video/mp4",
+      "rel": "webmention"
+    }
+  ]
+}

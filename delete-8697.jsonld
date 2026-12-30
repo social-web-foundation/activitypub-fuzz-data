@@ -1,0 +1,92 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://files.example/delete/01GWPVXTKM3WA2282GYRX6W11M",
+  "type": "Delete",
+  "actor": "https://calendar.example/actor/01PNADQ76QZZD59CKYR3MS85TQ",
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "https://objectstorage.example/note/s86oTEPHwyrbwlg05uiIo",
+      "name": "seedlings"
+    },
+    {
+      "type": "Article",
+      "id": "did:web:photos.example:users:mika"
+    }
+  ],
+  "attributedTo": "https://objectstorage.example/user/kai/actor/2546",
+  "audience": {
+    "type": "Organization",
+    "id": "https://chat.example/objects/5a74dbbe-adb2-4444-8cf7-b71e72ff8485",
+    "name": "Dev Mbeki",
+    "inbox": "https://calendar.example/user/xu/inbox"
+  },
+  "bto": [
+    "https://social.example/actor/01P54F8CVP6Q4MDT0HB41HGZER",
+    {
+      "type": "Group",
+      "id": "https://calendar.example/user/lin/actor/bf04ddb2-42a7-487b-bab4-23d88d580d22",
+      "name": "Sam Okonkwo",
+      "preferredUsername": "nova"
+    }
+  ],
+  "cc": [
+    "urn:uuid:f51bfeae-9908-49f7-82fb-d8397442d1f2",
+    "https://relay.example/actor/2413"
+  ],
+  "context": "https://aggregator.example/objects/3458a0a7-a7f5-481a-a247-d25234656d39",
+  "duration": "PT4H39M58S",
+  "generator": {
+    "type": "Document",
+    "id": "https://social.example/note/01JC8PNN3DPFKZXHG09CP7GEYA",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "inReplyTo": {
+    "type": "Note",
+    "id": "urn:uuid:8e91493c-f3d4-4fac-8788-3037bc09f2b9",
+    "name": "greenhouse"
+  },
+  "mediaType": "text/plain",
+  "object": {
+    "type": "Note",
+    "id": "did:key:zIxNccqD81JtSNlIBm5Eey",
+    "name": "compost"
+  },
+  "origin": "urn:uuid:a6b60d67-bda2-4ff2-8c58-80fe41bd7cd9",
+  "preview": {
+    "type": "Link",
+    "href": "tag:gateway.example,2026:delete/8697",
+    "mediaType": "text/plain"
+  },
+  "replies": {
+    "type": "Link",
+    "href": "https://relay.example/user/rio/collection/8697",
+    "mediaType": "application/ld+json"
+  },
+  "result": [
+    {
+      "type": "Note",
+      "id": "https://social.example/objects/73a59d1b-9c54-4b0d-b9b3-b237f9d9da04"
+    },
+    {
+      "type": "Page",
+      "id": "tag:objectstorage.example,2024:note/1462"
+    }
+  ],
+  "startTime": "2025-02-28T11:32:19Z",
+  "summary": "<p>Rainwater barrels line the <strong>north fence</strong>.</p>",
+  "tag": {
+    "type": "Mention",
+    "href": "https://aggregator.example/user/mika/actor/8061",
+    "name": "Nova Balogun"
+  },
+  "to": [
+    "urn:uuid:f38c78b8-0d23-4d13-8683-15e13008d7b2",
+    "https://photos.example/user/kai/actor/1508ac21-1345-4ad5-9b9f-d2a315bea845"
+  ],
+  "updated": "2021-12-02T21:26:28Z",
+  "url": [
+    "https://objectstorage.example/delete/8697",
+    "https://social.example/delete/8697"
+  ]
+}

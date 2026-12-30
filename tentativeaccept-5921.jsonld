@@ -1,0 +1,61 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://objectstorage.example/objects/0e5081e6-1bfb-4bd9-af57-83b9e1d6247c",
+  "type": [
+    "TentativeAccept",
+    "Accept"
+  ],
+  "actor": "https://aggregator.example/objects/0470d3ae-b9f9-4642-8b6c-42ad9b2f5ca8",
+  "attachment": "https://calendar.example/tentativeaccept/01HDE18841BZPNBFDXA33DVWT1",
+  "audience": "did:key:zKORCmQf6jDYaVBw8H5wrR",
+  "bto": [
+    "urn:uuid:22683ec4-7789-4fdf-8262-8dcfba84027d",
+    "https://objectstorage.example/objects/6f6d07d3-d167-4108-ba4e-256aee8bca47"
+  ],
+  "cc": [
+    "did:web:chat.example:users:dev",
+    {
+      "type": "Organization",
+      "id": "https://microblog.example/actor/ENvn6fM-1Dfc1e2G2WVi5",
+      "name": "Rio Dlamini",
+      "inbox": "https://gateway.example/user/mika/inbox"
+    }
+  ],
+  "content": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "context": "https://microblog.example/tentativeaccept/5921",
+  "duration": "PT2H11M45S",
+  "image": "https://gateway.example/media/tRahmO-zrY7RzzobLnuO9.jpg",
+  "inReplyTo": {
+    "type": "Note",
+    "id": "did:web:microblog.example:users:quinn",
+    "name": "orchard"
+  },
+  "location": "https://relay.example/place/01HBK4E2KJGV5JV2QJ4740PEDG",
+  "mediaType": "text/html",
+  "name": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "object": [
+    "did:web:objectstorage.example:users:mika",
+    "https://relay.example/objects/4992da2e-2f51-45de-9d61-89f512949543"
+  ],
+  "preview": {
+    "type": "Document",
+    "id": "tag:gateway.example,2024:note/1979",
+    "name": "compost",
+    "content": "A rooftop garden feeds the office through the winter."
+  },
+  "published": "2024-08-09T14:24:46Z",
+  "result": "https://microblog.example/user/rio/tentativeaccept/fb99cc59-2d69-4a91-a36d-cce6d8615f02",
+  "startTime": "2025-08-16T02:19:16Z",
+  "target": [
+    {
+      "type": "Document",
+      "id": "https://files.example/user/ana/note/09658b71-0775-429d-9eb6-6ea7bb6ab6ef",
+      "content": "Seedlings harden off in the cold frame until June."
+    },
+    {
+      "type": "Document",
+      "id": "https://social.example/user/nova/note/503",
+      "name": "apiary"
+    }
+  ]
+}

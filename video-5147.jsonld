@@ -1,0 +1,89 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://social.example/objects/fd7f1553-7e22-4881-8dab-74b1e251227c",
+  "type": "Video",
+  "attachment": [
+    {
+      "type": "Note",
+      "id": "https://files.example/note/2051"
+    },
+    {
+      "type": "Document",
+      "id": "https://files.example/note/4843"
+    }
+  ],
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://social.example/user/dev/actor/97650018-2b21-4f09-a581-8b7232cb8e6c",
+    "name": "Rio Mbeki",
+    "inbox": "https://chat.example/user/rio/inbox"
+  },
+  "audience": {
+    "type": "Group",
+    "id": "https://chat.example/objects/d4791d4a-336b-485e-8211-72985a4a1ff5",
+    "name": "Xu Mbeki"
+  },
+  "bto": [
+    "https://gateway.example/user/ana/actor/5be07bd7-ba47-4ce8-a5c2-f3f1a98cb727",
+    {
+      "type": "Service",
+      "id": "https://relay.example/user/dev/actor/ed32af8e-6ddb-4d81-9d93-0d70142e940e",
+      "name": "Xu Balogun"
+    }
+  ],
+  "cc": [
+    "https://objectstorage.example/actor/dgXpQNBPR64ravah8duqi",
+    "did:key:zHbpkuBSmwbc2xs6bT0Q0S"
+  ],
+  "context": [
+    "tag:relay.example,2024:video/5147",
+    "https://microblog.example/video/VGAN9q5c2F6XkBWM_JjUC"
+  ],
+  "endTime": "2025-10-11T13:52:08Z",
+  "generator": [
+    "https://relay.example/user/dev/video/5147",
+    "https://objectstorage.example/video/01P5681RBDN3PA9KW75M6Y01JD"
+  ],
+  "inReplyTo": [
+    "https://aggregator.example/user/sam/video/70ad33b0-c346-4d19-ba1c-33935030d8ea",
+    {
+      "type": "Page",
+      "id": "https://photos.example/note/7185",
+      "name": "seedlings",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "location": "https://calendar.example/place/01G97YDP7ZQKGP1XC2ZSVCD1X5",
+  "mediaType": "text/plain",
+  "name": "Rainwater barrels line the north fence by the tool shed.",
+  "preview": [
+    "https://files.example/video/5147",
+    "https://chat.example/user/sam/video/5147",
+    "https://gateway.example/user/nova/video/5147"
+  ],
+  "published": "2025-12-24T18:29:34Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "urn:uuid:37630781-3b43-4d65-ba99-a3c3b41ab168",
+    "partOf": "https://gateway.example/user/kai/collection/ea653041-2542-49b4-b8d9-485b69b31c9a"
+  },
+  "source": {
+    "content": "Seedlings harden off in the cold frame until June.",
+    "mediaType": "text/bbcode"
+  },
+  "summaryMap": {
+    "en": "A rooftop garden feeds the office through the winter. (en)",
+    "fr": "A rooftop garden feeds the office through the winter. (fr)"
+  },
+  "tag": {
+    "type": "Note",
+    "id": "urn:uuid:1a3be5c8-af78-4681-bd57-7f35f673ea40",
+    "name": "#harvest"
+  },
+  "to": {
+    "type": "Service",
+    "id": "https://relay.example/actor/4853",
+    "name": "Rio Okafor",
+    "inbox": "https://objectstorage.example/user/lin/inbox"
+  }
+}

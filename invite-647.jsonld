@@ -1,0 +1,87 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "urn:uuid:37625434-12af-4d72-9562-91648a686f93",
+  "type": "Invite",
+  "actor": {
+    "type": "Service",
+    "id": "https://calendar.example/actor/01PMDPK5AS5HSPBGZQK7R7YEHN",
+    "name": "Rio Dlamini",
+    "inbox": "https://calendar.example/user/dev/inbox"
+  },
+  "attachment": [
+    {
+      "type": "Article",
+      "id": "https://microblog.example/user/sam/note/88a8ff57-fdc9-410a-b839-eac7a34390c7",
+      "name": "gardening",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "did:key:zXjcidahAAm7oI5alusbLz",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "audience": "https://chat.example/actor/meitMRGbRE1dSRYKYB4dG",
+  "bcc": [
+    "https://calendar.example/actor/BxCjgMkJwi1ZsA5dsPA5r",
+    "https://social.example/user/rio/actor/386eba00-e46b-4dbb-906a-e4e5b4170e72"
+  ],
+  "cc": [
+    "did:plc:rG3O1IudTU58qjmCQ5a3K",
+    "https://chat.example/actor/4724"
+  ],
+  "content": "Compost turning day falls on the first Saturday of May.",
+  "context": {
+    "type": "Note",
+    "id": "did:plc:gS1ybQIOCdNgCiQlcXLop",
+    "name": "greenhouse",
+    "content": "Rainwater barrels line the north fence by the tool shed."
+  },
+  "endTime": "2020-12-27T05:19:35Z",
+  "image": {
+    "type": "Image",
+    "url": "https://chat.example/media/-IyUHdROymeYVRlKe5xlB.jpg",
+    "mediaType": "image/jpeg"
+  },
+  "inReplyTo": "https://photos.example/invite/01KR6G94EVE48X9DP82MNER3VH",
+  "instrument": {
+    "type": "Document",
+    "id": "https://microblog.example/user/ana/note/9376",
+    "name": "apiary",
+    "content": "Compost turning day falls on the first Saturday of May."
+  },
+  "location": {
+    "type": "Place",
+    "name": "Sam's garden"
+  },
+  "mediaType": "text/plain",
+  "origin": [
+    "urn:uuid:1583dcd3-2570-4374-8768-bbdbe7b9eba0",
+    {
+      "type": "Document",
+      "id": "urn:uuid:91cab999-9189-4060-896b-1a1f11474a2b",
+      "content": "Seedlings harden off in the cold frame until June."
+    }
+  ],
+  "published": "2019-11-28T13:18:34Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "https://chat.example/page/tOgOye92zCZdrwR3DJvo8",
+    "partOf": "did:plc:cQE1PheGXavJoNxGBsuBr"
+  },
+  "result": {
+    "type": "Link",
+    "href": "tag:chat.example,2025:invite/647",
+    "mediaType": "image/jpeg"
+  },
+  "tag": {
+    "type": "Mention",
+    "href": "https://objectstorage.example/user/mika/actor/3443",
+    "name": "Mika Dlamini"
+  },
+  "target": "https://relay.example/user/kai/invite/647",
+  "to": [
+    "https://www.w3.org/ns/activitystreams#Public"
+  ],
+  "updated": "2023-03-13T13:35:57Z"
+}

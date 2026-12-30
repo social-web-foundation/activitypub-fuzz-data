@@ -1,0 +1,87 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://gateway.example/user/quinn/tentativeaccept/8469",
+  "type": "TentativeAccept",
+  "actor": {
+    "type": "Person",
+    "id": "urn:uuid:01155a3f-0536-4d59-91b1-73e7e964b269",
+    "name": "Sam Okafor",
+    "inbox": "https://chat.example/user/xu/inbox"
+  },
+  "attachment": [
+    {
+      "type": "Page",
+      "id": "https://aggregator.example/objects/46851315-9be8-4719-b72c-d64ab62706a1"
+    },
+    {
+      "type": "Note",
+      "id": "https://calendar.example/user/kai/note/2676"
+    }
+  ],
+  "attributedTo": "https://objectstorage.example/objects/12ddf3db-55a9-40da-b3f5-32fd920b3e05",
+  "audience": {
+    "type": "Group",
+    "id": "urn:uuid:65bd03bf-b4ee-4df4-a349-83ef98b6444a",
+    "name": "Quinn Balogun"
+  },
+  "bcc": [
+    "https://www.w3.org/ns/activitystreams#Public"
+  ],
+  "bto": [
+    "https://aggregator.example/objects/1a60b047-3f39-4716-9038-824c2786fc0b"
+  ],
+  "cc": [
+    "https://objectstorage.example/actor/01FFY2B1HM6RBEXTB0ESJ2RA0S",
+    {
+      "type": "Service",
+      "id": "https://relay.example/actor/9665",
+      "name": "Xu Okafor",
+      "preferredUsername": "nova"
+    }
+  ],
+  "context": [
+    {
+      "type": "Note",
+      "id": "https://photos.example/note/01Q5QQ74QN0E8GJKWWMDA8SX0V",
+      "name": "gardening"
+    },
+    {
+      "type": "Page",
+      "id": "https://microblog.example/note/3237"
+    }
+  ],
+  "duration": "PT3H58M30S",
+  "generator": {
+    "type": "Link",
+    "href": "https://microblog.example/user/sam/tentativeaccept/c66e56b2-4cdd-4dd8-82c3-72a821164bb7",
+    "mediaType": "audio/mpeg"
+  },
+  "icon": "https://aggregator.example/media/8TIgGz-DsJeog0nfXdAPl.jpg",
+  "image": "https://chat.example/media/t61BO42rzGxY45LDsDHfD.jpg",
+  "name": "The collective votes on new plots every equinox.",
+  "object": "did:web:gateway.example:users:dev",
+  "preview": [
+    "https://microblog.example/tentativeaccept/01FB7RXX1VX4JED18NKW3VM4FS",
+    {
+      "type": "Article",
+      "id": "https://calendar.example/user/quinn/note/3600709d-4468-4724-921d-26338652fffd",
+      "name": "compost"
+    }
+  ],
+  "published": "2019-06-03T05:04:33Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "tag:chat.example,2026:page/8469",
+    "partOf": "tag:gateway.example,2024:collection/8469"
+  },
+  "result": [
+    "https://calendar.example/user/rio/tentativeaccept/ad479326-5eb1-44da-ae0d-ed5af81d766a",
+    {
+      "type": "Note",
+      "id": "tag:photos.example,2026:note/7144"
+    }
+  ],
+  "startTime": "2019-03-16T21:10:58Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "updated": "2026-09-03T08:13:36Z"
+}

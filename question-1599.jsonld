@@ -1,0 +1,98 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:objectstorage.example:users:sam",
+  "type": "Question",
+  "anyOf": [
+    {
+      "type": "Article",
+      "id": "urn:uuid:e5972be1-48b8-465e-acee-2c257572ef13"
+    },
+    {
+      "type": "Page",
+      "id": "https://relay.example/user/lin/note/7338"
+    },
+    {
+      "type": "Note",
+      "id": "https://gateway.example/user/rio/note/8964",
+      "name": "perennials",
+      "content": "Compost turning day falls on the first Saturday of May."
+    },
+    {
+      "type": "Page",
+      "id": "https://social.example/note/s773jmiF05Oc_km1vyfTB",
+      "content": "The collective votes on new plots every equinox."
+    }
+  ],
+  "actor": "https://calendar.example/actor/01PA5PZC92121BZHRC93NKQ82P",
+  "altitude": -45.0338,
+  "attachment": {
+    "type": "Article",
+    "id": "urn:uuid:36b2292f-ee31-4866-a63e-8d27275654ee"
+  },
+  "attributedTo": {
+    "type": "Application",
+    "id": "tag:gateway.example,2025:actor/5637",
+    "name": "Sam Okafor",
+    "inbox": "https://relay.example/user/quinn/inbox"
+  },
+  "audience": {
+    "type": "Service",
+    "id": "did:web:chat.example:users:xu",
+    "name": "Rio Okonkwo",
+    "preferredUsername": "sam"
+  },
+  "bto": [
+    "https://aggregator.example/actor/01PYG75A9TT9H944Y2X4WVYCZX",
+    "https://social.example/actor/7939"
+  ],
+  "context": [
+    "https://relay.example/question/1599",
+    "tag:calendar.example,2025:question/1599",
+    "urn:uuid:0ecf48c7-f918-4a58-9648-91e488f6f8ad"
+  ],
+  "duration": "PT7H43M34S",
+  "endTime": "2019-02-26T21:17:25Z",
+  "icon": {
+    "type": "Image",
+    "url": "https://chat.example/media/DYwYAJsoOEjKXzGn18jbJ.jpg",
+    "mediaType": "image/png"
+  },
+  "inReplyTo": [
+    "https://objectstorage.example/question/01NXTAKDSGA221J223FJEVYYKK",
+    "https://objectstorage.example/question/1599",
+    "https://calendar.example/question/01GFEC5PBXR02P203NZ9DN4XTN"
+  ],
+  "instrument": [
+    "https://microblog.example/user/ana/question/1599",
+    {
+      "type": "Note",
+      "id": "https://gateway.example/note/01JZM46FJDZEPGYG1NY8X20HV6",
+      "name": "harvest"
+    }
+  ],
+  "name": "<p>A rooftop garden feeds the office through the winter.</p>",
+  "origin": [
+    "https://photos.example/user/dev/question/1599",
+    "https://files.example/user/kai/question/1599"
+  ],
+  "preview": {
+    "type": "Link",
+    "href": "https://aggregator.example/question/01JJPR7QN51W3FZMJGM15D506S",
+    "mediaType": "audio/mpeg"
+  },
+  "published": "2025-02-01T12:24:23Z",
+  "replies": {
+    "type": "CollectionPage",
+    "id": "tag:photos.example,2025:page/1599",
+    "partOf": "https://chat.example/user/mika/collection/99a52c8e-bbad-403d-b674-7be5a730ae78"
+  },
+  "startTime": "2022-09-23T19:29:42Z",
+  "summary": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "tag": {
+    "type": "Note",
+    "id": "https://social.example/objects/52ca7e72-a6c7-4cc6-bf5b-0b52c6fe64c9",
+    "name": "#compost"
+  },
+  "target": "https://social.example/question/d2P4KVbggkwpcUMpztU5l",
+  "url": "https://objectstorage.example/user/dev/question/1599"
+}

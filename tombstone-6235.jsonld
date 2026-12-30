@@ -1,0 +1,85 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "did:web:chat.example:users:lin",
+  "type": "Tombstone",
+  "formerType": "Person",
+  "deleted": "2019-08-15T23:15:16Z",
+  "attachment": [
+    {
+      "type": "Document",
+      "id": "https://social.example/user/rio/note/01f61c9a-93b9-4392-a964-0f141f96998c",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Document",
+      "id": "https://microblog.example/note/vHMu0rmb7jMIl6agPfaUn",
+      "name": "harvest"
+    }
+  ],
+  "bcc": [
+    "https://relay.example/user/lin/actor/43e4b06e-43ee-4f4d-8f50-779817d8a0f8",
+    {
+      "type": "Service",
+      "id": "tag:chat.example,2026:actor/643",
+      "name": "Quinn Mbeki",
+      "inbox": "https://aggregator.example/user/xu/inbox"
+    }
+  ],
+  "cc": [
+    "did:web:photos.example:users:quinn"
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "duration": "PT9H56M22S",
+  "endTime": "2025-11-10T20:07:00Z",
+  "generator": {
+    "type": "Link",
+    "href": "did:web:social.example:users:mika",
+    "mediaType": "text/plain",
+    "rel": "alternate"
+  },
+  "icon": {
+    "type": "Link",
+    "href": "https://photos.example/media/04r6EY_xkygVudF9tzcdc.jpg"
+  },
+  "image": {
+    "type": "Link",
+    "href": "https://microblog.example/media/nAa1nVp01Av0cN-EDorGx.jpg"
+  },
+  "inReplyTo": [
+    "https://gateway.example/tombstone/6235",
+    {
+      "type": "Document",
+      "id": "urn:uuid:afbb53cf-dab8-4eb8-81f1-7a24891b60e0"
+    }
+  ],
+  "location": {
+    "type": "Place",
+    "name": "Mika's allotment",
+    "latitude": -40.8704,
+    "longitude": 126.5828,
+    "radius": 183.36,
+    "units": "inches"
+  },
+  "mediaType": "image/png",
+  "nameMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "ga": "The collective votes on new plots every equinox. (ga)"
+  },
+  "preview": "https://files.example/user/ana/tombstone/a3c5845e-e2a4-428b-aa94-2c6c7b55f536",
+  "published": "2020-05-08T18:51:03Z",
+  "startTime": "2026-03-16T06:35:22Z",
+  "summaryMap": {
+    "en": "The collective votes on new plots every equinox. (en)",
+    "de": "The collective votes on new plots every equinox. (de)"
+  },
+  "tag": {
+    "type": "Note",
+    "id": "did:web:photos.example:users:rio",
+    "name": "#vermiculture"
+  },
+  "to": [
+    "https://microblog.example/actor/282",
+    "https://photos.example/objects/aa439ad6-e31c-4947-a6e4-caf7b78214b6"
+  ]
+}

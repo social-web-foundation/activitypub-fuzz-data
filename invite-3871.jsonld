@@ -1,0 +1,86 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://objectstorage.example/user/quinn/invite/b5e6d3d7-2db8-4047-bd9f-5558798b7c85",
+  "type": "Invite",
+  "actor": {
+    "type": "Person",
+    "id": "urn:uuid:cdf897e8-b4f5-48ab-9f2e-e4e3ab43d607",
+    "name": "Ana Mbeki"
+  },
+  "attributedTo": {
+    "type": "Organization",
+    "id": "https://aggregator.example/actor/ovSWeoqavOWqmlJhqBXAb",
+    "name": "Ana Dlamini",
+    "inbox": "https://calendar.example/user/quinn/inbox"
+  },
+  "audience": {
+    "type": "Organization",
+    "id": "did:plc:erqnoc4fseidk7MKRJz7b",
+    "name": "Dev Okonkwo",
+    "preferredUsername": "ana"
+  },
+  "bcc": [
+    "https://www.w3.org/ns/activitystreams#Public"
+  ],
+  "bto": [
+    "https://microblog.example/user/sam/actor/4880",
+    {
+      "type": "Group",
+      "id": "https://calendar.example/objects/e08cae94-58f1-4cb3-8ea2-c2d016b48e79",
+      "name": "Quinn Okonkwo"
+    }
+  ],
+  "content": "A rooftop garden feeds the office through the winter.",
+  "icon": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/P2mVlJp0rGtVoKBc6gic1.jpg"
+  },
+  "image": [
+    "https://files.example/media/hV28slssY5yl8ZIJ2DG0r.jpg",
+    {
+      "type": "Image",
+      "url": "https://social.example/media/sC_HCPC4GutmLQifaxo1U.jpg"
+    }
+  ],
+  "inReplyTo": "https://objectstorage.example/user/nova/invite/3871",
+  "location": "urn:uuid:a4abd2a1-f833-4e30-909b-9c155fa5f780",
+  "mediaType": "audio/mpeg",
+  "origin": [
+    {
+      "type": "Article",
+      "id": "https://social.example/note/01GC9QGTW5H6MA3YENM34C4G94"
+    },
+    {
+      "type": "Note",
+      "id": "https://files.example/note/7556",
+      "name": "orchard",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "published": "2025-06-21T03:49:20Z",
+  "result": {
+    "type": "Article",
+    "id": "tag:calendar.example,2025:note/1403",
+    "content": "The collective votes on new plots every equinox."
+  },
+  "startTime": "2020-08-14T01:18:25Z",
+  "tag": {
+    "type": "Mention",
+    "href": "urn:uuid:60b9fc86-56ac-4da2-a7f8-635f2d0c8483",
+    "name": "Ana Okonkwo"
+  },
+  "target": [
+    {
+      "type": "Page",
+      "id": "https://chat.example/user/sam/note/0c301598-1875-4acc-a7cc-7feae40638a1"
+    },
+    {
+      "type": "Page",
+      "id": "https://relay.example/note/4563",
+      "content": "Compost turning day falls on the first Saturday of May."
+    }
+  ],
+  "to": [
+    "https://www.w3.org/ns/activitystreams#Public"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://aggregator.example/question/D_5XIw3-Noag8U_yX10DK",
+  "type": "Question",
+  "anyOf": [
+    {
+      "type": "Article",
+      "id": "did:web:social.example:users:rio",
+      "name": "orchard",
+      "content": "A rooftop garden feeds the office through the winter."
+    },
+    {
+      "type": "Page",
+      "id": "urn:uuid:5c3a5703-7a91-45f1-8f48-e6b7af12c05e",
+      "name": "perennials"
+    },
+    {
+      "type": "Note",
+      "id": "tag:gateway.example,2024:note/6654"
+    }
+  ],
+  "closed": "2026-01-18T07:35:58Z",
+  "actor": "https://files.example/user/nova/actor/30f238b7-acc7-44b8-add9-c5f867a170be",
+  "altitude": 55.2231,
+  "attachment": {
+    "type": "Link",
+    "href": "https://objectstorage.example/question/7FQImbcmC7sK_2N00vV6b",
+    "mediaType": "text/html"
+  },
+  "bto": [
+    "did:web:objectstorage.example:users:nova",
+    {
+      "type": "Application",
+      "id": "https://gateway.example/actor/01GW1Q49FZDJMHGXET2ZZYQCDH",
+      "name": "Nova Okonkwo",
+      "inbox": "https://relay.example/user/ana/inbox"
+    }
+  ],
+  "content": "<p>The collective votes on new plots <em>every equinox</em>.</p>",
+  "duration": "PT10H35M25S",
+  "endTime": "2020-10-28T10:00:21Z",
+  "image": {
+    "type": "Link",
+    "href": "https://aggregator.example/media/YCuoDu9FRiSCeuxgYjNLD.jpg"
+  },
+  "inReplyTo": "https://social.example/question/Gu9YUjnTV9BWl7ZzJPSWI",
+  "mediaType": "application/ld+json",
+  "origin": [
+    "https://chat.example/user/ana/question/2483",
+    {
+      "type": "Page",
+      "id": "https://gateway.example/note/7161",
+      "content": "Rainwater barrels line the north fence by the tool shed."
+    }
+  ],
+  "published": "2024-03-24T13:01:07Z",
+  "replies": "did:web:photos.example:users:rio",
+  "startTime": "2021-10-05T03:12:58Z",
+  "to": [
+    "https://chat.example/user/quinn/actor/7e25dda6-ede6-4e4d-a754-f6f687a03d98",
+    "https://aggregator.example/actor/1833"
+  ]
+}

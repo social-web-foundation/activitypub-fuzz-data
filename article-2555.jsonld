@@ -1,0 +1,60 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://microblog.example/article/2555",
+  "type": "Article",
+  "attachment": {
+    "type": "Link",
+    "href": "https://chat.example/user/sam/article/4fe64e85-5b1e-4800-a990-92622b334865",
+    "mediaType": "image/png",
+    "rel": "canonical"
+  },
+  "audience": "https://relay.example/objects/67c59695-f363-4945-8209-b2ba9f6cc55a",
+  "bcc": [
+    "https://chat.example/user/mika/actor/4fabe66b-e3f8-40f4-8a13-38e9f0c1c3fa"
+  ],
+  "context": [
+    "https://social.example/user/sam/article/daeca2c6-e83c-4e5c-a6fa-e29bd78b3742",
+    "https://chat.example/article/TrUHqo_VNZOSPoZiUtkQg"
+  ],
+  "duration": "PT10H59M8S",
+  "generator": [
+    "https://relay.example/article/jnsUq6xZPmLDcINeYPYJr",
+    {
+      "type": "Document",
+      "id": "did:plc:3FKBGFF3ddnU3tVFlzPGb",
+      "name": "harvest"
+    }
+  ],
+  "icon": [
+    "https://relay.example/media/BjZ3LAlhichTvhu_00FQe.jpg",
+    {
+      "type": "Image",
+      "url": "https://gateway.example/media/utAx12YYe-ja6IV-O1u6s.jpg"
+    }
+  ],
+  "image": "https://relay.example/media/IKwSPnMd3MX9sO3YvDU3u.jpg",
+  "location": "https://aggregator.example/objects/504f8f74-bab5-46c6-a30b-2dd0190d076d",
+  "preview": [
+    {
+      "type": "Document",
+      "id": "https://objectstorage.example/user/nova/note/6383",
+      "name": "seedlings",
+      "content": "The collective votes on new plots every equinox."
+    },
+    {
+      "type": "Page",
+      "id": "https://objectstorage.example/note/01MNM47HKQK8MA7TX0TRKTGJ89",
+      "content": "A rooftop garden feeds the office through the winter."
+    }
+  ],
+  "replies": {
+    "type": "CollectionPage",
+    "id": "urn:uuid:707b0078-6dd7-43c0-ae98-2241078df8c8",
+    "partOf": "tag:social.example,2026:collection/2555"
+  },
+  "summary": "Seedlings harden off in the cold frame until June.",
+  "to": [
+    "https://objectstorage.example/actor/4086"
+  ],
+  "url": "https://gateway.example/article/2555"
+}
